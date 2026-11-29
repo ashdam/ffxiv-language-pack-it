@@ -750,3 +750,7 @@ Verifica del 20 novembre 2026 delle scelte gia' confermate dall'utente; non este
 | Rekindle (Evocatore e Fenice) | Fiamma Rigenerante | Azione e stato che ripristinano i PV. Il giapponese 再生の炎 descrive una fiamma di rigenerazione. Fonti: Action#25830 (672C0BB644893776), ActionTransient#25830 e Status#2704.0. |
 | Catalyze (Studioso) | Catalisi | Stato associato ad Adloquio, distinto da Galvanizzazione. Fonti: Status#1918.0, Status#3088.0 e ActionTransient#185. |
 | Summon Seraph (azione e stato) | Evoca Serafino / Evocazione Serafino | Il comando segue Evoca Eos ed Evoca Selene. In PvP il nome dello stato descrive l'evocazione. Fonti: Action#16545, Action#29237 e Status#3095.0. |
+
+## Loghi di patch mantenuti originali
+
+Decisione esplicita dell'utente del 29 novembre 2026: non tradurre e non installare override per i nove loghi `127952`, `127953`, `127954`, `127955`, `127956`, `127958`, `127959`, `127960` e `127962` (`corpus/ui/banners.json`, gameKey `ui/icon/127000/en/<ID>.tex#text`). I target conservano il valore inglese della sorgente corrente. La successiva decisione esplicita nella stessa sessione estende il mantenimento originale anche a `127951` (Newfound Adventure) e `127961` (Into the Mist): target inglese e nessun override italiano.
