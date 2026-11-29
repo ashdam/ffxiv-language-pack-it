@@ -762,3 +762,11 @@ Decisione dell'utente del 29 novembre 2026: la locanda di Vecchia Sharlayan si c
 ## Riconciliazione dei titoli Quest e CompleteJournal
 
 Decisione esplicita dell'utente del 29 novembre 2026 per le divergenze segnalate da `lp-consistency-quests`: usare la resa di Quest come riferimento, verificando le eccezioni gia' definite nei glossari. Conservare le maiuscole della sorgente e lasciare minuscoli articoli e preposizioni interni secondo la guida editoriale. Restano canonici i titoli Nuova Avventura Ritrovata (Newfound Adventure) e Sì, Non Possiamo (Yes We Cant). La scelta riguarda i titoli delle missioni e i loro riferimenti verificati; non rinomina azioni, luoghi, espansioni o loghi omonimi.
+
+## La Fumarola dei Duergar
+
+Decisione esplicita dell'utente del 29 novembre 2026: The Duergar's Tewel / Duergar's Tewel = **La Fumarola dei Duergar**, con forma breve **Fumarola dei Duergar**. Sostituisce La Canna Fumaria dei Duergar e Lo Sfiatatoio del Duergar per lo stesso luogo, anche nei titoli delle missioni, nei dialoghi e nel dipinto. Fonti: PlaceName#3112.0/.2, Quest#69175, CompleteJournal#1031, Adventure#2162913.13 e Item#28684.0/.2/.8/.9.
+
+## Titoli adattati e nomi dei luoghi
+
+Precisazione dell'utente del 29 novembre 2026, successiva alla prima riconciliazione: la precedenza automatica di Quest non e' un criterio editoriale sufficiente ed e' superata dal confronto delle vecchie rese di entrambi gli archivi. Valutare fedelta', naturalezza e giochi di parole, conservando il canone pertinente al referente e alla funzione. Un titolo puo' adattare un nome o un'espressione senza rinominare l'etichetta del luogo. Sono confermati Un'Officina che Perde Pezzi (A Leaking Workpot, Quest#70416 / CompleteJournal#1273) e Tanti Fuochi, Tante Bocche (Many Fires, Many Mouths, Quest#70615 / CompleteJournal#4233).
