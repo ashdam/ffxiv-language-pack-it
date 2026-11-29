@@ -6,7 +6,7 @@
     { "gameKey": "quest/049/KinGla306_04987#TEXT_KINGLA306_04987_SEQ_01", "hash": "EB96B42A14365575", "target": "Xeerol Ja ti chiede di preparare del succo di fico d'India.<br><br>※Il valore minimo di collezionabilità per questa consegna è 260. Consegnando oggetti con un valore di collezionabilità pari o superiore a 530 otterrai ricompense maggiori." },
     { "gameKey": "quest/049/KinGla306_04987#TEXT_KINGLA306_04987_SEQ_02", "hash": "A6B567B7044F1B48", "target": "Consegni il succo di fico d'India a Xeerol Ja. Manca ancora un po' alla degustazione. Se vuoi, puoi approfittarne per fare pratica." },
     { "gameKey": "quest/049/KinGla306_04987#TEXT_KINGLA306_04987_TODO_00", "hash": "27E272CA0B1804EF", "target": "Consegna il succo di fico d'India a Xeerol Ja" },
-    { "gameKey": "quest/049/KinGla306_04987#TEXT_KINGLA306_04987_SYSTEM_000_000", "hash": "D6D5691B87AD1360", "target": "Per intraprendere questa missione, devi prima completare la missione dello scenario principale “La lunga strada per Xak Tural”." },
+    { "gameKey": "quest/049/KinGla306_04987#TEXT_KINGLA306_04987_SYSTEM_000_000", "hash": "D6D5691B87AD1360", "target": "Per intraprendere questa missione, devi prima completare la missione dello scenario principale “La Lunga Strada per Xak Tural”." },
     { "gameKey": "quest/049/KinGla306_04987#TEXT_KINGLA306_04987_HALNARUK_100_000", "hash": "DCA513BFF60D8CA6", "target": "Pfff... Pfffkohhh! Animo di Xeerol Ja sembra leggero come aria! Grazie a succopolpa di Halnaruk, sì?" },
     { "gameKey": "quest/049/KinGla306_04987#TEXT_KINGLA306_04987_XEEROLJA_000_010", "hash": "39BDD0039A72E73A", "target": "Arrivi al momento giusto, <split(<string(gstr1)>, ,1)>." },
     { "gameKey": "quest/049/KinGla306_04987#TEXT_KINGLA306_04987_XEEROLJA_000_011", "hash": "0703AD1DBFD1C71B", "target": "Ho un'idea per il succo dei Pelupelu. Hai un momento?" },
@@ -54,6 +54,6 @@
     { "gameKey": "quest/049/KinGla306_04987#TEXT_KINGLA306_04987_XEEROLJA_000_060", "hash": "6C0F64DCFA5A4957", "target": "Una degustazione tutta nostra! Non vedo l'ora... Quante cose da fare! Lascia a me l'organizzazione. Ti farò sapere presto!" },
     { "gameKey": "quest/049/KinGla306_04987#TEXT_KINGLA306_04987_SYSTEM_000_061", "hash": "9AD8CD5DC479F964", "target": "Xeerol Ja è entusiasta del tuo lavoro. Ora ti considera una <colortype(500)><edgecolortype(501)>Fonte di panacee per i Pelupelu<edgecolortype(0)><colortype(0)>!" },
     { "gameKey": "quest/049/KinGla306_04987#TEXT_KINGLA306_04987_SYSTEM_000_062", "hash": "18D684C8C9006B55", "target": "La prossima missione di Xeerol Ja sarà disponibile al livello 100 come alchimista o cuoco." },
-    { "gameKey": "quest/049/KinGla306_04987#TEXT_KINGLA306_04987_SYSTEM_000_063", "hash": "E99845CBD135E1FD", "target": "Per intraprendere la missione successiva, devi prima completare la missione dello scenario principale “Chi protegge e chi distrugge”." }
+    { "gameKey": "quest/049/KinGla306_04987#TEXT_KINGLA306_04987_SYSTEM_000_063", "hash": "E99845CBD135E1FD", "target": "Per intraprendere la missione successiva, devi prima completare la missione dello scenario principale “Chi Protegge e Chi Distrugge”." }
   ]
 }

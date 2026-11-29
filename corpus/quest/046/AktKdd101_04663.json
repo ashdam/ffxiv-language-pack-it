@@ -11,7 +11,7 @@
     { "gameKey": "quest/046/AktKdd101_04663#TEXT_AKTKDD101_04663_TODO_01", "hash": "C3E5373F1B7B2F7F", "target": "Parla con Koh Rabntah" },
     { "gameKey": "quest/046/AktKdd101_04663#TEXT_AKTKDD101_04663_TODO_02", "hash": "C5E0FA9577CEA5F9", "target": "Mostra l'equipaggiamento a Khatun" },
     { "gameKey": "quest/046/AktKdd101_04663#TEXT_AKTKDD101_04663_SYSTEM_000_000", "hash": "1EAA9E6E8D717B23", "target": "Per intraprendere questa missione, devi prima completare il piano 50 del Palazzo dei Morti." },
-    { "gameKey": "quest/046/AktKdd101_04663#TEXT_AKTKDD101_04663_SYSTEM_000_001", "hash": "C36F827901FFAC40", "target": "Per accedere al Palazzo dei Morti, devi completare la missione «La casa costruita dalla morte»." },
+    { "gameKey": "quest/046/AktKdd101_04663#TEXT_AKTKDD101_04663_SYSTEM_000_001", "hash": "C36F827901FFAC40", "target": "Per accedere al Palazzo dei Morti, devi completare la missione «La Casa Costruita dalla Morte»." },
     { "gameKey": "quest/046/AktKdd101_04663#TEXT_AKTKDD101_04663_KOHRABNTAH_000_010", "hash": "D6F7C3A968654F28", "target": "Come stai, <if(gnum4,coraggiosa avventuriera,coraggioso avventuriero)>?" },
     { "gameKey": "quest/046/AktKdd101_04663#TEXT_AKTKDD101_04663_KOHRABNTAH_000_011", "hash": "BBE09C11E62ECF45", "target": "...O dovrei chiamarti <if(gnum4,eroina,eroe)> degli Eredi? Oppure <if(gnum4,intrepida ricercatrice,intrepido ricercatore)> di NOAH? Quale appellativo preferisci, <string(gstr1)>?" },
     { "gameKey": "quest/046/AktKdd101_04663#TEXT_AKTKDD101_04663_KOHRABNTAH_000_012", "hash": "8B0ACF54BCB3417F", "target": "Su, su, niente paura. Sono solo un'umile esponente dei Figli di San Coinach. Una figlia, a ben vedere. Mi chiamo Koh Rabntah..." },

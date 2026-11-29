@@ -396,6 +396,8 @@ La decisione non riguarda la lavorazione dei metalli, il carattere, l'allenament
 | Achievement | Obiettivo | `corpus/flat/Addon.json#Addon#1484:target` | Per la categoria di gioco usare «Obiettivo» al singolare e «Obiettivi» al plurale; accordare gli articoli («gli obiettivi», «degli obiettivi»). In prosa, il termine resta minuscolo. |
 | Quest | Missione | `corpus/flat/Addon.json#Addon#12723:target` | Categoria generale, singolare. |
 | Job Gauge | Barra Job | `corpus/flat/GuideTitle.json#GuideTitle#1.0:target` | Nome dell'indicatore per il Job; varianti ammesse in prosa: «Indicatore Job».  Varianti ammesse in prosa: «indicatore Job». |
+| Spread | Messa in Riserva | Revisione EN/FR/DE/JA | Azione storica dell'Astrologo per tenere da parte una carta e giocarla in seguito. Nei testi correnti della stessa meccanica, «carta in riserva». Fonti: Action#3592 e Status#828.1. |
+| Divining | Oracolo Pronto | Revisione EN/FR/DE/JA | Stato dell'Astrologo che abilita Oracolo in PvE e in PvP. Il nome dell'azione Divination e il suo effetto conservano «Divinazione». Fonti: Status#3893.0, #4332.0 e ActionTransient#37029, #41508. |
 | Addersgall Gauge | Barra dell'Umore | Decisione dell'utente | Barra Job del Saggio; mantenere «Addersgall» quando si parla della risorsa accumulata. |
 | Retainer | Retainer | `corpus/flat/Addon.json#Addon#12580:target` | Termine conservato in una specifica etichetta. |
 | Mount | Monta | `corpus/flat/Addon.json#Addon#4964:target` | Azione contestuale. |
@@ -459,8 +461,13 @@ La decisione non riguarda la lavorazione dei metalli, il carattere, l'allenament
 | Heartless Angel | Angelo Spietato | Decisione dell'utente | Attacco supremo di Kefka e Sephiroth che riduce a 1 PV, canone storico Square Enix Italia; sostituisce «Angelo Senza Cuore». Riferimenti: `corpus/flat/Action.json#Action#10490:target`. |
 | Big Crunch | Collasso Cosmico | Decisione dell'utente | Attacco supremo di Zeromus (collasso cosmico della materia); sostituisce il calco economico «Grande Crisi». Riferimenti: `corpus/flat/Action.json#Action#35588:target`. |
 | Curtain Call | Cala il Sipario | Decisione dell'utente | Attacco teatrale di Amon (chiusura del sipario); sostituisce il calco telefonico «Chiamata Finale». Riferimenti: `corpus/flat/InstanceContentTextData.json#InstanceContentTextData#32516:target`; `combat/action.json#2441/#11063/#25702:original` (omonimi da disambiguare per referente). |
+| Avail (Magia Blu) | Chiedi Copertura | Revisione EN/FR/DE/JA | Impone a un alleato di ricevere i danni destinati al Mago Blu. Fonti: Action#5233, #18306, ActionTransient#18306 e AozActionTransient#61.3. |
+| Both Ends (Magia Blu) | Turbine del Bastone | Revisione EN/FR/DE/JA | Tecnica di Qitian Dasheng, riprodotta facendo roteare un bastone etereo. Fonti: Action#11176–#11177, #11182–#11183, #23287 e AozActionTransient#102.3. |
+| Launcher (Magia Blu) | Lanciamissili | Revisione EN/FR/DE/JA | Magia che materializza una raffica di missili illusori. Fonti: Action#18313, ActionTransient#18313 e AozActionTransient#68.3. |
+| Rest (Pescatore) | Alza la Canna | Revisione EN/FR/DE/JA | Interrompe la pesca tenendo pronta l'attrezzatura. Fonti: Action#37047 (JA 竿上げ; DE Rute hoch) e ActionTransient#37047. |
 | Raise (incantesimo) | Reiz | Decisione dell'utente | Nome dell'incantesimo e delle varianti composte, come «Reiz L» e «Reiz Variante»; sostituisce «Rianimazione» e «Resurrezione» quando designano questa azione. Non riguarda la rianimazione come processo o stato generico, né azioni diverse come Reanimate, Revive e Lost Arise. Riferimenti: `corpus/flat/Action.json#Action#125:target`; `@review/quests/arr/000/ClsCnj002_00091.json#84:original`. |
 | Culling Time | Frenesia di Sangue | Decisione dell'utente | Fase di danno aumentato nel PvP The Feast (texture `ui/icon/120000/en/120127.tex`). |
+| Breath Wing | Raffica d'Ala | Revisione EN/FR/DE/JA | Alito o raffica di vento dei mostri e del famiglio del Domatore. Fonti: Action#1491, #45026 e ActionTransient#45026. La variante Action#42008 è «Tripla Raffica d'Ala», come indicano JA トリプルウィング e FR/DE. |
 | Trick (azione famiglio Domatore) | Trucco | Decisione dell'utente | Azione istintiva del famiglio del Domatore; sostituisce «Scherzo». Non estendere ad altre azioni con «Trick» (es. Trick Attack → Colpo Basso, Trickshot → Trucco, Treater's Trick → Scherzo del Benefattore). Riferimenti: `corpus/flat/Action.json#Action#47093:target`; `corpus/flat/Addon.json#Addon#17715:target`. |
 | Tempered Release | Rilascio Temprato | Decisione dell'utente | Azione del Domatore (e relativo tratto «Maestria in Rilascio Temprato»); sostituisce «Liberazione Temperata». Riferimenti: `corpus/flat/Action.json#Action#44890:target`; `corpus/flat/Addon.json#Addon#17714:target`; `corpus/flat/Trait.json#Trait#749:target`. |
 | Borrow | Potere Condiviso | Decisione dell'utente | Azione del Domatore (e relativo tratto «Potere Condiviso Potenziato»); sostituisce «Prestito». Non estendere al verbo comune «borrow» né ad altre voci non del Domatore (es. Borrowed Time, Crest of Time Borrowed). Riferimenti: `corpus/flat/Action.json#Action#44895:target`; `corpus/flat/Addon.json#Addon#17749:target`; `corpus/flat/Trait.json#Trait#750:target`. |
@@ -570,6 +577,7 @@ Per le etichette delle armi, *One<hex:021F0103>handed* e *Two<hex:021F0103>hande
 | BLU | MBL | `corpus/flat/ClassJobCategory.json#ClassJobCategory#129:target` | Sigla del Mago Blu. |
 | GNB | ETE | `corpus/flat/ClassJobCategory.json#ClassJobCategory#149:target` | Sigla dell'Eterlama. |
 | DNC | DNZ | `corpus/flat/ClassJobCategory.json#ClassJobCategory#150:target` | Sigla del Danzatore. |
+| Ending | Sciogli la Coppia | Revisione EN/FR/DE/JA | Danzatore, comando che termina la danza con il partner associato tramite Posizione Chiusa. Fonti: Action#18073, #18076 e relativi tooltip. |
 | RPR | MTR | `corpus/flat/ClassJobCategory.json#ClassJobCategory#180:target` | Sigla del Mietitore. |
 | SGE | SGO | `corpus/flat/ClassJobCategory.json#ClassJobCategory#181:target` | Sigla del Saggio. |
 | VPR | VPR | `corpus/flat/ClassJobCategory.json#ClassJobCategory#196:target` | Sigla della Vipera. |

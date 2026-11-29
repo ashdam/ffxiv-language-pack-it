@@ -132,6 +132,6 @@
     { "gameKey": "quest/048/KinGba531_04845#TEXT_KINGBA531_04845_TEPEKE_000_407", "hash": "04EA4342314F5AFE", "target": "Presto imparerà la lezione, però. Nessuno canterà le sue lodi quando si diffonderà la notizia di ciò che è successo a Uznair. Deve saperlo perfino lui." },
     { "gameKey": "quest/048/KinGba531_04845#TEXT_KINGBA531_04845_TEPEKE_000_410", "hash": "9D7AEDABC7867347", "target": "Temo che la disperazione lo spinga a fare di peggio. Se il tesoro viene usato senza alcun ritegno, potrebbe causare danni incalcolabili." },
     { "gameKey": "quest/048/KinGba531_04845#TEXT_KINGBA531_04845_TEPEKE_000_415", "hash": "89B6BDD74BBCF5D5", "target": "Devo discuterne con la Guardia Radiosa. Insieme potremmo catturare Virazahn prima che faccia un gesto disperato. Tenetevi <if(gnum4,pronta,pronto)>, <split(<string(gstr1)>, ,1)>. Vi avviserò non appena saprò qualcosa!" },
-    { "gameKey": "quest/048/KinGba531_04845#TEXT_KINGBA531_04845_SYSTEM_000_450", "hash": "C4893914C94E7DAC", "target": "Per intraprendere la missione successiva, devi prima completare la missione dello scenario principale «La lunga strada per Xak Tural»." }
+    { "gameKey": "quest/048/KinGba531_04845#TEXT_KINGBA531_04845_SYSTEM_000_450", "hash": "C4893914C94E7DAC", "target": "Per intraprendere la missione successiva, devi prima completare la missione dello scenario principale «La Lunga Strada per Xak Tural»." }
   ]
 }

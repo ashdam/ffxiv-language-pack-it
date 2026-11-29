@@ -59,7 +59,7 @@ Scelte successive confermate: Highlander = Altomonte; Midlander = Mezzocolle; Wa
 | Holy Sheltron | Egida Sacra | Azione e stato del Paladino; sostituisce Sheltron Sacro e Sancta Scudo Protettivo per questo referente. Fonti: Action#25746, Status#2674.0, ActionTransient#29067; scelta dell'utente. |
 | Veraero | Veraero | Incantesimo del Mago Rosso e livelli numerati; sostituisce «Veraria» in questo ambito. Fonti: Action#7507, Action#25856, ActionTransient#7526; scelta dell'utente. |
 | Enchanted Riposte | Riposte Incantata | Azione del Mago Rosso e relativi riferimenti; sostituisce «Risposta Incantata». Fonti: Action#7527, ActionTransient#7504; scelta dell'utente. |
-| Nastrond Ready | Nastrond Pronto | Stato del Dragone; sostituisce «Riva dei Cadaveri Pronta». Fonti: Status#3844.0, ActionTransient#3555; scelta dell'utente. La scelta riguarda lo stato. |
+| Nastrond Ready | Nastrond Pronto | Stato del Dragone; sostituisce «Riva dei Cadaveri Pronta». Fonti: Status#3844.0, ActionTransient#3555; scelta dell'utente. L'azione e le sue varianti si chiamano Nastrond per decisione esplicita successiva dell'utente (28 novembre 2026). Fonti: Action#7400 e Action#29492. |
 | Durability | Integrità | Proprietà dell'oggetto durante la fabbricazione; sostituisce «durabilità» e «resistenza» in questo ambito. Fonti: ActionTransient#278, CraftAction#100003.1, Addon#1430; scelta dell'utente. Non riguarda l'usura dell'equipaggiamento o la resistenza generica. |
 | Battery Gauge | Indicatore Batteria | Risorsa del Artificiere; sostituisce «Indicatore della Batteria» e «Barra della Batteria». Fonti: ActionTransient#2864, GuidePageString#63; scelta dell'utente. |
 | Heat Gauge | Barra Termica | Risorsa dell'Artificiere; sostituisce «Indicatore Termico» e «Indicatore del Calore». Fonti: ActionTransient#2866, GuidePageString#60; scelta dell'utente. |
@@ -393,9 +393,9 @@ I nomi dei Loporrit seguono gli adattamenti confermati dall'utente (prevalenteme
 
 | Titolo inglese | Forma canonica | Decisione e ambito |
 | --- | --- | --- |
-| It Belongs in a Museum | Il suo posto è in un museo | Decisione dell'utente del 16 novembre 2026; riferimenti EN/hash: `corpus/flat/Quest.json#Quest#70549:target`, `corpus/flat/PhantomWeaponExTodoDetailTxt.json#PhantomWeaponExTodoDetailTxt#36.1:target`. |
-| An Otherworldly Encounter | Un incontro fra mondi | Decisione dell'utente del 16 novembre 2026; riferimenti EN/hash: `corpus/flat/Quest.json#Quest#70769:target`, `corpus/flat/PhantomWeaponExTodoDetailTxt.json#PhantomWeaponExTodoDetailTxt#43.1:target`. |
-| A New Challenger Appears | Ecco un nuovo sfidante | Decisione dell'utente del 16 novembre 2026; applicare ai requisiti dei Pesi Leggeri, Medi e Massimi; riferimenti EN/hash: `corpus/flat/Quest.json#Quest#70496:target`, `corpus/flat/PhantomWeaponExTodoDetailTxt.json#PhantomWeaponExTodoDetailTxt#53.1–#64.1:target`. |
+| It Belongs in a Museum | Il Suo Posto È in un Museo | Decisione dell'utente del 16 novembre 2026; riferimenti EN/hash: `corpus/flat/Quest.json#Quest#70549:target`, `corpus/flat/PhantomWeaponExTodoDetailTxt.json#PhantomWeaponExTodoDetailTxt#36.1:target`. |
+| An Otherworldly Encounter | Un Incontro fra Mondi | Decisione dell'utente del 16 novembre 2026; riferimenti EN/hash: `corpus/flat/Quest.json#Quest#70769:target`, `corpus/flat/PhantomWeaponExTodoDetailTxt.json#PhantomWeaponExTodoDetailTxt#43.1:target`. |
+| A New Challenger Appears | Ecco un Nuovo Sfidante | Decisione dell'utente del 16 novembre 2026; applicare ai requisiti dei Pesi Leggeri, Medi e Massimi; riferimenti EN/hash: `corpus/flat/Quest.json#Quest#70496:target`, `corpus/flat/PhantomWeaponExTodoDetailTxt.json#PhantomWeaponExTodoDetailTxt#53.1–#64.1:target`. |
 | The Hollow Promise | Una promessa vana | Decisione dell'utente del 16 novembre 2026; allineati riferimenti EN/hash: `corpus/flat/Quest.json#Quest#71015:target`, `corpus/flat/CompleteJournal.json#CompleteJournal#1591:target`, `corpus/flat/PhantomWeaponExTodoDetailTxt.json#PhantomWeaponExTodoDetailTxt#45.1:target`. |
 
 ## Toponimi: Mondo Indiviso e Mondo Non Perduto
@@ -731,3 +731,42 @@ Verifica del 20 novembre 2026 delle scelte gia' confermate dall'utente; non este
 | Submission Tower | Torre della Sottomissione | Decisione esplicita dell'utente (2026-11-27) per la torre e l'azione omonima. Riferimenti: Action#9837 e BNpcName#6970.0/.2, entrambi 服従の塔 in giapponese. |
 | Annihilation Flare (variante Annihilation Spike) | Punta dell'Annientamento | Decisione esplicita dell'utente (2026-11-27) per Action#26465 e BNpcName#10498.0/.2; il giapponese アナイアレイションスパイク e il francese «Pointe(s) annihilante(s)» identificano la variante. Action#26463/#26464 conservano Flare di Annientamento. |
 | Widowmaker | Creavedove | Decisione esplicita dell'utente (2026-11-27) per Action#3681, i nomi del formichiere e le menzioni collegate. Plurale invariabile. Riferimenti: BNpcName#12945, #12769, #13226, EventItem#2003643 e quest KinGzc109_05079. |
+
+## Azioni e stati di classe e job
+
+| Inglese | Italiano | Ambito e fonti |
+| --- | --- | --- |
+| Executioner / Executioner's Guillotine | Carnefice / Ghigliottina del Carnefice | Resa editoriale su indicazione dell'utente di adattare la famiglia. Coerenza con Patibolo del Carnefice e Forca del Carnefice. Fonti: Status#3858.0/.1, Action#36970–#36972, #41456 e Status#4307.0/.1. |
+| Mana Stacks (sing. Mana Stack) | Cariche di Mana (sing. Carica di Mana) | Decisione dell'utente del 28 novembre 2026 per la risorsa del Mago Rosso. Fonti: Completion#2952.3, GuidePageString#122–123, Trait#482 e ActionTransient#7525–7527. |
+| Chain Saw / Chain Saw Primed | Lama Meccanica / Lama Meccanica Pronta | Decisione dell'utente del 28 novembre 2026 per la tecnica dell'Artificiere e il relativo stato. Fonti: Action#25788 e Status#3153.0/.1. La motosega a catena (Chainsaw, Action#8360) è un'azione distinta. |
+| Aetheric Mimicry | Mimesi Eterea | Decisione dell'utente del 28 novembre 2026 per l'incantesimo del Mago Blu e i tre stati Mimesi Eterea: Difensore, DPS e Curatore. Fonti: Action#18322 e Status#2124.0–#2126.0. |
+| Atonement / Expiacion | Assoluzione / Espiazione | Distinzione editoriale per le due azioni del Paladino. Assoluzione segue FR/DE e si applica anche ad Assoluzione Pronta. Fonti: Action#16460 (03D46E118360EEC6), Action#25747 (5166A6006E6E39F6) e Status#1902.0. |
+| Succor / Rescue | Sollievo / Soccorso | Distinzione editoriale fra l'incantesimo ad area dello Studioso che cura e crea una barriera e l'azione di ruolo che attira un alleato. Fonti: Action#186 (A746229152393499), ActionTransient#186 e Action#7571. |
+| Scorn / Disesteem | Sdegno / Disprezzo | Sdegno è lo stato del Cavaliere Oscuro che permette di eseguire Disprezzo. Fonti: Status#3837.0, Status#4290.0, Action#36932 e Action#41437. |
+| Thundercloud / Thunderhead | Nube Temporalesca / Nube Tonante | Stati del Mago Nero. Il primo è l'effetto storico di Tuono, come nel tratto #33. Il secondo abilita gli incantesimi di Tuono quando si ottiene Fuoco Astrale o Ghiaccio Umbrale da uno stato neutro o dall'elemento opposto. Fonti: Status#164.0, #1365.0, #3870.0 e ActionTransient#144. Le azioni omonime dei nemici hanno nomi giapponesi distinti. |
+| Retrace | Ridisegno delle Linee | Azione del Mago Nero che sposta il cerchio di potere di Linee Eteriche preservandone la durata residua. Fonti: Action#36988 (6BC9602EF6C7B57C), ActionTransient#36988 e JA 魔紋再設置. |
+| Storm (Carbuncle di Topazio) | Carica | Attacco di terra con stordimento, JA 体当たり indica un urto fisico. Fonti: PetAction#16.0 (88713C5534D37AA8), PetAction#16.1 e Action#636. |
+| Slipstream (azione di Garuda) | Scia Vorticosa | Azione e stato riconoscibili dall'area di vento, come in ActionTransient#25837 e nelle versioni di Assalto Egi II. Fonti: Action#25837, Status#2706.0, FR Sillage, DE Wirbelströmung. Updraft e la serie di equipaggiamento Slipstream sono referenti distinti. |
+| Rekindle (Evocatore e Fenice) | Fiamma Rigenerante | Azione e stato che ripristinano i PV. Il giapponese 再生の炎 descrive una fiamma di rigenerazione. Fonti: Action#25830 (672C0BB644893776), ActionTransient#25830 e Status#2704.0. |
+| Catalyze (Studioso) | Catalisi | Stato associato ad Adloquio, distinto da Galvanizzazione. Fonti: Status#1918.0, Status#3088.0 e ActionTransient#185. |
+| Summon Seraph (azione e stato) | Evoca Serafino / Evocazione Serafino | Il comando segue Evoca Eos ed Evoca Selene. In PvP il nome dello stato descrive l'evocazione. Fonti: Action#16545, Action#29237 e Status#3095.0. |
+
+## Loghi di patch mantenuti originali
+
+Decisione esplicita dell'utente del 29 novembre 2026: non tradurre e non installare override per i nove loghi `127952`, `127953`, `127954`, `127955`, `127956`, `127958`, `127959`, `127960` e `127962` (`corpus/ui/banners.json`, gameKey `ui/icon/127000/en/<ID>.tex#text`). I target conservano il valore inglese della sorgente corrente. La successiva decisione esplicita nella stessa sessione estende il mantenimento originale anche a `127951` (Newfound Adventure) e `127961` (Into the Mist): target inglese e nessun override italiano.
+
+## L'Andron
+
+Decisione dell'utente del 29 novembre 2026: la locanda di Vecchia Sharlayan si chiama **L'Andron** nelle etichette autonome (PlaceName#2565.0/.2, #3818.0/.2 e banner 123760); in frase adattare l'articolo: dell'Andron, nell'Andron. Il banner originale mostra The Andron, mentre la sorgente attuale riporta Andron: l'allineamento inglese sara' curato dal collaboratore. Non modificare gli hash prima dell'aggiornamento ufficiale della sorgente.
+
+## Riconciliazione dei titoli Quest e CompleteJournal
+
+Decisione esplicita dell'utente del 29 novembre 2026 per le divergenze segnalate da `lp-consistency-quests`: usare la resa di Quest come riferimento, verificando le eccezioni gia' definite nei glossari. Conservare le maiuscole della sorgente e lasciare minuscoli articoli e preposizioni interni secondo la guida editoriale. Restano canonici i titoli Nuova Avventura Ritrovata (Newfound Adventure) e Sì, Non Possiamo (Yes We Cant). La scelta riguarda i titoli delle missioni e i loro riferimenti verificati; non rinomina azioni, luoghi, espansioni o loghi omonimi.
+
+## La Fumarola dei Duergar
+
+Decisione esplicita dell'utente del 29 novembre 2026: The Duergar's Tewel / Duergar's Tewel = **La Fumarola dei Duergar**, con forma breve **Fumarola dei Duergar**. Sostituisce La Canna Fumaria dei Duergar e Lo Sfiatatoio del Duergar per lo stesso luogo, anche nei titoli delle missioni, nei dialoghi e nel dipinto. Fonti: PlaceName#3112.0/.2, Quest#69175, CompleteJournal#1031, Adventure#2162913.13 e Item#28684.0/.2/.8/.9.
+
+## Titoli adattati e nomi dei luoghi
+
+Precisazione dell'utente del 29 novembre 2026, successiva alla prima riconciliazione: la precedenza automatica di Quest non e' un criterio editoriale sufficiente ed e' superata dal confronto delle vecchie rese di entrambi gli archivi. Valutare fedelta', naturalezza e giochi di parole, conservando il canone pertinente al referente e alla funzione. Un titolo puo' adattare un nome o un'espressione senza rinominare l'etichetta del luogo. Sono confermati Un'Officina che Perde Pezzi (A Leaking Workpot, Quest#70416 / CompleteJournal#1273) e Tanti Fuochi, Tante Bocche (Many Fires, Many Mouths, Quest#70615 / CompleteJournal#4233).
