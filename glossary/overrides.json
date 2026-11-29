@@ -7,6 +7,7 @@
     "fr and ja are copied from corpus lines; empty means that language uses no fixed term."
   ],
   "terms": [
+    {"en": "Andron", "it": "L'Andron", "forms": ["Andron"], "protect": false, "note": "Decisione dell'utente del 29 novembre 2026: nome della locanda di Vecchia Sharlayan. L'Andron nelle etichette autonome; dell'Andron e nell'Andron in frase. Fonti: PlaceName#2565.0/.2, #3818.0/.2; banner 123760 (originale visivo: The Andron)."},
     { "en": "Ten Chi Jin", "it": "Ten Chi Jin", "protect": true, "note": "Decisione esplicita dell'utente: mantenere invariato il nome giapponese romanizzato dell'azione e dello stato del Ninja, anche nei tooltip e in Ten Chi Jin Potenziato. Fonti: Action#7403 (B8F08C1B013A3272), Status#1186.0 (B6A300DA39554291), Trait#588 (D6C259671E3983EF)." },
     { "en": "Chain Saw", "it": "Lama Meccanica", "protect": false, "note": "Decisione dell'utente del 28 novembre 2026 per l'azione dell'Artificiere (Action#25788, EB5A2642A2347BA4). Le lame rotanti di questa azione sono distinte dalla motosega a catena (Chainsaw, Action#8360)." },
     { "en": "Chain Saw Primed", "it": "Lama Meccanica Pronta", "protect": false, "note": "Stato che abilita Lama Meccanica, secondo la decisione dell'utente del 28 novembre 2026. Fonte: Status#3153.0 (A5756C78EFCDB1F4)." },

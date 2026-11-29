@@ -754,3 +754,7 @@ Verifica del 20 novembre 2026 delle scelte gia' confermate dall'utente; non este
 ## Loghi di patch mantenuti originali
 
 Decisione esplicita dell'utente del 29 novembre 2026: non tradurre e non installare override per i nove loghi `127952`, `127953`, `127954`, `127955`, `127956`, `127958`, `127959`, `127960` e `127962` (`corpus/ui/banners.json`, gameKey `ui/icon/127000/en/<ID>.tex#text`). I target conservano il valore inglese della sorgente corrente. La successiva decisione esplicita nella stessa sessione estende il mantenimento originale anche a `127951` (Newfound Adventure) e `127961` (Into the Mist): target inglese e nessun override italiano.
+
+## L'Andron
+
+Decisione dell'utente del 29 novembre 2026: la locanda di Vecchia Sharlayan si chiama **L'Andron** nelle etichette autonome (PlaceName#2565.0/.2, #3818.0/.2 e banner 123760); in frase adattare l'articolo: dell'Andron, nell'Andron. Il banner originale mostra The Andron, mentre la sorgente attuale riporta Andron: l'allineamento inglese sara' curato dal collaboratore. Non modificare gli hash prima dell'aggiornamento ufficiale della sorgente.
