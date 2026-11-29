@@ -45,6 +45,6 @@
     { "gameKey": "quest/041/AktKla403_04155#TEXT_AKTKLA403_04155_HINAGESHI_000_083", "hash": "59DD3C2B94737264", "target": "Chissà che ne sarà di noi quando saranno finite le ricerche... Oh, basta sognare a occhi aperti. Abbiamo ancora del lavoro da fare!" },
     { "gameKey": "quest/041/AktKla403_04155#TEXT_AKTKLA403_04155_SYSTEM_000_084", "hash": "FA5BE14DD8CDF85D", "target": "Hinageshi è entusiasta del tuo lavoro. Ora ti considera <colortype(500)><edgecolortype(501)><if(gnum4,una sensale novizia,un sensale novizio)><edgecolortype(0)><colortype(0)>!" },
     { "gameKey": "quest/041/AktKla403_04155#TEXT_AKTKLA403_04155_SYSTEM_000_090", "hash": "07822E217F5486DC", "target": "La prossima missione di Hinageshi sarà disponibile al livello 85 come <if(gnum4,minatrice o botanica,minatore o botanico)>." },
-    { "gameKey": "quest/041/AktKla403_04155#TEXT_AKTKLA403_04155_SYSTEM_000_100", "hash": "FABAE32C728461BB", "target": "Per intraprendere la missione successiva, devi prima completare la missione dello scenario principale «Una Mano in Aiuto»." }
+    { "gameKey": "quest/041/AktKla403_04155#TEXT_AKTKLA403_04155_SYSTEM_000_100", "hash": "FABAE32C728461BB", "target": "Per intraprendere la missione successiva, devi prima completare la missione dello scenario principale «Una Mano d'Aiuto»." }
   ]
 }
