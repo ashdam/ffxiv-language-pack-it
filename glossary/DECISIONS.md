@@ -393,9 +393,9 @@ I nomi dei Loporrit seguono gli adattamenti confermati dall'utente (prevalenteme
 
 | Titolo inglese | Forma canonica | Decisione e ambito |
 | --- | --- | --- |
-| It Belongs in a Museum | Il suo posto è in un museo | Decisione dell'utente del 16 novembre 2026; riferimenti EN/hash: `corpus/flat/Quest.json#Quest#70549:target`, `corpus/flat/PhantomWeaponExTodoDetailTxt.json#PhantomWeaponExTodoDetailTxt#36.1:target`. |
-| An Otherworldly Encounter | Un incontro fra mondi | Decisione dell'utente del 16 novembre 2026; riferimenti EN/hash: `corpus/flat/Quest.json#Quest#70769:target`, `corpus/flat/PhantomWeaponExTodoDetailTxt.json#PhantomWeaponExTodoDetailTxt#43.1:target`. |
-| A New Challenger Appears | Ecco un nuovo sfidante | Decisione dell'utente del 16 novembre 2026; applicare ai requisiti dei Pesi Leggeri, Medi e Massimi; riferimenti EN/hash: `corpus/flat/Quest.json#Quest#70496:target`, `corpus/flat/PhantomWeaponExTodoDetailTxt.json#PhantomWeaponExTodoDetailTxt#53.1–#64.1:target`. |
+| It Belongs in a Museum | Il Suo Posto È in un Museo | Decisione dell'utente del 16 novembre 2026; riferimenti EN/hash: `corpus/flat/Quest.json#Quest#70549:target`, `corpus/flat/PhantomWeaponExTodoDetailTxt.json#PhantomWeaponExTodoDetailTxt#36.1:target`. |
+| An Otherworldly Encounter | Un Incontro fra Mondi | Decisione dell'utente del 16 novembre 2026; riferimenti EN/hash: `corpus/flat/Quest.json#Quest#70769:target`, `corpus/flat/PhantomWeaponExTodoDetailTxt.json#PhantomWeaponExTodoDetailTxt#43.1:target`. |
+| A New Challenger Appears | Ecco un Nuovo Sfidante | Decisione dell'utente del 16 novembre 2026; applicare ai requisiti dei Pesi Leggeri, Medi e Massimi; riferimenti EN/hash: `corpus/flat/Quest.json#Quest#70496:target`, `corpus/flat/PhantomWeaponExTodoDetailTxt.json#PhantomWeaponExTodoDetailTxt#53.1–#64.1:target`. |
 | The Hollow Promise | Una promessa vana | Decisione dell'utente del 16 novembre 2026; allineati riferimenti EN/hash: `corpus/flat/Quest.json#Quest#71015:target`, `corpus/flat/CompleteJournal.json#CompleteJournal#1591:target`, `corpus/flat/PhantomWeaponExTodoDetailTxt.json#PhantomWeaponExTodoDetailTxt#45.1:target`. |
 
 ## Toponimi: Mondo Indiviso e Mondo Non Perduto
@@ -758,3 +758,7 @@ Decisione esplicita dell'utente del 29 novembre 2026: non tradurre e non install
 ## L'Andron
 
 Decisione dell'utente del 29 novembre 2026: la locanda di Vecchia Sharlayan si chiama **L'Andron** nelle etichette autonome (PlaceName#2565.0/.2, #3818.0/.2 e banner 123760); in frase adattare l'articolo: dell'Andron, nell'Andron. Il banner originale mostra The Andron, mentre la sorgente attuale riporta Andron: l'allineamento inglese sara' curato dal collaboratore. Non modificare gli hash prima dell'aggiornamento ufficiale della sorgente.
+
+## Riconciliazione dei titoli Quest e CompleteJournal
+
+Decisione esplicita dell'utente del 29 novembre 2026 per le divergenze segnalate da `lp-consistency-quests`: usare la resa di Quest come riferimento, verificando le eccezioni gia' definite nei glossari. Conservare le maiuscole della sorgente e lasciare minuscoli articoli e preposizioni interni secondo la guida editoriale. Restano canonici i titoli Nuova Avventura Ritrovata (Newfound Adventure) e Sì, Non Possiamo (Yes We Cant). La scelta riguarda i titoli delle missioni e i loro riferimenti verificati; non rinomina azioni, luoghi, espansioni o loghi omonimi.
