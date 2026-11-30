@@ -11,7 +11,7 @@
     { "gameKey": "quest/025/ClsArm680_02597#TEXT_CLSARM680_02597_SEQ_06", "hash": "A53332CB4DB31775", "target": "Consegni il tuo lavoro a Fugetsu, che lo espone accanto a quello di Blanstyr. Con grande sorpresa del tuo compagno, Gyosei preferisce il tuo semplice somen al suo kabuto elaborato. Fugetsu rimprovera Blanstyr per aver anteposto la voglia di distinguersi alle esigenze del cliente, e il veterano ammette l'errore. Continua le lezioni con Blanstyr e perfeziona le tecniche apprese a Kokajiya.<br><br>※La prossima missione per il Corazziere sarà disponibile presso Blanstyr al raggiungimento del livello 70." },
     { "gameKey": "quest/025/ClsArm680_02597#TEXT_CLSARM680_02597_TODO_00", "hash": "8DAE1B8515395E70", "target": "Parla con Gyosei" },
     { "gameKey": "quest/025/ClsArm680_02597#TEXT_CLSARM680_02597_TODO_01", "hash": "78C03E15880576A3", "target": "Parla con Unryu" },
-    { "gameKey": "quest/025/ClsArm680_02597#TEXT_CLSARM680_02597_TODO_02", "hash": "A4AF81A5FD92E09F", "target": "Parla con lo spadaccino dei Sekiseigumi" },
+    { "gameKey": "quest/025/ClsArm680_02597#TEXT_CLSARM680_02597_TODO_02", "hash": "A4AF81A5FD92E09F", "target": "Parla con lo spadaccino Sekiseigumi" },
     { "gameKey": "quest/025/ClsArm680_02597#TEXT_CLSARM680_02597_TODO_03", "hash": "56799CFF0AC76204", "target": "Parla con il commerciante gioviale" },
     { "gameKey": "quest/025/ClsArm680_02597#TEXT_CLSARM680_02597_TODO_04", "hash": "848E2B8CD502F1DE", "target": "Parla con Unryu" },
     { "gameKey": "quest/025/ClsArm680_02597#TEXT_CLSARM680_02597_TODO_05", "hash": "03527244E6721AF8", "target": "<if([lnum1<lnum2],Forgia una maschera somen da torneo <sheet(Addon,9,0)>,Consegna la maschera somen da torneo <sheet(Addon,9,0)> a Fugetsu)>" },
