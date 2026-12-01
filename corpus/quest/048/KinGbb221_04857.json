@@ -1,6 +1,6 @@
 {
   "conversation": "quest/048/KinGbb221_04857",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/048/KinGbb221_04857#TEXT_KINGBB221_04857_SEQ_00", "hash": "C04AC2E0BC2665BC", "target": "Kupopo ti esamina un po' <italic(1)>troppo<italic(0)> da vicino." },
     { "gameKey": "quest/048/KinGbb221_04857#TEXT_KINGBB221_04857_SEQ_01", "hash": "3FB19F09CA79EE10", "target": "Prima di lasciare il Campo Testadrago, l'Uditore ormai raggiante ti presenta proprio il cavaliere Ishgardiano che hai contribuito a salvare. Il cavaliere ci tiene a ringraziarti, ma si rammarica che né lui né i suoi commilitoni di stanza lungo il confine abbiano visto qualcuno che corrisponda alla descrizione di Beruru. I due si congedano e Kupopo annuncia che farete tappa a Kugane. Ci sei già <if(gnum4,stata,stato)> e probabilmente hai già stabilito una sintonia con l'eterite del posto. Kupopo suggerisce di infilarlo in un sacco di canapa, così potrete teletrasportarvi insieme." },

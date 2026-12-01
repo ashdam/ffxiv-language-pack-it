@@ -1,6 +1,6 @@
 {
   "conversation": "quest/031/JobAoz010_03193",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/031/JobAoz010_03193#TEXT_JOBAOZ010_03193_SEQ_00", "hash": "AE5C30E2A9DFD7FC", "target": "La libertà di Martyn è in bilico e solo tu puoi dimostrare la sua innocenza." },
     { "gameKey": "quest/031/JobAoz010_03193#TEXT_JOBAOZ010_03193_SEQ_01", "hash": "9F39D993F2338D13", "target": "Per scagionarsi dall'accusa di truffa, Martyn ti ha <if(gnum4,convinta,convinto)> a imparare Cannone d'Acqua, così da dimostrare alla Giubba Gialla incredula che i suoi cristalli dell'anima sono autentici. Invece di usare un manichino da addestramento o un altro bersaglio inanimato, Martyn propone di provare la tua nuova abilità sul suo assistente, Latool Ja, e dimostrarne l'efficacia." },

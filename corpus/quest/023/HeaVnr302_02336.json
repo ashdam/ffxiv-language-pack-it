@@ -1,6 +1,6 @@
 {
   "conversation": "quest/023/HeaVnr302_02336",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/023/HeaVnr302_02336#TEXT_HEAVNR302_02336_SEQ_00", "hash": "F2ECD8D8259C9A5F", "target": "Le ultime rivelazioni non hanno scoraggiato Biggs, che vuole spiegarti la prossima fase del salvataggio." },
     { "gameKey": "quest/023/HeaVnr302_02336#TEXT_HEAVNR302_02336_SEQ_01", "hash": "3B5C224E758696BE", "target": "Sta per cominciare l'operazione per salvare Roundrox e impedire agli Illuminati di impadronirsi della storia. Biggs ti spiega che cosa devi fare. Il compito è semplice da spiegare, meno da eseguire: entra dalla testa del colosso, attraversa la cavità nasale e prendi il controllo della piattaforma che porterà la squadra al Controllo Centrale, dove tengono Roundrox. Cid e gli altri passeranno da Midas e neutralizzeranno gli Illuminati appostati lungo il tragitto. Poi vi ritroverete per il salvataggio. Il destino della bambina e quello della storia stessa sono appesi a un filo. Di nuovo all'assalto, <if(gnum4,Guerriera,Guerriero)> della Luce!<br><br>※Puoi accedere al Respiro del Creatore tramite la Ricerca Incarichi." },

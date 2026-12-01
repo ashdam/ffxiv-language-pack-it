@@ -1,6 +1,6 @@
 {
   "conversation": "quest/020/JobDrk450_02057",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/020/JobDrk450_02057#TEXT_JOBDRK450_02057_SEQ_00", "hash": "760FA959F27FEB6A", "target": "Fray ti ha osservato e non approva i tuoi progressi." },
     { "gameKey": "quest/020/JobDrk450_02057#TEXT_JOBDRK450_02057_SEQ_01", "hash": "E58E6ED877DF40B7", "target": "La voce aspetta che tu la ascolti, eppure da <if(gnum4,sola,solo)> non riesci a capirla. Fray nasconde a stento la delusione, ma ti aiuterà a capire che cosa vuole dirti. Occorrerà un'altra comunione. Stavolta celebrerete il rito al Carenaggio di Moraby." },

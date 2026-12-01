@@ -1,6 +1,6 @@
 {
   "conversation": "quest/015/FesSum002_01535",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/015/FesSum002_01535#TEXT_FESSUM002_01535_SEQ_00", "hash": "1B0C16038407F3D5", "target": "Senza una gilda non si è veri avventurieri, e un'organizzatrice della Festa del Fuoco Lunare è decisa a farti dare una mano.<br>※Questa missione è disponibile solo per un periodo limitato." },
     { "gameKey": "quest/015/FesSum002_01535#TEXT_FESSUM002_01535_SEQ_01", "hash": "B3CE3E0D52220C0F", "target": "Secondo un'organizzatrice itinerante della Festa del Fuoco Lunare, la Gilda degli Avventurieri cerca membri disposti a contribuire ai festeggiamenti. Con l'orgoglio che hai per la Gilda e un certo gusto nel vestire, faresti bene a indossare un <if(gnum4,yukata rosso della dama,yukata blu del signore)> e raggiungere il Cassero di Poppa. Se il Gran Supervisore, Haermaga, è davvero come lo descrivono, l'affare promette bene.<br><br>※Non potrai completare questa missione una volta terminato l'evento stagionale. Per maggiori dettagli, consulta il Lodestone." },

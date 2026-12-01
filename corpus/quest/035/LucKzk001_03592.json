@@ -1,6 +1,6 @@
 {
   "conversation": "quest/035/LucKzk001_03592",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/035/LucKzk001_03592#TEXT_LUCKZK001_03592_SEQ_00", "hash": "3F12A96F47903FEC", "target": "<colortype(508)><edgecolortype(509)> Sincromissione<edgecolortype(0)><colortype(0)><br>L'assistente dell'ufficio ti guarda come se fossi <if(gnum4,una bambina smarrita,un bambino smarrito)>..." },
     { "gameKey": "quest/035/LucKzk001_03592#TEXT_LUCKZK001_03592_SEQ_01", "hash": "B52168EA9A7D33B2", "target": "L'Ufficio dell'Architetto ha vari compiti, tra cui approvare e regolamentare i «concetti» sviluppati dagli abitanti di Amaurot. A quanto pare, costoro hanno imparato a usare il potere della creazione per dare forma a tutto ciò che riescono a immaginare. Per saperne di più, l'assistente ti consiglia di parlare con chi aspetta che l'ufficio esamini le sue proposte.<br><br>※La difficoltà di questa missione è stata adeguata al tuo livello attuale." },

@@ -1,6 +1,6 @@
 {
   "conversation": "quest/032/SubCts825_03200",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/032/SubCts825_03200#TEXT_SUBCTS825_03200_SEQ_00", "hash": "1B5B83747C77AFF5", "target": "Il venditore di notizie ti osserva con un interesse che comincia a destare sospetti." },
     { "gameKey": "quest/032/SubCts825_03200#TEXT_SUBCTS825_03200_SEQ_01", "hash": "403077AC59275EEB", "target": "Mentre attraversi Kugane, un venditore di notizie ti chiama. Ti aspetti che voglia venderti il foglio locale, invece ti chiede se conosci <if(gnum4,la Sussurratrice dei Kamuy,il Sussurratore dei Kamuy)>. Dato che conosci già diversi di questi segugi mistici, hai il sospetto che parli proprio di te. Ti suggerisce di raggiungere a Namai chi lo ha ingaggiato, una persona vestita di cremisi. Ti assicura soltanto che «ne varrà la pena»." },

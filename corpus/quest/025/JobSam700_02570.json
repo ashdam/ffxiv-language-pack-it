@@ -1,6 +1,6 @@
 {
   "conversation": "quest/025/JobSam700_02570",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/025/JobSam700_02570#TEXT_JOBSAM700_02570_SEQ_00", "hash": "AD9C798DE8BA848A", "target": "Makoto sembra sconfitta prima ancora che la battaglia cominci." },
     { "gameKey": "quest/025/JobSam700_02570#TEXT_JOBSAM700_02570_SEQ_01", "hash": "8C8F5AD624A8ADE2", "target": "I timori di Makoto si sono avverati. Alcuni membri dei Sekiseigumi stanno disertando dopo aver scoperto che lei è la sorella di Ugetsu e tu <if(gnum4,l'allieva,l'allievo)> di Musosai. In queste condizioni non avrà forze a sufficienza per affrontare gli insorti. Decisa a non darsi per vinta, ti chiede di rintracciare a Kugane i compagni che hanno perso fiducia e di convincerli a tornare per ascoltarla." },

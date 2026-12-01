@@ -1,6 +1,6 @@
 {
   "conversation": "quest/025/StmBda416_02515",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/025/StmBda416_02515#TEXT_STMBDA416_02515_SEQ_00", "hash": "1C0BFAB29B685DB6", "target": "Il Naadam è alle porte e Cirina ti invita a fare gli ultimi preparativi." },
     { "gameKey": "quest/025/StmBda416_02515#TEXT_STMBDA416_02515_SEQ_01", "hash": "BFE2B4ECEC86EF3F", "target": "Il Naadam, la battaglia rituale per il dominio della Steppa, inizierà al sorgere del sole. I Gharl spargeranno la terra sacra e da essa si leverà un grande ovoo. Tutti accorreranno verso quella luce e chi la conquisterà darà la vittoria alla propria tribù. Tu e i tuoi compagni siete pronti, ma Temulun Khatun ti dice che alcuni guerrieri Mol devono ancora farsi coraggio. Sono giovani e inesperti, e qualche parola da <if(gnum4,una veterana,un veterano)> come te potrebbe aiutarli." },

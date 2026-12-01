@@ -1,6 +1,6 @@
 {
   "conversation": "quest/011/SubSea166_01152",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/011/SubSea166_01152#TEXT_SUBSEA166_01152_SEQ_00", "hash": "CE52B57122E55249", "target": "Quando la comandante di Valleteschio in persona vuole parlare con <if(gnum4,un'umile avventuriera,un umile avventuriero)> prima che tu ti metta in viaggio, tutto indica che stia succedendo qualcosa d'insolito." },
     { "gameKey": "quest/011/SubSea166_01152#TEXT_SUBSEA166_01152_SEQ_01", "hash": "5EE5D069E0ED0C17", "target": "La Comandante Falkbryda è felice, perché il Comando della Tempesta ha dispensato i suoi uomini dall'indagare nella Grotta Marina di Sastasha. Certo, tu sapevi già da tempo ciò che lei ha appreso stamattina: sarai proprio tu a sostituire i suoi uomini. Ora devi trovare il Sergente Catguistl vicino alla grotta e dargli il cambio." },

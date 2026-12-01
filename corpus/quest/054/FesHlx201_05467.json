@@ -1,6 +1,6 @@
 {
   "conversation": "quest/054/FesHlx201_05467",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/054/FesHlx201_05467#TEXT_FESHLX201_05467_SEQ_00", "hash": "ECDF03DD9FB14671", "target": "L'apparizione dalla testa di zucca non vede l'ora di presentarti le sue conoscenze d'oltremondo.<br>※Questa missione è disponibile solo per un periodo limitato." },
     { "gameKey": "quest/054/FesHlx201_05467#TEXT_FESHLX201_05467_SEQ_01", "hash": "D7A49A01E25CD87E", "target": "Arrivi proprio al momento giusto, dice l'apparizione dalla testa di zucca. <if(gnum4,Un'avventuriera temprata,Un avventuriero temprato)> come te è la compagnia ideale per i suoi ospiti, un gruppetto di piccoli vuotofagi che vorrebbero fare amicizia con i mortali. Le offri il tuo aiuto e lei ti dà appuntamento nei pressi del Mugnaio Fischiettante per conoscere i bambini.<br><br>※Non potrai completare questa missione dopo la fine dell'evento stagionale. Per maggiori dettagli, consulta il Lodestone." },

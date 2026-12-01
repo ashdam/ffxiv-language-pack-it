@@ -1,6 +1,6 @@
 {
   "conversation": "quest/021/BanVan007_02170",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/021/BanVan007_02170#TEXT_BANVAN007_02170_SEQ_00", "hash": "CF17BCFF6FE25897", "target": "Linu Vali è pronta ad affrontare i Vundu, ma prima vorrebbe chiedere un ultimo favore a <if(gnum4,una vecchia amica,un vecchio amico)>.<br>※La difficoltà di questa missione sarà adattata al tuo livello attuale." },
     { "gameKey": "quest/021/BanVan007_02170#TEXT_BANVAN007_02170_SEQ_01", "hash": "41E3F4DC1BEB8E2F", "target": "Un gruppo di Vundu è stato avvistato in marcia verso Ok' Zundu e Linu Vali si prepara ad affrontarlo sul campo. Prima, però, ti chiede di eseguire /sundropdance davanti al totem gundu. Così gli antenati infonderanno il desiderio di vincere in chi combatterà oggi.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, per proseguire dovrai usare la stessa classe o lo stesso job con cui hai accettato la missione." },

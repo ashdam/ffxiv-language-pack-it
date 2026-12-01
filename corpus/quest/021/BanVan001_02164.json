@@ -1,6 +1,6 @@
 {
   "conversation": "quest/021/BanVan001_02164",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/021/BanVan001_02164#TEXT_BANVAN001_02164_SEQ_00", "hash": "2E9EC8E340F3FACD", "target": "Sonu Vanu è preoccupato per una tempesta che si addensa in lontananza.<br>※La difficoltà di questa missione sarà adattata al tuo livello attuale." },
     { "gameKey": "quest/021/BanVan001_02164#TEXT_BANVAN001_02164_SEQ_01", "hash": "1B97F78C64B488FF", "target": "Sonu Vanu è grato del tuo ritorno a Ok' Zundu. Come se il cielo ti avesse mandato, a turbarlo c'è proprio una faccenda che soltanto <if(gnum4,un'avventuriera coraggiosa,un avventuriero coraggioso)> può risolvere. Le spie zundu segnalano un'insolita attività a Ok' Vundu Mok, nel cuore del territorio vundu. Il capo teme le conseguenze per la sua tribù, ma inviare le proprie spie potrebbe compromettere la fragile tregua con i Vundu. Ti chiede di recarti a Ok' Vundu Mok per scoprire la causa di tanto fermento.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, per proseguire dovrai usare la stessa classe o lo stesso job con cui hai accettato la missione." },

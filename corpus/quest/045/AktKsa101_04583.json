@@ -1,6 +1,6 @@
 {
   "conversation": "quest/045/AktKsa101_04583",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/045/AktKsa101_04583#TEXT_AKTKSA101_04583_SEQ_00", "hash": "64388923EF830F00", "target": "Mehdjina sembra avere molta voglia di parlarti." },
     { "gameKey": "quest/045/AktKsa101_04583#TEXT_AKTKSA101_04583_SEQ_01", "hash": "459EFD20955C9F8C", "target": "Mehdjina, da poco apprendista nella boutique di Tataru Taru, ti chiama. Ha appena cominciato a chiederti aiuto per la nuova impresa della sua datrice di lavoro, quando Tataru in persona fa il suo ingresso in grande stile. Il suo ambizioso piano è stringere rapporti commerciali con gli alleati di tutto il mondo per il bene comune. Ti ritrovi così a improvvisarti <if(gnum4,venditrice,venditore)> e a partire per Limsa Lominsa con diversi sacchi di campioni." },
