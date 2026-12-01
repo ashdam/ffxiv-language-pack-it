@@ -1,6 +1,6 @@
 {
   "conversation": "quest/011/SubSea151_01142",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/011/SubSea151_01142#TEXT_SUBSEA151_01142_SEQ_00", "hash": "390F65045B6E60AA", "target": "La Soldata S'nairoh ha bisogno del tuo aiuto per difendere Portobirra." },
     { "gameKey": "quest/011/SubSea151_01142#TEXT_SUBSEA151_01142_SEQ_01", "hash": "FA71CC443FA0A02C", "target": "C'è una prima volta per tutto e, purtroppo per S'nairoh, il suo primo assaggio di guerra arriva quando può contare solo su <if(gnum4,un'avventuriera,un avventuriero)> di passaggio per farle da scudo. Devi sconfiggere cinque piccoli puk mentre lei arma il cannone." },

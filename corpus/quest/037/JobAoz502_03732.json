@@ -1,6 +1,6 @@
 {
   "conversation": "quest/037/JobAoz502_03732",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/037/JobAoz502_03732#TEXT_JOBAOZ502_03732_SEQ_00", "hash": "A67BEFC47F018B24", "target": "Martyn si dà ancora più arie del solito." },
     { "gameKey": "quest/037/JobAoz502_03732#TEXT_JOBAOZ502_03732_SEQ_01", "hash": "1592CC964EFCFE41", "target": "Trovi Martyn nei panni del Grande Azuro, più pomposo che mai. Ti racconta che la Gilda dei Maghi Blu, che ha fondato da poco, continua a crescere. Ha preso con sé diversi allievi, fra cui Nutiba Buntiba e P'yandih, che arrivano a interrompere la conversazione. Con gran disappunto di Martyn, i due non fanno mistero di ammirare te, Azuro <if(gnum4,Seconda,Secondo)>, molto più di lui, che è il loro maestro e capogilda. Dopo averli mandati via stizzito, Martyn si ricorda che fra poco deve esibirsi al Carnevale Mascherato. Ti invita a vedere il Grande Azuro in azione. Il suo avversario è un gigantesco kronprinz behemoth, che Martyn abbatte in grande stile con una raffica di incantesimi di magia blu che non gli avevi mai visto usare." },

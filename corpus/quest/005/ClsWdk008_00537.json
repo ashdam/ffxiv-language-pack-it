@@ -1,6 +1,6 @@
 {
   "conversation": "quest/005/ClsWdk008_00537",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/005/ClsWdk008_00537#TEXT_CLSWDK008_00537_SEQ_00", "hash": "7EBB3526F7690813", "target": "Il Mastro Falegname Beatin ti fissa con grande intensità." },
     { "gameKey": "quest/005/ClsWdk008_00537#TEXT_CLSWDK008_00537_SEQ_01", "hash": "C039BAE35AF6D621", "target": "Gairhard ti ha <if(gnum4,indicata,indicato)> ancora una volta come <if(gnum4,la falegname,il falegname)> di sua scelta, chiedendoti di fabbricare un arco composito di quercia. Beatin immagina che l'arco sia destinato allo stesso Gairhard e quindi non si accontenterà di nulla che non sia la perfezione assoluta. Fabbrica un arco composito di quercia di qualità e mostralo al mastro falegname." },

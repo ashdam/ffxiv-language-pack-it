@@ -1,6 +1,6 @@
 {
   "conversation": "quest/048/AktKct304_04805",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/048/AktKct304_04805#TEXT_AKTKCT304_04805_SEQ_00", "hash": "261C6368E472452D", "target": "Grenoldt ha in mente una promessa importante.<br>※Cambiare classe o job impedirà di proseguire questa missione." },
     { "gameKey": "quest/048/AktKct304_04805#TEXT_AKTKCT304_04805_SEQ_01", "hash": "6A199A7EE621C902", "target": "Dopo aver festeggiato il completamento del tuo attrezzo splendente, Chora-Zoi accenna subito alle nozze di Grenoldt e Mowen. All'inizio il leggendario fabbro dubita di poter essere un marito all'altezza, ma Mowen rassicura il promesso sposo, e i due si sposano sulle rive del Lago dell'Origine. Sapendo che il lavoro potrebbe tenerli lontani, si promettono fedeltà scambiandosi due bollitori in miniatura. Dopo la cerimonia, intuisci che Grenoldt vuole parlarti ancora per ringraziarti di <if(gnum4,essergli stata compagna di lavoro e confidente,essergli stato compagno di lavoro e confidente)> con tanta dedizione.<br><br>※Per proseguire, devi mantenere la classe o il job con cui hai accettato la missione." },

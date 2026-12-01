@@ -1,6 +1,6 @@
 {
   "conversation": "quest/022/BanMog101_02290",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/022/BanMog101_02290#TEXT_BANMOG101_02290_SEQ_00", "hash": "2F256B05C121B42E", "target": "<colortype(508)><edgecolortype(509)> Sincromissione<edgecolortype(0)><colortype(0)><br>Mogek il Meraviglioso ha bisogno di <if(gnum4,un'artigiana provetta,un artigiano provetto)>." },
     { "gameKey": "quest/022/BanMog101_02290#TEXT_BANMOG101_02290_SEQ_01", "hash": "92B3B0CC98879A7D", "target": "Mogek il Meraviglioso ha accolto tante nuove reclute e ora gli mancano gli attrezzi e le scorte per addestrarle. Ti chiede di fabbricare il necessario e ti manda da Mogwon, che ha percorso Asah in lungo e in largo per procurarti i materiali.<br><br>※La difficoltà di questa missione è stata adeguata al tuo livello attuale." },

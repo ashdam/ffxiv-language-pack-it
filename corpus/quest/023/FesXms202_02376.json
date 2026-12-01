@@ -1,6 +1,6 @@
 {
   "conversation": "quest/023/FesXms202_02376",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/023/FesXms202_02376#TEXT_FESXMS202_02376_SEQ_00", "hash": "3CF8C97331017B74", "target": "Il medico dai capelli corvini ha una richiesta speciale per te.<br>※Questa missione è disponibile solo per un periodo limitato." },
     { "gameKey": "quest/023/FesXms202_02376#TEXT_FESXMS202_02376_SEQ_01", "hash": "5E5FE2A8A020A5BB", "target": "Il medico dai capelli corvini ti ha incaricato di consegnare regali ai bambini del reparto pediatrico. Indossa la tua Veste della Celebrazione delle Stelle per calarti a dovere nel ruolo di <if(gnum4,piccola aiutante,piccolo aiutante)> del Santo, e porta ai bambini un po' d'allegria, così anche loro avranno un motivo per sorridere oggi.<br><br>※Non potrai completare questa missione una volta concluso l'evento stagionale. Per ulteriori informazioni, consulta il Lodestone." },

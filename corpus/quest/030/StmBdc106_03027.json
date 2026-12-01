@@ -1,6 +1,6 @@
 {
   "conversation": "quest/030/StmBdc106_03027",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/030/StmBdc106_03027#TEXT_STMBDC106_03027_SEQ_00", "hash": "2E6FD0BE2AE91357", "target": "Alisaie si chiede come approfittare della tregua dalle noiose trattative." },
     { "gameKey": "quest/030/StmBdc106_03027#TEXT_STMBDC106_03027_SEQ_01", "hash": "865AC05E0DB05BB0", "target": "Alisaie sta giusto per proporti di fare conoscenza con la gente di Doma, quando arriva Yugiri con Asahi. Mentre Lord Hien riflette sullo scambio di prigionieri, Asahi vorrebbe fare un giro per Yanxia. E chi meglio <if(gnum4,della leggendaria Guerriera,del leggendario Guerriero)> della Luce potrebbe accompagnarlo? Sai che con Yugiri sarà al sicuro, ma è chiaro che a entrambi farebbe piacere averti con loro. Accetti, e così fa Alisaie. In quattro vi mettete in cammino per Monzen." },

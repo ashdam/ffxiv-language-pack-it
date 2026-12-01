@@ -1,6 +1,6 @@
 {
   "conversation": "quest/023/HeaVny242_02395",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/023/HeaVny242_02395#TEXT_HEAVNY242_02395_SEQ_00", "hash": "0C7CECC0F2E2AD6E", "target": "Unukalhai ha qualcosa che potrebbe interessarti." },
     { "gameKey": "quest/023/HeaVny242_02395#TEXT_HEAVNY242_02395_SEQ_01", "hash": "A3671B50EB87A407", "target": "Unukalhai ti consegna una tavoletta Allagana con istruzioni dettagliate per generare un simulacro potenziato dell'eone Zurvan. Ti spiega che solo i migliori guerrieri di Allag avrebbero avuto una possibilità di battere quell'entità artificiale. A suo giudizio, <if(gnum4,la Guerriera,il Guerriero)> della Luce potrebbe trarre beneficio da una prova simile. Porta la tavoletta sull'Ammiraglia e mostrala al nodo di verifica." },

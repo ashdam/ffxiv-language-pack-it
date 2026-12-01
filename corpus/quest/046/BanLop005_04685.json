@@ -1,6 +1,6 @@
 {
   "conversation": "quest/046/BanLop005_04685",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/046/BanLop005_04685#TEXT_BANLOP005_04685_SEQ_00", "hash": "204699382317E93F", "target": "Sógnalo osserva pensieroso lo spazio ancora libero al Rifugio dello Speranzoso.<br>※La difficoltà di questa missione sarà adeguata al tuo livello attuale." },
     { "gameKey": "quest/046/BanLop005_04685#TEXT_BANLOP005_04685_SEQ_01", "hash": "8B566807CF8E87B6", "target": "Sógnalo ti convoca per uno scambio di idee, deciso a immaginare una postazione capace di risvegliare la voglia di vivere del Loporrit dal pelo cinereo. La radio potrebbe permettergli di comunicare con gli abitanti di Etheirys a qualunque distanza. Poiché però sei sempre stat<if(gnum4,a,o)> dalla parte di chi ascolta, prima di mettervi al lavoro dovrete ottenere i dettagli tecnici da qualche esperto. Nel frattempo, Sógnalo ti chiede di accompagnarlo a stuzzicare l'interesse del Loporrit che ha rinunciato al nome di Consíglialo raccontandogli il progetto." },

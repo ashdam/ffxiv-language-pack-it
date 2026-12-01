@@ -1,6 +1,6 @@
 {
   "conversation": "quest/023/BanMog403_02304",
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/023/BanMog403_02304#TEXT_BANMOG403_02304_SEQ_00", "hash": "639E0DD247F4D390", "target": "<colortype(508)><edgecolortype(509)> Sincromissione<edgecolortype(0)><colortype(0)><br>Mogek sembra fissare la tua cintura degli attrezzi." },
     { "gameKey": "quest/023/BanMog403_02304#TEXT_BANMOG403_02304_SEQ_01", "hash": "971F4D483C41B51A", "target": "I Moguriparatori stanno restaurando un laboratorio abbandonato alla Garzaia e Mogek vorrebbe l'aiuto <if(gnum4,della sua artigiana preferita,del suo artigiano preferito)>. Ti manda a parlare con i moguri al lavoro per scoprire che cosa resta da fare.<br><br>※La difficoltà di questa missione è stata adeguata al tuo livello attuale." },
