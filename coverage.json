@@ -1,9 +1,9 @@
 {
-  "gameVersion": "2026.11.03.0000.0000",
+  "gameVersion": "2026.11.25.0000.0000",
   "translated": 866513,
   "total": 866513,
   "percent": 100,
-  "chars": 63102380,
+  "chars": 63102276,
   "unresolved": 5785,
   "groups": [
     {
@@ -11,72 +11,6 @@
       "content": "Interface menus",
       "translated": 67712,
       "total": 67712
-    },
-    {
-      "expansion": null,
-      "content": "Tutorials and guides",
-      "translated": 3060,
-      "total": 3060
-    },
-    {
-      "expansion": null,
-      "content": "Collections and customization",
-      "translated": 14848,
-      "total": 14848
-    },
-    {
-      "expansion": null,
-      "content": "Other",
-      "translated": 17222,
-      "total": 17222
-    },
-    {
-      "expansion": null,
-      "content": "Crafting and gathering",
-      "translated": 8560,
-      "total": 8560
-    },
-    {
-      "expansion": null,
-      "content": "Floating names",
-      "translated": 110396,
-      "total": 110396
-    },
-    {
-      "expansion": null,
-      "content": "Items",
-      "translated": 188773,
-      "total": 188773
-    },
-    {
-      "expansion": null,
-      "content": "Chat and system messages",
-      "translated": 12966,
-      "total": 12966
-    },
-    {
-      "expansion": null,
-      "content": "Quests",
-      "translated": 34939,
-      "total": 34939
-    },
-    {
-      "expansion": null,
-      "content": "Dialogue and world lore",
-      "translated": 43194,
-      "total": 43194
-    },
-    {
-      "expansion": null,
-      "content": "Duties and field operations",
-      "translated": 23095,
-      "total": 23095
-    },
-    {
-      "expansion": null,
-      "content": "Place names",
-      "translated": 10520,
-      "total": 10520
     },
     {
       "expansion": "A Realm Reborn",
@@ -116,9 +50,75 @@
     },
     {
       "expansion": null,
+      "content": "Quests",
+      "translated": 34939,
+      "total": 34939
+    },
+    {
+      "expansion": null,
+      "content": "Crafting and gathering",
+      "translated": 8560,
+      "total": 8560
+    },
+    {
+      "expansion": null,
+      "content": "Other",
+      "translated": 17222,
+      "total": 17222
+    },
+    {
+      "expansion": null,
+      "content": "Dialogue and world lore",
+      "translated": 43194,
+      "total": 43194
+    },
+    {
+      "expansion": null,
+      "content": "Collections and customization",
+      "translated": 14848,
+      "total": 14848
+    },
+    {
+      "expansion": null,
       "content": "Character",
       "translated": 59624,
       "total": 59624
+    },
+    {
+      "expansion": null,
+      "content": "Floating names",
+      "translated": 110396,
+      "total": 110396
+    },
+    {
+      "expansion": null,
+      "content": "Tutorials and guides",
+      "translated": 3060,
+      "total": 3060
+    },
+    {
+      "expansion": null,
+      "content": "Duties and field operations",
+      "translated": 23095,
+      "total": 23095
+    },
+    {
+      "expansion": null,
+      "content": "Chat and system messages",
+      "translated": 12966,
+      "total": 12966
+    },
+    {
+      "expansion": null,
+      "content": "Items",
+      "translated": 188773,
+      "total": 188773
+    },
+    {
+      "expansion": null,
+      "content": "Place names",
+      "translated": 10520,
+      "total": 10520
     },
     {
       "expansion": null,
@@ -132,7 +132,7 @@
       "expansion": null,
       "content": "No English to translate",
       "translated": 2619,
-      "total": 12709
+      "total": 12711
     },
     {
       "expansion": null,
@@ -31463,10 +31463,10 @@
         "total": 67712,
         "translated": 67712,
         "pending": 0,
-        "stale": 0,
+        "stale": 1,
         "excluded": 1308,
         "excludedTranslated": 391,
-        "chars": 5001255,
+        "chars": 5001151,
         "percent": 100
       },
       "children": [
@@ -31925,10 +31925,10 @@
             "total": 65779,
             "translated": 65779,
             "pending": 0,
-            "stale": 0,
+            "stale": 1,
             "excluded": 1241,
             "excludedTranslated": 365,
-            "chars": 4909934,
+            "chars": 4909830,
             "percent": 100
           },
           "children": [
@@ -31960,10 +31960,10 @@
                 "total": 14882,
                 "translated": 14882,
                 "pending": 0,
-                "stale": 0,
+                "stale": 1,
                 "excluded": 698,
                 "excludedTranslated": 64,
-                "chars": 538186,
+                "chars": 538082,
                 "percent": 100
               },
               "children": []
@@ -51960,7 +51960,7 @@
         "translated": 17222,
         "pending": 0,
         "stale": 0,
-        "excluded": 241,
+        "excluded": 243,
         "excludedTranslated": 197,
         "chars": 1179581,
         "percent": 100
@@ -52006,7 +52006,7 @@
             "translated": 6353,
             "pending": 0,
             "stale": 0,
-            "excluded": 240,
+            "excluded": 242,
             "excludedTranslated": 197,
             "chars": 265096,
             "percent": 100
@@ -52257,7 +52257,7 @@
                 "translated": 1638,
                 "pending": 0,
                 "stale": 0,
-                "excluded": 200,
+                "excluded": 202,
                 "excludedTranslated": 158,
                 "chars": 22733,
                 "percent": 100
