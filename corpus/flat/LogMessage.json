@@ -3501,7 +3501,7 @@
     { "gameKey": "LogMessage#3709", "hash": "FAED24F09DC5B9E2", "target": "Ora puoi accettare gli incarichi di caccia dalla Bacheca di Caccia." },
     { "gameKey": "LogMessage#3710", "hash": "7524D78C699C7A98", "target": "Un nuovo incarico normale è stato aggiunto alla Ricerca Incarichi.<br>Anche le opzioni di Pietra, Cielo, Mare sono state aggiornate." },
     { "gameKey": "LogMessage#3711", "hash": "3F5063DD1247027B", "target": "Ti sintonizzi con la corrente eterica.<br>Oltre alle correnti che si trovano sul campo, ve ne sono altre accessibili solo tramite le missioni principali e secondarie.<br>Puoi consultare le informazioni sulla sintonizzazione attuale in Correnti Eteriche nel menu principale." },
-    { "gameKey": "LogMessage#3712", "hash": "2EC7A1B4471CB633", "target": "La bussola rileva una corrente a circa <num(lnum2)> yalm verso <switch(lnum1,nord,nord-est,est,sud-est,sud,sud-ovest,ovest,nord-ovest,nord)>." },
+    { "gameKey": "LogMessage#3712", "hash": "2EC7A1B4471CB633", "target": "La bussola rileva una corrente a circa <num(lnum2)> <if([lnum2==1],yalm,yalmi)> verso <switch(lnum1,nord,nord-est,est,sud-est,sud,sud-ovest,ovest,nord-ovest,nord)>." },
     { "gameKey": "LogMessage#3713", "hash": "720446365A3424A6", "target": "Sintonizzazione con le correnti eteriche già effettuata<if(<sheet(PlaceName,lnum1,1)>,<switch(<sheet(PlaceName,lnum1,1)>,: ,: )>,: )><ennoun(PlaceName,2,lnum1,2,1)>." },
     { "gameKey": "LogMessage#3714", "hash": "6FB7AE9E51FBEFE0", "target": "La bussola non rileva correnti nelle vicinanze." },
     { "gameKey": "LogMessage#3715", "hash": "B2C6AE9410B8B775", "target": "Sintonizzarti con la corrente eterica ti permette di comprendere meglio il movimento dei venti nell'area!" },
