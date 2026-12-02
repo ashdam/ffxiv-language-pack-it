@@ -15,7 +15,7 @@
     { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_TODO_03", "hash": "2932117FE39E3044", "target": "Parla di nuovo con Merlwyb" },
     { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_TODO_04", "hash": "8C7BD84ABC0527D1", "target": "Parla con Merlwyb al Comando della Tempesta" },
     { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_LIMSASECRETARY_000_001", "hash": "1F44FB55A5ABEF67", "target": "Brutte notizie, <split(<string(gstr1)>, ,1)>. Ci hanno appena riferito che la Banchina di Roccacandela è sotto attacco." },
-    { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_LIMSASECRETARY_000_002", "hash": "D3A185261CE03295", "target": "Sembra che abbia colpito di nuovo la Marea Travolgente. L'Ammiraglia vi chiede di mandare subito la Compagnia degli Eroi. Il nostro uomo qui trasmetterà i vostri ordini." },
+    { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_LIMSASECRETARY_000_002", "hash": "D3A185261CE03295", "target": "Sembra che abbia colpito di nuovo la Marea Travolgente. L'Ammiraglio vi chiede di mandare subito la Compagnia degli Eroi. Il nostro uomo qui trasmetterà i vostri ordini." },
     { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_LIMSASIGNALLER_000_003", "hash": "93AA2C76D4BCF1BB", "target": "La Compagnia degli Eroi attende i vostri ordini!" },
     { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_WHEISKAET_000_004", "hash": "94DB3BFA9EBF5835", "target": "(-Wheiskaet-)La Banchina di Roccacandela!?" },
     { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_WHEISKAET_000_005", "hash": "130A1713556091C5", "target": "(-Wheiskaet-)Landenel e U'odh Nunh dovrebbero essere nei paraggi. Quali sono gli ordini?" },
@@ -29,7 +29,7 @@
     { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_A2_000_002", "hash": "79B5768DC63A0137", "target": "Metti in salvo gli abitanti della Banchina di Roccacandela!" },
     { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_UODHNUNH_000_010", "hash": "1B08E425DFDF929D", "target": "(-U'odh Nunh-)Ricevuto." },
     { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_WHEISKAET_000_011", "hash": "8E2AA7EB60C25BCB", "target": "(-Wheiskaet-)Noi altri vi raggiungiamo subito!" },
-    { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_LIMSASECRETARY_000_012", "hash": "076FC687032A739B", "target": "Dirò all'Ammiraglia che voi e la Compagnia degli Eroi siete in cammino. Che gli dèi vi accompagnino!" },
+    { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_LIMSASECRETARY_000_012", "hash": "076FC687032A739B", "target": "Dirò all'Ammiraglio che voi e la Compagnia degli Eroi siete in cammino. Che gli dèi vi accompagnino!" },
     { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_LIMSASECRETARY_000_015", "hash": "1EF9A5A764A15071", "target": "Il nostro ufficiale delle comunicazioni vi aiuterà a trasmettere gli ordini." },
     { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_WHEISKAET_000_020", "hash": "20E05C62767CA2D5", "target": "Non preoccuparti. La marea si è già ritirata, se capisci cosa intendo." },
     { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_WHEISKAET_000_021", "hash": "1291ED61767ED314", "target": "Forse vuoi sapere come sono stati eseguiti i tuoi ordini?" },
@@ -87,7 +87,7 @@
     { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_UODHNUNH_000_075", "hash": "6A4D73B7533EABAE", "target": "Tutto qui? E io che cominciavo appena a riscaldarrrmi..." },
     { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_SHAMANILOHMANI_000_080", "hash": "C21153EABA2C722B", "target": "Mi fa piacere che i miei compagni non si siano arrugginiti in tutti questi anni." },
     { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_BRAYFLOX_000_085", "hash": "4CDB6095868EC52E", "target": "Pshhh... Shkohhh... Tesori di Brayflox fanno bum! Fanno uomini pesce a pezzettini!" },
-    { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_LIMSASECRETARY_000_090", "hash": "4603A596E9E1DECC", "target": "L'Ammiraglia vi ordina di raggiungere la Banchina di Roccacandela e dare alla Compagnia il sostegno che le serve." },
+    { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_LIMSASECRETARY_000_090", "hash": "4603A596E9E1DECC", "target": "L'Ammiraglio vi ordina di raggiungere la Banchina di Roccacandela e dare alla Compagnia il sostegno che le serve." },
     { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_LIMSASIGNALLER_000_095", "hash": "81E4EC88E9E085F2", "target": "Pensare che ho vissuto abbastanza da vedere la celebre Compagnia degli Eroi riformarsi e combattere al nostro fianco." },
     { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_MERLWYB_000_100", "hash": "8E99F0B8DCAC464E", "target": "Ci siete tutti? Bene. Andiamo alle Cieldalaes a cercare il nascondiglio di Doww." },
     { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_MERLWYB_000_101", "hash": "8435655FD9F20D9D", "target": "Il nostro amico Noll ci aspetterà lì." },
@@ -180,6 +180,6 @@
     { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_MERLWYB_000_255", "hash": "40CB695F5640450A", "target": "Neppure Wheiskaet sa dove si trovi il suo vecchio comandante. Ma forse Eynzahr potrebbe indicarci la strada...?" },
     { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_MERLWYB_000_256", "hash": "946BACFE82CDD9A6", "target": "Immagino che tu abbia ancora addosso la stanchezza dello scontro con la blasfemia. Riposa finché puoi." },
     { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_MERLWYB_000_257", "hash": "3DCE478B5A5047DC", "target": "Quando saremo pronti a muoverci, ti farò sapere. Nel frattempo, abbi cura di te." },
-    { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_LIMSASECRETARY_000_260", "hash": "215E5626C254A184", "target": "L'Ammiraglia mi ha parlato dello scontro con la blasfemia. Non è andata come speravamo, ma mi fa piacere rivedervi <if(gnum4,sana e salva,sano e salvo)>." }
+    { "gameKey": "quest/041/AktKba331_04117#TEXT_AKTKBA331_04117_LIMSASECRETARY_000_260", "hash": "215E5626C254A184", "target": "L'Ammiraglio mi ha parlato dello scontro con la blasfemia. Non è andata come speravamo, ma mi fa piacere rivedervi <if(gnum4,sana e salva,sano e salvo)>." }
   ]
 }
