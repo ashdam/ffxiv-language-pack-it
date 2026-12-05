@@ -9,7 +9,7 @@
     { "gameKey": "quest/030/StmBdy501_03086#TEXT_STMBDY501_03086_SEQ_04", "hash": "AFE26D340714A003", "target": "I Domani ti chiedono consiglio sulle cose più disparate. Rispondi come meglio puoi e li aiuti a sistemare le loro faccende. È un passo avanti, certo, ma resta moltissimo da fare..." },
     { "gameKey": "quest/030/StmBdy501_03086#TEXT_STMBDY501_03086_TODO_00", "hash": "6B0E9DBCDE341AD5", "target": "Consegna la missiva di Hien a Slafborn al Pedaggio del Redivivo" },
     { "gameKey": "quest/030/StmBdy501_03086#TEXT_STMBDY501_03086_TODO_01", "hash": "A02988FED2A8329B", "target": "Parla con Hozan" },
-    { "gameKey": "quest/030/StmBdy501_03086#TEXT_STMBDY501_03086_TODO_02", "hash": "1CAF6ED9F2A01D16", "target": "Aspetta che i Domani vengano a chiederti consiglio." },
+    { "gameKey": "quest/030/StmBdy501_03086#TEXT_STMBDY501_03086_TODO_02", "hash": "1CAF6ED9F2A01D16", "target": "Aspetta che i Domani vengano a chiederti consiglio" },
     { "gameKey": "quest/030/StmBdy501_03086#TEXT_STMBDY501_03086_KOZAKURA_000_000", "hash": "F362677B7DFA1CDB", "target": "Oh, <split(<string(gstr1)>, ,1)>! È un raro onore accogliere <if(gnum4,un'eroina,un eroe)> come voi." },
     { "gameKey": "quest/030/StmBdy501_03086#TEXT_STMBDY501_03086_KOZAKURA_000_001", "hash": "F7D32196D702CD47", "target": "Permettetemi di presentarmi. Mi chiamo Kozakura e tengo la contabilità dello Shazenkai." },
     { "gameKey": "quest/030/StmBdy501_03086#TEXT_STMBDY501_03086_KOZAKURA_000_002", "hash": "385ECE96772AA842", "target": "Oh, ma forse non conoscete la nostra organizzazione! Perdonatemi, perdonatemi. Al momento ci occupiamo soprattutto di agevolare la ricostruzione e la rinascita dell'enclave." },

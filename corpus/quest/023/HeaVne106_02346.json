@@ -1,10 +1,6 @@
 {
-  "conversation":
-"quest/023/HeaVne106_02346"
-,
-  "gameVersion":
-"2026.11.25.0000.0000"
-,
+  "conversation": "quest/023/HeaVne106_02346",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/023/HeaVne106_02346#TEXT_HEAVNE106_02346_SEQ_00", "hash": "75EBF81B2B657106", "target": "Alphinaud preferisce non preoccuparsi di ciò che potrebbe accadere o meno." },
     { "gameKey": "quest/023/HeaVne106_02346#TEXT_HEAVNE106_02346_SEQ_01", "hash": "0FCF01EB97BA19AC", "target": "Alphinaud preferisce non indugiare sulla sorte di Ga Bu. Ti chiede di informare la Tempesta della vittoria su Titano. La notizia farà piacere al comandante Bloeidin, ma prima o poi vorrà sapere che cosa avete deciso..." },
@@ -72,7 +68,7 @@
     { "gameKey": "quest/023/HeaVne106_02346#TEXT_HEAVNE106_02346_URIANGER_000_110", "hash": "BCEE7A39946CFEB9", "target": "In sostanza, sì. Il verso parla dell'abbandono della carne e del successivo ritorno al Flusso Vitale." },
     { "gameKey": "quest/023/HeaVne106_02346#TEXT_HEAVNE106_02346_URIANGER_000_111", "hash": "567B78D459FA6C90", "target": "Questo destino potrebbe tuttavia essere preferibile all'alternativa. Se il Primo cedesse a una Luce trascendente come narrato dai Guerrieri dell'Oscurità, lascerebbe il posto a un Vuoto dove nessuno conoscerebbe vita né morte." },
     { "gameKey": "quest/023/HeaVne106_02346#TEXT_HEAVNE106_02346_URIANGER_000_112", "hash": "3E38A52DD9F26BF0", "target": "Meglio morire, ragionano, poiché nella morte vi è vita. L'essenza di un'anima tornata alla Sorgente può rinascere. Essere salvata. Almeno questo, suppongo, è ciò in cui credono." },
-    { "gameKey": "quest/023/HeaVne106_02346#TEXT_HEAVNE106_02346_ALPHINAUD_000_113", "hash": "910D8A6CD8526200", "target": "Se è vero, allora... Dei. Nessuno dovrebbe mai essere costretto a una scelta simile." },
+    { "gameKey": "quest/023/HeaVne106_02346#TEXT_HEAVNE106_02346_ALPHINAUD_000_113", "hash": "910D8A6CD8526200", "target": "Se è vero, allora... Dèi. Nessuno dovrebbe mai essere costretto a una scelta simile." },
     { "gameKey": "quest/023/HeaVne106_02346#TEXT_HEAVNE106_02346_URIANGER_000_114", "hash": "D4BB08A1CCF6BF87", "target": "...Prima di proseguire su questo argomento, vorrei condividere con voi un'altra recente scoperta." },
     { "gameKey": "quest/023/HeaVne106_02346#TEXT_HEAVNE106_02346_URIANGER_000_115", "hash": "ACB581E4CBB14AD0", "target": "Pare che diverse ingenti spedizioni di cristalli siano state consegnate a certi gruppi Ala Mhigani." },
     { "gameKey": "quest/023/HeaVne106_02346#TEXT_HEAVNE106_02346_ALPHINAUD_000_116", "hash": "3DE5A9A79C3CA451", "target": "Gente di Ala Mhigo? Strano... E credete che siano opera degli stessi contrabbandieri ishgardiani che hanno rifornito le tribù bestiali?" },

@@ -25,7 +25,7 @@
     { "gameKey": "quest/047/SubCts828_04764#TEXT_SUBCTS828_04764_THUBYRGEIM_000_020", "hash": "F8A984642CA60B2F", "target": "Grazie ancora per l'aiuto, <split(<string(gstr1)>, ,1)>. È stato davvero uno spettacolo." },
     { "gameKey": "quest/047/SubCts828_04764#TEXT_SUBCTS828_04764_THUBYRGEIM_000_021", "hash": "91DD6E93829CFEFD", "target": "Spero che metterai a frutto quel che abbiamo imparato. Chissà quanti aspetti potrà assumere la tua fata!" },
     { "gameKey": "quest/047/SubCts828_04764#TEXT_SUBCTS828_04764_SYSTEM_000_022", "hash": "9464353C60633CF9", "target": "Ora puoi modificare l'aspetto della tua fata usando <colortype(546)><sheet(TextCommand,33,8)><colortype(0)>." },
-    { "gameKey": "quest/047/SubCts828_04764#TEXT_SUBCTS828_04764_SYSTEM_000_023", "hash": "43A6DA70DB0D5287", "target": "Per esempio, se vuoi dare a Eos l'aspetto di Carbuncle di Rubino, usa il comando di testo <colortype(546)>/petglamour “eos” “ruby carbuncle”<colortype(0)>." },
+    { "gameKey": "quest/047/SubCts828_04764#TEXT_SUBCTS828_04764_SYSTEM_000_023", "hash": "43A6DA70DB0D5287", "target": "Per esempio, se vuoi dare a Eos l'aspetto di Carbuncle di Rubino, usa il comando di testo <colortype(546)>/petglamour \"eos\" \"ruby carbuncle\"<colortype(0)>." },
     { "gameKey": "quest/047/SubCts828_04764#TEXT_SUBCTS828_04764_SYSTEM_000_024", "hash": "85A9401E5C16E5E7", "target": "Per ulteriori dettagli, digita <colortype(546)>/? /petglamour<colortype(0)>." }
   ]
 }

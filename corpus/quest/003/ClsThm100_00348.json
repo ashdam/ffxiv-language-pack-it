@@ -2,7 +2,7 @@
   "conversation": "quest/003/ClsThm100_00348",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/003/ClsThm100_00348#TEXT_CLSTHM100_00348_SEQ_00", "hash": "504A541E0D0E4FD3", "target": "Il Maestro di gilda Cocobuki desidera che tu studi il secondo capitolo di <italic(1)>Taumaturgia: l'Abisso Spalancato<italic(0)>." },
+    { "gameKey": "quest/003/ClsThm100_00348#TEXT_CLSTHM100_00348_SEQ_00", "hash": "504A541E0D0E4FD3", "target": "Il maestro di gilda Cocobuki desidera che tu studi il secondo capitolo di <italic(1)>Taumaturgia: l'Abisso Spalancato<italic(0)>." },
     { "gameKey": "quest/003/ClsThm100_00348#TEXT_CLSTHM100_00348_SEQ_01", "hash": "C07967B78AC7CCDD", "target": "Ascolta Cocobani, il terzo fratello in ordine di età, mentre ti impartisce gli insegnamenti del capitolo intitolato «La Minaccia della Scarsità»." },
     { "gameKey": "quest/003/ClsThm100_00348#TEXT_CLSTHM100_00348_SEQ_02", "hash": "1A65A1590B7400EC", "target": "Tenendo presente il tuo stato di equilibrio etereo, recati a Sterpenero e sconfiggi otto tritoni." },
     { "gameKey": "quest/003/ClsThm100_00348#TEXT_CLSTHM100_00348_SEQ_03", "hash": "565B11225DF7B159", "target": "Hai sconfitto i tritoni. Torna alla Gilda dei Taumaturghi e fai rapporto a Cocobani." },
@@ -45,7 +45,7 @@
     { "gameKey": "quest/003/ClsThm100_00348#TEXT_CLSTHM100_00348_COCOBANI_000_67", "hash": "D46067FC93F5F906", "target": "Ah, e credo che Cocobuki abbia una richiesta aggiuntiva: mentre sei a incenerire gli Amalj'aa, ricordati di raccogliere qualche campione del loro sangue. ...Sempre che tu riesca a ricavarne dai loro resti fumanti." },
     { "gameKey": "quest/003/ClsThm100_00348#TEXT_CLSTHM100_00348_COCOBANI_000_80", "hash": "2165AAEE771D808A", "target": "Sento odore di etere? E immagino che quella <italic(1)>puzza<italic(0)> sia sangue di Amalj'aa..." },
     { "gameKey": "quest/003/ClsThm100_00348#TEXT_CLSTHM100_00348_COCOBANI_000_81", "hash": "EAF5DC9BFB79FF77", "target": "Oh! Dieci flaconi... venti... trenta! Vedere tanto etere è così rassicurante." },
-    { "gameKey": "quest/003/ClsThm100_00348#TEXT_CLSTHM100_00348_COCOBUKI_000_83", "hash": "688BA8FA70840D14", "target": "Che cosa abbiamo qui, Cocobani? È la cassa che era stata rubata? Vedo che le lezioni di <split(<string(gstr1)>, ,1)> hanno sortito l'effetto desiderato." },
+    { "gameKey": "quest/003/ClsThm100_00348#TEXT_CLSTHM100_00348_COCOBUKI_000_83", "hash": "688BA8FA70840D14", "target": "Che cosa abbiamo qui, Cocobani? È la cassa che era stata rubata? Vedo che le lezioni seguite da <split(<string(gstr1)>, ,1)> hanno sortito l'effetto desiderato." },
     { "gameKey": "quest/003/ClsThm100_00348#TEXT_CLSTHM100_00348_COCOBUKI_000_84", "hash": "1B7504743AE891E9", "target": "Mmm mmm mmm. Suppongo che quel liquido ripugnante e viscoso che hai lì sia sangue di uomini bestia. Cocobusi ne sarà felice..." },
     { "gameKey": "quest/003/ClsThm100_00348#TEXT_CLSTHM100_00348_COCOBUSI_000_85", "hash": "2D0E7270119E7F51", "target": "Cocobuki! Mi hai lasciato detto di venire all'Ossario. Hai finalmente deciso di cominciare ad addestrarmi nella taumaturgia?" },
     { "gameKey": "quest/003/ClsThm100_00348#TEXT_CLSTHM100_00348_COCOBUKI_000_87", "hash": "299B587864075157", "target": "Ah, Cocobusi! Hai fatto bene a venire! <split(<string(gstr1)>, ,1)> qui ha avuto la gentilezza di procurarti una scorta di sangue di Amalj'aa." },

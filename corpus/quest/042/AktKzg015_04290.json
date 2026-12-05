@@ -17,7 +17,7 @@
     { "gameKey": "quest/042/AktKzg015_04290#TEXT_AKTKZG015_04290_GRYLLOS_000_005", "hash": "26A842DCA600E18B", "target": "Quando ha tentato l'ultima fuga, le ho mandato dietro il mio assistente. Ormai si è fatto due gambe da corridore anche lui, quindi con un po' di fortuna li troverai poco più a ovest." },
     { "gameKey": "quest/042/AktKzg015_04290#TEXT_AKTKZG015_04290_GRYLLOS_000_010", "hash": "EAA5E89F08CA18D1", "target": "Di questo passo riusciremo certo a riempire di vita questa stella, ma a quale prezzo?" },
     { "gameKey": "quest/042/AktKzg015_04290#TEXT_AKTKZG015_04290_MANDRAGORA04290_000_015", "hash": "40AF45B9846A7124", "target": "○♪××□○◆?<br>◎◎#!!!" },
-    { "gameKey": "quest/042/AktKzg015_04290#TEXT_AKTKZG015_04290_ASSISTANT04290_000_020", "hash": "94AEE07B93F292D6", "target": "Gryllos ti ha mandato a «comunicare» con la mandragora? Ehm... buona fortuna." },
+    { "gameKey": "quest/042/AktKzg015_04290#TEXT_AKTKZG015_04290_ASSISTANT04290_000_020", "hash": "94AEE07B93F292D6", "target": "Gryllos ti ha <if(gnum4,mandata,mandato)> a «comunicare» con la mandragora? Ehm... buona fortuna." },
     { "gameKey": "quest/042/AktKzg015_04290#TEXT_AKTKZG015_04290_ASSISTANT04290_000_030", "hash": "ACEC654EFFD91EBC", "target": "Ti assicuro che se le parli ti risponderà. Non posso però promettere che l'esperienza ti piacerà..." },
     { "gameKey": "quest/042/AktKzg015_04290#TEXT_AKTKZG015_04290_MANDRAGORA04290_000_040", "hash": "C4CB0A46234AC9BD", "target": "○♪××□○◆?<br>◎◎#!!!" },
     { "gameKey": "quest/042/AktKzg015_04290#TEXT_AKTKZG015_04290_SYSTEM_000_041", "hash": "CAE87E284DEF2A3A", "target": "La mandragora emette uno stridio simile al rumore dello scafo di un'aeronave magitec che si squarcia, ma non è chiaro che cosa intenda comunicare." },

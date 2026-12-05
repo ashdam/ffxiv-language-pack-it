@@ -90,7 +90,7 @@
     { "gameKey": "quest/048/KinGma105_04864#TEXT_KINGMA105_04864_WUKLAMAT_000_090", "hash": "C159968504BA7BA6", "target": "Che ne dici di seguire il tuo istinto da <if(gnum4,avventuriera,avventuriero)>, <split(<string(gstr1)>, ,1)>? Scegli tu dove andare!" },
     { "gameKey": "quest/048/KinGma105_04864#TEXT_KINGMA105_04864_SYSTEM_000_091", "hash": "70F5E07F56153156", "target": "Completando questa missione, lo scenario principale si dividerà in due percorsi." },
     { "gameKey": "quest/048/KinGma105_04864#TEXT_KINGMA105_04864_SYSTEM_000_092", "hash": "C1E1A44D41279D70", "target": "Se accetti la missione dall'Hanu disponibile, quella del Pelu cordiale resterà temporaneamente inaccessibile, e viceversa." },
-    { "gameKey": "quest/048/KinGma105_04864#TEXT_KINGMA105_04864_SYSTEM_000_093", "hash": "A6A0F027787D60D6", "target": "Una volta completata la serie di missioni del primo percorso, potrai iniziare il secondo parlando con l'NPC corrispondente." },
-    { "gameKey": "quest/048/KinGma105_04864#TEXT_KINGMA105_04864_SYSTEM_000_094", "hash": "2BAD6328F46174C3", "target": "La scelta del percorso da cui cominciare non influisce sulla storia o sulle ricompense delle missioni. Parla con l'NPC che preferisci e mettiti in cammino per il rito di successione!" }
+    { "gameKey": "quest/048/KinGma105_04864#TEXT_KINGMA105_04864_SYSTEM_000_093", "hash": "A6A0F027787D60D6", "target": "Una volta completata la serie di missioni del primo percorso, potrai iniziare il secondo parlando con il PNG corrispondente." },
+    { "gameKey": "quest/048/KinGma105_04864#TEXT_KINGMA105_04864_SYSTEM_000_094", "hash": "2BAD6328F46174C3", "target": "La scelta del percorso da cui cominciare non influisce sulla storia o sulle ricompense delle missioni. Parla con il PNG che preferisci e mettiti in cammino per il rito di successione!" }
   ]
 }

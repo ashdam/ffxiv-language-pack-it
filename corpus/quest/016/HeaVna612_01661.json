@@ -12,7 +12,7 @@
     { "gameKey": "quest/016/HeaVna612_01661#TEXT_HEAVNA612_01661_TODO_02", "hash": "318A0C5B67935389", "target": "Parla con Cid all'Approdo delle aeronavi di Ishgard" },
     { "gameKey": "quest/016/HeaVna612_01661#TEXT_HEAVNA612_01661_ALPHINAUD_000_000", "hash": "446311D6A34EC7DE", "target": "Grazie alle tue solite imprese eroiche, ora sappiamo come costruire un ariete etereo." },
     { "gameKey": "quest/016/HeaVna612_01661#TEXT_HEAVNA612_01661_ALPHINAUD_000_001", "hash": "3A76194D46AD75CF", "target": "Non resta che procurarci una fonte d'energia. Affrettiamoci a tornare a Ishgard e consultiamo Ser Aymeric riguardo all'Occhio." },
-    { "gameKey": "quest/016/HeaVna612_01661#TEXT_HEAVNA612_01661_ALPHINAUD_000_003", "hash": "50B32166BDB128B2", "target": "Ehm... Comunque siano andate le cose, ti assicuro che osservare all'opera un famiglio della Maestra Matoya mi ha insegnato moltissimo. Farò buon uso di ciò che ho imparato." },
+    { "gameKey": "quest/016/HeaVna612_01661#TEXT_HEAVNA612_01661_ALPHINAUD_000_003", "hash": "50B32166BDB128B2", "target": "Ehm... Comunque siano andate le cose, ti assicuro che osservare all'opera un famiglio della maestra Matoya mi ha insegnato moltissimo. Farò buon uso di ciò che ho imparato." },
     { "gameKey": "quest/016/HeaVna612_01661#TEXT_HEAVNA612_01661_YSHTOLA_000_004", "hash": "B739F77FFD4CC556", "target": "Meno male che hai recuperato il tomo. In caso contrario, la maestra Matoya intendeva dettarcelo tutto a memoria." },
     { "gameKey": "quest/016/HeaVna612_01661#TEXT_HEAVNA612_01661_YSHTOLA_000_002", "hash": "E9A4F08739E4FFD8", "target": "(Come se potessi nasconderlo... proprio a lei...) Mh? Non badare a me. Stavo solo pensando ad alta voce." },
     { "gameKey": "quest/016/HeaVna612_01661#TEXT_HEAVNA612_01661_AYMERIC_000_010", "hash": "DE7847A78EC68B39", "target": "Ah, siete tornati!" },
@@ -40,6 +40,6 @@
     { "gameKey": "quest/016/HeaVna612_01661#TEXT_HEAVNA612_01661_WEDGE_000_030", "hash": "BF1A9DA8AF819B9C", "target": "Oh... \\<mumble> \\<mumble> ...zzo di chocobo da tiro." },
     { "gameKey": "quest/016/HeaVna612_01661#TEXT_HEAVNA612_01661_WEDGE_000_033", "hash": "CD9B68386291347A", "target": "Un po' di sonno perso non mi ucciderà, immagino. Ma se dovesse succedere... beh, allora dormirò quanto voglio, e chi riderà di Biggs sarò io!" },
     { "gameKey": "quest/016/HeaVna612_01661#TEXT_HEAVNA612_01661_BIGGS_000_034", "hash": "6EED91000B90A4F7", "target": "Che ne pensi? Sembra un'altra nave, vero?" },
-    { "gameKey": "quest/016/HeaVna612_01661#TEXT_HEAVNA612_01661_NOTRELCHAMPS_000_035", "hash": "3E48DB7719BFD8F5", "target": "Quasi tutti conoscono il Signor Garlond come un inventore geniale. Solo a lavorare per lui si scopre che è un maledetto <italic(1)>tiranno che ti spreme fino all'osso<italic(0)>. Solo, ehm... non ditegli che ve l'ho detto, d'accordo?" }
+    { "gameKey": "quest/016/HeaVna612_01661#TEXT_HEAVNA612_01661_NOTRELCHAMPS_000_035", "hash": "3E48DB7719BFD8F5", "target": "Quasi tutti conoscono il Signor Garlond come un inventore geniale. Solo a lavorare per lui si scopre che è un maledetto <italic(1)>tiranno che spreme fino all'osso<italic(0)>. Solo, ehm... non ditegli che ve l'ho detto, d'accordo?" }
   ]
 }

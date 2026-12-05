@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/035/LucKyb003_03599#TEXT_LUCKYB003_03599_SEQ_00", "hash": "FF88F220EE232639", "target": "Halldor sembra al settimo cielo nel rivederti." },
-    { "gameKey": "quest/035/LucKyb003_03599#TEXT_LUCKYB003_03599_TODO_00", "hash": "5FE938D471BF5EFB", "target": "Parla con Xylle." },
+    { "gameKey": "quest/035/LucKyb003_03599#TEXT_LUCKYB003_03599_TODO_00", "hash": "5FE938D471BF5EFB", "target": "Parla con Xylle" },
     { "gameKey": "quest/035/LucKyb003_03599#TEXT_LUCKYB003_03599_HALLDOR_000_001", "hash": "CB097D16BA3CEBE2", "target": "Ehi, <if(gnum4,assassina,assassino)>. Scommetto che quei bersagli di caccia a due noci del Clan Nutsy iniziano ad annoiarti, eh?" },
     { "gameKey": "quest/035/LucKyb003_03599#TEXT_LUCKYB003_03599_HALLDOR_000_002", "hash": "4AC0DEB5E0695EB9", "target": "Già, prima forse bastavano a farti battere il cuore all'impazzata, ma è solo questione di tempo prima che l'emozione svanisca." },
     { "gameKey": "quest/035/LucKyb003_03599#TEXT_LUCKYB003_03599_HALLDOR_000_003", "hash": "6C84C4A8454279CD", "target": "So benissimo come ti senti, <if(gnum4,amica mia,amico mio)>! Per me non c'è nulla di più eccitante che arrivare al limite delle mie forze. Dover ricorrere a zanne e artigli quando le armi si spezzano e lotti per sopravvivere con qualsiasi cosa ti capiti tra le mani!" },

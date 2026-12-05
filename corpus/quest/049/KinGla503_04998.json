@@ -5,7 +5,7 @@
     { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_SEQ_00", "hash": "BD5A2752EBA3BEE5", "target": "Anche Donuhanu aspetta che torni Pashenine." },
     { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_SEQ_01", "hash": "A72121BCA29F3316", "target": "Donuhanu ti chiede di procurargli dei pesci pleco degli Yok Huy per il rito di passaggio di Pashenine.<br><br>Puoi pescare i pesci pleco degli Yok Huy nelle Acque di Hanu usando come esca le api mellifere.<br><br>※Il valore minimo di collezionabilità per questa consegna è 165. Consegnando oggetti con un valore di collezionabilità pari o superiore a 388 otterrai ricompense maggiori." },
     { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_SEQ_02", "hash": "1D4D422B4AAD4D7D", "target": "Consegni i pesci pleco degli Yok Huy a Donuhanu. Le catture insolite cominciano a incuriosire i clienti. Continua a dare una mano a Fantasie Ittiche di Donuhanu." },
-    { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_TODO_00", "hash": "A0B8D664917D8B6E", "target": "Pesca i pesci pleco degli Yok Huy nelle Acque di Hanu e consegnali a Donuhanu" },
+    { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_TODO_00", "hash": "A0B8D664917D8B6E", "target": "Pesca i pesci pleco degli Yok Huy nelle Acque di Hanu e consegnali a Donuhanu." },
     { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_DONUHANU_000_000", "hash": "373C5DC17683329C", "target": "Secondo me Pashenine sarà qui da un momento all'altro. ...Almeno, lo spero!" },
     { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_PASHENINE_000_001", "hash": "EBA7298CB6DE326F", "target": "Scusate l'attesa. Credo di aver imparato a controllare le apparizioni dei pesci palla reali." },
     { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_PASHENINE_000_002", "hash": "49A84592686C27FE", "target": "Le loro spine hanno trafitto senza fatica un manichino di legno. Dovrebbero trapassare anche un rospo gigante!" },
@@ -22,7 +22,7 @@
     { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_DONUHANU_000_030", "hash": "87123E909F8C6AFB", "target": "Ah, che ricordi! Quante belle giornate a sguazzare nelle Acque di Hanu e a guardare i pesci pleco degli Yok Huy che guizzavano qua e là..." },
     { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_DONUHANU_000_031", "hash": "C117F29E091C6F38", "target": "Duro! Duro sul serio! Se non lo sapessi, direi che mi hai appena messo in mano un blocco di minerale!" },
     { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_DONUHANU_000_040", "hash": "C7F0A5B23BF9F29A", "target": "Che ne pensi, Pashenine? Secondo me <split(<string(gstr1)>, ,1)> stavolta si è proprio <if(gnum4,superata,superato)>!" },
-    { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_DONUHANU_000_041", "hash": "7865FE8F55C60A51", "target": "“Né becco né artiglio”, come diciamo a Ok'hanu. Niente apre un pleco degli Yok Huy se non è d'accordo lui!" },
+    { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_DONUHANU_000_041", "hash": "7865FE8F55C60A51", "target": "«Né becco né artiglio», come diciamo a Ok'hanu. Niente apre un pleco degli Yok Huy se non è d'accordo lui!" },
     { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_PASHENINE_000_042", "hash": "E41DEA20F6D1CA93", "target": "Perfetto! Credo proprio che mi servirà uno scalpello..." },
     { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_PASHENINE_000_043", "hash": "7BD5071609AE243C", "target": "Guardate quanta carne! Ce n'è più che a sufficienza per assorbire l'energia che mi occorre." },
     { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_PASHENINE_100_043", "hash": "95BCAE6DEAEC0961", "target": "Vi va di assaggiarla? Le parti tenere sono qui..." },
@@ -37,6 +37,6 @@
     { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_DONUHANU_000_052", "hash": "749BD9246C9AFB67", "target": "Teniamoci in allenamento, <if(gnum4,ragazza,ragazzo)>! Chissà che cosa servirà a Pashenine la prossima volta!" },
     { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_SYSTEM_000_053", "hash": "EBCCDC7A1E54D735", "target": "Donuhanu è felicissimo del tuo lavoro. Ora ti considera <colortype(500)><edgecolortype(501)><if(gnum4,una Cercatrice Risoluta di Pesci,un Cercatore Risoluto di Pesci)><edgecolortype(0)><colortype(0)>!" },
     { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_SYSTEM_000_060", "hash": "9B6DEB0AD0DBC1D7", "target": "La prossima missione di Donuhanu sarà disponibile al livello 95 come <if(gnum4,pescatrice,pescatore)>." },
-    { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_SYSTEM_000_061", "hash": "877C12DC0EEDF78E", "target": "Per intraprendere la missione successiva, devi prima completare la missione dello scenario principale “Il Flagello Celeste”." }
+    { "gameKey": "quest/049/KinGla503_04998#TEXT_KINGLA503_04998_SYSTEM_000_061", "hash": "877C12DC0EEDF78E", "target": "Per intraprendere la missione successiva, devi prima completare la missione dello scenario principale «Il Flagello Celeste»." }
   ]
 }

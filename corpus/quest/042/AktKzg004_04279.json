@@ -16,7 +16,7 @@
     { "gameKey": "quest/042/AktKzg004_04279#TEXT_AKTKZG004_04279_A1_000_001", "hash": "DDFFAE6AB78CCCE4", "target": "Sì, volentieri!" },
     { "gameKey": "quest/042/AktKzg004_04279#TEXT_AKTKZG004_04279_A1_000_002", "hash": "2FF02FD86B245F5B", "target": "Grazie, ma anche no." },
     { "gameKey": "quest/042/AktKzg004_04279#TEXT_AKTKZG004_04279_PHEIDIAS_000_005", "hash": "F9F34B764F953E93", "target": "Eh eh, sapevo che ne avresti avuto voglia. Basta guardarti per capire che sei un famiglio curioso." },
-    { "gameKey": "quest/042/AktKzg004_04279#TEXT_AKTKZG004_04279_PHEIDIAS_000_006", "hash": "676EF6BDF1925955", "target": "Su, non essere timido. È divertente, sai? E a me piace far divertire anche gli altri." },
+    { "gameKey": "quest/042/AktKzg004_04279#TEXT_AKTKZG004_04279_PHEIDIAS_000_006", "hash": "676EF6BDF1925955", "target": "Su, non essere <if(gnum4,timida,timido)>. È divertente, sai? E a me piace far divertire anche gli altri." },
     { "gameKey": "quest/042/AktKzg004_04279#TEXT_AKTKZG004_04279_PHEIDIAS_000_007", "hash": "2F07407786801443", "target": "Bene, il mio collega custode delle bestie è già sul posto, a nord-est di qui. Cercalo e ti dirà che cosa fare." },
     { "gameKey": "quest/042/AktKzg004_04279#TEXT_AKTKZG004_04279_PHEIDIAS_000_010", "hash": "6F04C500EFCE1875", "target": "Il mio collega custode delle bestie è già sul posto, a nord-est di qui. Cercalo e ti dirà che cosa fare." },
     { "gameKey": "quest/042/AktKzg004_04279#TEXT_AKTKZG004_04279_MOUNTOBSERVER04279_000_021", "hash": "E97B7FEB95C00064", "target": "Mh, dovrebbe essere già qui... Ma tu chi saresti?" },

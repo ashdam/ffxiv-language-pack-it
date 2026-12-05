@@ -1,10 +1,6 @@
 {
-  "conversation":
-"quest/044/AktKmf105_04443"
-,
-  "gameVersion":
-"2026.11.25.0000.0000"
-,
+  "conversation": "quest/044/AktKmf105_04443",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/044/AktKmf105_04443#TEXT_AKTKMF105_04443_SEQ_00", "hash": "252D62757F3B457D", "target": "Per quanto ci provi, Urianger non riesce a liberarsi dei Loporrit." },
     { "gameKey": "quest/044/AktKmf105_04443#TEXT_AKTKMF105_04443_TODO_00", "hash": "A39822F34FD4F184", "target": "Parla con Cántalo" },
@@ -37,7 +33,7 @@
     { "gameKey": "quest/044/AktKmf105_04443#TEXT_AKTKMF105_04443_SINGINGWAY_000_051", "hash": "F850E6D3BDFDD920", "target": "Potreste indicarci le sue caratteristiche più importanti?" },
     { "gameKey": "quest/044/AktKmf105_04443#TEXT_AKTKMF105_04443_SINGINGWAY_000_060", "hash": "F761042AA29E779F", "target": "Splendido! Il punto perfetto per osservare questo sorprendente dispositivo!" },
     { "gameKey": "quest/044/AktKmf105_04443#TEXT_AKTKMF105_04443_SYSTEM_000_070", "hash": "292428992B70ECB9", "target": "Cerca i punti d'interesse sul dispositivo. Puoi spostare la visuale e ingrandirla o rimpicciolirla. Seleziona una zona ed esaminala con <if([gnum80==0],<colortype(546)><colortype(0)>,<icon2(15)> / <icon2(8)>)>." },
-    { "gameKey": "quest/044/AktKmf105_04443#TEXT_AKTKMF105_04443_SINGINGWAY_000_071", "hash": "AE94EDFEF0E916F7", "target": "Be', azzarderei che l'acqua estratta dal sottosuolo─presumibilmente con un altro meccanismo─venga purificata qui e conservata in quella torre, per poi essere distribuita altrove." },
+    { "gameKey": "quest/044/AktKmf105_04443#TEXT_AKTKMF105_04443_SINGINGWAY_000_071", "hash": "AE94EDFEF0E916F7", "target": "Be', azzarderei che l'acqua estratta dal sottosuolo, presumibilmente con un altro meccanismo, venga purificata qui e conservata in quella torre, per poi essere distribuita altrove." },
     { "gameKey": "quest/044/AktKmf105_04443#TEXT_AKTKMF105_04443_SINGINGWAY_000_072", "hash": "163F1CA484F5F547", "target": "Ho ragione, vero?" },
     { "gameKey": "quest/044/AktKmf105_04443#TEXT_AKTKMF105_04443_SINGINGWAY_000_073", "hash": "C771DA66E6C7B22C", "target": "Lo sapevo! Un progetto brillante nella sua semplicità. Direi che basterebbe un momento per installarlo anche negli ambienti più ostili. Per noi Loporrit, intendo!" },
     { "gameKey": "quest/044/AktKmf105_04443#TEXT_AKTKMF105_04443_LIVINGWAY_000_074", "hash": "AF98A3AF75284276", "target": "Infatti, assicurarsi una fonte d'acqua affidabile è essenziale per qualsiasi nuovo insediamento." },

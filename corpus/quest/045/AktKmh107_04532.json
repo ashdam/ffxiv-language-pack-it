@@ -1,10 +1,6 @@
 {
-  "conversation":
-"quest/045/AktKmh107_04532"
-,
-  "gameVersion":
-"2026.11.25.0000.0000"
-,
+  "conversation": "quest/045/AktKmh107_04532",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_SEQ_00", "hash": "E23783E19CD3338F", "target": "Il veterano della Guardia Radiosa desidera esprimerti la sua gratitudine." },
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_TODO_00", "hash": "E0B19FC533D51E09", "target": "Parla con Y'shtola all'Alto Crogiolo di Al-Kimiya" },
@@ -51,7 +47,7 @@
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_YSHTOLA_000_201", "hash": "E00D026ADE4C88B8", "target": "Se dovessi elencare i nostri alleati nel Forum, farei per primo il nome dello scolarca Montichaigne. Speriamo che accetti di darci una mano." },
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_SYSTEM_000_202", "hash": "E01B60C29E434014", "target": "Vuoi davvero separarti da Y'shtola?" },
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_YSHTOLA_000_203", "hash": "5AC02B77FD116672", "target": "Devi andare da qualche parte? Molto bene, ti aspetterò vicino all'eterite." },
-    { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_YSHTOLA_000_204", "hash": "064490D176EBBF53", "target": "Oh, non preoccuparti─avevo letture in abbondanza per tenermi occupata mentre sbrigavi le tue faccende. Continuiamo?" },
+    { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_YSHTOLA_000_204", "hash": "064490D176EBBF53", "target": "Oh, non preoccuparti, avevo letture in abbondanza per tenermi occupata mentre sbrigavi le tue faccende. Continuiamo?" },
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_MONTICHAIGNE_000_205", "hash": "B0C70D8B96CFFB86", "target": "L'Arconte Y'shtola desidera parlarmi? Allora attenderò con impazienza il suo arrivo!" },
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_SYSTEM_000_206", "hash": "C5172655C9EDC0D1", "target": "Per proseguire con gli obiettivi della missione, Y'shtola deve accompagnarti ed essere al tuo fianco." },
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_SYSTEM_000_207", "hash": "7D019350F9D8AA6C", "target": "Y'shtola non è ancora arrivata. Assicurati che sia al tuo fianco prima di continuare." },
@@ -77,7 +73,7 @@
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_MONTICHAIGNE_000_226", "hash": "3BC39F07052B2D06", "target": "Ah, un'ultima cosa prima che andiate. Mi fareste un favore personale se condivideste con me ciò che scoprirete nel Vuoto." },
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_MONTICHAIGNE_000_227", "hash": "C43D5C9376451F6A", "target": "Scommetto che la mia sete di sapere è insaziabile quanto la vostra, perciò, se poteste assecondare la curiosità di un vecchio...?" },
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_YSHTOLA_000_228", "hash": "1610D22E6F9E3FFF", "target": "Naturalmente, Scolarca. Vi riferiremo senz'altro ogni scoperta." },
-    { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_MONTICHAIGNE_000_230", "hash": "B2F52E643D432670", "target": "Il Forum può essere una bestia irascibile─serve una voce persuasiva per farlo muovere nella direzione desiderata." },
+    { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_MONTICHAIGNE_000_230", "hash": "B2F52E643D432670", "target": "Il Forum può essere una bestia irascibile: serve una voce persuasiva per farlo muovere nella direzione desiderata." },
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_YSHTOLA_000_250", "hash": "52E8EB0CC8CD6BD7", "target": "Montichaigne sembrava ottimista, ma dubito che convincere Fourchenault a sostenere la nostra causa sarà semplice quanto presentarci alla sua porta." },
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_BUTLER04532_000_254", "hash": "2AC800ADCE3F0ACE", "target": "Vi do il benvenuto alla residenza Leveilleur. Siete <if(gnum4,sola,solo)>, o dobbiamo attendere un gruppo più numeroso...?" },
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_SYSTEM_000_255", "hash": "16660CAC5ACFFD19", "target": "Per proseguire con gli obiettivi della missione, Y'shtola deve accompagnarti ed essere al tuo fianco." },
@@ -85,12 +81,12 @@
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_YSHTOLA_000_257", "hash": "F2E47BF418F3BD25", "target": "Siamo qui per parlare con il signor Fourchenault. Per caso è in casa?" },
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_BUTLER04532_000_258", "hash": "7C6BD388D642B724", "target": "Sì, il signore è in casa. Lo informerò che ha ospiti." },
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_FOURCHENAULT_000_259", "hash": "A8BAC2EB69C4BBC9", "target": "Ma guarda. Ameliance vi inviterebbe a entrare per un tè, ma presumo che non sia una visita di cortesia. Avete qualche questione importante da discutere?" },
-    { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_FOURCHENAULT_000_260", "hash": "D711E978F951F2E7", "target": "Allora vi prego, parlate─avete tutta la mia attenzione." },
+    { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_FOURCHENAULT_000_260", "hash": "D711E978F951F2E7", "target": "Allora vi prego, parlate: avete tutta la mia attenzione." },
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_FOURCHENAULT_000_261", "hash": "F528674C229F39DD", "target": "Be', suppongo di dovervi lodare per aver seguito le procedure corrette, questa volta..." },
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_YSHTOLA_000_262", "hash": "411DD8281CBA9B0C", "target": "Anche lo scolarca Montichaigne ce l'ha fatto notare. Vi assicuro che non cercheremo più di aggirare l'autorità del Forum... a meno che non sia assolutamente necessario, naturalmente." },
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_FOURCHENAULT_000_263", "hash": "BFD34712F03B5062", "target": "...Naturalmente." },
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_FOURCHENAULT_000_264", "hash": "873A0E668F6EF2EF", "target": "Capite che gli archivi riservati sono tali per un buon motivo, vero? Se non c'è una necessità impellente, perché rischiare le conseguenze dell'uso di questo sapere proibito?" },
-    { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_YSHTOLA_000_265", "hash": "A67247E910EF6BEC", "target": "Per un fratello a cui manca la sorella. Era la sua protettrice e la sua amica─un'eroina altruista che attraversò la faglia fra i mondi per salvare la propria patria dall'orrore e dalla sofferenza." },
+    { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_YSHTOLA_000_265", "hash": "A67247E910EF6BEC", "target": "Per un fratello a cui manca la sorella. Era la sua protettrice e la sua amica, un'eroina altruista che attraversò la faglia fra i mondi per salvare la propria patria dall'orrore e dalla sofferenza." },
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_YSHTOLA_200_265", "hash": "989AA7472C42F790", "target": "Ma il fratello ha rinunciato all'idea di ritrovarla. Dedica le sue forze a vegliare su un popolo ancora provato dalle fiamme degli Ultimi Giorni. Resta fedele al suo dovere, a costo di tradire ciò che desidera in cuor suo." },
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_YSHTOLA_300_265", "hash": "8B7611656E1FB4F5", "target": "Forse riunire questi fratelli non è questione di vita o di morte. Eppure mi sembra una causa per cui vale la pena impegnarsi." },
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_YSHTOLA_400_265", "hash": "AAB0976276ED18B7", "target": "Avete temuto di perdere i vostri cari e trascorso anni a studiare come impedirlo: comprenderete senz'altro quanto possa essere dolorosa una simile separazione." },
@@ -101,7 +97,7 @@
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_YSHTOLA_000_300", "hash": "085A85C33922A3A0", "target": "Ormai la questione non dipende più da noi. Non resta che tornare all'Annesso e attendere la decisione del Forum." },
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_YSHTOLA_000_304", "hash": "6B6439DF6FDC259D", "target": "Dunque. Cos'ha deciso il Forum?" },
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_MONTICHAIGNE_000_305", "hash": "90904A7C8FB99EED", "target": "Per dirla schiettamente, la maestra Matoya ha chiuso parecchie porte qui a Sharlayan. E, per buona misura, ha buttato via la chiave. Quando si è saputo che la richiesta veniva dalla sua allieva, be', parecchi membri hanno espresso il loro malcontento..." },
-    { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_MONTICHAIGNE_000_306", "hash": "FCD3A39C4796B848", "target": "Poi è stato ricordato all'assemblea─senza mezzi termini, aggiungo─l'immenso debito che abbiamo verso di voi e i vostri compagni." },
+    { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_MONTICHAIGNE_000_306", "hash": "FCD3A39C4796B848", "target": "Poi è stato ricordato all'assemblea, senza mezzi termini, aggiungo, l'immenso debito che abbiamo verso di voi e i vostri compagni." },
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_MONTICHAIGNE_000_307", "hash": "99EF1C31A01E526A", "target": "Questo ha messo a tacere i malumori e dato coraggio a qualcuno. Si è convenuto che concedervi l'accesso agli archivi fosse il minimo che potessimo fare per sdebitarci." },
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_YSHTOLA_000_308", "hash": "C045955555E57858", "target": "È una notizia meravigliosa. Grazie a entrambi per aver parlato in nostro favore." },
     { "gameKey": "quest/045/AktKmh107_04532#TEXT_AKTKMH107_04532_FOURCHENAULT_000_309", "hash": "F1440DEA6780B4DE", "target": "Sì, be'... Come certamente saprete, questo permesso non è stato concesso alla leggera. Il sapere proibito va trattato con la massima cautela, e in caso contrario vi saranno conseguenze." },

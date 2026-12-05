@@ -1,10 +1,6 @@
 {
-  "conversation":
-"quest/044/AktKmc106_04404"
-,
-  "gameVersion":
-"2026.11.25.0000.0000"
-,
+  "conversation": "quest/044/AktKmc106_04404",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/044/AktKmc106_04404#TEXT_AKTKMC106_04404_SEQ_00", "hash": "027731B3EC25510D", "target": "Créscilo è impaziente di lasciarsi alle spalle il recente contrattempo." },
     { "gameKey": "quest/044/AktKmc106_04404#TEXT_AKTKMC106_04404_TODO_00", "hash": "64297E4B6590C323", "target": "Parla con Créscilo" },
@@ -64,8 +60,8 @@
     { "gameKey": "quest/044/AktKmc106_04404#TEXT_AKTKMC106_04404_GROWINGWAY_000_073", "hash": "F92749D415813D57", "target": "Sembra impressionante, e per certi versi suppongo lo sia, ma è stato possibile solo grazie a tutte le conoscenze condivise da Hydaelyn. Abbiamo anche avuto <italic(1)>molto<italic(0)> tempo per riuscirci. Seimila anni, più o meno." },
     { "gameKey": "quest/044/AktKmc106_04404#TEXT_AKTKMC106_04404_GROWINGWAY_000_074", "hash": "B182A378A3F6681A", "target": "Be', andiamo avanti." },
     { "gameKey": "quest/044/AktKmc106_04404#TEXT_AKTKMC106_04404_A3_000_080", "hash": "327C14BB1404540B", "target": "<colortype(548)>Chiedere se puoi assaggiare l'arcobaleno... di cristallo.<colortype(0)>" },
-    { "gameKey": "quest/044/AktKmc106_04404#TEXT_AKTKMC106_04404_GROWINGWAY_000_081", "hash": "652FB37910233D56", "target": "Cosa...? N-No! Non so cosa facciate con i cristalli su Etheirys, ma noi non li <italic(1)>mangiamo<italic(0)>─e di certo non <italic(1)>questo<italic(0)>. Contiene tutti e sei gli elementi─vento, fulmine, fuoco, terra, ghiaccio e acqua. Usiamo cristalli come questi per mantenere l'equilibrio elementale della luna." },
-    { "gameKey": "quest/044/AktKmc106_04404#TEXT_AKTKMC106_04404_GROWINGWAY_000_082", "hash": "4645E1DAF633AE7E", "target": "Va detto, però, che per l'influenza di Hydaelyn─essendo Lei l'incarnazione della quiete e della stasi─manipolare gli elementi qui è diverso da come potrebbe essere su Etheirys." },
+    { "gameKey": "quest/044/AktKmc106_04404#TEXT_AKTKMC106_04404_GROWINGWAY_000_081", "hash": "652FB37910233D56", "target": "Cosa...? N-No! Non so cosa facciate con i cristalli su Etheirys, ma noi non li <italic(1)>mangiamo<italic(0)>, e di certo non <italic(1)>questo<italic(0)>. Contiene tutti e sei gli elementi: vento, fulmine, fuoco, terra, ghiaccio e acqua. Usiamo cristalli come questi per mantenere l'equilibrio elementale della luna." },
+    { "gameKey": "quest/044/AktKmc106_04404#TEXT_AKTKMC106_04404_GROWINGWAY_000_082", "hash": "4645E1DAF633AE7E", "target": "Va detto, però, che per l'influenza di Hydaelyn, essendo Lei l'incarnazione della quiete e della stasi, manipolare gli elementi qui è diverso da come potrebbe essere su Etheirys." },
     { "gameKey": "quest/044/AktKmc106_04404#TEXT_AKTKMC106_04404_GROWINGWAY_000_083", "hash": "C7C66EB260C2F19A", "target": "Un fuoco evocato, per esempio, vi asciugherebbe gli abiti prima ancora di bruciacchiarli. Le condizioni eteriche, insomma, non favoriscono la crescita. Ecco perché la superficie è quasi tutta sterile." },
     { "gameKey": "quest/044/AktKmc106_04404#TEXT_AKTKMC106_04404_GROWINGWAY_000_084", "hash": "C4E1150269D85270", "target": "Naturalmente, tutto ciò era necessario per tenere a bada le energie furiose di Zodiark." },
     { "gameKey": "quest/044/AktKmc106_04404#TEXT_AKTKMC106_04404_GROWINGWAY_000_090", "hash": "A7B944FBC86D5BF8", "target": "Forse vi sorprenderà, ma abbiamo iniziato a costruire le zone abitabili solo dopo aver completato i sistemi di propulsione." },

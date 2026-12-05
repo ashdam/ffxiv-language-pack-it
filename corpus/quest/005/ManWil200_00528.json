@@ -50,7 +50,7 @@
     { "gameKey": "quest/005/ManWil200_00528#TEXT_MANWIL200_00528_MOMODI_000_40", "hash": "B1A2395FAB6FEDCC", "target": "Ah! Di ritorno dall'incontro con Raubahn, eh? Cos'aveva da dire il grand'uomo?" },
     { "gameKey": "quest/005/ManWil200_00528#TEXT_MANWIL200_00528_MOMODI_000_41", "hash": "B3DA61105E85DDBC", "target": "Davvero!?" },
     { "gameKey": "quest/005/ManWil200_00528#TEXT_MANWIL200_00528_MOMODI_000_42", "hash": "AE0896BBA40540A4", "target": "<if(gnum4,Emissaria personale,Emissario personale)> del Generale della Fiamma in persona!" },
-    { "gameKey": "quest/005/ManWil200_00528#TEXT_MANWIL200_00528_MOMODI_000_43", "hash": "E83008AFE0060AE2", "target": "Quindi porterai le parole del grand'uomo ai capi dell'Alleanza, eh? E in aeronave! Per gli dei... è un onore coi fiocchi." },
+    { "gameKey": "quest/005/ManWil200_00528#TEXT_MANWIL200_00528_MOMODI_000_43", "hash": "E83008AFE0060AE2", "target": "Quindi porterai le parole del grand'uomo ai capi dell'Alleanza, eh? E in aeronave! Per gli dèi... è un onore coi fiocchi." },
     { "gameKey": "quest/005/ManWil200_00528#TEXT_MANWIL200_00528_MOMODI_000_44", "hash": "A3A71A62BA494B67", "target": "...Ma non mi viene in mente nessuno che lo meriti più di te." },
     { "gameKey": "quest/005/ManWil200_00528#TEXT_MANWIL200_00528_MOMODI_000_45", "hash": "3BB856A3CAFCC6A6", "target": "Sono fiera di te, <split(<string(gstr1)>, ,1)>. Dico davvero." },
     { "gameKey": "quest/005/ManWil200_00528#TEXT_MANWIL200_00528_MOMODI_000_46", "hash": "54E9D599BB602B92", "target": "Ora, immagino che Raubahn te l'abbia detto, ma di questi tempi non sono in molti a viaggiare in aeronave. Anzi, la maggior parte della gente finisce nella tomba senza aver mai visto Eorzea dall'alto..." },

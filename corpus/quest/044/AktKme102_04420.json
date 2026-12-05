@@ -21,7 +21,7 @@
     { "gameKey": "quest/044/AktKme102_04420#TEXT_AKTKME102_04420_RYNE_000_002", "hash": "A32B42E4FE5DEBD4", "target": "Quindi per ora ci salutiamo, ma ci rivedremo. Ne sono certa." },
     { "gameKey": "quest/044/AktKme102_04420#TEXT_AKTKME102_04420_RYNE_000_010", "hash": "644E4582CF046E2D", "target": "Siamo sopravvissuti al Diluvio e alla tirannia dei Guardiani della Luce. Sappiamo come cavarcela. Fa' ciò che devi. Noi faremo lo stesso." },
     { "gameKey": "quest/044/AktKme102_04420#TEXT_AKTKME102_04420_CRYSTALGATEKEEPER_000_020", "hash": "715D35974C6FAC8E", "target": "Ah, <if(gnum4,signora,signor)> <split(<string(gstr1)>, ,1)>, <if(gnum4,bentornata,bentornato)>!" },
-    { "gameKey": "quest/044/AktKme102_04420#TEXT_AKTKME102_04420_CRYSTALGATEKEEPER_000_021", "hash": "47F3874D1BE47064", "target": "La capitana mi ha spiegato tutto. Non avete che da chiedere e vi accompagnerò all'Oculare." },
+    { "gameKey": "quest/044/AktKme102_04420#TEXT_AKTKME102_04420_CRYSTALGATEKEEPER_000_021", "hash": "47F3874D1BE47064", "target": "Il capitano mi ha spiegato tutto. Non avete che da chiedere e vi accompagnerò all'Oculare." },
     { "gameKey": "quest/044/AktKme102_04420#TEXT_AKTKME102_04420_Q1_000_022", "hash": "5D8A3C02B6524D82", "target": "Entrare nell'Oculare?" },
     { "gameKey": "quest/044/AktKme102_04420#TEXT_AKTKME102_04420_CRYSTALGATEKEEPER_000_030", "hash": "7596549DCFC02369", "target": "Avete ancora affari da sbrigare nell'Oculare? Se è così, fatemelo sapere." },
     { "gameKey": "quest/044/AktKme102_04420#TEXT_AKTKME102_04420_Q2_000_035", "hash": "59E5F900BE2D53C1", "target": "Recarsi a Elpis?" },

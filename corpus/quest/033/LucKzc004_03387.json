@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/033/LucKzc004_03387#TEXT_LUCKZC004_03387_SEQ_00", "hash": "C6D96631199F0952", "target": "<colortype(508)><edgecolortype(509)> Sincromissione<edgecolortype(0)><colortype(0)><br>Mynes ti sarebbe molto grato se potessi fare una consegna per lui." },
-    { "gameKey": "quest/033/LucKzc004_03387#TEXT_LUCKZC004_03387_TODO_00", "hash": "6AEEC5ED0DA67987", "target": "Parla con Roi-Tatch." },
-    { "gameKey": "quest/033/LucKzc004_03387#TEXT_LUCKZC004_03387_TODO_01", "hash": "913AE835646533ED", "target": "Consegna la cassa di rifornimenti a Teanna." },
+    { "gameKey": "quest/033/LucKzc004_03387#TEXT_LUCKZC004_03387_TODO_00", "hash": "6AEEC5ED0DA67987", "target": "Parla con Roi-Tatch" },
+    { "gameKey": "quest/033/LucKzc004_03387#TEXT_LUCKZC004_03387_TODO_01", "hash": "913AE835646533ED", "target": "Consegna la cassa di rifornimenti a Teanna" },
     { "gameKey": "quest/033/LucKzc004_03387#TEXT_LUCKZC004_03387_MYNES_000_000", "hash": "1201B8B39FF97608", "target": "È tutto pronto per partire? Roi-Tatch ha preparato i rifornimenti da portare all'Imperativo di Ostall, quindi parla con lui prima di metterti in cammino. Grazie ancora." },
     { "gameKey": "quest/033/LucKzc004_03387#TEXT_LUCKZC004_03387_MYNES_000_010", "hash": "6F2C4368A253F83F", "target": "Hai deciso di fermarti ancora un po' con noi? Sono certo che i miei uomini apprezzino la compagnia. Quando vorrai tornare all'Imperativo di Ostall, Roi-Tatch ti darà i rifornimenti da consegnare." },
     { "gameKey": "quest/033/LucKzc004_03387#TEXT_LUCKZC004_03387_ROITATCH_000_020", "hash": "05EB7104D60FB5BA", "target": "Oh, salve. Immagino tu sia <if(gnum4,l'ingenua,l'ingenuo)> dal cuore d'oro... ehm, <italic(1)>la persona gentile<italic(0)> che ha accettato di trascinare questa pesante cassa di provviste fino a quel maledetto Imperativo di Ostall. Ecco la merce!" },

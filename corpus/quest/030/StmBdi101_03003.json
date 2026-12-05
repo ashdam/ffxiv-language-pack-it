@@ -13,7 +13,7 @@
     { "gameKey": "quest/030/StmBdi101_03003#TEXT_STMBDI101_03003_TODO_01", "hash": "87DA54774CA04806", "target": "Parla con Lina Mewrilah" },
     { "gameKey": "quest/030/StmBdi101_03003#TEXT_STMBDI101_03003_TODO_02", "hash": "D28F65DD106BA4F1", "target": "Parla con Alma nel camerino" },
     { "gameKey": "quest/030/StmBdi101_03003#TEXT_STMBDI101_03003_TODO_03", "hash": "B264BABA2E9637DD", "target": "Parla con Alma nel camerino" },
-    { "gameKey": "quest/030/StmBdi101_03003#TEXT_STMBDI101_03003_TODO_04", "hash": "2538C1CD75CD21EE", "target": "Parla con Ramza sul ponte di comando." },
+    { "gameKey": "quest/030/StmBdi101_03003#TEXT_STMBDI101_03003_TODO_04", "hash": "2538C1CD75CD21EE", "target": "Parla con Ramza sul ponte di comando" },
     { "gameKey": "quest/030/StmBdi101_03003#TEXT_STMBDI101_03003_KEITEN_000_000", "hash": "D7FD884D436D1054", "target": "<if(gnum4,Benvenuta\\, mia signora,Benvenuto\\, mio signore)>. C'è qui una giovane che desidera parlarvi." },
     { "gameKey": "quest/030/StmBdi101_03003#TEXT_STMBDI101_03003_KEITEN_100_000", "hash": "F03896C48F27D3EF", "target": "Signorina! L'<if(gnum4,avventuriera è arrivata,avventuriero è arrivato)>!" },
     { "gameKey": "quest/030/StmBdi101_03003#TEXT_STMBDI101_03003_LINAMEWRILAH_000_001", "hash": "FE3CB1F79181C397", "target": "<if(gnum4,Eccola! La liberatrice,Eccolo! Il liberatore)> di Doma e Ala Mhigo in persona! Sono Lina Mewrilah, corrispondente del <italic(1)>Corvo<italic(0)>. Forse mi conoscete per la mia inchiesta sulla vita segreta degli Omunculi." },

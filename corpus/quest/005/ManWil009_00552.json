@@ -54,7 +54,7 @@
     { "gameKey": "quest/005/ManWil009_00552#TEXT_MANWIL009_00552_MOMODI_000_56", "hash": "5DBA3EE2A5D928FF", "target": "Probabilmente vuole finire la storia che ti stava raccontando quando ti sei <if(gnum4,addormentata,addormentato)>." },
     { "gameKey": "quest/005/ManWil009_00552#TEXT_MANWIL009_00552_RAUBAHN_000_60", "hash": "D9D34436F668A83F", "target": "Ti aspettavo, <split(<string(gstr1)>, ,1)>. Ti sei <if(gnum4,ripresa,ripreso)> del tutto?" },
     { "gameKey": "quest/005/ManWil009_00552#TEXT_MANWIL009_00552_RAUBAHN_000_61", "hash": "163E8A8198AA38F8", "target": "Bene, perché c'è molto lavoro da fare, e voglio che sia tu a occupartene..." },
-    { "gameKey": "quest/005/ManWil009_00552#TEXT_MANWIL009_00552_SERENDIPITY_070", "hash": "A7835382421CD758", "target": "Volete <italic(1)>cosa<italic(0)>!? Non potete dire sul serio! <italic(1)>Per gli dei<italic(0)>..." },
+    { "gameKey": "quest/005/ManWil009_00552#TEXT_MANWIL009_00552_SERENDIPITY_070", "hash": "A7835382421CD758", "target": "Volete <italic(1)>cosa<italic(0)>!? Non potete dire sul serio! <italic(1)>Per gli dèi<italic(0)>..." },
     { "gameKey": "quest/005/ManWil009_00552#TEXT_MANWIL009_00552_SERENDIPITY_071", "hash": "53A18B6346E57187", "target": "Solo per questa volta, ma ricordate: la vita non è la canzone di un menestrello e voi non siete <if(gnum4,un'eroina prescelta,un eroe prescelto)>. Non aspettatevi che la gente vi perdoni qualunque cosa facciate, anche quando agite con imprudenza e irresponsabilità." }
   ]
 }

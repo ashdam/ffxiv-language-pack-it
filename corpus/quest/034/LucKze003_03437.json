@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/034/LucKze003_03437#TEXT_LUCKZE003_03437_SEQ_00", "hash": "FEEFACE6A7118C13", "target": "<colortype(508)><edgecolortype(509)> Sincromissione<edgecolortype(0)><colortype(0)><br>Joanric non sa più che cosa fare." },
-    { "gameKey": "quest/034/LucKze003_03437#TEXT_LUCKZE003_03437_TODO_00", "hash": "0647EA090B233028", "target": "Esamina i luoghi indicati e sconfiggi i gremlin che compaiono." },
-    { "gameKey": "quest/034/LucKze003_03437#TEXT_LUCKZE003_03437_TODO_01", "hash": "B55C71D44CF875C1", "target": "Parla con Joanric." },
+    { "gameKey": "quest/034/LucKze003_03437#TEXT_LUCKZE003_03437_TODO_00", "hash": "0647EA090B233028", "target": "Esamina i luoghi indicati e sconfiggi i gremlin che compaiono" },
+    { "gameKey": "quest/034/LucKze003_03437#TEXT_LUCKZE003_03437_TODO_01", "hash": "B55C71D44CF875C1", "target": "Parla con Joanric" },
     { "gameKey": "quest/034/LucKze003_03437#TEXT_LUCKZE003_03437_JOANRIC_000_000", "hash": "53885E4AD30663DC", "target": "Oh, <if(gnum4,buona viaggiatrice,buon viaggiatore)>, grazie agli dèi siete qui! Dovete assolutamente liberarci da questo incubo senza fine. Parlo, naturalmente, di quei maledetti gremlin che continuano a intrufolarsi per profanare le tombe dietro il nostro forte." },
     { "gameKey": "quest/034/LucKze003_03437#TEXT_LUCKZE003_03437_JOANRIC_000_001", "hash": "18D07A0176D71953", "target": "Io e le altre guardie li abbiamo scacciati un'infinità di volte, ma tornano sempre in massa, sghignazzando a più non posso." },
     { "gameKey": "quest/034/LucKze003_03437#TEXT_LUCKZE003_03437_JOANRIC_000_002", "hash": "D5D5C034494D6C1E", "target": "Come se non bastasse, ci coprono di insulti volgari. E per quanto siano stupidi, fin troppo spesso riescono a toccare un tasto dolente." },

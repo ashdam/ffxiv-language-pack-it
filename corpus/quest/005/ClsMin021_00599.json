@@ -8,7 +8,7 @@
     { "gameKey": "quest/005/ClsMin021_00599#TEXT_CLSMIN021_00599_TODO_00", "hash": "6D937BB234617254", "target": "Consegna pezzi di minerale di rame ad Adalberta." },
     { "gameKey": "quest/005/ClsMin021_00599#TEXT_CLSMIN021_00599_ADALBERTA_000_0", "hash": "F80DD20C45886066", "target": "Stai bene con un piccone in mano, <split(<string(gstr1)>, ,1)>." },
     { "gameKey": "quest/005/ClsMin021_00599#TEXT_CLSMIN021_00599_ADALBERTA_000_1", "hash": "33F88F0BA7AD7016", "target": "Ora che hai l'attrezzatura adatta, il tuo allenamento può cominciare!" },
-    { "gameKey": "quest/005/ClsMin021_00599#TEXT_CLSMIN021_00599_ADALBERTA_000_2", "hash": "C53C4F6B813F8E39", "target": "<if(gnum4,Una minatrice,Un minatore)> impara meglio la <if(gnum4,sua,sua)> arte nelle terre selvagge, con il piccone in mano." },
+    { "gameKey": "quest/005/ClsMin021_00599#TEXT_CLSMIN021_00599_ADALBERTA_000_2", "hash": "C53C4F6B813F8E39", "target": "<if(gnum4,Una minatrice,Un minatore)> impara meglio la sua arte nelle terre selvagge, con il piccone in mano." },
     { "gameKey": "quest/005/ClsMin021_00599#TEXT_CLSMIN021_00599_ADALBERTA_000_5", "hash": "F7A8900B9BD1D618", "target": "Per cominciare, vediamo come te la cavi con il buon vecchio minerale di rame. Portamene, diciamo... dieci pezzi." },
     { "gameKey": "quest/005/ClsMin021_00599#TEXT_CLSMIN021_00599_ADALBERTA_000_6", "hash": "85C6FA3BFF19AD49", "target": "Se ne trovano giacimenti in tutto Thanalan. Dubito che dovrai allontanarti molto dalla città." },
     { "gameKey": "quest/005/ClsMin021_00599#TEXT_CLSMIN021_00599_ADALBERTA_000_7", "hash": "23E01EE815E3193B", "target": "Cerca qualche luogo promettente fuori dalla Porta della Sultana e dalla Porta di Nald, e dacci dentro con il piccone!" },

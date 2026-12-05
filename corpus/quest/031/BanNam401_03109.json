@@ -2,7 +2,7 @@
   "conversation": "quest/031/BanNam401_03109",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/031/BanNam401_03109#TEXT_BANNAM401_03109_SEQ_00", "hash": "E55EB285B0E39256", "target": "Seigetsu l'Illuminato vuole che un pescatore che si è allontanato torni al lavoro." },
+    { "gameKey": "quest/031/BanNam401_03109#TEXT_BANNAM401_03109_SEQ_00", "hash": "E55EB285B0E39256", "target": "Seigetsu l'Illuminato vuole che un pescatore che si è allontanato torni al lavoro.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, per proseguire dovrai usare la stessa classe o lo stesso job con cui hai accettato la missione." },
     { "gameKey": "quest/031/BanNam401_03109#TEXT_BANNAM401_03109_SEQ_01", "hash": "EA1F1592E4EA70F6", "target": "Parla con il Pescatore Namazu" },
     { "gameKey": "quest/031/BanNam401_03109#TEXT_BANNAM401_03109_SEQ_02", "hash": "C46FCA09C34FA7A4", "target": "Consegna le scorte richieste al Pescatore Namazu" },
     { "gameKey": "quest/031/BanNam401_03109#TEXT_BANNAM401_03109_SEQ_03", "hash": "307EDA9FD2512CFF", "target": "Riferisci a Seigetsu l'Illuminato" },

@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/033/LucKzb005_03383#TEXT_LUCKZB005_03383_SEQ_00", "hash": "809B5A786546A447", "target": "<colortype(508)><edgecolortype(509)> Sincromissione<edgecolortype(0)><colortype(0)><br>Bjorn ha bisogno del tuo aiuto per impartire un'importante lezione alle nuove reclute della guardia del Crystarium." },
-    { "gameKey": "quest/033/LucKzb005_03383#TEXT_LUCKZB005_03383_TODO_00", "hash": "3F8A7B938C4C4DFE", "target": "Sconfiggi un trifide viola e ottieni una talea ricca di linfa." },
-    { "gameKey": "quest/033/LucKzb005_03383#TEXT_LUCKZB005_03383_TODO_01", "hash": "496484FE3A27436E", "target": "Consegna la talea ricca di linfa a Dawkes al Crystarium." },
+    { "gameKey": "quest/033/LucKzb005_03383#TEXT_LUCKZB005_03383_TODO_00", "hash": "3F8A7B938C4C4DFE", "target": "Sconfiggi un trifide viola e ottieni una talea ricca di linfa" },
+    { "gameKey": "quest/033/LucKzb005_03383#TEXT_LUCKZB005_03383_TODO_01", "hash": "496484FE3A27436E", "target": "Consegna la talea ricca di linfa a Dawkes al Crystarium" },
     { "gameKey": "quest/033/LucKzb005_03383#TEXT_LUCKZB005_03383_BJORN_000_000", "hash": "DE643807F5EB8F0B", "target": "È un onore parlare con voi, <if(gnum4,signora,signore)>! Le vostre imprese al Bivio di Holminster continuano a ispirarci e molte delle nostre reclute non vedono l'ora di seguire il vostro esempio." },
     { "gameKey": "quest/033/LucKzb005_03383#TEXT_LUCKZB005_03383_BJORN_000_001", "hash": "2E757844CCBD6FE9", "target": "Purtroppo, al momento ben pochi hanno la forza e l'abilità necessarie. Naturalmente non vogliono sentirselo dire, e preferirebbero correre ad affrontare qualche divorapeccati isolato anziché seguire i nostri programmi di addestramento." },
     { "gameKey": "quest/033/LucKzb005_03383#TEXT_LUCKZB005_03383_BJORN_000_002", "hash": "040280EFCB48F13C", "target": "Francamente, di questo passo finiranno per farsi ammazzare. Vi andrebbe di mostrare loro quanta strada devono ancora fare prima di arrivare al vostro livello?" },

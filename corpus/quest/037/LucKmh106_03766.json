@@ -16,7 +16,7 @@
     { "gameKey": "quest/037/LucKmh106_03766#TEXT_LUCKMH106_03766_YSHTOLA_000_015", "hash": "77DAB6E0C821EEAB", "target": "Runar sembra, come sempre, di ottimo umore." },
     { "gameKey": "quest/037/LucKmh106_03766#TEXT_LUCKMH106_03766_RUNAR_000_020", "hash": "53977E0AE63CA074", "target": "<split(<string(gstr1)>, ,1)>! È così bello vederti!" },
     { "gameKey": "quest/037/LucKmh106_03766#TEXT_LUCKMH106_03766_RUNAR_000_021", "hash": "755FB750D4DC6ED9", "target": "<if(gnum4,Sei arrivata,Sei arrivato)> in un momento davvero opportuno. Stavo preparando una pentola del mio famoso stufato. Vieni, ti preparo un posto." },
-    { "gameKey": "quest/037/LucKmh106_03766#TEXT_LUCKMH106_03766_YSHTOLA_000_022", "hash": "6F67BCD85F6791D4", "target": "Mi dispiace, Runar, ma non abbiamo─" },
+    { "gameKey": "quest/037/LucKmh106_03766#TEXT_LUCKMH106_03766_YSHTOLA_000_022", "hash": "6F67BCD85F6791D4", "target": "Mi dispiace, Runar, ma non abbiamo-" },
     { "gameKey": "quest/037/LucKmh106_03766#TEXT_LUCKMH106_03766_RUNAR_000_023", "hash": "0D3E7A77DFD14FCE", "target": "Vi prego, insisto! Ci vorrà solo un minuto." },
     { "gameKey": "quest/037/LucKmh106_03766#TEXT_LUCKMH106_03766_YSHTOLA_000_024", "hash": "45FF186793E1A91A", "target": "\\<sigh> Perdonami, <split(<string(gstr1)>, ,1)>. Pare che torneremo al Crystarium più tardi del previsto." },
     { "gameKey": "quest/037/LucKmh106_03766#TEXT_LUCKMH106_03766_YSHTOLA_000_025", "hash": "06F58B59BDA82234", "target": "Ma il ritardo potrebbe essere breve, se mi dai una mano." },

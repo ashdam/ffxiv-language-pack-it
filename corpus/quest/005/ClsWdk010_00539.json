@@ -34,7 +34,7 @@
     { "gameKey": "quest/005/ClsWdk010_00539#TEXT_CLSWDK010_00539_GAIRHARD_000_040", "hash": "554F840CF164FCEF", "target": "Che cosa credi di fare qui!? Mettiti al riparo, <if(gnum4,sciocca,sciocco)>! Ci sono Ixal in giro!" },
     { "gameKey": "quest/005/ClsWdk010_00539#TEXT_CLSWDK010_00539_GAIRHARD_000_041", "hash": "5C36CAF514FBBD8F", "target": "Maledizione, <split(<string(gstr1)>, ,1)>, questo non è posto per <if(gnum4,una falegname,un falegname)>!" },
     { "gameKey": "quest/005/ClsWdk010_00539#TEXT_CLSWDK010_00539_GAIRHARD_000_042", "hash": "9478BC7CE237DF16", "target": "Un <italic(1)>arco<italic(0)>? Beatin ti ha fatto venire fin qui solo per consegnare un <italic(1)>arco<italic(0)>?" },
-    { "gameKey": "quest/005/ClsWdk010_00539#TEXT_CLSWDK010_00539_GAIRHARD_000_043", "hash": "D6FB28F916E1CACA", "target": "Quel... Lui... Che gli dei benedicano quello sciocco testardo!" },
+    { "gameKey": "quest/005/ClsWdk010_00539#TEXT_CLSWDK010_00539_GAIRHARD_000_043", "hash": "D6FB28F916E1CACA", "target": "Quel... Lui... Che gli dèi benedicano quello sciocco testardo!" },
     { "gameKey": "quest/005/ClsWdk010_00539#TEXT_CLSWDK010_00539_GAIRHARD_000_044", "hash": "829702C479297DF8", "target": "Avrei dovuto ascoltarlo quando diceva che il mio arco lungo d'acero era ormai al limite." },
     { "gameKey": "quest/005/ClsWdk010_00539#TEXT_CLSWDK010_00539_GAIRHARD_000_045", "hash": "75B5FB7A062AFE25", "target": "Grazie, <split(<string(gstr1)>, ,1)>. Se non fosse stato per te, non so che cosa avrei fatto." },
     { "gameKey": "quest/005/ClsWdk010_00539#TEXT_CLSWDK010_00539_GAIRHARD_000_046", "hash": "063D2D87F3153234", "target": "Ora tieni la testa bassa! Ho un capotribù da uccidere!" },

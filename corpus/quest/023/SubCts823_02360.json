@@ -24,7 +24,7 @@
     { "gameKey": "quest/023/SubCts823_02360#TEXT_SUBCTS823_02360_THUBYRGEIM_000_018", "hash": "A500E27C6BF6D02E", "target": "Bene, devo tornare al mio posto. Continuiamo al piano superiore." },
     { "gameKey": "quest/023/SubCts823_02360#TEXT_SUBCTS823_02360_THUBYRGEIM_000_020", "hash": "3A40F3D5B90D0863", "target": "<split(<string(gstr1)>, ,1)>, grazie per avermi assecondata. L'esperimento apre tante nuove possibilità per le entità arcane. Spero che la scoperta ti torni utile." },
     { "gameKey": "quest/023/SubCts823_02360#TEXT_SUBCTS823_02360_SYSTEM_000_021", "hash": "F93CC755F80867EC", "target": "Ora puoi modificare l'aspetto degli egi usando <colortype(546)>/petglamour<colortype(0)>." },
-    { "gameKey": "quest/023/SubCts823_02360#TEXT_SUBCTS823_02360_SYSTEM_000_022", "hash": "2D6FBB20EDE551BF", "target": "Per esempio, se vuoi dare al tuo Garuda-Egi l'aspetto di un Carbuncle di Rubino, usa il comando di testo <colortype(546)>/petglamour “garuda-egi” “ruby carbuncle”<colortype(0)>." },
+    { "gameKey": "quest/023/SubCts823_02360#TEXT_SUBCTS823_02360_SYSTEM_000_022", "hash": "2D6FBB20EDE551BF", "target": "Per esempio, se vuoi dare al tuo Garuda-Egi l'aspetto di un Carbuncle di Rubino, usa il comando di testo <colortype(546)>/petglamour \"garuda-egi\" \"ruby carbuncle\"<colortype(0)>." },
     { "gameKey": "quest/023/SubCts823_02360#TEXT_SUBCTS823_02360_SYSTEM_000_023", "hash": "E9DA51DB65317E12", "target": "Per i dettagli, digita <colortype(546)>/? /petglamour<colortype(0)>." }
   ]
 }
