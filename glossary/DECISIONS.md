@@ -904,3 +904,13 @@ Forme confermate dall'utente, con riferimenti per identificare gli stessi refere
 | Condizioni di sintesi | Robust = Resistente, Sturdy = Robusta | Addon#14217/#14218, Addon#13412 |
 | Piatti di Rhon Ron | Panmolle, Delizia Sempreardente, Vermetto Glassato | SnipeTalk#24.3/#25.3/#27.3 |
 | Incipit delle Cronache Divine | «Sette lune calanti vedono sette soli sorgere» / «Anime dall'etere lontano, stranieri da terre straniere» | DefaultTalk#590554.20/#590885.20 |
+
+## Nomi delle creature Terminus e ancella dei concerti
+
+- 5 dicembre 2026, scelta dell'utente per i nomi delle creature: **Terminus** segue il nome, al singolare e al plurale. Esempi: «Inseguitore Terminus» (BNpcName#8195.0/.2), «Avvizzitore Terminus» (BNpcName#8196.0/.2) e «Ululatore Terminus» (BNpcName#8200.0/.2).
+- 5 dicembre 2026, scelta dell'utente per **royal handmaiden**, il personaggio che prepara il pubblico dei concerti: «ancella reale», plurale «ancelle reali», anche nei dialoghi e nelle istruzioni dei FATE. Riferimenti: ENpcResident#1016357.0/.2, ENpcResident#1018645.0/.2, Fate#2042.1 e quest/054/FesPdx101_05444.
+- 5 dicembre 2026, scelta dell'utente per il personaggio del Maniero Haukke: **Lady Amandine**. Riferimenti: BNpcName#422.0/#2917.0, FishParameter#257.0 e quest/008/GaiUsa906_00801.
+- 5 dicembre 2026, scelta dell'utente per **Oroniri warrior**: «Guerriero Oronir», plurale «Guerrieri Oronir». Riferimenti: BNpcName#5981.0/#6156.0/#6355.0 e quest/027/StmBdz605_02783.
+
+- 5 dicembre 2026, scelta dell'utente per aether converter nell'Esplorazione Cosmica: «convertitore eterico». Riferimenti: CtsWksDylise_00971, NpcYell#19679 e WKSPioneeringTrailString#56.2.
+- 5 dicembre 2026, scelta dell'utente per il minotauro del FATE #1281: «Asterion», come BNpcName#6463.0.

@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/028/StmBdz902_02858#TEXT_STMBDZ902_02858_SEQ_00", "hash": "92FB2AE10BB0BEE2", "target": "Papin ha in mente una sorpresa per la sua famiglia." },
-    { "gameKey": "quest/028/StmBdz902_02858#TEXT_STMBDZ902_02858_TODO_00", "hash": "36245E23EB9FB3E7", "target": "Abbatti dei grifoni autentici per ottenerne la carne" },
+    { "gameKey": "quest/028/StmBdz902_02858#TEXT_STMBDZ902_02858_TODO_00", "hash": "36245E23EB9FB3E7", "target": "Abbatti dei grifoni puri per ottenerne la carne" },
     { "gameKey": "quest/028/StmBdz902_02858#TEXT_STMBDZ902_02858_TODO_01", "hash": "BFEF7B85BCA5835A", "target": "Consegna la carne di grifone a Papin" },
     { "gameKey": "quest/028/StmBdz902_02858#TEXT_STMBDZ902_02858_PAPIN_000_000", "hash": "E65BA6D0D964A95B", "target": "Scusa, <if(gnum4,signorina,signore)>? Ho sentito che chi va all'avventura è forte e coraggioso. Mi aiuteresti? Voglio portare qualcosa di davvero speciale alla mamma, ma da solo non ci riesco." },
     { "gameKey": "quest/028/StmBdz902_02858#TEXT_STMBDZ902_02858_PAPIN_000_001", "hash": "95469047910B3E9B", "target": "A nord del paese ci sono degli uccelli grossi così, i grifoni. Dicono che la loro carne sia una delle più buone che ci siano." },
