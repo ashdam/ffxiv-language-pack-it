@@ -914,3 +914,15 @@ Forme confermate dall'utente, con riferimenti per identificare gli stessi refere
 
 - 5 dicembre 2026, scelta dell'utente per aether converter nell'Esplorazione Cosmica: «convertitore eterico». Riferimenti: CtsWksDylise_00971, NpcYell#19679 e WKSPioneeringTrailString#56.2.
 - 5 dicembre 2026, scelta dell'utente per il minotauro del FATE #1281: «Asterion», come BNpcName#6463.0.
+
+- Revisione CI del 5 dicembre 2026: morbol vine indica un «viticcio di molboro», plurale «viticci di molboro», e thick morbol vine un «viticcio spesso di molboro». Corretto il calco «vite». Molboro segue il nome canonico della creatura. Riferimenti: Item#5554.0/.2/.9, EventItem#2001418.0/.2/.9 e quest/015/BanIxa504_01512.
+
+- Revisione CI del 5 dicembre 2026: eel pie = «torta d'anguilla», plurale «torte d'anguilla», come Item#4711.0/.2/.9 ed EventItemHelp#2000074/#2000801. Applicare ai riferimenti al piatto di Miounne e Opylona, conservando i qualificativi fatta in casa, artigianale e su misura.
+
+- Decisioni dell'utente del 5 dicembre 2026: glamour dispeller = «dissolvi-illusione», plurale «dissolvi-illusioni», anche per le descrizioni gia' rese «dissolvente per illusioni» e per il preparato di Qeshi-Rae. Sostituisce le precedenti rese concorrenti. Fonti: Item#7621, EventItem#2002566, DescriptionString#1058/#1074/#1641 e LucKla403_03238.
+- Decisione dell'utente del 5 dicembre 2026: powersuit dell'Esplorazione Cosmica = «tuta potenziata», anche nell'oggetto e nell'elmo corrispondente; non «armatura potenziata». Fonti: Item#50301/#50302, NpcYell#19703/#19707 e KinGwz303_05452. Non riguarda le armature augmented.
+
+- Revisione CI del 5 dicembre 2026: il Guardinferno leggendario Mythril Heart = «Cuore di Mithril», secondo la regola dei nomi composti del clan e la resa gia' presente in Title#224.0/.1. Riconciliati dialoghi, riepiloghi e ascia EventItem#2001589. Le iniziali incise nel riepilogo JobWar501_00585#SEQ_04 diventano «CM» per conservare il collegamento al nome italiano.
+
+- Decisione dell'utente del 5 dicembre 2026: l'isola Lap di Imbronciato = «Isola della Risacca», forma breve «Risacca» nell'elenco delle quattro isole. Sostituisce «Le Ginocchia» e il residuo inglese «Lap» per questa localita'. Fonti: PlaceName#3063.0/.2, Adventure#2162906.15, RegNor4Sullen_00589#SIGURTHUR_000_400 e LucKzj012_03575#ORTWIL_000_001. Esclusi azioni, giri di pista e Grembo della Sultana.
+- Riconciliazione CI del 5 dicembre 2026: applicati i nomi del catalogo corrente «Sommità delle Nuvole», «Acque Occidentali», «Cancello dell'Esarca», «Porta della Prima Vista», «Consolato Thavnairiano», «Tenuta dei Leveilleur», «Affari Mondani», «Calderone delle Fornaci», «Tenute di Boscoalto» e «Opera dei Muratori» ai riferimenti verificati della stessa localita'. La Corda Spezzata segue l'override di Severed String; il Sughero Galleggiante segue la decisione gia' registrata. La Spagirica resta l'infermeria, anche nei nomi di pazienti, chirurghi e volantini.
