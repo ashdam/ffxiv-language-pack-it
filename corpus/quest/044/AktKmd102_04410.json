@@ -1,10 +1,6 @@
 {
-  "conversation":
-"quest/044/AktKmd102_04410"
-,
-  "gameVersion":
-"2026.11.25.0000.0000"
-,
+  "conversation": "quest/044/AktKmd102_04410",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/044/AktKmd102_04410#TEXT_AKTKMD102_04410_SEQ_00", "hash": "7A60500327025536", "target": "Il fardello di Ahewann è davvero pesante, ma non deve portarlo da solo." },
     { "gameKey": "quest/044/AktKmd102_04410#TEXT_AKTKMD102_04410_TODO_00", "hash": "69CA2EFD22D2B2EB", "target": "Parla con G'raha Tia e fatti accompagnare da lui" },
@@ -68,7 +64,7 @@
     { "gameKey": "quest/044/AktKmd102_04410#TEXT_AKTKMD102_04410_RAHDVIRA_000_151", "hash": "24A7972B364AD85B", "target": "Sorelle, abbiate pietà! Cosa sta succedendo al mondo!? Cosa devo fare...? Non c'è nessun posto sicuro!?" },
     { "gameKey": "quest/044/AktKmd102_04410#TEXT_AKTKMD102_04410_GRAHATIA_000_152", "hash": "9BCCFB24A02FFFE6", "target": "Calmatevi. Il pericolo è passato... almeno per ora. Se non è troppo doloroso, potreste raccontarci cos'avete visto?" },
     { "gameKey": "quest/044/AktKmd102_04410#TEXT_AKTKMD102_04410_RAHDVIRA_000_153", "hash": "AEC08C144336AA12", "target": "P-Prima ho sentito le urla... poi un'orda di bestie fameliche si è lanciata verso di noi!" },
-    { "gameKey": "quest/044/AktKmd102_04410#TEXT_AKTKMD102_04410_RAHDVIRA_000_154", "hash": "13D094E4664E1FDD", "target": "Una era enorme─più grande di un marid! Scagliava le persone come bambole di pezza... e le <italic(1)>mangiava<italic(0)>!" },
+    { "gameKey": "quest/044/AktKmd102_04410#TEXT_AKTKMD102_04410_RAHDVIRA_000_154", "hash": "13D094E4664E1FDD", "target": "Una era enorme, più grande di un marid! Scagliava le persone come bambole di pezza... e le <italic(1)>mangiava<italic(0)>!" },
     { "gameKey": "quest/044/AktKmd102_04410#TEXT_AKTKMD102_04410_RAHDVIRA_000_155", "hash": "4DEB9670BFED5A37", "target": "Mi sono nascosto. Sotto il banco. Ho visto altri fare lo stesso." },
     { "gameKey": "quest/044/AktKmd102_04410#TEXT_AKTKMD102_04410_RAHDVIRA_000_156", "hash": "F49AE7F9AC6C7123", "target": "Ma gli strilli e i lamenti si facevano sempre più forti... sempre più voci nella folla. Non capivo se fossero le bestie o le vittime. Non capivo cosa stesse succedendo. Ancora non lo capisco..." },
     { "gameKey": "quest/044/AktKmd102_04410#TEXT_AKTKMD102_04410_GRAHATIA_000_157", "hash": "869D16851FD995E0", "target": "Va bene così, amico mio. Ci è voluto coraggio per raccontarci tutto. Molti dei vostri colleghi sono salvi. Anche l'Alto Crogiolo è rimasto quasi intatto. Restate vicino agli amici e ai vostri cari e riposatevi finché potete." },

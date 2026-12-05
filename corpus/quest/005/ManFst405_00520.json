@@ -51,7 +51,7 @@
     { "gameKey": "quest/005/ManFst405_00520#TEXT_MANFST405_00520_200100_HYDAELYN", "hash": "B2B304676233624D", "target": "Procedi con cautela, <if(gnum4,figlia mia,figlio mio)>, ma non temere: io sono sempre con te." },
     { "gameKey": "quest/005/ManFst405_00520#TEXT_MANFST405_00520_YDA_000_130", "hash": "64018740E1B190CE", "target": "Y'shtola!" },
     { "gameKey": "quest/005/ManFst405_00520#TEXT_MANFST405_00520_YSHTOLA_000_131", "hash": "EEA97C0EAFFE1BA2", "target": "<split(<string(gstr1)>, ,1)>. Vedo che tu e Alphinaud siete al sicuro. E... e anche Cid." },
-    { "gameKey": "quest/005/ManFst405_00520#TEXT_MANFST405_00520_YSHTOLA_000_132", "hash": "B81EDFF8555157C0", "target": "Ritrovarci così, noi cinque, non può essere un semplice caso. È come se la mano benevola di Louisoix ci guidasse ancora." },
+    { "gameKey": "quest/005/ManFst405_00520#TEXT_MANFST405_00520_YSHTOLA_000_132", "hash": "B81EDFF8555157C0", "target": "Ritrovarci così, noi cinque, non può essere un semplice caso. È come se la mano benevola del Maestro Louisoix ci guidasse ancora." },
     { "gameKey": "quest/005/ManFst405_00520#TEXT_MANFST405_00520_YSHTOLA_000_133", "hash": "215FDB8867CA82C0", "target": "Non ci lascerebbe cadere tanto facilmente. Non ora, che c'è così tanto bisogno di noi." },
     { "gameKey": "quest/005/ManFst405_00520#TEXT_MANFST405_00520_YSHTOLA_000_134", "hash": "2BAE951CF784628C", "target": "So dove tengono Minfilia e gli altri." },
     { "gameKey": "quest/005/ManFst405_00520#TEXT_MANFST405_00520_ALPHINAUD_000_135", "hash": "4741B8C89F93EA6B", "target": "Dove?" },

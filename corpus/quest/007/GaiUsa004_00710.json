@@ -18,7 +18,7 @@
     { "gameKey": "quest/007/GaiUsa004_00710#TEXT_GAIUSA004_00710_ROSA_000_012", "hash": "8DEC593052A3DDC1", "target": "Non vedo un ochu al Favo Pienofiore da tempo, ma l'altro giorno ho trovato uno strano ciuffo d'erba. Se lo stimolaste in qualche modo, magari con un po' di questo sciroppo d'ambra, potreste avere una sorpresa. Buona fortuna." },
     { "gameKey": "quest/007/GaiUsa004_00710#TEXT_GAIUSA004_00710_ROLFE_000_030", "hash": "8C2BA6D3E1CF82CC", "target": "Ah, eccoti di ritorno. Mia moglie ha saputo indicarti un'offerta adatta?" },
     { "gameKey": "quest/007/GaiUsa004_00710#TEXT_GAIUSA004_00710_ROLFE_000_031", "hash": "17B784CA9C428278", "target": "Radice lattea! Ma certo! Quelle silfidi tracannano quel liquido torbido con la stessa rapidità con cui io bevo un boccale d'idromele. E l'effetto è più o meno lo stesso." },
-    { "gameKey": "quest/007/GaiUsa004_00710#TEXT_GAIUSA004_00710_ROLFE_000_032", "hash": "42FCD60E54D8834A", "target": "Comunque sia, non appena la vedranno, un dono di radice lattea farà sì che le silfidi ti chiamino <if(gnum4,amica e sorella,amico e fratello)>. Ora lascia che te la incarti: comincio ad avere un po' di capogiro..." },
+    { "gameKey": "quest/007/GaiUsa004_00710#TEXT_GAIUSA004_00710_ROLFE_000_032", "hash": "42FCD60E54D8834A", "target": "Comunque sia, un dono di radice lattea farà sì che le silfidi ti chiamino <if(gnum4,amica e sorella,amico e fratello)>, non appena la vedranno. Ora lascia che te la incarti: comincio ad avere un po' di capogiro..." },
     { "gameKey": "quest/007/GaiUsa004_00710#TEXT_GAIUSA004_00710_POP_MESSAGE_000", "hash": "D1BDEABB9251EEE0", "target": "Tra rami che si agitano, la vegetazione prende vita!" }
   ]
 }

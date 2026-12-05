@@ -1,10 +1,6 @@
 {
-  "conversation":
-"quest/043/AktKma104_04360"
-,
-  "gameVersion":
-"2026.11.25.0000.0000"
-,
+  "conversation": "quest/043/AktKma104_04360",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/043/AktKma104_04360#TEXT_AKTKMA104_04360_SEQ_00", "hash": "5C9555671DAE95D7", "target": "Alisaie ha un disperato bisogno di una pausa dallo studio." },
     { "gameKey": "quest/043/AktKma104_04360#TEXT_AKTKMA104_04360_TODO_00", "hash": "041F515D871B701E", "target": "Parla con Alisaie" },
@@ -93,7 +89,7 @@
     { "gameKey": "quest/043/AktKma104_04360#TEXT_AKTKMA104_04360_GISLA_000_156", "hash": "7C15948807B365A7", "target": "Quello, e un gran proclama sulla fine del mondo. La solita smania di fare la guerra. Quando si stancheranno quegli idioti di ammazzarsi tra loro?" },
     { "gameKey": "quest/043/AktKma104_04360#TEXT_AKTKMA104_04360_GISLA_000_157", "hash": "4AC58E894122E9B0", "target": "Secondo me è meglio restarne fuori. Il Forum ha fatto la scelta giusta e appoggio pienamente la nostra decisione di rimanere neutrali!" },
     { "gameKey": "quest/043/AktKma104_04360#TEXT_AKTKMA104_04360_GISLA_000_158", "hash": "95E489103AC20889", "target": "Offre la casa? Perché non pagherò un'aragosta al forno che non ho ordinato. Dov'è la mia omelette?" },
-    { "gameKey": "quest/043/AktKma104_04360#TEXT_AKTKMA104_04360_GISLA_000_159", "hash": "BE5BBBDF7D3793BE", "target": "Per tutti gli dei, sto morendo di fame! Non ho mai visto un servizio tanto lento..." },
+    { "gameKey": "quest/043/AktKma104_04360#TEXT_AKTKMA104_04360_GISLA_000_159", "hash": "BE5BBBDF7D3793BE", "target": "Per tutti gli dèi, sto morendo di fame! Non ho mai visto un servizio tanto lento..." },
     { "gameKey": "quest/043/AktKma104_04360#TEXT_AKTKMA104_04360_GISLA_000_160", "hash": "48B7C841AD800E7A", "target": "Non l'ho ordinato io, ma quasi mi pento di non averlo fatto. Ha un profumo divino..." },
     { "gameKey": "quest/043/AktKma104_04360#TEXT_AKTKMA104_04360_GISLA_000_161", "hash": "014480225EDA31E9", "target": "È proprio vero che l'Ultimo Baluardo fa le migliori omelette del mondo. L'uovo così soffice, la salsa bella acidula... Potrei mangiarne una al giorno per un anno!" },
     { "gameKey": "quest/043/AktKma104_04360#TEXT_AKTKMA104_04360_Q6_000_170", "hash": "3C423095457DFC8D", "target": "Cosa servirai?" },

@@ -20,6 +20,6 @@
     { "gameKey": "quest/019/HeaVnz716_01920#TEXT_HEAVNZ716_01920_SPYVANUB01920_000_032", "hash": "59C7435F488961DD", "target": "I prigionieri sfuggono alla vista. Solo le loro grida echeggiano nella notte come il sibilo della burrasca." },
     { "gameKey": "quest/019/HeaVnz716_01920#TEXT_HEAVNZ716_01920_SPYVANUC01920_000_033", "hash": "E8E36C9B1315B21B", "target": "Il capo non deve sottovalutare la malvagità della tribù dei Vundu. Non conoscono l'armonia." },
     { "gameKey": "quest/019/HeaVnz716_01920#TEXT_HEAVNZ716_01920_SONUVANU_000_040", "hash": "6E8298C0987E1B74", "target": "Ah, <if(gnum4,la forestiera,il forestiero)> porta notizie dalle spie? ...Ah, come le nubi di tempesta lasciano posto alla luce del sole, il nostro cammino diventa chiaro." },
-    { "gameKey": "quest/019/HeaVnz716_01920#TEXT_HEAVNZ716_01920_SONUVANU_000_041", "hash": "46B7A9404085AE85", "target": "Anche se il tempo è poco, un'azione avventata scatenerà su Ok' Zundu una tempesta da cui non ci sarà riparo. <if(gnum4,Forestiera,Forestiero)>, non parlare di ciò che hai sentito oggi finché non sarà il momento di agire." }
+    { "gameKey": "quest/019/HeaVnz716_01920#TEXT_HEAVNZ716_01920_SONUVANU_000_041", "hash": "46B7A9404085AE85", "target": "Anche se il tempo è poco, un'azione avventata scatenerà su Ok' Zundu una tempesta da cui non ci sarà riparo. <if(gnum4,Forestiera,Forestiero)>, non parlate di ciò che avete sentito oggi finché non sarà il momento di agire." }
   ]
 }

@@ -8,6 +8,11 @@ Scelte successive confermate: Highlander = Altomonte; Midlander = Mezzocolle; Wa
 
 | Inglese | Decisione | Ambito |
 | --- | --- | --- |
+| Hoary (Hoary Boulder) | Vetusto | Decisione dell'utente per il nome breve di Masso Vetusto nei dialoghi e nelle relative citazioni. Riferimenti EN/hash verificati: DefaultTalk#591777.21 (5002841B2913BFE9), GaiUse315_01456#…COULTENET_000_032 (BDBE5E408ED27B10), GaiUse315_01456#…COULTENET_BATTLETALK_000_014 (ECB2895ADBD2296C). Hoary il Pupazzo di Neve è un altro referente. |
+| Ocher (Ocher Boulder) | Ocra | Decisione dell'utente per il nome breve di Masso Ocra nei dialoghi. Riferimenti EN/hash verificati: DefaultTalk#593329.20 (9A96D7BA58634CC0), HeaVnc101_02231#…HOARYBOULDER_000_200 (9D6B7D2D3F8C3BE0), ENpcResident#1012341.0 per il nome completo (CA1CFC9EAB4FB576). |
+| First Brood | Prima Stirpe | Decisione dell'utente per i primi draghi di Midgardsormr nei dialoghi e nelle descrizioni. Riferimenti EN/hash verificati: DefaultTalk#593321.21 (E7923EABE1C80B1F), HeaVna706_01668#…MIDGARDSORMR_000_006 (F20E1B96C880D9A1), AkatsukiNoteString#45 (9F4E0E83B5FEBFDB) e #47 (D386C0E5CE5D51EB). La forma estesa del titolo è «La Prima Stirpe». |
+| Master Mogzin | Mastro Mogzin | Appellativo del capo artigiano dei Moguriparatori nei dialoghi e nelle descrizioni. Decisione dell'utente. Riferimenti EN/hash verificati: DefaultTalk#593372.20 (6E812829262512B1), Balloon#3246 (6A9CF95F16CFC29A) e CompanionTransient#235.1 (147895DC386A361A). |
+| Lord of Levin | Signore del Fulmine | Appellativo di Ramuh nei dialoghi e nelle descrizioni. Decisione dell'utente. Riferimenti EN/hash verificati: DefaultTalk#591445.20 (CA0E669100CB4DAE), ContentFinderConditionTransient#77 (8071485F2E30F134), GaiUse308_01449#…LIEUTENANT01448_000_001 (D2DBEF29D508D8D1). |
 | Crystal Bell | campanella di cristallo | Decisione dell'utente del 26 novembre 2026 per l'arredo e la campanella della locanda con cui si chiama l'estetista. Plurale «campanelle di cristallo». Riferimenti EN/hash: Item#13061.0 (0132A9B5688FDC4B), Completion#1227.3 (0DC94B3F68916EFB), EObjName#2004358.0 (F5BBDBC051DDB062). |
 | Resurface | Risucchio | Confermato il 26 novembre 2026 per la mossa del punutiy primale a Ihuykatumu. Riferimenti EN/hash in corpus/flat/Action.json: Action#36494 (679E28CDA455515C) e Action#36495 (B2CF1ABBC8F4F71E). |
 | Gods' Grip | Presa degli Dei | Decisione esplicita dell'utente del 17 novembre 2026: usare questa forma per la località, le etichette e i riferimenti abbreviati allo stesso luogo. Riferimenti EN/hash: PlaceName#166.0 (1DCA4C001EA4C0F6), PlaceName#166.2 (BA744AA188F856A4), FishParameter#78.0 (24918A778E659E99), quest/028/ClsFsh601_02895#TEXT_CLSFSH601_02895_SEQ_04 (8D190D0D954541B5). |
@@ -798,3 +803,126 @@ Decisione esplicita dell'utente del 2 dicembre 2026:
 - Per lo spazio tecnologico alexandrino in cui vengono raccolte le memorie dei defunti (`the cloud`, `JA: 雲の上`), usare **la nube** (adattando preposizioni e virgolette: **nella nube**, **alla nube**, **alla «nube»**) in sostituzione delle rese divergenti `cielo`, `nuvola/nuvole` e del prestito `cloud`.
 - Ambito: solo i riferimenti al sistema alexandrino di archiviazione delle memorie/anime (`ContentFinderConditionTransient#1061`, `TripleTriadCard#448.8`, `GimmickTalk#38`, `DefaultTalk#600728.21`, `VoiceMan_07003`, `VoiceMan_07100`, `VoiceMan_07200`, `KinGmd119_04930`, `KinGmd120_04931`, `KinGme112_04943`, `KinGzf105_05159`, `KinGzf202_05161`, `KinGzg010_05173`, `KinGmh103_05301`, `KinGmh104_05302`). Escluse le nuvole atmosferiche/fisiche (es. *sopra le nuvole* in `KinGmb105_04884`) e *Nube Oscura*.
 - Maiuscole **Ammiraglio / ammiraglio**: allineare alle maiuscole della sorgente EN (`Admiral` -> **Ammiraglio**, `admiral` -> **ammiraglio**, fermo restando il titolo maschile anche per Merlwyb Bloefhiswyn).
+
+## Borgocancello e il capitano Lyna
+
+Decisioni esplicite dell'utente del 3 dicembre 2026 (revisione `quest` Shadowbringers `[047]` e riconciliazione globale):
+- **Gatetown -> Borgocancello**: estendere **Borgocancello** (senza articolo, preposizioni naturali **a/di Borgocancello**) all'intero corpus al posto di *Borgo della Porta* (`PlaceName#3085`, `Adventure#2162909.13`, `Item#28680`, `custom/005`–`006`, `cut_scene/050`–`051`, `quest/036/LucKme101`–`104` e `LucKmg106`–`109`).
+- **Captain Lyna -> il capitano Lyna**: usare il titolo militare maschile invariabile **il capitano** (come `Ammiraglio`) per Lyna e i riferimenti alla sua carica nella guardia del Crystarium (`quest/034`, `036`, `037`, `044`, `047`, `custom/005`, `cut_scene/050`, `flat/DefaultTalk` x11, `flat/Leve#1443.1`, `flat/CompanionTransient#416.1`), mantenendo femminili *a senso* gli accordi personali/predicativi riferiti a lei. Restano femminili le altre capitane (Rhoswen, H'rhanbolo, Alpa, Makoto, Radlia, Yedlihmad, Eulmore `DefaultTalk#595418.20`, Guardia Radiosa) e le forme variabili del giocatore (`<if(gnum4,capitana,capitano)>`).
+
+## Brethren of Br'aax → Confraternita di Br'aax
+
+L'utente ha confermato **Confraternita di Br'aax** per la compagnia di cacciatori di Iq Br'aax (`Balloon#7971`, `DefaultTalk#600794.20`, `quest/051/KinGzd201_05110`). La forma breve **confraternita** indica la compagnia nel contesto delle prove di caccia. **Confratelli di Br'aax** indica i membri (`EventItemHelp#2003755`).
+
+## Gobzaino e Roccagoblin
+
+L'utente ha confermato **gobzaino** (plurale **gobzaini**) per lo zaino carico di esplosivi dei Goblin di Stikflix (`NpcYell#66–#69`) e **Roccagoblin** per la loro fortificazione (`NpcYell#70/#75/#76/#77`). **Gobbisacca** indica la sacca dei Goblin, `Gobbiebag` (es. `FateEvent#230.60`).
+
+## Draco e draconi
+
+Per la creatura chiamata `drake`, l'utente ha confermato **draco** al singolare e **draconi** al plurale nei dialoghi e nelle descrizioni (`NpcYell#712/#722`, `XBMPet#35.8`, `quest/054/JobXbm132_05495`). La resa **domatore di draconi** segue `MountTransient#19.0/.1` per il ruolo presso la Confraternita della Cenere.
+
+## Tabellone del Cactpot
+
+L'utente ha confermato **Tabellone del Cactpot** per la sede del Gold Saucer nei dialoghi, negli annunci e nelle spiegazioni. Fonti: `NpcYell#2450/#2454/#2487`, `GoldSaucerTalk#82.17/#137.17` e `custom/002/CmnGscGATENotice_00242`.
+
+## Il Fremito
+
+L'utente ha confermato **Il Fremito** per il luogo chiamato Twitch ad Amh Araeng, nei dialoghi e nelle descrizioni. Riferimenti: `NpcYell#9029` e `PlaceName#3128.0/.2`.
+
+## Regali di Spirito
+
+L'utente ha confermato **Regali di Spirito** per Presents of Mind, l'ultimo FÊTE della Celebrazione del Firmamento. Riferimenti: `Fate#1716.0` e `NpcYell#11370/#11893/#11963/#11965/#11968`. La forma precedente «Presenza di Spirito» è superata.
+
+## Sbucciatore Vivace
+
+L'utente ha confermato **Sbucciatore Vivace** per la posa Perky Peeler nelle battute del Porcellino Vispo (`NpcYell#11432/#11436`).
+
+## Cristallo Memoria
+
+L'utente ha confermato **Cristallo Memoria** (plurale **Cristalli Memoria**) per `memoria crystal` nei dialoghi e nelle descrizioni. La forma vale anche quando l'inglese abbrevia in `memoria` e indica il cristallo concreto. Riferimenti: `NpcYell#16486/#16487`, `InstanceContentTextData#37849`, `AktKml105_04748` e la battuta di Ryne `VoiceMan_06500#003540`.
+
+## Luna Gialla
+
+L'utente ha confermato **Luna Gialla** per Yellow Moon, la donna che Bitter Snow aspetta alla Gilda dei Tessitori di Ul'dah. La scelta vale per il nome, le battute, i diari di missione e i riferimenti ai suoi ammiratori. Conservare l'allungamento delle vocali quando il personaggio viene chiamato a gran voce. Riferimenti: `ENpcResident#1001691.0/.2`, `DefaultTalk#590333.21`, `Balloon#2125/#2128` e `quest/003/SubWil019_00392`.
+
+
+## Trionfo (nave)
+
+Il 4 dicembre 2026 l'utente ha confermato **Trionfo** per l'ammiraglia della Flotta Cremisi. In prosa usare il femminile («la Trionfo», «della Trionfo») e il corsivo nei casi in cui lo usa la sorgente. Fonti EN/hash: `Adventure#2162688.15` (EC48529FB6E25DF5), `ContentFinderConditionTransient#72` (A387B0418C79B5F2), `DefaultTalk#593728.20` (3BF9DC3210A9FDBD). La scelta riguarda la nave; il brano omonimo è registrato come «Triumph» (es. `Item#22485.8`).
+
+
+## Stella Guida
+
+L'utente ha confermato **Stella Guida** per l'artigiano roegadyn del Pedaggio del Redivivo, nei dialoghi, nei diari e nelle spiegazioni. Fonti EN/hash: `ENpcResident#1006971.0` (6C902909B7E251DF), `DefaultTalk#594670.20` (4FEAA88410297422), `quest/014/SubCts808_01423#TEXT_SUBCTS808_01423_GUIDINGSTAR_000_000` (767E419E7664889F). L'espressione comune «stella guida» segue il contesto.
+
+## Ala Mhigani
+
+L'utente ha confermato **Ala Mhigani** per gli abitanti di Ala Mhigo nei dialoghi e nelle descrizioni. La forma si accorda come «Ala Mhigano», «Ala Mhigana», «Ala Mhigani» e «Ala Mhigane», con maiuscole secondo la sorgente. Per i nomi propri attestati restano valide forme come «Brigata di Ala Mhigo» e «Resistenza di Ala Mhigo». Fonti EN/hash: `DefaultTalk#597380.20` (F3F2CBB8A6132268), `DefaultTalk#590842.20` (45B24FC2E3C7D55F), `quest/025/StmBda702_02549#TEXT_STMBDA702_02549_MNAAGO_000_005` (6D2D04D429D2530E), `quest/014/GaiUse315_01456#TEXT_GAIUSE315_01456_MINFILIA_100_014` (53415D243F55E4EB).
+
+## Guardia Radiosa
+
+L'utente ha confermato **Guardia Radiosa** come nome del corpo militare di Thavnair nei dialoghi e nelle spiegazioni. Usare **Salone della Guardia Radiosa** per la sede. La forma breve «Radioso» si accorda con il referente. I nomi confermati dell'equipaggiamento conservano «della Schiera Radiosa». Fonti EN/hash: `DefaultTalk#597973.20` (469B14641BEC9A2C), `DefaultTalk#598088.20` (7F744BC771BDE1B3) e `PlaceName#3870.0` (C8E9577BFAB66AC3).
+
+## Corvosiani
+
+L'utente ha confermato **corvosiani** per gli abitanti di Corvos nei dialoghi e nelle descrizioni. Si accorda in «corvosiano», «corvosiana», «corvosiani» e «corvosiane». Fonti EN/hash: `DefaultTalk#598022.22` (E249356BF1CA350A) e `AkatsukiNoteString#94` (4194B52114DFD645).
+
+## Maestro Louisoix
+
+L'utente ha confermato **Maestro Louisoix** per l'appellativo «Master Louisoix» nei dialoghi. Riferimenti EN/hash: `DefaultTalk#598521.20` (68EA04DDC171E114) e `quest/040/LucKmk105_04062#TEXT_LUCKMK105_04062_URIANGER_000_145` (9E07A8A929D0CC92). Le occorrenze del solo nome «Louisoix» seguono la sorgente.
+
+## Luna Tomberry
+
+L'utente ha confermato **Luna Tomberry** per «Yellow Moonberry», il soprannome usato da Luna Gialla in costume durante la Festa delle Uova. Il giapponese accenna al nome originale prima di passare a «Tomberry Moon». Per il nome del personaggio si usa **Luna Gialla**. Riferimento: `DefaultTalk#599150.22` (`C6BCB2A9CF4E3E8B`).
+
+## Scelte per dialoghi e spiegazioni del corpus flat
+
+Forme confermate dall'utente, con riferimenti per identificare gli stessi referenti nel corpus.
+
+| Referente | Resa | Riferimento |
+| --- | --- | --- |
+| Gaei | Gaei Cuorsincero | FateEvent#386.56/#386.58 |
+| Clutchmother | Madre della Covata | FateEvent#462.56 |
+| Queen's Coffin | Sarcofago della Regina | InstanceContentTextData#14111 |
+| Meteor project, legato a Dalamud | progetto Meteora | InstanceContentTextData#24700 |
+| Appellativi | Lady Rowena, Lord Noah, Mastro Fabbro Brithael, Maestro Lahabrea, Lady Mowen, Mastro Tentoawa | Balloon#7120, NpcYell#12174, DefaultTalk#593796.20/#599271.20/#599412.20/#599895.22 |
+| Special advisor / Grand Company of Eorzea | consulente speciale / Grande Compagnia di Eorzea | DefaultTalk#600572.20, AkatsukiNoteString#81 |
+| Tribù Ananta | le Qalyana e le Vira | DefaultTalk#593970.20, VoiceMan_04005 |
+| Frozen Sphere / Manderville Lounge | Sfera Gelata / Salone Manderville | PlaceName#3766.0, GoldSaucerTalk#160.17 |
+| Governor's Row / Riva presso il Lago dell'Origine / Weed | Filari del Governatore / Riva Dissetata / Isola Erbaccia | PlaceName#3077.0/#3067.0/#3060.0 |
+| Toponimo di Ox'Dalan / Bara | Abisso di Ox'Dalan / Bara del Bagliore | PlaceName#3373.0/#3543.0 |
+| Bobbing Cork | Sughero Galleggiante | DefaultTalk#590676.20, PlaceName#141.2 |
+| Annealing Winds / irregular spongoi | Venti Tempranti / escrescenze fungine irregolari | WKSEmergencyInfoText#7/#5 |
+| Feral soul / philosopher's carrot | anima ferina / carota filosofale | InstanceContentTextData#40324, Balloon#6695 |
+| Dagon | i dagon | NpcYell#8323, FateEvent#475.58/#477.56 |
+| Wartfish / true griffin | Pesce Verruca / Grifone Puro | FishParameter#690.0, DefaultTalk#594796.20 |
+| Master Recipes / rail | Ricette Magistrali / porciglione | DefaultTalk#595258.21/#595520.20 |
+| Altri nomi narrativi | Lupi dell'Ombra, Ape Regina, pane di Mervyn, bruciatore etereo | PlaceName#3058.0, DefaultTalk#595464.20, AktKla305_04150, DefaultTalk#599369.21 |
+| Retelling | Nuova Narrazione | Addon#13557 |
+| Eureka | il mneme, i mnemi / pannello magia | Addon#11647/#11649, banner 120639 |
+| Condizioni di sintesi | Robust = Resistente, Sturdy = Robusta | Addon#14217/#14218, Addon#13412 |
+| Piatti di Rhon Ron | Panmolle, Delizia Sempreardente, Vermetto Glassato | SnipeTalk#24.3/#25.3/#27.3 |
+| Incipit delle Cronache Divine | «Sette lune calanti vedono sette soli sorgere» / «Anime dall'etere lontano, stranieri da terre straniere» | DefaultTalk#590554.20/#590885.20 |
+
+## Nomi delle creature Terminus e ancella dei concerti
+
+- 5 dicembre 2026, scelta dell'utente per i nomi delle creature: **Terminus** segue il nome, al singolare e al plurale. Esempi: «Inseguitore Terminus» (BNpcName#8195.0/.2), «Avvizzitore Terminus» (BNpcName#8196.0/.2) e «Ululatore Terminus» (BNpcName#8200.0/.2).
+- 5 dicembre 2026, scelta dell'utente per **royal handmaiden**, il personaggio che prepara il pubblico dei concerti: «ancella reale», plurale «ancelle reali», anche nei dialoghi e nelle istruzioni dei FATE. Riferimenti: ENpcResident#1016357.0/.2, ENpcResident#1018645.0/.2, Fate#2042.1 e quest/054/FesPdx101_05444.
+- 5 dicembre 2026, scelta dell'utente per il personaggio del Maniero Haukke: **Lady Amandine**. Riferimenti: BNpcName#422.0/#2917.0, FishParameter#257.0 e quest/008/GaiUsa906_00801.
+- 5 dicembre 2026, scelta dell'utente per **Oroniri warrior**: «Guerriero Oronir», plurale «Guerrieri Oronir». Riferimenti: BNpcName#5981.0/#6156.0/#6355.0 e quest/027/StmBdz605_02783.
+
+- 5 dicembre 2026, scelta dell'utente per aether converter nell'Esplorazione Cosmica: «convertitore eterico». Riferimenti: CtsWksDylise_00971, NpcYell#19679 e WKSPioneeringTrailString#56.2.
+- 5 dicembre 2026, scelta dell'utente per il minotauro del FATE #1281: «Asterion», come BNpcName#6463.0.
+
+- Revisione CI del 5 dicembre 2026: morbol vine indica un «viticcio di molboro», plurale «viticci di molboro», e thick morbol vine un «viticcio spesso di molboro». Corretto il calco «vite». Molboro segue il nome canonico della creatura. Riferimenti: Item#5554.0/.2/.9, EventItem#2001418.0/.2/.9 e quest/015/BanIxa504_01512.
+
+- Revisione CI del 5 dicembre 2026: eel pie = «torta d'anguilla», plurale «torte d'anguilla», come Item#4711.0/.2/.9 ed EventItemHelp#2000074/#2000801. Applicare ai riferimenti al piatto di Miounne e Opylona, conservando i qualificativi fatta in casa, artigianale e su misura.
+
+- Decisioni dell'utente del 5 dicembre 2026: glamour dispeller = «dissolvi-illusione», plurale «dissolvi-illusioni», anche per le descrizioni gia' rese «dissolvente per illusioni» e per il preparato di Qeshi-Rae. Sostituisce le precedenti rese concorrenti. Fonti: Item#7621, EventItem#2002566, DescriptionString#1058/#1074/#1641 e LucKla403_03238.
+- Decisione dell'utente del 5 dicembre 2026: powersuit dell'Esplorazione Cosmica = «tuta potenziata», anche nell'oggetto e nell'elmo corrispondente; non «armatura potenziata». Fonti: Item#50301/#50302, NpcYell#19703/#19707 e KinGwz303_05452. Non riguarda le armature augmented.
+
+- Revisione CI del 5 dicembre 2026: il Guardinferno leggendario Mythril Heart = «Cuore di Mithril», secondo la regola dei nomi composti del clan e la resa gia' presente in Title#224.0/.1. Riconciliati dialoghi, riepiloghi e ascia EventItem#2001589. Le iniziali incise nel riepilogo JobWar501_00585#SEQ_04 diventano «CM» per conservare il collegamento al nome italiano.
+
+- Decisione dell'utente del 5 dicembre 2026: l'isola Lap di Imbronciato = «Isola della Risacca», forma breve «Risacca» nell'elenco delle quattro isole. Sostituisce «Le Ginocchia» e il residuo inglese «Lap» per questa localita'. Fonti: PlaceName#3063.0/.2, Adventure#2162906.15, RegNor4Sullen_00589#SIGURTHUR_000_400 e LucKzj012_03575#ORTWIL_000_001. Esclusi azioni, giri di pista e Grembo della Sultana.
+- Riconciliazione CI del 5 dicembre 2026: applicati i nomi del catalogo corrente «Sommità delle Nuvole», «Acque Occidentali», «Cancello dell'Esarca», «Porta della Prima Vista», «Consolato Thavnairiano», «Tenuta dei Leveilleur», «Affari Mondani», «Calderone delle Fornaci», «Tenute di Boscoalto» e «Opera dei Muratori» ai riferimenti verificati della stessa localita'. La Corda Spezzata segue l'override di Severed String; il Sughero Galleggiante segue la decisione gia' registrata. La Spagirica resta l'infermeria, anche nei nomi di pazienti, chirurghi e volantini.

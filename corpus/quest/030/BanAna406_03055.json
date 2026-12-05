@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_SEQ_00", "hash": "D2A4B8CF1B4DB4E2", "target": "Eshana vuole che tu prenda in prestito le ali di un grifone.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, per proseguire dovrai usare la stessa classe o lo stesso job con cui hai accettato la missione." },
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_TODO_00", "hash": "2A21A2B7DFEEB926", "target": "Parla con Giff" },
-    { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_TODO_01", "hash": "E5C313EC1F63DA5E", "target": "Usa Beccata del grifone sugli sciami furiosi" },
+    { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_TODO_01", "hash": "E5C313EC1F63DA5E", "target": "Usa Raffica del grifone sugli sciami furiosi" },
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_TODO_02", "hash": "34CDA99F05EE152F", "target": "Fai rapporto a Eshana" },
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_ESHANA_000_000", "hash": "AB139AA8B35E2D18", "target": "Ah, il viandante che speravo di incontrare! I nostri sssoldati impegnati in un'esercitazione congiunta hanno chiesto aiuto." },
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_ESHANA_000_001", "hash": "6CE4AB9127F8CB61", "target": "Date le circostanze, vi servirà un grifone per prestare sssoccorso. Giff vi spiegherà la situazione." },
@@ -13,7 +13,7 @@
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_GIFF_000_012", "hash": "3E466A78A9A5D4BC", "target": "Vola a Virdjala in sella a un grifone e fagli disperdere quegli insetti con una bella sventolata d'ali." },
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_GIFF_000_013", "hash": "93DEB7E23E999CD7", "target": "Quando hai finito, scendi dove vuoi. Il grifone è addestrato a tornare da me appena smonti. Ti conviene andare direttamente da Eshana a fare rapporto." },
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_HIGHLANDERSSOLDIERA_000_020", "hash": "238DDB0CA489B3D0", "target": "Maledetti demoni! Per ognuno che schiaccio, ne arrivano un'altra dozzina!" },
-    { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_SYSTEM_000_021", "hash": "C77EF06C9A584753", "target": "Uno sciame di vilomorfi attacca questo soldato. Parla con Giff a Castellum Velodyna e prendi in prestito un grifone per usare Beccata." },
+    { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_SYSTEM_000_021", "hash": "C77EF06C9A584753", "target": "Uno sciame di vilomorfi attacca questo soldato. Parla con Giff a Castellum Velodyna e prendi in prestito un grifone per usare Raffica." },
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_ANANTASOLDIERA_000_022", "hash": "A532BA52C0EB465C", "target": "Ho colpito e sssventolato le mani cento volte, ma non lo lasciano in pace!" },
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_HIGHLANDERSSOLDIERA_000_023", "hash": "F10C8CB0B674B610", "target": "Uff! Perché hai... Oh, se ne sono andati! Sia ringraziato Rhalgr!" },
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_ANANTASOLDIERA_000_024", "hash": "0437323DC1BD9B8D", "target": "...E grazie anche a <italic(1)>voi<italic(0)>. Senza il vostro intervento, il mio compagno sarebbe morto tra morsi e punture." },
@@ -27,7 +27,7 @@
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_ESHANA_000_031", "hash": "2CA9A4D8576B0DB4", "target": "Che sollievo. La sventolata d'ali di un grifone non dev'essere stata piacevole, ma sempre meglio di una morte lenta per colpa di uno sssciame." },
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_ESHANA_000_033", "hash": "F252698AD56ED8C3", "target": "Le mie sssorelle mi dicono che i vilomorfi hanno preso di mira solo persone di un certo ceppo. Pare che abbiano un debole per il sangue degli Altomonte. È un miracolo che non sia toccata la stessa sorte a voi." },
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_ESHANA_000_034", "hash": "D79B646BEFA126F0", "target": "Le mie sssorelle mi dicono che i vilomorfi hanno preso di mira solo persone di un certo ceppo. Pare che abbiano un debole per il sangue degli Altomonte." },
-    { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_ESHANA_000_035", "hash": "120D6BE022C903D7", "target": "A proposssito, pare che Giff abbia il terrore di quegli insetti. Dev'esssere stato ben contento che siate arrivati a prestare soccorso al posto suo..." },
+    { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_ESHANA_000_035", "hash": "120D6BE022C903D7", "target": "A proposssito, pare che Giff abbia il terrore di quegli insetti. Dev'esssere stato ben contento che siate <if(gnum4,arrivata,arrivato)> a prestare soccorso al posto suo..." },
     { "gameKey": "quest/030/BanAna406_03055#TEXT_BANANA406_03055_GIFF_100_045", "hash": "44B4785C980AD6DA", "target": "Hai spazzato via quei parassiti, dunque? Va' da Eshana a darle la buona notizia." }
   ]
 }

@@ -5,7 +5,7 @@
     { "gameKey": "quest/041/AktKla206_04144#TEXT_AKTKLA206_04144_SEQ_00", "hash": "2EB869D668A979A9", "target": "Jude non vede l'ora di rimettersi al lavoro sulla lente stellare." },
     { "gameKey": "quest/041/AktKla206_04144#TEXT_AKTKLA206_04144_SEQ_01", "hash": "88ADC191CBCD46FD", "target": "Jude ti chiede di fabbricare dei conduttori eterei.<br><br>※Il valore minimo di collezionabilità per questa consegna è 160. Consegnando oggetti con un valore di 340 o superiore otterrai ricompense maggiori." },
     { "gameKey": "quest/041/AktKla206_04144#TEXT_AKTKLA206_04144_SEQ_02", "hash": "5D297F13452E161E", "target": "Consegni i conduttori eterei a Jude. Ora si sente ardere come se avesse dentro Ifrit in persona e ti chiede di tornare presto per fabbricare l'ultimo pezzo." },
-    { "gameKey": "quest/041/AktKla206_04144#TEXT_AKTKLA206_04144_TODO_00", "hash": "F629F5F6DDCCAD57", "target": "Consegna i conduttori eterei a Jude" },
+    { "gameKey": "quest/041/AktKla206_04144#TEXT_AKTKLA206_04144_TODO_00", "hash": "F629F5F6DDCCAD57", "target": "Consegna i conduttori eterei a Jude." },
     { "gameKey": "quest/041/AktKla206_04144#TEXT_AKTKLA206_04144_JUDE_000_001", "hash": "5FADDAA12560CD73", "target": "Che ne dite di riprendere da dove eravamo rimasti, <split(<string(gstr1)>, ,1)>?" },
     { "gameKey": "quest/041/AktKla206_04144#TEXT_AKTKLA206_04144_JUDE_000_002", "hash": "1DEE820AB5D3EE4F", "target": "Un telescopio tradizionale raccoglie la luce per ricavarne un'immagine. La lente stellare, invece, cattura i bagliori dell'etere e li proietta sull'acqua, così si possono osservare le stelle." },
     { "gameKey": "quest/041/AktKla206_04144#TEXT_AKTKLA206_04144_JUDE_000_003", "hash": "88D657B3F68F40F4", "target": "Mentre montavo la lente stellare, mi sono accorto che mancava proprio il pezzo che serve a proiettare l'immagine." },
@@ -25,7 +25,7 @@
     { "gameKey": "quest/041/AktKla206_04144#TEXT_AKTKLA206_04144_JUDE_000_106", "hash": "60857FF6670C022C", "target": "Già, avrò tutto il tempo di preoccuparmi più avanti. Adesso devo dare il massimo!" },
     { "gameKey": "quest/041/AktKla206_04144#TEXT_AKTKLA206_04144_JUDE_000_107", "hash": "572E36881BD9D2E6", "target": "Quando avete tempo di fabbricare l'ultimo pezzo, venite a trovarmi, vi prego. Vi aspetterò con impazienza!" },
     { "gameKey": "quest/041/AktKla206_04144#TEXT_AKTKLA206_04144_JUDE_000_108", "hash": "480EA13D2F394DEE", "target": "Grazie al suo sostegno, il fuoco nel mio cuore divampa sempre di più. È quasi come se Ifrit in persona ci si fosse trasferito!" },
-    {"gameKey": "quest/041/AktKla206_04144#TEXT_AKTKLA206_04144_SYSTEM_000_109", "hash": "28CD743FFF40B959", "target": "Jude è entusiasta del tuo lavoro. Ora ti considera <colortype(500)><edgecolortype(501)><if(gnum4,un'amica con cui confidarsi,un amico con cui confidarsi)><edgecolortype(0)><colortype(0)>."},
+    { "gameKey": "quest/041/AktKla206_04144#TEXT_AKTKLA206_04144_SYSTEM_000_109", "hash": "28CD743FFF40B959", "target": "Jude è entusiasta del tuo lavoro. Ora ti considera <colortype(500)><edgecolortype(501)><if(gnum4,un'amica con cui confidarsi,un amico con cui confidarsi)><edgecolortype(0)><colortype(0)>." },
     { "gameKey": "quest/041/AktKla206_04144#TEXT_AKTKLA206_04144_SYSTEM_000_110", "hash": "FF3FF17F1AE3E8B6", "target": "È disponibile una nuova missione della Facoltà di Astronomia. Parla con Jude come falegname, conciatore o tessitore di livello 90 o superiore per intraprenderla." }
   ]
 }

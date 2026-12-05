@@ -29,6 +29,6 @@
     { "gameKey": "quest/015/HeaVna119_01598#TEXT_HEAVNA119_01598_EDMONT_000_020", "hash": "F89910719CB20212", "target": "Non preoccupatevi per il Signor Alphinaud e per la Signora Tataru. Ci occuperemo di loro quando torneranno dal Tribunale." },
     { "gameKey": "quest/015/HeaVna119_01598#TEXT_HEAVNA119_01598_HOUSEFORTEMPSSTEWARD01598_000_021", "hash": "4DE69BD5B789587F", "target": "Nel caso non lo ricordaste, il Sacrario si trova all'estremità opposta dell'Oplone. Vi prego di non far attendere Sua Eminenza." },
     { "gameKey": "quest/015/HeaVna119_01598#TEXT_HEAVNA119_01598_PRIEST01598_000_030", "hash": "E13BF8A119A777FD", "target": "Siamo onorati di ricevervi, <if(gnum4,signora,signor)> <split(<string(gstr1)>, ,2)>. Da questa parte, prego." },
-    { "gameKey": "quest/015/HeaVna119_01598#TEXT_HEAVNA119_01598_PRIEST01598_000_040", "hash": "4AF91EEF7CAB64CC", "target": "Mi veniva da piangere quando vi ho visto farvi avanti al Tribunale, <split(<string(gstr1)>, ,1)>! Grazie, grazie, grazie!" }
+    { "gameKey": "quest/015/HeaVna119_01598#TEXT_HEAVNA119_01598_PRIEST01598_000_040", "hash": "4AF91EEF7CAB64CC", "target": "Mi veniva da piangere quando vi ho <if(gnum4,vista,visto)> farvi avanti al Tribunale, <split(<string(gstr1)>, ,1)>! Grazie, grazie, grazie!" }
   ]
 }

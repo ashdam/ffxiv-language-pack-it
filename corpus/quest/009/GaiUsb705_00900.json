@@ -2,7 +2,7 @@
   "conversation": "quest/009/GaiUsb705_00900",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/009/GaiUsb705_00900#TEXT_GAIUSB705_00900_SEQ_00", "hash": "6E09F92543D2C7D9", "target": "Ser Corentiaux vuole discutere con te le ultime difficoltà a Testadrago." },
+    { "gameKey": "quest/009/GaiUsb705_00900#TEXT_GAIUSB705_00900_SEQ_00", "hash": "6E09F92543D2C7D9", "target": "Ser Corentiaux vuole discutere con te le ultime difficoltà a Capodrago." },
     { "gameKey": "quest/009/GaiUsb705_00900#TEXT_GAIUSB705_00900_SEQ_01", "hash": "6D7327FC367A45D8", "target": "Una pattuglia di cavalieri, reduce dal trionfo al fronte, è stata sviata dai fuochi fatui nella bufera. Molti di quelli tornati hanno gravi congelamenti. C'è una sola cosa da fare: sconfiggere quattro di quelle creature con le tue abili mani." },
     { "gameKey": "quest/009/GaiUsb705_00900#TEXT_GAIUSB705_00900_SEQ_02", "hash": "B16679AD94393B35", "target": "Hai sconfitto i fuochi fatui. <if(gnum4,Un'umile avventuriera,Un umile avventuriero)> riesce dove le Alte Casate hanno fallito, ma tieni il pensiero per te se vuoi conservare la lingua. Torna da Ser Corentiaux con la buona notizia." },
     { "gameKey": "quest/009/GaiUsb705_00900#TEXT_GAIUSB705_00900_SEQ_03", "hash": "16A8B0BA35047063", "target": "Il rapporto sulla sconfitta dei fuochi fatui è accolto con gioia. Aggiungendo la ricompensa alla borsa sempre più piena, ti chiedi perché un uomo acuto come Ser Corentiaux non veda ciò che ogni figlio della strada vede: la terra stessa è diventata ostile e assedia le schiere di Ishgard." },

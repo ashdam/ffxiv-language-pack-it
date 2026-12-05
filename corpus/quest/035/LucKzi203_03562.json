@@ -19,7 +19,7 @@
     { "gameKey": "quest/035/LucKzi203_03562#TEXT_LUCKZI203_03562_XORUTT_000_013", "hash": "D3717A22AD5F0A82", "target": "Te la senti? Certo che sì! Fai rotolare il barile fino alla birraia. A trovargli un posto ci pensa lei." },
     { "gameKey": "quest/035/LucKzi203_03562#TEXT_LUCKZI203_03562_XORUTT_000_014", "hash": "7F6DADBD8BFB9529", "target": "Lo so, la strada è lunga, ma ce la farai. Fallo rotolare, mi raccomando. Sollevarlo è un errore da principianti!" },
     { "gameKey": "quest/035/LucKzi203_03562#TEXT_LUCKZI203_03562_DWARFA03562_000_020", "hash": "CECAD20933ABBE1E", "target": "Sì?" },
-    { "gameKey": "quest/035/LucKzi203_03562#TEXT_LUCKZI203_03562_DWARFA03562_000_021", "hash": "8EE5E931C255C416", "target": "Ah, stai imparando sul campo a fare la birra? Bravo lavoro, <if(gnum4,ragazza,ragazzo)>! Che c'è di meglio che bersi la birra che si è fatta con le proprie mani?" },
+    { "gameKey": "quest/035/LucKzi203_03562#TEXT_LUCKZI203_03562_DWARFA03562_000_021", "hash": "8EE5E931C255C416", "target": "Ah, stai imparando sul campo a fare la birra? Bel lavoro, <if(gnum4,ragazza,ragazzo)>! Che c'è di meglio che bersi la birra che si è fatta con le proprie mani?" },
     { "gameKey": "quest/035/LucKzi203_03562#TEXT_LUCKZI203_03562_Q1_000_000", "hash": "BA5127A8213DED10", "target": "Che cosa dirai?" },
     { "gameKey": "quest/035/LucKzi203_03562#TEXT_LUCKZI203_03562_A1_000_001", "hash": "AC0A3527D87225F2", "target": "Sì... niente di meglio." },
     { "gameKey": "quest/035/LucKzi203_03562#TEXT_LUCKZI203_03562_A1_000_002", "hash": "00D4E0FA88D7E7A6", "target": "È certamente un'esperienza..." },

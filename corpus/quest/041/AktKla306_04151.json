@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_SEQ_00", "hash": "AB3D119C4DCEE7D1", "target": "Debroye è disperata." },
     {"gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_SEQ_01", "hash": "7F13ABA7A4B80A69", "target": "Debroye ti chiede di preparare dei pizzichi di additivo ascorbico.<br><br>※Il valore minimo di collezionabilità per questa consegna è 160. Consegnando oggetti con un valore di collezionabilità pari o superiore a 340, otterrai ricompense maggiori."},
-    { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_SEQ_02", "hash": "F0D59B64746E6587", "target": "Consegni l'additivo ascorbico a Debroye, che fa i salti di gioia. Il Mervynbread è riuscito ed è una delizia. Debroye insiste perché tu sia presente quando il Forum si riunirà per valutarlo." },
+    { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_SEQ_02", "hash": "F0D59B64746E6587", "target": "Consegni l'additivo ascorbico a Debroye, che fa i salti di gioia. Il pane di Mervyn è riuscito ed è una delizia. Debroye insiste perché tu sia presente quando il Forum si riunirà per valutarlo." },
     {"gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_TODO_00", "hash": "8C20F486BDD8F765", "target": "Consegna i pizzichi di additivo ascorbico a Debroye."},
     { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_DEBROYE_000_000", "hash": "86688987F83BBC34", "target": "Oh, <split(<string(gstr1)>, ,1)>..." },
     { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_DEBROYE_100_000", "hash": "2A88CF9281CC2E6B", "target": "Ho provato e riprovato a produrre quell'acido ascorbico." },
@@ -12,10 +12,10 @@
     { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_DEBROYE_000_002", "hash": "102BC9407196163A", "target": "Mi imbarazza ammetterlo, ma mi manca l'esperienza. Per un procedimento così ci vuole una mano ben più esperta della mia." },
     { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_DEBROYE_000_003", "hash": "EE137EE608520750", "target": "E così, proprio sul finire, eccomi a chiedervi aiuto ancora una volta..." },
     { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_DEBROYE_000_004", "hash": "D4C2EEC448E5A0AC", "target": "Vi prego, preparate l'additivo che ci farà perfezionare il nostro pasto perfetto!" },
-    { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_DEBROYE_000_010", "hash": "3251BA89A222DB94", "target": "Al Mervynbread manca solo un additivo ascorbico che funzioni. Io non ci sono riuscita, ma sono sicura che voi ce la farete!" },
+    { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_DEBROYE_000_010", "hash": "3251BA89A222DB94", "target": "Al pane di Mervyn manca solo un additivo ascorbico che funzioni. Io non ci sono riuscita, ma sono sicura che voi ce la farete!" },
     { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_DEBROYE_000_020", "hash": "135DC3EE2D6D9036", "target": "Acido ascorbico ricavato da semplice latte di cocco... Ho capito la teoria, ma come avete visto, metterla in pratica era al di là delle mie capacità. Grazie, <split(<string(gstr1)>, ,1)>." },
     { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_DEBROYE_000_021", "hash": "9FE9855F78D8B138", "target": "Incredibile! Sembra risplendere di bontà! Con questo nell'impasto, il pane supererà qualunque prova vogliano fargli, ne sono certa!" },
-    { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_DEBROYE_000_030", "hash": "9B5DD37D034D11F0", "target": "Ho aggiunto il vostro additivo, be', all'impasto e ho infornato un po' di Mervynbread. Dovrebbe essere pronto da un momento all'altro!" },
+    { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_DEBROYE_000_030", "hash": "9B5DD37D034D11F0", "target": "Ho aggiunto il vostro additivo, be', all'impasto e ho infornato un po' di pane di Mervyn. Dovrebbe essere pronto da un momento all'altro!" },
     { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_DEBROYE_000_031", "hash": "90572690BBD7D905", "target": "Eccolo qui. Il risultato finale, soffice soffice, di tutte le nostre prove e dei nostri errori." },
     { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_Q1_000_000", "hash": "E37354D5760B5E26", "target": "Che cosa dirai?" },
     { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_A1_000_001", "hash": "1548262A817CB7E4", "target": "Sembra delizioso!" },
@@ -36,7 +36,7 @@
     { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_DEBROYE_000_034", "hash": "217A0AD25781B5FE", "target": "Proprio quel che pensavo! Tutti quegli ingredienti così diversi stanno benissimo insieme..." },
     { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_DEBROYE_100_034", "hash": "2367D5B2A3CFC0E5", "target": "Sapore, consistenza, profumo... e un equilibrio perfetto di nutrienti!" },
     { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_DEBROYE_000_035", "hash": "DA8BFE1A5DB6B5F2", "target": "E se siamo arrivati a un risultato tanto delizioso, lo devo a voi!" },
-    { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_DEBROYE_000_036", "hash": "F3E0C812E60DFC98", "target": "Sì, credo che questo Mervynbread abbia buone possibilità di convincere il Forum. Alla valutazione <italic(1)>verrete<italic(0)>, vero? Anzi, devo proprio insistere!" },
+    { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_DEBROYE_000_036", "hash": "F3E0C812E60DFC98", "target": "Sì, credo che questo pane di Mervyn abbia buone possibilità di convincere il Forum. Alla valutazione <italic(1)>verrete<italic(0)>, vero? Anzi, devo proprio insistere!" },
     { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_SYSTEM_000_037", "hash": "90256E6CCD5A00B0", "target": "Debroye è entusiasta del tuo lavoro. Ora ti considera <colortype(500)><edgecolortype(501)><if(gnum4,una fornaia provetta,un fornaio provetto)><edgecolortype(0)><colortype(0)>!" },
     { "gameKey": "quest/041/AktKla306_04151#TEXT_AKTKLA306_04151_SYSTEM_000_040", "hash": "D41F427ECFEF7EB0", "target": "La prossima richiesta di Debroye sarà disponibile al livello 90 come alchimista o cuoco." }
   ]

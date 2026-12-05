@@ -1,10 +1,6 @@
 {
-  "conversation":
-"quest/044/AktKmc104_04402"
-,
-  "gameVersion":
-"2026.11.25.0000.0000"
-,
+  "conversation": "quest/044/AktKmc104_04402",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/044/AktKmc104_04402#TEXT_AKTKMC104_04402_SEQ_00", "hash": "DB6822A9610D37EC", "target": "Con gli Ultimi Giorni ormai alle porte, Vívilo è impaziente di completare i preparativi." },
     { "gameKey": "quest/044/AktKmc104_04402#TEXT_AKTKMC104_04402_TODO_00", "hash": "CF25E5B54222BED7", "target": "Parla con Vívilo" },
@@ -28,7 +24,7 @@
     { "gameKey": "quest/044/AktKmc104_04402#TEXT_AKTKMC104_04402_YSHTOLA_000_027", "hash": "6DD2EA5B18E4CB07", "target": "Comunque, cogliamo quest'occasione per conoscere meglio i Loporrit e questa nave." },
     { "gameKey": "quest/044/AktKmc104_04402#TEXT_AKTKMC104_04402_THANCRED_000_030", "hash": "F9DE55E6D1D34CB3", "target": "...Sono l'unico a sospettare che non troveremo niente di commestibile?" },
     { "gameKey": "quest/044/AktKmc104_04402#TEXT_AKTKMC104_04402_YSHTOLA_000_035", "hash": "86E6AD5EE87754A7", "target": "Dopo la confusione sulla nostra statura, non posso fare a meno di chiedermi se sappiano qualcosa di noi..." },
-    { "gameKey": "quest/044/AktKmc104_04402#TEXT_AKTKMC104_04402_URIANGER_000_040", "hash": "6968AAFA385C8C22", "target": "Hai notato le singolari sentinelle che pattugliano i dintorni? Avvicinati con cautela─o, meglio ancora, non farlo affatto─poiché non distinguono gli amici dai nemici." },
+    { "gameKey": "quest/044/AktKmc104_04402#TEXT_AKTKMC104_04402_URIANGER_000_040", "hash": "6968AAFA385C8C22", "target": "Hai notato le singolari sentinelle che pattugliano i dintorni? Avvicinati con cautela, o, meglio ancora, non farlo affatto, poiché non distinguono gli amici dai nemici." },
     { "gameKey": "quest/044/AktKmc104_04402#TEXT_AKTKMC104_04402_COOKINGWAY_000_045", "hash": "E2BE78C78EE88265", "target": "Siete molto più piccoli di quanto ci aspettassimo, ma spero che l'appetito non vi manchi!" },
     { "gameKey": "quest/044/AktKmc104_04402#TEXT_AKTKMC104_04402_LIVINGWAY_000_050", "hash": "CBBFB27DC39D401E", "target": "Benvenuti al Carrotorium! Qui creiamo prototipi di tutto ciò che servirà ai nostri futuri passeggeri." },
     { "gameKey": "quest/044/AktKmc104_04402#TEXT_AKTKMC104_04402_LIVINGWAY_000_051", "hash": "938A210CD0683983", "target": "Permettetemi di presentarvi il responsabile della produzione alimentare..." },

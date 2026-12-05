@@ -17,6 +17,6 @@
     { "gameKey": "quest/030/BanAna403_03052#TEXT_BANANA403_03052_SYSTEM_000_014", "hash": "724EAF45341C5EDB", "target": "Il grifone sembra esitante e guardingo..." },
     { "gameKey": "quest/030/BanAna403_03052#TEXT_BANANA403_03052_SYSTEM_000_015", "hash": "2D08A042F217621C", "target": "Il piccolo grifone sembra imbronciato per aver perso contro il fratello maggiore. Usa l'emote <colortype(500)><edgecolortype(501)>Incitare<edgecolortype(0)><colortype(0)> per risollevargli il morale." },
     { "gameKey": "quest/030/BanAna403_03052#TEXT_BANANA403_03052_ESHANA_000_020", "hash": "79FA071AAB46CAF2", "target": "Grazie, <split(<string(gstr1)>, ,1)>. I due fratelli grifoni sono tornati alle scuderie sssani e salvi. Promettono bene, ma per i loro addestratori quel carattere vivace che tanto ammiriamo è un'arma a doppio taglio." },
-    { "gameKey": "quest/030/BanAna403_03052#TEXT_BANANA403_03052_ESHANA_000_021", "hash": "EFC681AD085AFEAE", "target": "Eppure voi ve la siete cavata con facilità! Sapete come conquistare uomini e bessstie. Agli addestratori farà invidia sssapere che ci siete riusciti senza sforzo." }
+    { "gameKey": "quest/030/BanAna403_03052#TEXT_BANANA403_03052_ESHANA_000_021", "hash": "EFC681AD085AFEAE", "target": "Eppure voi ve la siete cavata con facilità! Sapete come conquistare uomini e bessstie. Agli addestratori farà invidia sssapere che ci siete <if(gnum4,riuscita,riuscito)> senza sforzo." }
   ]
 }

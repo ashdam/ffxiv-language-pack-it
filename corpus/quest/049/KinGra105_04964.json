@@ -19,7 +19,7 @@
     { "gameKey": "quest/049/KinGra105_04964#TEXT_KINGRA105_04964_YAANA_000_105", "hash": "A716554F8F248753", "target": "Ora va' a far saltare quel bestione dal suo ring e torna qui con la cintura!" },
     { "gameKey": "quest/049/KinGra105_04964#TEXT_KINGRA105_04964_YAANA_000_110", "hash": "567A6977D57AF264", "target": "Credo in te, <split(<string(gstr1)>, ,1)>! Fa' saltare Brute Bomber fuori dal suo ring e prenditi il titolo!" },
     { "gameKey": "quest/049/KinGra105_04964#TEXT_KINGRA105_04964_YAANA_000_120", "hash": "E77256C122242D11", "target": "Ce l'hai fatta! Ce l'hai fatta davvero! Mi hai battuta e tutto, ma sono al settimo cielo per te!" },
-    { "gameKey": "quest/049/KinGra105_04964#TEXT_KINGRA105_04964_YAANA_000_121", "hash": "2B1429156FCE3682", "target": "È incredibile quello che sai fare senza un'anima bestiale..." },
+    { "gameKey": "quest/049/KinGra105_04964#TEXT_KINGRA105_04964_YAANA_000_121", "hash": "2B1429156FCE3682", "target": "È incredibile quello che sai fare senza un'anima ferina..." },
     {"gameKey": "quest/049/KinGra105_04964#TEXT_KINGRA105_04964_YAANA_000_122", "hash": "6EDA3A05A5153C11", "target": "Ora sei <if(gnum4,la campionessa,il campione)> dei pesi leggeri! Congratulazioni, <split(<string(gstr1)>, ,1)>!"},
     { "gameKey": "quest/049/KinGra105_04964#TEXT_KINGRA105_04964_YAANA_000_123", "hash": "E60BD68B8753D983", "target": "Ora ci sarà la cerimonia per incoronarti. Ti guarderà il mondo intero, quindi mettiti qualcosa che non ti vergognerai di aver scelto!" },
     { "gameKey": "quest/049/KinGra105_04964#TEXT_KINGRA105_04964_YAANA_000_130", "hash": "926654B938F19D43", "target": "Possiamo andare? Allora sul palco! È il tuo momento!" },

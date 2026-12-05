@@ -30,7 +30,7 @@
     { "gameKey": "quest/054/KinGml104_05478#TEXT_KINGML104_05478_TATARU_100_102", "hash": "6AD1D270E5CA2452", "target": "Ci eravamo appena concessi una breve pausa, ma vado subito a richiamare tutti!" },
     { "gameKey": "quest/054/KinGml104_05478#TEXT_KINGML104_05478_TATARU_200_102", "hash": "A566BE313851744E", "target": "Sarà un sollievo per tutti!" },
     { "gameKey": "quest/054/KinGml104_05478#TEXT_KINGML104_05478_SYSTEM_000_103", "hash": "A94C8B2F235D98E6", "target": "Aspettare che i tuoi compagni si riuniscano?" },
-    { "gameKey": "quest/054/KinGml104_05478#TEXT_KINGML104_05478_TATARU_000_200", "hash": "20A7DD208DCF78FD", "target": "Spero che il tè vi abbia scaldato un po'. A quanto pare, nel Quarto fa terribilmente freddo..." },
+    { "gameKey": "quest/054/KinGml104_05478#TEXT_KINGML104_05478_TATARU_000_200", "hash": "20A7DD208DCF78FD", "target": "Spero che il tè vi abbia <if(gnum4,scaldata,scaldato)> un po'. A quanto pare, nel Quarto fa terribilmente freddo..." },
     { "gameKey": "quest/054/KinGml104_05478#TEXT_KINGML104_05478_TATARU_000_201", "hash": "EB0CE761F341DC53", "target": "Quando Lord Haurchefant ci accolse alle «Nevi Cadenti», anche lui ci servì delle bevande calde." },
     { "gameKey": "quest/054/KinGml104_05478#TEXT_KINGML104_05478_TATARU_100_201", "hash": "D02F3EEDEA6FA50B", "target": "Era gentile e premuroso e sapeva scaldare il cuore di chi gli stava accanto. Nel mio piccolo, cerco di fare lo stesso per voi." },
     { "gameKey": "quest/054/KinGml104_05478#TEXT_KINGML104_05478_TATARU_000_202", "hash": "0A01CEBF4908FAC5", "target": "Così ho pensato di prepararvi dei vestiti caldi da portare nel Quarto!" },

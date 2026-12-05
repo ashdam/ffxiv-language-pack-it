@@ -6,7 +6,7 @@
     { "gameKey": "quest/042/AktKzg017_04292#TEXT_AKTKZG017_04292_TODO_00", "hash": "56ECCFBFEE62FFE5", "target": "Cospargiti d'acqua di nettare vicino alla destinazione" },
     { "gameKey": "quest/042/AktKzg017_04292#TEXT_AKTKZG017_04292_TODO_01", "hash": "D9715A896229433B", "target": "Esamina il luogo indicato e sconfiggi le akanthai che compaiono" },
     { "gameKey": "quest/042/AktKzg017_04292#TEXT_AKTKZG017_04292_TODO_02", "hash": "AAC633EFD5BE3B0D", "target": "Parla con Chloris" },
-    { "gameKey": "quest/042/AktKzg017_04292#TEXT_AKTKZG017_04292_CHLORIS_000_000", "hash": "EDCA803049253B77", "target": "Ultimamente nessuno sembra preoccuparsi che i famigli vadano in giro senza nessuno a sorvegliarli. Comincio a non poterne più: cerco di potare questo cespuglio da <italic(1)>un'eternità<italic(0)>. Chi ti ha mandato?" },
+    { "gameKey": "quest/042/AktKzg017_04292#TEXT_AKTKZG017_04292_CHLORIS_000_000", "hash": "EDCA803049253B77", "target": "Ultimamente nessuno sembra preoccuparsi che i famigli vadano in giro senza nessuno a sorvegliarli. Comincio a non poterne più: cerco di potare questo cespuglio da <italic(1)>un'eternità<italic(0)>. Chi ti ha <if(gnum4,mandata,mandato)>?" },
     { "gameKey": "quest/042/AktKzg017_04292#TEXT_AKTKZG017_04292_CHLORIS_000_001", "hash": "7E1DCADD93B0FBC7", "target": "Azem, dici? In tal caso, immagino ci si possa aspettare un certo grado d'indipendenza." },
     { "gameKey": "quest/042/AktKzg017_04292#TEXT_AKTKZG017_04292_CHLORIS_000_002", "hash": "42763A030DBE2CB5", "target": "Mh... A giudicare dall'aspetto, sai anche incassare bene i colpi, vero?" },
     { "gameKey": "quest/042/AktKzg017_04292#TEXT_AKTKZG017_04292_Q1_000_000", "hash": "BA188BDA3B60BAA2", "target": "Che cosa dirai?" },

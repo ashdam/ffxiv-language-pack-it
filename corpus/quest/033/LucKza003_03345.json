@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/033/LucKza003_03345#TEXT_LUCKZA003_03345_SEQ_00", "hash": "42C75BF59FB0A831", "target": "<colortype(508)><edgecolortype(509)> Sincromissione<edgecolortype(0)><colortype(0)><br>Darlfort sembra preoccupato." },
-    { "gameKey": "quest/033/LucKza003_03345#TEXT_LUCKZA003_03345_TODO_00", "hash": "C2DA7A2AF27B66D8", "target": "Procurati il Liquore Potente da Eidith." },
-    { "gameKey": "quest/033/LucKza003_03345#TEXT_LUCKZA003_03345_TODO_01", "hash": "1066C448D0104D11", "target": "Consegna il Liquore Potente all'Amministratore delle Catenarie." },
-    { "gameKey": "quest/033/LucKza003_03345#TEXT_LUCKZA003_03345_TODO_02", "hash": "1A9850946A6FF325", "target": "Parla con Darlfort." },
+    { "gameKey": "quest/033/LucKza003_03345#TEXT_LUCKZA003_03345_TODO_00", "hash": "C2DA7A2AF27B66D8", "target": "Procurati il Liquore Potente da Eidith" },
+    { "gameKey": "quest/033/LucKza003_03345#TEXT_LUCKZA003_03345_TODO_01", "hash": "1066C448D0104D11", "target": "Consegna il Liquore Potente all'Amministratore delle Catenarie" },
+    { "gameKey": "quest/033/LucKza003_03345#TEXT_LUCKZA003_03345_TODO_02", "hash": "1A9850946A6FF325", "target": "Parla con Darlfort" },
     { "gameKey": "quest/033/LucKza003_03345#TEXT_LUCKZA003_03345_DARLFORT_000_000", "hash": "0475B1638CDE8819", "target": "Buongiorno, <if(gnum4,signora,signore)>. Mi dispiace disturbare chi viene qui a bere, ma avreste il tempo di fare una consegna per me?" },
     { "gameKey": "quest/033/LucKza003_03345#TEXT_LUCKZA003_03345_DARLFORT_000_001", "hash": "78A9B1E3C7E07EA0", "target": "Proprio ieri è passato un cliente a chiedere un liquore particolarmente forte che serviamo qui. Non lo vedo spesso. Credo venga da fuori del Crystarium. Avevamo appena finito le scorte, ma gli ho detto che il fornitore ne avrebbe avuto dell'altro oggi." },
     { "gameKey": "quest/033/LucKza003_03345#TEXT_LUCKZA003_03345_DARLFORT_000_002", "hash": "D2DD29B555F2C09C", "target": "Mi ha detto che andava bene, ma che avrei dovuto consegnarlo al suo alloggio. Poi ha pagato in anticipo una somma piuttosto generosa... prima di bere più di sei pinte di birra in poco tempo e andarsene." },

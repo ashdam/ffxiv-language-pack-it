@@ -2,7 +2,7 @@
   "conversation": "quest/031/BanNam405_03113",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/031/BanNam405_03113#TEXT_BANNAM405_03113_SEQ_00", "hash": "EBD2F3778C4F4521", "target": "Seigetsu l'Illuminato è frustrato all'idea che chi lavora per lui debba mangiare e dormire." },
+    { "gameKey": "quest/031/BanNam405_03113#TEXT_BANNAM405_03113_SEQ_00", "hash": "EBD2F3778C4F4521", "target": "Seigetsu l'Illuminato è frustrato all'idea che chi lavora per lui debba mangiare e dormire.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, per proseguire dovrai usare la stessa classe o lo stesso job con cui hai accettato la missione." },
     { "gameKey": "quest/031/BanNam405_03113#TEXT_BANNAM405_03113_SEQ_01", "hash": "1578A36F49229F27", "target": "Parla con il Cuoco Namazu" },
     { "gameKey": "quest/031/BanNam405_03113#TEXT_BANNAM405_03113_SEQ_02", "hash": "1A6489B3BD73CB66", "target": "Consegna le provviste richieste al Cuoco Namazu" },
     { "gameKey": "quest/031/BanNam405_03113#TEXT_BANNAM405_03113_SEQ_03", "hash": "86B4C766051B3AA4", "target": "Riferisci a Seigetsu l'Illuminato" },
@@ -37,7 +37,7 @@
     { "gameKey": "quest/031/BanNam405_03113#TEXT_BANNAM405_03113_DAILYNAMAZUO03113_000_040", "hash": "F27AE8D3C0DF0552", "target": "\\<yawn> Oh, siete già di ritorno?" },
     { "gameKey": "quest/031/BanNam405_03113#TEXT_BANNAM405_03113_DAILYNAMAZUO03113_000_041", "hash": "2D399E00512A0E7C", "target": "Grazie! Mi avete risparmiato un sacco di duro lavoro, sì, sì!" },
     { "gameKey": "quest/031/BanNam405_03113#TEXT_BANNAM405_03113_DAILYNAMAZUO03113_000_042", "hash": "B68E47C057E8E9ED", "target": "Sapete, non è la prima volta che mangiamo i buuz. Una volta ne abbiamo comprati a Piazzamercato ed erano divini! Se quelli che prepareremo saranno buoni anche solo la metà, ci aspetta una vera delizia. Sì, sì!" },
-    { "gameKey": "quest/031/BanNam405_03113#TEXT_BANNAM405_03113_DAILYNAMAZUO03113_000_043", "hash": "540830F6927DEF17", "target": "Avevamo già provato a prepararli con carne di buzzfly, ma è stata una catastrofe! Molti di noi sono stati così male da non riuscire a muoversi per giorni. Speriamo che stavolta ci siano meno vittime. Sì, sì." },
+    { "gameKey": "quest/031/BanNam405_03113#TEXT_BANNAM405_03113_DAILYNAMAZUO03113_000_043", "hash": "540830F6927DEF17", "target": "Avevamo già provato a prepararli con carne di mosca ronzante, ma è stata una catastrofe! Molti di noi sono stati così male da non riuscire a muoversi per giorni. Speriamo che stavolta ci siano meno vittime. Sì, sì." },
     { "gameKey": "quest/031/BanNam405_03113#TEXT_BANNAM405_03113_DAILYNAMAZUO03113_000_044", "hash": "71831A0222C1D92B", "target": "Ho già provato a preparare una piccola quantità di buuz, ma l'accoglienza è stata... diciamo, tiepida nel migliore dei casi. A quanto pare, sono bravo a mangiarli, meno a cucinarli." },
     { "gameKey": "quest/031/BanNam405_03113#TEXT_BANNAM405_03113_DAILYNAMAZUO03113_000_045", "hash": "10D2A6FDF6301E84", "target": "Credo che chiederò qualche consiglio alla gente del posto prima di iniziare a cucinare. Se combino un pasticcio, non la finiranno più di rimproverarmi! Potreste dire a Seigetsu che torno presto?" },
     { "gameKey": "quest/031/BanNam405_03113#TEXT_BANNAM405_03113_DAILYNAMAZUO03113_000_046", "hash": "67E19724A40C4674", "target": "È insolito che Seigetsu si dia tanto da fare, o meglio, ordini a qualcun altro di darsi tanto da fare, per noi operai. Mi sa che ha un secondo fine. Sì, sì..." },

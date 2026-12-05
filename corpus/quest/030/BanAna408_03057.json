@@ -14,6 +14,6 @@
     { "gameKey": "quest/030/BanAna408_03057#TEXT_BANANA408_03057_BALOON_000_008", "hash": "7829726D87497EFE", "target": "\\<waaa> Basta..." },
     { "gameKey": "quest/030/BanAna408_03057#TEXT_BANANA408_03057_ESHANA_000_010", "hash": "F7C901E383541027", "target": "...Se ne sono andati? Non li avete... toccati, vero?" },
     { "gameKey": "quest/030/BanAna408_03057#TEXT_BANANA408_03057_ESHANA_000_011", "hash": "728B96F2B62EE339", "target": "Secondo le leggende delle Ananta, basssta sfiorare gli stracci di un bhoot per attirare una maledizione. I capelli si sciolgono, le sssquame marciscono e gli occhi diventano bianchi come il latte..." },
-    { "gameKey": "quest/030/BanAna408_03057#TEXT_BANANA408_03057_ESHANA_000_012", "hash": "0A0E467DF2F63C50", "target": "Noi teniamo alla bellezza più di ogni altra cosa. Ci viene la nausea al sssolo pensiero di quelle apparizioni pestilenziali. Grazie davvero per essservi assunti questo sgradevole compito." }
+    { "gameKey": "quest/030/BanAna408_03057#TEXT_BANANA408_03057_ESHANA_000_012", "hash": "0A0E467DF2F63C50", "target": "Noi teniamo alla bellezza più di ogni altra cosa. Ci viene la nausea al sssolo pensiero di quelle apparizioni pestilenziali. Grazie davvero per essservi <if(gnum4,assunta,assunto)> questo sgradevole compito." }
   ]
 }

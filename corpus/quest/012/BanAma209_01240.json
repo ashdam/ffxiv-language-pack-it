@@ -2,7 +2,7 @@
   "conversation": "quest/012/BanAma209_01240",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/012/BanAma209_01240#TEXT_BANAMA209_01240_SEQ_00", "hash": "DF4768716414DE08", "target": "Narujj Boh vuole approfittare del fatto che non hai l'aspetto di un'Amalj'aa." },
+    { "gameKey": "quest/012/BanAma209_01240#TEXT_BANAMA209_01240_SEQ_00", "hash": "DF4768716414DE08", "target": "Narujj Boh vuole approfittare del fatto che non hai l'aspetto di <if(gnum4,un'Amalj'aa,un Amalj'aa)>." },
     { "gameKey": "quest/012/BanAma209_01240#TEXT_BANAMA209_01240_SEQ_01", "hash": "D6C292587A03BD09", "target": "Narujj Boh sospetta che le casse sottratte da un incursore Amalj'aa a un mercante sfortunato fossero piene di cristalli. Parla con il mercante angosciato che riposa a est di Piccola Ala Mhigo e scopri cosa contenesse il carico rubato." },
     { "gameKey": "quest/012/BanAma209_01240#TEXT_BANAMA209_01240_SEQ_02", "hash": "97230F49B00BC8B3", "target": "Interroghi il mercante angosciato e scopri che il carico era davvero composto da un gran numero di cristalli. Raggiungi in fretta Zanr'ak, trova le scatole di cristalli rubate e ferma il ladro prima che consegni il grosso del bottino all'impaziente clero di Ifrit." },
     { "gameKey": "quest/012/BanAma209_01240#TEXT_BANAMA209_01240_SEQ_03", "hash": "B578F1536815068A", "target": "Hai recuperato tutte le scatole di cristalli. Torna dal mercante angosciato e restituiscigli il prezioso carico." },

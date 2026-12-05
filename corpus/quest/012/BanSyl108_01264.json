@@ -2,7 +2,7 @@
   "conversation": "quest/012/BanSyl108_01264",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/012/BanSyl108_01264#TEXT_BANSYL108_01264_SEQ_00", "hash": "8D095A97E2CB7041", "target": "Tonaxia ha disperatamente bisogno dell'aiuto di un avventuriero." },
+    { "gameKey": "quest/012/BanSyl108_01264#TEXT_BANSYL108_01264_SEQ_00", "hash": "8D095A97E2CB7041", "target": "Tonaxia ha disperatamente bisogno dell'aiuto di <if(gnum4,un'avventuriera,un avventuriero)>." },
     { "gameKey": "quest/012/BanSyl108_01264#TEXT_BANSYL108_01264_SEQ_01", "hash": "C94DA09CA3BC5010", "target": "La continua presenza dell'Impero Garleano nella foresta fa temere per la vita a Tonaxia e alle altre silfidi. Partecipa al FATE «<sheet(Fate,691,0)>» nella zona orientale del Canto dell'Allodola, poi consegna a Tonaxia la prova del tuo trionfo per tranquillizzare il suo povero cuore." },
     { "gameKey": "quest/012/BanSyl108_01264#TEXT_BANSYL108_01264_SEQ_02", "hash": "B6F313CFA7E05B5B", "target": "Tonaxia è profondamente colpita dal tuo trionfo sulla tecnologia imperiale e sembra ansiosa di condividerne la notizia con tutti a Piccolo Rifugio. Le silfidi non possono però ancora riposare tranquille e sarebbero molto rincuorate se ti fermassi fra loro ancora un po'." },
     { "gameKey": "quest/012/BanSyl108_01264#TEXT_BANSYL108_01264_TODO_00", "hash": "1A4D5F64FC8122C6", "target": "Partecipa al FATE «<sheet(Fate,691,0)>» e torna con la prova del trionfo" },
@@ -13,6 +13,6 @@
     { "gameKey": "quest/012/BanSyl108_01264#TEXT_BANSYL108_01264_TONAXIA_000_004", "hash": "3D676368E49F3728", "target": "Lo farai, vero? Riporta a questa qui un pezzo del gigante spinoso e rassicura queste qui: non c'è nulla da temere." },
     { "gameKey": "quest/012/BanSyl108_01264#TEXT_BANSYL108_01264_TONAXIA_000_020", "hash": "02CE61CF1ADD0942", "target": "Questa qui non sente più urti e fracassi. Questa qui osa sognare?" },
     { "gameKey": "quest/012/BanSyl108_01264#TEXT_BANSYL108_01264_TONAXIA_000_021", "hash": "E89DB527E8B42EAF", "target": "Cos'è questo? Hai fatto a pezzi il gigante spinoso?" },
-    { "gameKey": "quest/012/BanSyl108_01264#TEXT_BANSYL108_01264_TONAXIA_000_022", "hash": "1A9845E207935470", "target": "Questa qui ammira la tua forza! Questa qui deve mostrarla a tutti queste qui, far sapere a tutti che sei <if(gnum4,un'eroina,un eroe)> per queste qui!" }
+    { "gameKey": "quest/012/BanSyl108_01264#TEXT_BANSYL108_01264_TONAXIA_000_022", "hash": "1A9845E207935470", "target": "Questa qui ammira la tua forza! Questa qui deve mostrarla a tutte queste qui, far sapere a tutti che sei <if(gnum4,un'eroina,un eroe)> per queste qui!" }
   ]
 }
