@@ -2,7 +2,7 @@
   "conversation": "custom/008/CtsDdd2Entrance_00824",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "custom/008/CtsDdd2Entrance_00824#TEXT_CTSDDD2ENTRANCE_00824_KYUSEI_000_000", "hash": "F99FEAF996A037E2", "target": "Non vorrei sembrare scortese, ma preferisco non essere disturbato mentre sono di guardia. Proseguite pure, per favore." },
+    { "gameKey": "custom/008/CtsDdd2Entrance_00824#TEXT_CTSDDD2ENTRANCE_00824_KYUSEI_000_000", "hash": "F99FEAF996A037E2", "target": "Non vorrei sembrarvi scortese, ma preferisco che mi si lasci in pace quando sono di guardia. Proseguite, per favore." },
     { "gameKey": "custom/008/CtsDdd2Entrance_00824#TEXT_CTSDDD2ENTRANCE_00824_TEST_START_MENU_ENTER", "hash": "2A8F04BEDC2E897C", "target": "Entrare nel Pilastro dei Cieli" },
     { "gameKey": "custom/008/CtsDdd2Entrance_00824#TEXT_CTSDDD2ENTRANCE_00824_TEST_START_MENU_RESET", "hash": "1AB4BB5EF9C95CAD", "target": "Azzerare i progressi" },
     { "gameKey": "custom/008/CtsDdd2Entrance_00824#TEXT_CTSDDD2ENTRANCE_00824_TEST_START_MENU_BREAKUP", "hash": "E4B6280811880C4F", "target": "Sciogliere il gruppo fisso" },
@@ -14,13 +14,13 @@
     { "gameKey": "custom/008/CtsDdd2Entrance_00824#TEXT_CTSDDD2ENTRANCE_00824_TEST_ENTER_MENU_BACK", "hash": "E0D1F16F6BAAB32F", "target": "Indietro" },
     { "gameKey": "custom/008/CtsDdd2Entrance_00824#TEXT_CTSDDD2ENTRANCE_00824_TEST_ENTER_FIXED_Q", "hash": "6BB06E5F93277751", "target": "Vuoi davvero entrare con un gruppo fisso?" },
     { "gameKey": "custom/008/CtsDdd2Entrance_00824#TEXT_CTSDDD2ENTRANCE_00824_TEST_ENTER_MATCHING_Q", "hash": "A09DECE4B725335F", "target": "Vuoi davvero entrare con un gruppo abbinato?" },
-    { "gameKey": "custom/008/CtsDdd2Entrance_00824#TEXT_CTSDDD2ENTRANCE_00824_KYUSEI_000_010", "hash": "0830852EEAB9EB7F", "target": "Intendete entrare nel Pilastro dei Cieli <if(gnum4,da sola,da solo)>? Pur avendo sentito Rasho esaltare la vostra forza, temo che persino <if(gnum4,una guerriera,un guerriero)> del vostro calibro possa trovarsi in difficoltà. Non volete ripensarci?" },
+    { "gameKey": "custom/008/CtsDdd2Entrance_00824#TEXT_CTSDDD2ENTRANCE_00824_KYUSEI_000_010", "hash": "0830852EEAB9EB7F", "target": "Volete affrontare il Pilastro dei Cieli in solitaria? Rasho mi ha parlato della vostra forza, ma temo che la prova possa mettere in difficoltà anche chi ha il vostro valore. Non volete ripensarci?" },
     { "gameKey": "custom/008/CtsDdd2Entrance_00824#TEXT_CTSDDD2ENTRANCE_00824_TEST_ENTER_SOLO", "hash": "EFF75A83B523AB29", "target": "Vuoi davvero entrare <if(gnum4,da sola,da solo)>?" },
-    { "gameKey": "custom/008/CtsDdd2Entrance_00824#TEXT_CTSDDD2ENTRANCE_00824_ENTER_WHICH_Q", "hash": "8DC42BF03838C76D", "target": "Da quale piano vuoi entrare?" },
+    { "gameKey": "custom/008/CtsDdd2Entrance_00824#TEXT_CTSDDD2ENTRANCE_00824_ENTER_WHICH_Q", "hash": "8DC42BF03838C76D", "target": "Da quale piano vuoi partire?" },
     { "gameKey": "custom/008/CtsDdd2Entrance_00824#TEXT_CTSDDD2ENTRANCE_00824_ENTER_A1", "hash": "1E3548C78B830725", "target": "Primo piano." },
     { "gameKey": "custom/008/CtsDdd2Entrance_00824#TEXT_CTSDDD2ENTRANCE_00824_ENTER_A2", "hash": "127153C7FD192247", "target": "Ventunesimo piano." },
     { "gameKey": "custom/008/CtsDdd2Entrance_00824#TEXT_CTSDDD2ENTRANCE_00824_MIDDLE_TOP_MENU_NEXT", "hash": "319093A932A9CEB0", "target": "Procedere al piano successivo" },
-    { "gameKey": "custom/008/CtsDdd2Entrance_00824#TEXT_CTSDDD2ENTRANCE_00824_MIDDLE_TOP_MENU_EXPLAIN", "hash": "61DAB29668DF0876", "target": "Ripassare le regole del Pilastro dei Cieli" },
+    { "gameKey": "custom/008/CtsDdd2Entrance_00824#TEXT_CTSDDD2ENTRANCE_00824_MIDDLE_TOP_MENU_EXPLAIN", "hash": "61DAB29668DF0876", "target": "Consultare le regole del Pilastro dei Cieli" },
     { "gameKey": "custom/008/CtsDdd2Entrance_00824#TEXT_CTSDDD2ENTRANCE_00824_MIDDLE_Q", "hash": "0919EDA397A876EC", "target": "Vuoi procedere al piano successivo con il gruppo attuale?" }
   ]
 }

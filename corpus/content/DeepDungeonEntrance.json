@@ -2,8 +2,8 @@
   "conversation": "content/DeepDungeonEntrance",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_WOODWAILERCAPTAIN01556_000_000", "hash": "D014ACE05AE92DA2", "target": "Qui nel Velo Nero si è manifestata una grave minaccia alla pace e sono stato inviato per aiutare a respingerla. Che tu sia <if(gnum4,un'avventuriera,un avventuriero)> o meno, non permetterò a nessuno di intralciare il mio lavoro. Ora, per favore, passa oltre." },
-    { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_WOODWAILERCAPTAIN01556_000_020", "hash": "94081C319CE22A63", "target": "Per fortuna il curatore di quel luogo maledetto è stato tanto incauto da lasciare i suoi appunti dove potessimo trovarli. Forse ora scopriremo le sue vere intenzioni." },
+    { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_WOODWAILERCAPTAIN01556_000_000", "hash": "D014ACE05AE92DA2", "target": "Nel Velo Nero è emersa una grave minaccia alla pace e mi hanno mandato qui a dare man forte per debellarla. Che tu sia <if(gnum4,un'avventuriera,un avventuriero)> o meno, non permetterò a nessuno di intralciarmi. Ora va' per la tua strada, per favore." },
+    { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_WOODWAILERCAPTAIN01556_000_020", "hash": "94081C319CE22A63", "target": "Per fortuna il curatore di quel posto maledetto è stato tanto incauto da lasciare gli appunti dove potevamo trovarli. Forse ora capiremo che cosa aveva davvero in mente." },
     { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_TEST_START_MENU_ENTER", "hash": "0E9F6E2B592A8D03", "target": "Entrare nel Palazzo dei Morti" },
     { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_TEST_START_MENU_RESET", "hash": "448C64F2712A52D2", "target": "Azzerare i progressi" },
     { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_TEST_START_MENU_BREAKUP", "hash": "CF823ACE0A0CC271", "target": "Sciogliere il gruppo fisso" },
@@ -15,13 +15,13 @@
     { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_TEST_ENTER_MENU_BACK", "hash": "F8FF78A89E5500D5", "target": "Indietro" },
     { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_TEST_ENTER_FIXED_Q", "hash": "9717EDA02CF9E543", "target": "Vuoi davvero entrare con un gruppo fisso?" },
     { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_TEST_ENTER_MATCHING_Q", "hash": "D82C38775795779F", "target": "Vuoi davvero entrare con un gruppo abbinato?" },
-    { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_WOODWAILERCAPTAIN01556_000_050", "hash": "3B6A6705C2A6BF06", "target": "Vorresti entrare nelle rovine <if(gnum4,da sola,da solo)>!? La magia di quel luogo ti indebolirà, lasciandoti soltanto le armi eteriche dei Padjal ad aiutarti. E senza potenziarle, potrebbero non bastare nemmeno quelle." },
+    { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_WOODWAILERCAPTAIN01556_000_050", "hash": "3B6A6705C2A6BF06", "target": "Vuoi entrare nelle rovine <if(gnum4,da sola,da solo)>?! La magia di quel luogo ti indebolirà e potrai contare solo sulle armi eteriche dei Padjal. Se non le potenzi, potrebbero non bastare nemmeno quelle." },
     { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_TEST_ENTER_SOLO", "hash": "961F8DEAF4AE1813", "target": "Vuoi davvero entrare <if(gnum4,da sola,da solo)>?" },
-    { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_ENTER_WHICH_Q", "hash": "6AD3098BC292E991", "target": "Da quale piano vuoi entrare?" },
+    { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_ENTER_WHICH_Q", "hash": "6AD3098BC292E991", "target": "Da quale piano vuoi partire?" },
     { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_ENTER_A1", "hash": "86871B8987CFF941", "target": "Primo piano." },
     { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_ENTER_A2", "hash": "EF898B0134E39FDA", "target": "Cinquantunesimo piano." },
     { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_MIDDLE_TOP_MENU_NEXT", "hash": "C1961FE4F8B23484", "target": "Proseguire al piano successivo" },
-    { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_MIDDLE_TOP_MENU_EXPLAIN", "hash": "7CF79FB1F47EEFE7", "target": "Rivedere le regole del Palazzo dei Morti" },
-    { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_MIDDLE_Q", "hash": "583A07DCC20FA683", "target": "Procedere al piano successivo con il gruppo attuale?" }
+    { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_MIDDLE_TOP_MENU_EXPLAIN", "hash": "7CF79FB1F47EEFE7", "target": "Consultare le regole del Palazzo dei Morti" },
+    { "gameKey": "content/DeepDungeonEntrance#TEXT_DEEPDUNGEONENTRANCE_MIDDLE_Q", "hash": "583A07DCC20FA683", "target": "Vuoi passare al piano successivo con il gruppo attuale?" }
   ]
 }

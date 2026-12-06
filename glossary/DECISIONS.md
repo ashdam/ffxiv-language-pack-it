@@ -926,3 +926,9 @@ Forme confermate dall'utente, con riferimenti per identificare gli stessi refere
 
 - Decisione dell'utente del 5 dicembre 2026: l'isola Lap di Imbronciato = «Isola della Risacca», forma breve «Risacca» nell'elenco delle quattro isole. Sostituisce «Le Ginocchia» e il residuo inglese «Lap» per questa localita'. Fonti: PlaceName#3063.0/.2, Adventure#2162906.15, RegNor4Sullen_00589#SIGURTHUR_000_400 e LucKzj012_03575#ORTWIL_000_001. Esclusi azioni, giri di pista e Grembo della Sultana.
 - Riconciliazione CI del 5 dicembre 2026: applicati i nomi del catalogo corrente «Sommità delle Nuvole», «Acque Occidentali», «Cancello dell'Esarca», «Porta della Prima Vista», «Consolato Thavnairiano», «Tenuta dei Leveilleur», «Affari Mondani», «Calderone delle Fornaci», «Tenute di Boscoalto» e «Opera dei Muratori» ai riferimenti verificati della stessa localita'. La Corda Spezzata segue l'override di Severed String; il Sughero Galleggiante segue la decisione gia' registrata. La Spagirica resta l'infermeria, anche nei nomi di pazienti, chirurghi e volantini.
+
+- Decisione dell'utente del 6 dicembre 2026: nel parlato di Lalai, `Master Cocobuki` si rende **Mastro Cocobuki**. Riferimenti: `custom/000/JobDefBlm_00096#LALAI_000_170/#LALAI_000_176` e `quest/032/LucKbc007_03216#LALAI_000_220`.
+
+- Decisione dell'utente del 6 dicembre 2026: per H'naanza, `Forgemaster` si rende **Maestra di forgia**. Riferimenti: `custom/000/RegSeaArmGuild_00056#HNAANZA_000_2/#HNAANZA_000_161` e `custom/000/RegSeaBsnGuild_00055#BRITHAEL_000_5`.
+
+- Decisione dell'utente per il Banchetto: seguire la sorgente inglese in `RegSeaPvpColosseum_00102`. Il limite dei DPS a distanza è di 140 medaglie (`SYSTEM_100_039`, `3E7220FF5F5BC377`). A fine incontro si ricevono anche ESP PvE e Tavolette Allagane (`SYSTEM_000_32`, `AD3D31318F360F67`). La decisione riguarda queste due voci, che differiscono dalle versioni francese, giapponese e tedesca.

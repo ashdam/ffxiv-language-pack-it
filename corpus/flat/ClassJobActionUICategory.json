@@ -15,15 +15,15 @@
     { "gameKey": "ClassJobActionUICategory#10.0", "hash": "76D3368F54F23A04", "target": "Raccolta" },
     { "gameKey": "ClassJobActionUICategory#10.1", "hash": "40356ACA4E6C7BFD", "target": "" },
     { "gameKey": "ClassJobActionUICategory#11.0", "hash": "149D658A460ABABF", "target": "Collezionabili" },
-    { "gameKey": "ClassJobActionUICategory#11.1", "hash": "F565814B830BE076", "target": "Azioni usate appositamente per i collezionabili." },
+    { "gameKey": "ClassJobActionUICategory#11.1", "hash": "F565814B830BE076", "target": "Azioni specifiche per gli oggetti collezionabili." },
     { "gameKey": "ClassJobActionUICategory#12.0", "hash": "9349657119ECC13B", "target": "Altro" },
     { "gameKey": "ClassJobActionUICategory#12.1", "hash": "55F481FE49146A65", "target": "" },
     { "gameKey": "ClassJobActionUICategory#13.0", "hash": "52DF1323AA32C5A8", "target": "Pesca di Base" },
     { "gameKey": "ClassJobActionUICategory#13.1", "hash": "DA942319CFB7008A", "target": "" },
     { "gameKey": "ClassJobActionUICategory#14.0", "hash": "8148E51B8AE026D0", "target": "Preparazione" },
-    { "gameKey": "ClassJobActionUICategory#14.1", "hash": "42089076363A4084", "target": "Azioni usate prima del lancio della lenza." },
+    { "gameKey": "ClassJobActionUICategory#14.1", "hash": "42089076363A4084", "target": "Azioni da usare prima di lanciare la lenza." },
     { "gameKey": "ClassJobActionUICategory#15.0", "hash": "81E54246044D7C55", "target": "Ferrata ed Esche" },
-    { "gameKey": "ClassJobActionUICategory#15.1", "hash": "D559A0707BE74A6C", "target": "Azioni usate dopo il lancio della lenza." },
+    { "gameKey": "ClassJobActionUICategory#15.1", "hash": "D559A0707BE74A6C", "target": "Azioni da usare dopo aver lanciato la lenza." },
     { "gameKey": "ClassJobActionUICategory#16.0", "hash": "D37E6C9FAAA84875", "target": "Pesca Subacquea" },
     { "gameKey": "ClassJobActionUICategory#16.1", "hash": "46151AFD2E9647BF", "target": "" },
     { "gameKey": "ClassJobActionUICategory#17.0", "hash": "872B66B70C281CDF", "target": "Altro" },
@@ -35,6 +35,6 @@
     { "gameKey": "ClassJobActionUICategory#20.0", "hash": "81609F2E21EE50AB", "target": "Supporto alla Fabbricazione" },
     { "gameKey": "ClassJobActionUICategory#20.1", "hash": "4A7BF3973F8999C3", "target": "Azioni aggiuntive che influiscono sull'integrità o sui PC." },
     { "gameKey": "ClassJobActionUICategory#21.0", "hash": "44503C153CA7EBF8", "target": "Specialista" },
-    { "gameKey": "ClassJobActionUICategory#21.1", "hash": "011B60F694FE4AF8", "target": "Azioni disponibili quando si equipaggia un cristallo dell'anima da artigiano." }
+    { "gameKey": "ClassJobActionUICategory#21.1", "hash": "011B60F694FE4AF8", "target": "Azioni disponibili con un cristallo dell'anima da artigiano equipaggiato." }
   ]
 }

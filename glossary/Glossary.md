@@ -666,7 +666,7 @@ Per le etichette delle armi, *One<hex:021F0103>handed* e *Two<hex:021F0103>hande
 | Conquerer (weapon) | Conquistatore | Decisione dell'utente | Controllo automatico: suffisso equipaggiamento. Ascia da guerra da Marauder/Warrior (es. «Conquistatore», «Conquistatore logoro»). Riferimento: `items/item.json#7353:name`. |
 | Liberator (weapon) | Liberatore | Decisione dell'utente | Controllo automatico: suffisso equipaggiamento. Lancia da Dragoon (es. «Liberatore», «Liberatore logoro»). Riferimento: `items/item.json#7354:name`. |
 | Burtgang | Burtgang | Decisione dell'utente | Nome proprio mitologico di spada leggendaria di origine antico-nordica/germanica (*Þiðreks saga*), conservato invariato. Riferimento: `items/item.json#7351:name`. |
-| Lockbox (Eureka) | Forziere | Decisione dell'utente | Nome degli scrigni chiusi che si trovano nelle spedizioni Eureka; accordare al plurale «forzieri» e nei composti descrittivi. Riferimenti: `corpus/flat/Item.json#Item#17341.0:target`; `corpus/flat/Item.json#Item#17341.9:target`. |
+| Lockbox (Diadema ed Eureka) | Forziere | Item#17341, Item#22508 e decisione dell'utente per Eureka | Nome degli oggetti chiusi a chiave nel Diadema e nei composti delle spedizioni Eureka. Plurale: «forzieri». Nel Diadema, distinguere dagli scrigni d'oro, d'argento o di bronzo in cui si possono trovare. Fonti: Item#17341.0, Item#17341.8, Item#22508.0 e RegAbr2SkyIsland2Info_00389, voci SYSTEM_310_010–012. |
 
 
 

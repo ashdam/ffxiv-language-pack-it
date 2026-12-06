@@ -9,10 +9,10 @@
     { "gameKey": "BuddyAction#4.0", "hash": "5919370A9A35709A", "target": "Assetto Libero" },
     { "gameKey": "BuddyAction#4.1", "hash": "E8A1F913C9624B4D", "target": "Lascia che il compagno decida da sé come combattere." },
     { "gameKey": "BuddyAction#5.0", "hash": "86CAE1E6D82981EB", "target": "Assetto Difensivo" },
-    { "gameKey": "BuddyAction#5.1", "hash": "2DEAA1A243A80D34", "target": "Ordina al compagno di concentrarsi sulle manovre difensive e di usare solo le azioni apprese nell'albero delle abilità da <colortype(500)><edgecolortype(501)>Difensore<edgecolortype(0)><colortype(0)>." },
+    { "gameKey": "BuddyAction#5.1", "hash": "2DEAA1A243A80D34", "target": "Ordina al compagno di concentrarsi sulle manovre difensive e di usare solo le azioni apprese nel ramo <colortype(500)><edgecolortype(501)>Difensore<edgecolortype(0)><colortype(0)>." },
     { "gameKey": "BuddyAction#6.0", "hash": "C35F9B652673F5E0", "target": "Assetto Offensivo" },
-    { "gameKey": "BuddyAction#6.1", "hash": "5E170D01324DF5AD", "target": "Ordina al compagno di concentrarsi maggiormente sulle manovre offensive e di usare solo le azioni apprese nell'albero delle abilità da <colortype(500)><edgecolortype(501)>Assalitore<edgecolortype(0)><colortype(0)>." },
+    { "gameKey": "BuddyAction#6.1", "hash": "5E170D01324DF5AD", "target": "Ordina al compagno di dare la priorità all'attacco e di usare solo le azioni apprese nel ramo <colortype(500)><edgecolortype(501)>Assalitore<edgecolortype(0)><colortype(0)>." },
     { "gameKey": "BuddyAction#7.0", "hash": "CDCAC2D6347F885B", "target": "Assetto Curativo" },
-    { "gameKey": "BuddyAction#7.1", "hash": "CADFE26A2583C46F", "target": "Ordina al compagno di smettere di combattere e concentrarsi sulle cure, usando solo le azioni apprese nell'albero delle abilità da <colortype(500)><edgecolortype(501)>Curatore<edgecolortype(0)><colortype(0)>." }
+    { "gameKey": "BuddyAction#7.1", "hash": "CADFE26A2583C46F", "target": "Ordina al compagno di smettere di combattere per dedicarsi alle cure e usare solo le azioni apprese nel ramo <colortype(500)><edgecolortype(501)>Curatore<edgecolortype(0)><colortype(0)>." }
   ]
 }

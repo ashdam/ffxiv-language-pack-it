@@ -2,9 +2,9 @@
   "conversation": "custom/001/FesNyrSeaShogun2014_00147",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "custom/001/FesNyrSeaShogun2014_00147#TEXT_FESNYRSEASHOGUN2014_00147_REDGENERAL_000_000", "hash": "C9EBB475886520FC", "target": "Il Capodanno Celeste è una nuova possibilità, sì? Penso che sia come quel gioco: sasso, seta, artiglio." },
-    { "gameKey": "custom/001/FesNyrSeaShogun2014_00147#TEXT_FESNYRSEASHOGUN2014_00147_REDGENERAL_000_001", "hash": "CDDF1D10E8884BA6", "target": "La mano si alza, la mano fa delle forme, la mano vince, perde o pareggia. A ogni Capodanno Celeste, la mano si alza. La sorte, <if(gnum4,mia signora,mio signore)>, la sorte." },
-    { "gameKey": "custom/001/FesNyrSeaShogun2014_00147#TEXT_FESNYRSEASHOGUN2014_00147_REDGENERAL_000_010", "hash": "BB73236FABEAF31E", "target": "Avete perso il kabuto equino cremisi? A volte penso che non siate una persona molto sveglia." },
-    { "gameKey": "custom/001/FesNyrSeaShogun2014_00147#TEXT_FESNYRSEASHOGUN2014_00147_REDGENERAL_000_011", "hash": "2CD1DB7842551825", "target": "<if(gnum4,La mia signora,Il mio signore)> tira su col naso? Penso che averne un altro tra le mani asciugherà quelle lacrime." }
+    { "gameKey": "custom/001/FesNyrSeaShogun2014_00147#TEXT_FESNYRSEASHOGUN2014_00147_REDGENERAL_000_000", "hash": "C9EBB475886520FC", "target": "Il Capodanno Celeste è un'altra occasione, sì? Io penso a quel gioco. Sasso, seta, artiglio." },
+    { "gameKey": "custom/001/FesNyrSeaShogun2014_00147#TEXT_FESNYRSEASHOGUN2014_00147_REDGENERAL_000_001", "hash": "CDDF1D10E8884BA6", "target": "La mano si alza, la mano prende una forma, la mano vince, perde o pareggia. A ogni Capodanno Celeste la mano si alza. È la sorte, <if(gnum4,mia signora,mio signore)>, la sorte." },
+    { "gameKey": "custom/001/FesNyrSeaShogun2014_00147#TEXT_FESNYRSEASHOGUN2014_00147_REDGENERAL_000_010", "hash": "BB73236FABEAF31E", "target": "Avete perso il kabuto equino cremisi? A volte, penso che la prontezza d'ingegno non sia il vostro forte." },
+    { "gameKey": "custom/001/FesNyrSeaShogun2014_00147#TEXT_FESNYRSEASHOGUN2014_00147_REDGENERAL_000_011", "hash": "2CD1DB7842551825", "target": "<if(gnum4,Mia signora,Mio signore)>, tirate su col naso? Penso che un altro kabuto tra le mani vi asciugherà le lacrime." }
   ]
 }
