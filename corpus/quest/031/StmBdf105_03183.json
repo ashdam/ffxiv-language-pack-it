@@ -2,7 +2,7 @@
   "conversation": "quest/031/StmBdf105_03183",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/031/StmBdf105_03183#TEXT_STMBDF105_03183_SEQ_00", "hash": "7E52D05AA71248C2", "target": "Dopo aver sentito i folli piani dell'imperatore Varis, Lyse è pronta alla guerra." },
+    { "gameKey": "quest/031/StmBdf105_03183#TEXT_STMBDF105_03183_SEQ_00", "hash": "7E52D05AA71248C2", "target": "Dopo aver sentito i folli piani dell'Imperatore Varis, Lyse è pronta alla guerra." },
     { "gameKey": "quest/031/StmBdf105_03183#TEXT_STMBDF105_03183_SEQ_01", "hash": "7F3D18F32BFD34E9", "target": "È giunta l'ora della battaglia. Tu e i tuoi compagni vi dirigete verso la prima linea, all'Oscuro Ghimlyt, con un contingente di soldati Domani.<br><br>※Affronta l'Oscuro Ghimlyt con altri giocatori tramite la Ricerca Incarichi oppure con un gruppo di PNG tramite il Supporto Incarichi. Entrambi i sistemi sono accessibili dal menu principale e dall'ingresso della spedizione." },
     { "gameKey": "quest/031/StmBdf105_03183#TEXT_STMBDF105_03183_SEQ_02", "hash": "B42BA28A90E1A930", "target": "Ovunque regna il caos, mentre ti apri un varco combattendo nell'Oscuro Ghimlyt. L'Impero scaglia ondate di soldati contro di voi, ma le sue forze non bastano a fermarvi. Alla fine gli imperiali si danno precipitosamente alla ritirata." },
     { "gameKey": "quest/031/StmBdf105_03183#TEXT_STMBDF105_03183_SEQ_03", "hash": "209019B4B1EC565C", "target": "Stai per lanciarti all'inseguimento quando la voce misteriosa torna ad assalirvi. Appena il dolore si placa, trovi Alisaie esanime a terra." },
@@ -17,7 +17,7 @@
     { "gameKey": "quest/031/StmBdf105_03183#TEXT_STMBDF105_03183_Q1_100_002", "hash": "8DCEB36BC4B11BD6", "target": "Seguire il Combattente della Resistenza al Quartier Generale dell'Alleanza?" },
     { "gameKey": "quest/031/StmBdf105_03183#TEXT_STMBDF105_03183_HIEN_000_000", "hash": "A7ABF94F2677B3ED", "target": "Alisaie è in infermeria. Se solo potessimo fare di più per lei..." },
     { "gameKey": "quest/031/StmBdf105_03183#TEXT_STMBDF105_03183_RAUBAHN_000_010", "hash": "1BB7BC32BBE43B8B", "target": "Allora avete sbaragliato i Garleani? Ben fatto." },
-    { "gameKey": "quest/031/StmBdf105_03183#TEXT_STMBDF105_03183_RAUBAHN_000_011", "hash": "F9FBC818B9955BF4", "target": "Probabilmente volevano solo saggiare la nostra forza. Ora che l'imperatore è sceso in campo, non correranno rischi. Vorranno prendersi il tempo di logorare le nostre difese..." },
+    { "gameKey": "quest/031/StmBdf105_03183#TEXT_STMBDF105_03183_RAUBAHN_000_011", "hash": "F9FBC818B9955BF4", "target": "Probabilmente volevano solo saggiare la nostra forza. Ora che l'Imperatore è sceso in campo, non correranno rischi. Vorranno prendersi il tempo di logorare le nostre difese..." },
     { "gameKey": "quest/031/StmBdf105_03183#TEXT_STMBDF105_03183_RAUBAHN_000_012", "hash": "F60CF34358373317", "target": "Comunque, grazie a te e ai nostri alleati d'Oriente, abbiamo superato la prima prova. La linea ha tenuto." },
     { "gameKey": "quest/031/StmBdf105_03183#TEXT_STMBDF105_03183_RAUBAHN_000_013", "hash": "E7D32AC9EFFCE95F", "target": "Quanto ad Alisaie... be', è in buone mani all'infermeria." },
     { "gameKey": "quest/031/StmBdf105_03183#TEXT_STMBDF105_03183_YUGIRI_000_014", "hash": "C8B0D4A5BAFE1CF1", "target": "Mio signore, i cerusici hanno finito di visitare la signorina Alisaie. Come temevamo, è sprofondata in un sonno di cui non si vede la causa." },
@@ -34,7 +34,7 @@
     { "gameKey": "quest/031/StmBdf105_03183#TEXT_STMBDF105_03183_HOARYBOULDER_000_032", "hash": "0EDCC380EFA2AF90", "target": "Ocra e io prepareremo l'infermeria per il suo arrivo." },
     { "gameKey": "quest/031/StmBdf105_03183#TEXT_STMBDF105_03183_HOARYBOULDER_000_033", "hash": "D8984E69C914A3FE", "target": "Dobbiamo anche avvertire Tataru il prima possibile. \\<sigh> Se solo avessi qualche buona notizia da darle..." },
     { "gameKey": "quest/031/StmBdf105_03183#TEXT_STMBDF105_03183_HOARYBOULDER_000_034", "hash": "223DE2CC545D29B7", "target": "E riguarda anche voi, a dire il vero. Mi addolora dirvi che le condizioni degli Arconti sono immutate." },
-    { "gameKey": "quest/031/StmBdf105_03183#TEXT_STMBDF105_03183_HOARYBOULDER_000_035", "hash": "3A541E12A9888711", "target": "Coultenet, Krile e la maestra Matoya stanno ancora vagliando ogni possibilità. Purtroppo finora non hanno ottenuto risultati." },
+    { "gameKey": "quest/031/StmBdf105_03183#TEXT_STMBDF105_03183_HOARYBOULDER_000_035", "hash": "3A541E12A9888711", "target": "Coultenet, Krile e la Maestra Matoya stanno ancora vagliando ogni possibilità. Purtroppo finora non hanno ottenuto risultati." },
     { "gameKey": "quest/031/StmBdf105_03183#TEXT_STMBDF105_03183_HOARYBOULDER_000_036", "hash": "9B06EC0F6DADAC5B", "target": "Abbiamo ancora motivo di sperare. Voi siete <if(gnum4,sana e salva,sano e salvo)>, dopotutto. Sarete <if(gnum4,stanca,stanco)> per il viaggio. Riposate, <if(gnum4,amica mia,amico mio)>. Lasciate che alle preoccupazioni pensiamo noi, almeno per ora." },
     { "gameKey": "quest/031/StmBdf105_03183#TEXT_STMBDF105_03183_SYSTEM_100_040", "hash": "217900CB51057E6D", "target": "Nel frattempo, al confine di Ala Mhigo..." }
   ]
