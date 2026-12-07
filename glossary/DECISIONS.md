@@ -897,7 +897,7 @@ Forme confermate dall'utente, con riferimenti per identificare gli stessi refere
 | Feral soul / philosopher's carrot | anima ferina / carota filosofale | InstanceContentTextData#40324, Balloon#6695 |
 | Dagon | i dagon | NpcYell#8323, FateEvent#475.58/#477.56 |
 | Wartfish / true griffin | Pesce Verruca / Grifone Puro | FishParameter#690.0, DefaultTalk#594796.20 |
-| Master Recipes / rail | Ricette Magistrali / porciglione | DefaultTalk#595258.21/#595520.20 |
+| Master Recipes / rail | Ricette Magistrali / rallo | DefaultTalk#595258.21/#595520.20 |
 | Altri nomi narrativi | Lupi dell'Ombra, Ape Regina, pane di Mervyn, bruciatore etereo | PlaceName#3058.0, DefaultTalk#595464.20, AktKla305_04150, DefaultTalk#599369.21 |
 | Retelling | Nuova Narrazione | Addon#13557 |
 | Eureka | il mneme, i mnemi / pannello magia | Addon#11647/#11649, banner 120639 |
