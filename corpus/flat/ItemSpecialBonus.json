@@ -9,7 +9,7 @@
     { "gameKey": "ItemSpecialBonus#8.0", "hash": "9CA174E92CF97C17", "target": "Effetto nelle Aree di Salva la Regina:" },
     { "gameKey": "ItemSpecialBonus#9.0", "hash": "D0F9A2D5095C356B", "target": "Effetto nella Falce Occulta:" },
     { "gameKey": "ItemSpecialBonus#10.0", "hash": "0CB4D60E10EF51DD", "target": "Bonus di set nella Falce Occulta: " },
-    { "gameKey": "ItemSpecialBonus#10.1", "hash": "3389699036C2B153", "target": "Richiede di Equipaggiare <num(lnum1)> <if([lnum1==1],Pezzo,Pezzi)> del Set" },
+    { "gameKey": "ItemSpecialBonus#10.1", "hash": "3389699036C2B153", "target": "Richiede <num(lnum1)> <if([lnum1==1],pezzo equipaggiato,pezzi equipaggiati)> del set" },
     { "gameKey": "ItemSpecialBonus#11.0", "hash": "13B9DD68DC2303A6", "target": "Effetto del Crogiolo:" }
   ]
 }

@@ -12717,7 +12717,7 @@
     { "gameKey": "Addon#15103", "hash": "2911E2528869076C", "target": "Raccogli <ennoun(Item,3,lnum1,2,1)>" },
     { "gameKey": "Addon#15104", "hash": "7D0297CBFEA4E04C", "target": "Programma della Bottega" },
     { "gameKey": "Addon#15105", "hash": "F3164A43C39A5D20", "target": "" },
-    { "gameKey": "Addon#15106", "hash": "4412D21F207513F8", "target": "Groove: <num(lnum1)>/<num(lnum2)>" },
+    { "gameKey": "Addon#15106", "hash": "4412D21F207513F8", "target": "Slancio: <num(lnum1)>/<num(lnum2)>" },
     { "gameKey": "Addon#15107", "hash": "E493EB1DB9C020D3", "target": "Stagione Attuale" },
     { "gameKey": "Addon#15108", "hash": "8DF0D831D4912413", "target": "Prossima Stagione" },
     { "gameKey": "Addon#15109", "hash": "7371940C705B0FBE", "target": "Inizio ciclo: <settime(lnum2)><if(t_hour,<switch(t_hour,1,2,3,4,5,6,7,8,9,10,11,12,1,2,3,4,5,6,7,8,9,10,11)>,12)>:<sec(t_min)> <if([t_hour>=12],p.m.,a.m.)> <if([gnum77==3],<num(t_day)>/<num(t_mon)>/<num(t_year)>,<num(t_mon)>/<num(t_day)>/<num(t_year)>)>" },

@@ -783,7 +783,7 @@ Catalogo integrale: `data/translations/world/placename.json`. Cercare il nome in
 | Dragonsong War | Guerra del Canto dei Draghi | Decisione dell'utente | Nome del conflitto ishgardiano; uniformare nei titoli e nella prosa riferiti allo stesso evento. Riferimenti: `corpus/flat/InstanceContentTextData.json#InstanceContentTextData#32621:target`; `corpus/flat/OpenContentCandidateName.json#OpenContentCandidateName#33:target`. |
 | The World of Darkness | Il Mondo dell'Oscurità | `corpus/flat/GimmickBill.json#GimmickBill#60:target` | Nome del Tredicesimo; varianti ammesse in prosa: «Mondo delle Tenebre». |
 | The Battlehall | La Sala d'Armi | `corpus/flat/CustomTalk.json#CustomTalk#721265.64:target` | Nome del luogo; varianti ammesse in prosa: «Sala dei Duelli». |
-| The Scholar | Erudito | `corpus/flat/OmikujiGuidance.json#OmikujiGuidance#2501.2:target` | In questi testi indica l'archetipo del saggio; non il Job. Varianti ammesse in prosa: «studioso». |
+| The Scholar | Lo Studioso | `corpus/flat/OmikujiGuidance.json#OmikujiGuidance#2501.2:target`, `#4504.2` | Epitteto di Thaliak. In prosa, scrivere l'articolo in minuscolo. |
 | The Scholar | Lo Studioso | `corpus/flat/PlaceName.json#PlaceName#3826.0:target` | Nome del landmark di Thaliak nello Scholar's Harbor; variante approvata per il nome del luogo. |
 | Hair Raid | Incursione dei Capelli | `corpus/flat/Action.json#Action#30076:target` | Nome di un'azione; variante ammessa in prosa: «Assalto di Capelli». |
 | Wanderlust | Sete di Viaggio | `data/translations/world/placename.json#2960:translation` | Nome proprio; variante ammessa per il compagno: «Spirito Vagabondo». Fonte corretta; PlaceName#2150 è «Singularity Reactor». |

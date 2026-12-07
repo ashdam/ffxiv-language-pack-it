@@ -2,16 +2,16 @@
   "conversation": "custom/007/RegUni5ReahTahra_00758",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "custom/007/RegUni5ReahTahra_00758#TEXT_REGUNI5REAHTAHRA_00758_FOHLOLOH_000_000", "hash": "4EF319EC0377C078", "target": "Mmm... Tu non sei come gli altri. Questo luogo non ti si addice. Non trattenerti troppo..." },
+    { "gameKey": "custom/007/RegUni5ReahTahra_00758#TEXT_REGUNI5REAHTAHRA_00758_FOHLOLOH_000_000", "hash": "4EF319EC0377C078", "target": "Mmm... Non sei come gli altri. Questo luogo mal ti si addice. Non indugiare..." },
     { "gameKey": "custom/007/RegUni5ReahTahra_00758#TEXT_REGUNI5REAHTAHRA_00758_Q1_000_000", "hash": "A818851C1A05B343", "target": "Cosa vuoi chiedere?" },
     { "gameKey": "custom/007/RegUni5ReahTahra_00758#TEXT_REGUNI5REAHTAHRA_00758_A1_000_001", "hash": "039714A98773476D", "target": "Chi sei?" },
     { "gameKey": "custom/007/RegUni5ReahTahra_00758#TEXT_REGUNI5REAHTAHRA_00758_A1_000_002", "hash": "05DF2C9C62F54B9F", "target": "Che posto è questo?" },
     { "gameKey": "custom/007/RegUni5ReahTahra_00758#TEXT_REGUNI5REAHTAHRA_00758_A1_000_003", "hash": "2710AA1A4E02777D", "target": "Niente." },
-    { "gameKey": "custom/007/RegUni5ReahTahra_00758#TEXT_REGUNI5REAHTAHRA_00758_FOHLOLOH_000_010", "hash": "7482F8F9E12F5454", "target": "Narrare la mia storia non ne muta il corso. Sapere che i miei simili un tempo dominavano questi cieli farà tornare il nostro regno? Vantarmi di aver primeggiato fra i cacciatori riporterà in vita i compagni che ho deluso?" },
-    { "gameKey": "custom/007/RegUni5ReahTahra_00758#TEXT_REGUNI5REAHTAHRA_00758_FOHLOLOH_000_011", "hash": "8BCEEB7CF150761B", "target": "No. Un tempo vivevo, e ora attendo l'oblio che si avvicina. Nient'altro." },
-    { "gameKey": "custom/007/RegUni5ReahTahra_00758#TEXT_REGUNI5REAHTAHRA_00758_FOHLOLOH_000_020", "hash": "472F31F90B2691E6", "target": "Questo? Non è la nostra casa. Nella nostra casa giunsero i demoni di metallo e la privarono di vita e gioia." },
-    { "gameKey": "custom/007/RegUni5ReahTahra_00758#TEXT_REGUNI5REAHTAHRA_00758_FOHLOLOH_000_021", "hash": "96AF541268040039", "target": "Queste sono soltanto ossa, e fra esse riposiamo le ali per sempre." },
-    { "gameKey": "custom/007/RegUni5ReahTahra_00758#TEXT_REGUNI5REAHTAHRA_00758_FOHLOLOH_000_022", "hash": "74C5A2A7DEF66970", "target": "Lasciaci ora al nostro lutto, <if(gnum4,viaggiatrice,viaggiatore)>. Non troverai conforto qui." },
-    { "gameKey": "custom/007/RegUni5ReahTahra_00758#TEXT_REGUNI5REAHTAHRA_00758_FOHLOLOH_000_023", "hash": "9CCF816D3BF44714", "target": "Eppure ora avverto un fremito... Passioni che non dovrebbero più vivere in questa tomba..." }
+    { "gameKey": "custom/007/RegUni5ReahTahra_00758#TEXT_REGUNI5REAHTAHRA_00758_FOHLOLOH_000_010", "hash": "7482F8F9E12F5454", "target": "Narrare la mia storia non ne muta il corso. Sapere che la mia stirpe un tempo regnava su questi cieli farà risorgere il nostro regno? Vantarmi d'aver primeggiato fra i cacciatori ridarà vita ai compagni che non seppi salvare?" },
+    { "gameKey": "custom/007/RegUni5ReahTahra_00758#TEXT_REGUNI5REAHTAHRA_00758_FOHLOLOH_000_011", "hash": "8BCEEB7CF150761B", "target": "No. Un tempo vivevo. Ora attendo l'oblio che s'avvicina. Null'altro." },
+    { "gameKey": "custom/007/RegUni5ReahTahra_00758#TEXT_REGUNI5REAHTAHRA_00758_FOHLOLOH_000_020", "hash": "472F31F90B2691E6", "target": "Qui? Questa non è la nostra dimora. I demoni di metallo piombarono sulla nostra terra e la spogliarono d'ogni vita e gioia." },
+    { "gameKey": "custom/007/RegUni5ReahTahra_00758#TEXT_REGUNI5REAHTAHRA_00758_FOHLOLOH_000_021", "hash": "96AF541268040039", "target": "Queste non sono che ossa. Fra esse riposeranno in eterno le nostre ali." },
+    { "gameKey": "custom/007/RegUni5ReahTahra_00758#TEXT_REGUNI5REAHTAHRA_00758_FOHLOLOH_000_022", "hash": "74C5A2A7DEF66970", "target": "Lasciaci al nostro lutto, <if(gnum4,viaggiatrice,viaggiatore)>. Qui non troverai conforto." },
+    { "gameKey": "custom/007/RegUni5ReahTahra_00758#TEXT_REGUNI5REAHTAHRA_00758_FOHLOLOH_000_023", "hash": "9CCF816D3BF44714", "target": "Eppure avverto un fremito... Passioni che non dovrebbero più ardere in questa tomba..." }
   ]
 }
