@@ -2,8 +2,8 @@
   "conversation": "custom/009/FesEst2026Entrance_00960",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "custom/009/FesEst2026Entrance_00960#TEXT_FESEST2026ENTRANCE_00960_ENTRANCEMAN0960_000_000", "hash": "6E075703A3B39EC6", "target": "Con la benedizione di Nonotta, vi porteremo all'arena in un attimo." },
-    { "gameKey": "custom/009/FesEst2026Entrance_00960#TEXT_FESEST2026ENTRANCE_00960_ENTRANCEMAN0960_000_001", "hash": "E1E012D61339EA46", "target": "Quando sarete <if(gnum4,pronta,pronto)>, vi accompagnerò all'arena delle uova. Per qualunque altro aiuto, chiedete pure." },
+    { "gameKey": "custom/009/FesEst2026Entrance_00960#TEXT_FESEST2026ENTRANCE_00960_ENTRANCEMAN0960_000_000", "hash": "6E075703A3B39EC6", "target": "Con il benestare di Nonotta, possiamo accompagnarvi all'arena in un batter d'occhio." },
+    { "gameKey": "custom/009/FesEst2026Entrance_00960#TEXT_FESEST2026ENTRANCE_00960_ENTRANCEMAN0960_000_001", "hash": "E1E012D61339EA46", "target": "Quando sarete <if(gnum4,pronta,pronto)>, vi accompagnerò all'arena delle uova. Se posso fare altro per voi, chiedete pure." },
     { "gameKey": "custom/009/FesEst2026Entrance_00960#TEXT_FESEST2026ENTRANCE_00960_SYSTEM_000_002", "hash": "F686E42A50A91EEE", "target": "Per proseguire questa missione, devi prima completare quattro livelli di Pulizie di Primavera." },
     { "gameKey": "custom/009/FesEst2026Entrance_00960#TEXT_FESEST2026ENTRANCE_00960_SYSTEM_000_003", "hash": "D03644A3BC0E5FF5", "target": "Per saperne di più sulle Pulizie di Primavera, parla con l'addetta all'accoglienza." },
     { "gameKey": "custom/009/FesEst2026Entrance_00960#TEXT_FESEST2026ENTRANCE_00960_Q1_000_000", "hash": "CA55323203D8EB0C", "target": "Cosa vuoi fare?" },
@@ -11,7 +11,7 @@
     { "gameKey": "custom/009/FesEst2026Entrance_00960#TEXT_FESEST2026ENTRANCE_00960_A1_000_001", "hash": "93B33CAA420CEAFE", "target": "Partecipare alle Pulizie di Primavera." },
     { "gameKey": "custom/009/FesEst2026Entrance_00960#TEXT_FESEST2026ENTRANCE_00960_A1_000_002", "hash": "3450EAFA319C5D4B", "target": "Informarsi sulle Pulizie di Primavera." },
     { "gameKey": "custom/009/FesEst2026Entrance_00960#TEXT_FESEST2026ENTRANCE_00960_A1_000_003", "hash": "0B819579CCCC2A00", "target": "Niente." },
-    { "gameKey": "custom/009/FesEst2026Entrance_00960#TEXT_FESEST2026ENTRANCE_00960_TALK_SYSTEM_000_010", "hash": "842F155FD66603CA", "target": "Prima di partecipare alle Pulizie di Primavera, devi annullare le iscrizioni in attesa nella Ricerca Incarichi e le richieste di reclutamento, e lasciare il gruppo di cui fai parte." },
+    { "gameKey": "custom/009/FesEst2026Entrance_00960#TEXT_FESEST2026ENTRANCE_00960_TALK_SYSTEM_000_010", "hash": "842F155FD66603CA", "target": "Prima di partecipare alle Pulizie di Primavera, annulla le iscrizioni in coda nella Ricerca Incarichi e gli eventuali reclutamenti in corso. Se sei in un gruppo, lascialo." },
     { "gameKey": "custom/009/FesEst2026Entrance_00960#TEXT_FESEST2026ENTRANCE_00960_TALK_SYSTEM_000_015", "hash": "F876E11541BEC214", "target": "Il tuo inventario è pieno, quindi potresti non ricevere tutte le ricompense." },
     { "gameKey": "custom/009/FesEst2026Entrance_00960#TEXT_FESEST2026ENTRANCE_00960_INVENTORYMAX_CONFIRM", "hash": "CBA41C8D0D38E658", "target": "Partecipare comunque alle Pulizie di Primavera?" }
   ]

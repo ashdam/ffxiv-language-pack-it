@@ -2,7 +2,7 @@
   "conversation": "system/ExitRange",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "system/ExitRange#TEXT_EXITRANGE_DISMOUNT_Q", "hash": "E768A4BF79181EB2", "target": "Non puoi proseguire oltre mentre sei in sella. Scendere dalla cavalcatura?" },
+    { "gameKey": "system/ExitRange#TEXT_EXITRANGE_DISMOUNT_Q", "hash": "E768A4BF79181EB2", "target": "Non puoi proseguire in sella. Scendere dalla cavalcatura?" },
     { "gameKey": "system/ExitRange#TEXT_EXITRANGE_DISMOUNT_YES", "hash": "EA729A1BE3C8637A", "target": "Sì" },
     { "gameKey": "system/ExitRange#TEXT_EXITRANGE_DISMOUNT_NO", "hash": "91EF85A20BF2ABA1", "target": "Non ancora" },
     { "gameKey": "system/ExitRange#TEXT_EXITRANGE_EXITCONTENT_Q", "hash": "5E95B22A3BB81746", "target": "Se lasci quest'area, abbandonerai l'incarico in corso. Vuoi procedere?" },

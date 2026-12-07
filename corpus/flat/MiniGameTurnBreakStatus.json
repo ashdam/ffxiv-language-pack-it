@@ -7,12 +7,12 @@
     { "gameKey": "MiniGameTurnBreakStatus#2.4", "hash": "AF620727BC3623FF", "target": "Rinascita" },
     { "gameKey": "MiniGameTurnBreakStatus#2.5", "hash": "E15663CC428D2C8E", "target": "Rinascita\nRianimazione automatica in caso di KO." },
     { "gameKey": "MiniGameTurnBreakStatus#3.4", "hash": "D0B4850CE3DCEFBA", "target": "Levitazione" },
-    { "gameKey": "MiniGameTurnBreakStatus#3.5", "hash": "E68579B28304B9C5", "target": "Levitazione\nSospensione da terra e immunità agli effetti del pavimento." },
+    { "gameKey": "MiniGameTurnBreakStatus#3.5", "hash": "E68579B28304B9C5", "target": "Levitazione\nFluttui e sei immune agli effetti a terra." },
     { "gameKey": "MiniGameTurnBreakStatus#4.4", "hash": "21EC0F62C31EA6B8", "target": "Veleno" },
     { "gameKey": "MiniGameTurnBreakStatus#4.5", "hash": "C8B702ED0AEDACCF", "target": "Veleno\nLe tossine infliggono danni all'inizio di ogni turno." },
     { "gameKey": "MiniGameTurnBreakStatus#5.4", "hash": "E3B24BE8A6B31EDE", "target": "Sentenza" },
-    { "gameKey": "MiniGameTurnBreakStatus#5.5", "hash": "13BD7F6792C80B53", "target": "Sentenza\nMorte certa quando il contatore raggiunge zero. L'effetto può essere rimosso solo sconfiggendo il nemico che lo ha inflitto." },
+    { "gameKey": "MiniGameTurnBreakStatus#5.5", "hash": "13BD7F6792C80B53", "target": "Sentenza\nVai KO quando il conto alla rovescia arriva a zero. Per annullare l'effetto devi sconfiggere il nemico che te l'ha inflitto." },
     { "gameKey": "MiniGameTurnBreakStatus#6.4", "hash": "BD7B3D05E4E87B58", "target": "Immobilità" },
-    { "gameKey": "MiniGameTurnBreakStatus#6.5", "hash": "2C29B4B76BADBF29", "target": "Immobilità\nImpossibilità di muoversi." }
+    { "gameKey": "MiniGameTurnBreakStatus#6.5", "hash": "2C29B4B76BADBF29", "target": "Immobilità\nNon puoi muoverti." }
   ]
 }
