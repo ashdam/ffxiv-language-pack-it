@@ -9,9 +9,9 @@
     { "gameKey": "quest/004/SubSea053_00465#TEXT_SUBSEA053_00465_TODO_00", "hash": "2BCF67F06A8DB6CE", "target": "Parla con i braccianti sfaccendati" },
     { "gameKey": "quest/004/SubSea053_00465#TEXT_SUBSEA053_00465_TODO_01", "hash": "2F33EF7FDAFF24B3", "target": "Fai rapporto a Staelwyrn" },
     { "gameKey": "quest/004/SubSea053_00465#TEXT_SUBSEA053_00465_SYSTEM_100_000", "hash": "B5DC65C6A6DED98E", "target": "Per accettare questa missione devi abbandonare la missione dello scenario principale in corso. Apri la voce corrispondente nel Diario o nella Lista degli Incarichi e seleziona «Abbandona»." },
-    { "gameKey": "quest/004/SubSea053_00465#TEXT_SUBSEA053_00465_STAELWYRN_000_1", "hash": "A775F13CA877CD8E", "target": "Quel bradipo di mare di Sevrin e i suoi compari! Mai presenti quando c'è da lavorare!" },
-    { "gameKey": "quest/004/SubSea053_00465#TEXT_SUBSEA053_00465_STAELWYRN_000_2", "hash": "BB4D582C61025444", "target": "Assolderei piuttosto <italic(1)>te<italic(0)> per concludere qualcosa, ma così quei farabutti non imparerebbero mai." },
-    { "gameKey": "quest/004/SubSea053_00465#TEXT_SUBSEA053_00465_STAELWYRN_000_3", "hash": "C8A9EFBB57CC8AE4", "target": "Radunali e digli che Staelwyrn vuole scambiare due parole... E non accettare un no!" },
+    { "gameKey": "quest/004/SubSea053_00465#TEXT_SUBSEA053_00465_STAELWYRN_000_1", "hash": "A775F13CA877CD8E", "target": "Quel bradipo di mare di Sevrin e i suoi compari! Mai che si facciano vedere quando c'è da lavorare!" },
+    { "gameKey": "quest/004/SubSea053_00465#TEXT_SUBSEA053_00465_STAELWYRN_000_2", "hash": "BB4D582C61025444", "target": "Farei prima ad assoldare <italic(1)>te<italic(0)> pur di concludere qualcosa, ma così quei farabutti non imparerebbero mai." },
+    { "gameKey": "quest/004/SubSea053_00465#TEXT_SUBSEA053_00465_STAELWYRN_000_3", "hash": "C8A9EFBB57CC8AE4", "target": "Radunali e di' loro che Staelwyrn vuole scambiare due parole... E non accettare un no come risposta!" },
     { "gameKey": "quest/004/SubSea053_00465#TEXT_SUBSEA053_00465_SEVRIN_000_11", "hash": "90E57DBC3F53ED6E", "target": "Sì, sono Sevrin. Adesso fai da <if(gnum4,fattorina,fattorino)> per il vecchio?" },
     { "gameKey": "quest/004/SubSea053_00465#TEXT_SUBSEA053_00465_SEVRIN_000_12", "hash": "47F778DB0B194364", "target": "Di' al mio <italic(1)>caro<italic(0)> vecchio capitano di non farsela sotto. Arrivo." },
     { "gameKey": "quest/004/SubSea053_00465#TEXT_SUBSEA053_00465_SEVRIN_000_13", "hash": "9A173C3A53A99588", "target": "Oh, e tanto per capirci: quelli di terraferma non mi piacciono. Ritrova il chocobo che ti ha portato qui e levati di torno." },
@@ -29,14 +29,14 @@
     { "gameKey": "quest/004/SubSea053_00465#TEXT_SUBSEA053_00465_Q3_000_1", "hash": "05CBE77D5B2DD04D", "target": "Cosa ha mangiato a colazione?" },
     { "gameKey": "quest/004/SubSea053_00465#TEXT_SUBSEA053_00465_A3_000_1", "hash": "9FC45B7EC820C9DF", "target": "Legnetti impanati." },
     { "gameKey": "quest/004/SubSea053_00465#TEXT_SUBSEA053_00465_A3_000_2", "hash": "0CDF4D00FFB218AA", "target": "Tonno del Mare di Cenere." },
-    { "gameKey": "quest/004/SubSea053_00465#TEXT_SUBSEA053_00465_SOZAIRARZAI_000_43", "hash": "412217203E1E9454", "target": "Ma... Per gli dèi, come lo sai!? È l'alito, vero? Probabilmente puzza di legno quanto quella roba sapeva di legno... Ma so perché sei qui. \\<sigh> Preferirei mangiare qualcosa di vero, ma non ignoro una chiamata del capitano." },
+    { "gameKey": "quest/004/SubSea053_00465#TEXT_SUBSEA053_00465_SOZAIRARZAI_000_43", "hash": "412217203E1E9454", "target": "Ma... Per gli dèi, come lo sai!? È l'alito, vero? Probabilmente puzza di legno quanto quella roba sapeva di legno... Ma so perché sei qui. \\<sigh> Vorrei tanto mettere sotto i denti del cibo vero, ma non sono tipo da ignorare una chiamata del capitano." },
     { "gameKey": "quest/004/SubSea053_00465#TEXT_SUBSEA053_00465_WAUTER_000_51", "hash": "B34FB52E3415828C", "target": "Lavoro? Ah! Come faccio, con le mani impegnate a sollevare questo boccale? Scommetterei il mio ultimo gil che non indovini cosa bevo." },
     { "gameKey": "quest/004/SubSea053_00465#TEXT_SUBSEA053_00465_Q4_000_1", "hash": "8E6DB2ECA8035D2F", "target": "Cosa pensi che ci sia nel boccale?" },
     { "gameKey": "quest/004/SubSea053_00465#TEXT_SUBSEA053_00465_A4_000_1", "hash": "50B5E7757A1BF1F4", "target": "Acqua da porci." },
     { "gameKey": "quest/004/SubSea053_00465#TEXT_SUBSEA053_00465_A4_000_2", "hash": "2331E498C0A7950B", "target": "Vino da porci." },
-    { "gameKey": "quest/004/SubSea053_00465#TEXT_SUBSEA053_00465_WAUTER_000_53", "hash": "5616AD9C5306E21B", "target": "Be', sul «da porci» ci hai preso. <italic(1)>Forse<italic(0)> una giornata a sgobbare per Staelwyrn varrebbe la pena, se mi procurasse del vero grog." },
+    { "gameKey": "quest/004/SubSea053_00465#TEXT_SUBSEA053_00465_WAUTER_000_53", "hash": "5616AD9C5306E21B", "target": "Be', sul «da porci» ci hai preso. <italic(1)>Forse<italic(0)> varrebbe pure la pena di sgobbare un giorno per Staelwyrn, se bastasse a procurarmi del vero grog." },
     { "gameKey": "quest/004/SubSea053_00465#TEXT_SUBSEA053_00465_STAELWYRN_000_61", "hash": "648823ED649CCE2A", "target": "Continui a stupirmi, <if(gnum4,ragazza,ragazzo)>. Sono tornati tutti tranne Sevrin." },
     { "gameKey": "quest/004/SubSea053_00465#TEXT_SUBSEA053_00465_STAELWYRN_000_62", "hash": "25E7BEE21E18AB8E", "target": "Non è colpa tua se è sgusciato via. Quel verme mi è scivolato fra le dita più volte di quante sappia contare." },
-    { "gameKey": "quest/004/SubSea053_00465#TEXT_SUBSEA053_00465_STAELWYRN_000_63", "hash": "E06BC1794C85D77F", "target": "Ma ti assicuro che la prossima volta lo pianterò nella terra, dove devono stare i vermi come lui." }
+    { "gameKey": "quest/004/SubSea053_00465#TEXT_SUBSEA053_00465_STAELWYRN_000_63", "hash": "E06BC1794C85D77F", "target": "Ma ti assicuro che la prossima volta lo ficco dritto sottoterra, dove devono stare i vermi come lui." }
   ]
 }

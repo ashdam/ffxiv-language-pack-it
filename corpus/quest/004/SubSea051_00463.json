@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/004/SubSea051_00463#TEXT_SUBSEA051_00463_SEQ_00", "hash": "B923F4E4C9C7936D", "target": "Staelwyrn, proprietario delle Fattorie di Guado d'Estate, vuole ispezionare il tuo equipaggiamento per valutare se puoi affrontare i compiti che ha in mente." },
-    { "gameKey": "quest/004/SubSea051_00463#TEXT_SUBSEA051_00463_SEQ_01", "hash": "BA6BEF58B4A8AC36", "target": "Per ricevere incarichi da Staelwyrn, devi procurarti un equipaggiamento rispettabile. Equipaggia un pezzo di equipaggiamento di livello oggetto pari o superiore a 5 per ciascuna parte del corpo: testa, torso, mani, gambe e piedi. Poi presentati a Staelwyrn per l'ispezione." },
+    { "gameKey": "quest/004/SubSea051_00463#TEXT_SUBSEA051_00463_SEQ_01", "hash": "BA6BEF58B4A8AC36", "target": "Per ricevere incarichi da Staelwyrn, devi procurarti un equipaggiamento rispettabile. Indossa pezzi di livello Oggetto 5 o superiore per testa, torso, mani, gambe e piedi, poi presentati a Staelwyrn per l'ispezione." },
     { "gameKey": "quest/004/SubSea051_00463#TEXT_SUBSEA051_00463_SEQ_02", "hash": "08E51D22CAFC0C53", "target": "Staelwyrn apprezza il tuo aspetto e ha lavoro per te quando vorrai cominciare." },
     { "gameKey": "quest/004/SubSea051_00463#TEXT_SUBSEA051_00463_TODO_00", "hash": "DED3DB0CE5344CAE", "target": "Presentati a Staelwyrn per l'ispezione" },
     { "gameKey": "quest/004/SubSea051_00463#TEXT_SUBSEA051_00463_STAELWYRN_000_1", "hash": "D68C263FD32EC380", "target": "Avrei un incarico per te, <split(<string(gstr1)>, ,2)>, ma prima devo assicurarmi che il tuo equipaggiamento sia adeguato." },

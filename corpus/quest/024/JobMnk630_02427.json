@@ -63,7 +63,7 @@
     { "gameKey": "quest/024/JobMnk630_02427#TEXT_JOBMNK630_02427_WIDARGELT_000_051", "hash": "E727B8D6EEA799D5", "target": "D'zentsa, O'tchakha. Prendete il manichino di legno. Montatelo ai margini del villaggio. E voi, <split(<string(gstr1)>, ,1)>, sciogliete i muscoli e ditemi quando sarete <if(gnum4,pronta,pronto)>." },
     { "gameKey": "quest/024/JobMnk630_02427#TEXT_JOBMNK630_02427_DZENTSA_000_055", "hash": "FA627A1B2CB90BA2", "target": "Qui vive qualcuno?" },
     { "gameKey": "quest/024/JobMnk630_02427#TEXT_JOBMNK630_02427_OTCHAKHA_000_060", "hash": "2BD397E9D56B73F5", "target": "Si potrebbe pensare che sia deserto." },
-    { "gameKey": "quest/024/JobMnk630_02427#TEXT_JOBMNK630_02427_SYSTEM_100_070", "hash": "656D1D73EBAC328C", "target": "È stato piantato a terra un manichino d'addestramento di fattura mhigana." },
+    { "gameKey": "quest/024/JobMnk630_02427#TEXT_JOBMNK630_02427_SYSTEM_100_070", "hash": "656D1D73EBAC328C", "target": "È stato piantato a terra un manichino d'addestramento di fattura Ala Mhigana." },
     { "gameKey": "quest/024/JobMnk630_02427#TEXT_JOBMNK630_02427_WIDARGELT_000_070", "hash": "938C2CC324158A24", "target": "Non sono venuti in molti. Molti meno di quanto sperassi. Ma non per questo offriremo loro uno spettacolo meno degno." },
     { "gameKey": "quest/024/JobMnk630_02427#TEXT_JOBMNK630_02427_WIDARGELT_000_071", "hash": "FC78A92C46EF7C84", "target": "Avanti, <if(gnum4,sorella,fratello)>! La vostra esibizione segnerà la rinascita del Pugno di Rhalgr!" },
     { "gameKey": "quest/024/JobMnk630_02427#TEXT_JOBMNK630_02427_WIDARGELT_000_072", "hash": "E59A18EEBFAE531D", "target": "Cominciate con Doppio Serpente! Proseguite con Calcio del Drago! Poi concludete con Demolizione!" },

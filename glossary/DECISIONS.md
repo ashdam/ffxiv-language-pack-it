@@ -932,3 +932,9 @@ Forme confermate dall'utente, con riferimenti per identificare gli stessi refere
 - Decisione dell'utente del 6 dicembre 2026: per H'naanza, `Forgemaster` si rende **Maestra di forgia**. Riferimenti: `custom/000/RegSeaArmGuild_00056#HNAANZA_000_2/#HNAANZA_000_161` e `custom/000/RegSeaBsnGuild_00055#BRITHAEL_000_5`.
 
 - Decisione dell'utente per il Banchetto: seguire la sorgente inglese in `RegSeaPvpColosseum_00102`. Il limite dei DPS a distanza è di 140 medaglie (`SYSTEM_100_039`, `3E7220FF5F5BC377`). A fine incontro si ricevono anche ESP PvE e Tavolette Allagane (`SYSTEM_000_32`, `AD3D31318F360F67`). La decisione riguarda queste due voci, che differiscono dalle versioni francese, giapponese e tedesca.
+
+- Decisione dell'utente del 6 dicembre 2026: `Bleeder of the Pack` = **Il Flagello del Branco** in `Quest#65854`, `CompleteJournal#4367` e `quest/003/ClsExc250_00318#TEXT_CLSEXC250_00318_INSTANCE_BATTLE_YESNO_TITLE`, sostituendo «Il Più Ferito del Branco».
+
+- Decisione dell'utente del 6 dicembre 2026: `Weggfarr Wideaxe` / `Wideaxe` = **Weggfarr Ascia Larga** / **Ascia Larga** (`BNpcName#907`, `ClsPgl100_00555`, `ClsPgl101_00698`, `ClsPgl200_00562`, `ClsPgl300_00567`).
+
+- Decisione dell'utente del 6 dicembre 2026: per l'oggetto reliquia ARR `howling gale` usare **burrasca ululante** (`EventItem#2001033..#2001041`, `#2001456` e tutte le missioni *Una Reliquia Rinata*, incluse le minuscole in prosa di `JobNin001_01579` come «brace incandescente» e «minerale iperfuso»).
