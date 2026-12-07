@@ -10,7 +10,7 @@
     { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_ALISAIE_000_001", "hash": "7817E8D4B0CB4259", "target": "Di sicuro non è una persona, ma non somiglia a nessun automa o arma magitec che io abbia mai visto." },
     { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_ALISAIE_000_002", "hash": "08FB00700ADA4A47", "target": "Però tu hai viaggiato in lungo e in largo. Forse hai già visto qualcosa di simile." },
     { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_ALISAIE_000_003", "hash": "4E7F7A939049D011", "target": "Ti dispiacerebbe esaminarlo più da vicino? Potrebbe offrirci qualche indizio sui nuovi poteri di Zoraal Ja." },
-    { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_SYSTEM_000_010", "hash": "51F98ED4FAD8C26D", "target": "Esamina il soldato abbattuto. Puoi muovere la visuale e aumentare o diminuire lo zoom. Seleziona un punto ed esaminalo con <if([gnum80==0],<colortype(546)>\uE051<colortype(0)>,<icon2(15)> / <icon2(8)>)>." },
+    { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_SYSTEM_000_010", "hash": "51F98ED4FAD8C26D", "target": "Esamina il soldato abbattuto. Puoi muovere la visuale e aumentare o diminuire lo zoom. Seleziona un punto ed esaminalo con <if([gnum80==0],<colortype(546)><colortype(0)>,<icon2(15)> / <icon2(8)>)>." },
     { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_ALISAIE_000_011", "hash": "8FB6C60883CC2AAC", "target": "Allora, che ne pensi?" },
     { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_Q1_100_000", "hash": "CC786D13CE347DD7", "target": "Che cosa dirai?" },
     { "gameKey": "quest/049/KinGmd110_04921#TEXT_KINGMD110_04921_A1_100_001", "hash": "F4C335DF5DAB6810", "target": "Non somiglia a nulla che abbia mai visto." },
