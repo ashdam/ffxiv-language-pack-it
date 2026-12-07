@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/015/StmBdy992_01555#TEXT_STMBDY992_01555_SEQ_00", "hash": "7BA6D22FD5C09AB0", "target": "A giudicare dall'espressione gioviale del cacciatore, la caccia è ancora aperta." },
     { "gameKey": "quest/015/StmBdy992_01555#TEXT_STMBDY992_01555_TODO_00", "hash": "D8E2BF385CDECDE0", "target": "Parla con il cacciatore gioviale" },
-    { "gameKey": "quest/015/StmBdy992_01555#TEXT_STMBDY992_01555_RIVALMOBHUNTER_000_001", "hash": "8C250C3D78A5ACA2", "target": "Ecco che torna il grande cacciatore! Te la sei cavata bene contro quel Rathalos." },
+    { "gameKey": "quest/015/StmBdy992_01555#TEXT_STMBDY992_01555_RIVALMOBHUNTER_000_001", "hash": "8C250C3D78A5ACA2", "target": "Ecco che torna <if(gnum4,la grande cacciatrice,il grande cacciatore)>! Te la sei cavata bene contro quel Rathalos." },
     { "gameKey": "quest/015/StmBdy992_01555#TEXT_STMBDY992_01555_RIVALMOBHUNTER_000_002", "hash": "6DFDD975B0337B60", "target": "Ma devo chiedertelo: la battaglia è stata estenuante? Le montagne hanno risuonato dello stridore degli artigli contro l'acciaio?" },
     { "gameKey": "quest/015/StmBdy992_01555#TEXT_STMBDY992_01555_Q1_000_000", "hash": "EF146DA7D983C934", "target": "Che cosa dirai?" },
     { "gameKey": "quest/015/StmBdy992_01555#TEXT_STMBDY992_01555_A1_000_001", "hash": "CC7CD6188868AA81", "target": "Ho affrontato battaglie più dure." },
@@ -21,7 +21,7 @@
     { "gameKey": "quest/015/StmBdy992_01555#TEXT_STMBDY992_01555_FELYNE_000_013", "hash": "4CDA421C38D6918B", "target": "Rathalos di alto grado? Sono una stirpe di viverne più vecchie e molto più potenti..." },
     { "gameKey": "quest/015/StmBdy992_01555#TEXT_STMBDY992_01555_FELYNE_000_014", "hash": "1E90E779BFDB80DE", "target": "Senza una protezione adeguata, basta anche la più lieve zampata a squarciare in due un cacciatore." },
     { "gameKey": "quest/015/StmBdy992_01555#TEXT_STMBDY992_01555_RIVALMOBHUNTER_000_015", "hash": "FFFA1A1ECA95D776", "target": "Da come ne parli, direi che si tratta di un ricercato d'élite. Sì, una sfida che nessun cacciatore che si rispetti può ignorare!" },
-    { "gameKey": "quest/015/StmBdy992_01555#TEXT_STMBDY992_01555_RIVALMOBHUNTER_000_016", "hash": "3CAD6D5A1120893F", "target": "Allora è deciso. Sei pronto, amico mio?" },
+    { "gameKey": "quest/015/StmBdy992_01555#TEXT_STMBDY992_01555_RIVALMOBHUNTER_000_016", "hash": "3CAD6D5A1120893F", "target": "Allora è deciso. Sei <if(gnum4,pronta,pronto)>, <if(gnum4,amica mia,amico mio)>?" },
     { "gameKey": "quest/015/StmBdy992_01555#TEXT_STMBDY992_01555_SMITHERY_000_017", "hash": "C657CF61BCA9FB1C", "target": "Già! Diamoci da fare!" },
     { "gameKey": "quest/015/StmBdy992_01555#TEXT_STMBDY992_01555_FELYNE_000_018", "hash": "65E6E9486673C33D", "target": "Apprezzo l'entusiasmo, ma è ora di fare sul serio, miao. Per essere purrrfettamente chiari: non vorrei vedere un altro cacciatore arrrrostito oggi." },
     { "gameKey": "quest/015/StmBdy992_01555#TEXT_STMBDY992_01555_SYSTEM_000_019", "hash": "32E502104ECF8A49", "target": "Hai sbloccato la Grande Caccia (Estremo). Mettiti alla prova contro il Rathalos di alto grado e ottieni ricche ricompense!" },

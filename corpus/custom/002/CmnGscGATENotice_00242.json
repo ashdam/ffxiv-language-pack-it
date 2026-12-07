@@ -8,6 +8,6 @@
     { "gameKey": "custom/002/CmnGscGATENotice_00242#TEXT_CMNGSCGATENOTICE_00242_WARP_QUERY", "hash": "683E3913965B82D0", "target": "Vuoi partecipare a questo GATE?" },
     { "gameKey": "custom/002/CmnGscGATENotice_00242#TEXT_CMNGSCGATENOTICE_00242_WARP_GO", "hash": "7D3221CB748459DA", "target": "Sì" },
     { "gameKey": "custom/002/CmnGscGATENotice_00242#TEXT_CMNGSCGATENOTICE_00242_WARP_CANCEL", "hash": "FE0EFFEADC4A7FCE", "target": "No" },
-    { "gameKey": "custom/002/CmnGscGATENotice_00242#TEXT_CMNGSCGATENOTICE_00242_GATE_CLOSE_SESSION", "hash": "B8A59832A9FE541E", "target": "Salve, <if(gnum4,signora,signore)>! «<switch(lnum1,Sospesi nel Vuoto,Vasi in Consegna,L'Impostore Credibile,A Ritmo di Danza,Ovunque Soffi il Vento,Salto della Fede,Air Force One,Il Taglio è Giusto)>» è attualmente in corso <switch(lnum2,alla Piazza delle Meraviglie Est,alla Piazza degli Eventi,alla Piazza Rotonda,al Tabellone del Cactpot)>. Se volete assistere, dovete andarci subito, prima che l'evento finisca!" }
+    { "gameKey": "custom/002/CmnGscGATENotice_00242#TEXT_CMNGSCGATENOTICE_00242_GATE_CLOSE_SESSION", "hash": "B8A59832A9FE541E", "target": "Salve, <if(gnum4,signora,signore)>! «<switch(lnum1,Sospesi nel Vuoto,Vasi in Consegna,L'Impostore Credibile,A Ritmo di Danza,Ovunque Soffi il Vento,Salto della Fede,Air Force One,Il Taglio è Giusto)>» è in corso <switch(lnum2,alla Piazza delle Meraviglie Est,alla Piazza degli Eventi,alla Piazza Rotonda,al Tabellone del Cactpot)>. Se volete assistere, dovete andarci subito, prima che l'evento finisca!" }
   ]
 }

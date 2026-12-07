@@ -11,8 +11,8 @@
     { "gameKey": "custom/003/CmnDefSkyIslandTokenExchangeShop_00321#TEXT_CMNDEFSKYISLANDTOKENEXCHANGESHOP_00321_A7", "hash": "FDF1191011E92451", "target": "Annulla" },
     { "gameKey": "custom/003/CmnDefSkyIslandTokenExchangeShop_00321#TEXT_CMNDEFSKYISLANDTOKENEXCHANGESHOP_00321_001", "hash": "5322B57589178B12", "target": "Perdonatemi, <if(gnum4,signorina,signore)>, ma tratto soltanto cimeli di pirati del cielo, e voi non ne avete." },
     { "gameKey": "custom/003/CmnDefSkyIslandTokenExchangeShop_00321#TEXT_CMNDEFSKYISLANDTOKENEXCHANGESHOP_00321_011", "hash": "5278CF7D0F9815CD", "target": "Mi dispiace molto, ma senza cimeli di pirati del cielo temo che non potremo fare affari." },
-    { "gameKey": "custom/003/CmnDefSkyIslandTokenExchangeShop_00321#TEXT_CMNDEFSKYISLANDTOKENEXCHANGESHOP_00321_021", "hash": "FF2BB52279B155D8", "target": "Niente bottino? Temo di non potervi aiutare, allora, <if(gnum4,signorina,amico)>." },
-    { "gameKey": "custom/003/CmnDefSkyIslandTokenExchangeShop_00321#TEXT_CMNDEFSKYISLANDTOKENEXCHANGESHOP_00321_031", "hash": "89CA9C4E7258BB84", "target": "Qui accettiamo soltanto una valuta particolare: i cimeli di pirati del cielo. Mi sembra di capire che non ne abbiate? Molto bene, allora." },
-    { "gameKey": "custom/003/CmnDefSkyIslandTokenExchangeShop_00321#TEXT_CMNDEFSKYISLANDTOKENEXCHANGESHOP_00321_041", "hash": "3C917044CBBBF0D1", "target": "Se entrerete in possesso di cimeli di pirati del cielo, sarò felice di commerciare con voi." }
+    { "gameKey": "custom/003/CmnDefSkyIslandTokenExchangeShop_00321#TEXT_CMNDEFSKYISLANDTOKENEXCHANGESHOP_00321_021", "hash": "FF2BB52279B155D8", "target": "Avete dei cimeli? No? Temo di non potervi aiutare, allora, <if(gnum4,signorina,amico)>." },
+    { "gameKey": "custom/003/CmnDefSkyIslandTokenExchangeShop_00321#TEXT_CMNDEFSKYISLANDTOKENEXCHANGESHOP_00321_031", "hash": "89CA9C4E7258BB84", "target": "Qui si paga solo con cimeli di pirati del cielo. Non ne avete, mi pare. Ho capito." },
+    { "gameKey": "custom/003/CmnDefSkyIslandTokenExchangeShop_00321#TEXT_CMNDEFSKYISLANDTOKENEXCHANGESHOP_00321_041", "hash": "3C917044CBBBF0D1", "target": "Se vi procurate dei cimeli di pirati del cielo, tratterò volentieri con voi." }
   ]
 }

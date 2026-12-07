@@ -7,7 +7,7 @@
     { "gameKey": "custom/003/HouFurVase_00336#TEXT_HOUFURVASE_00336_A1_000_002", "hash": "2E1182D8226BB0FB", "target": "Esponi dei fiori" },
     { "gameKey": "custom/003/HouFurVase_00336#TEXT_HOUFURVASE_00336_A1_000_003", "hash": "00C139200BA7ADAF", "target": "Rimuovi i fiori" },
     { "gameKey": "custom/003/HouFurVase_00336#TEXT_HOUFURVASE_00336_A1_000_004", "hash": "934233D4D96D4104", "target": "Esci" },
-    { "gameKey": "custom/003/HouFurVase_00336#TEXT_HOUFURVASE_00336_Q2_000_000", "hash": "95E98B56ED68B2ED", "target": "Rimuovere <head(<ennoun(Item,2,lnum1,1,1)>)> dal vaso ne comporterà l'eliminazione. Vuoi davvero procedere?" },
+    { "gameKey": "custom/003/HouFurVase_00336#TEXT_HOUFURVASE_00336_Q2_000_000", "hash": "95E98B56ED68B2ED", "target": "Se rimuovi <head(<ennoun(Item,3,lnum1,1,1)>)> dal vaso, non potrai più recuperare l'oggetto. Vuoi davvero procedere?" },
     { "gameKey": "custom/003/HouFurVase_00336#TEXT_HOUFURVASE_00336_Q2_000_001", "hash": "00673E6F8CF01878", "target": "Sì" },
     { "gameKey": "custom/003/HouFurVase_00336#TEXT_HOUFURVASE_00336_Q2_000_002", "hash": "C4C21DC626D9DD39", "target": "No" }
   ]

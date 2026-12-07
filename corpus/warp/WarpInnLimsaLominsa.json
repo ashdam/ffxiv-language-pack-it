@@ -2,15 +2,15 @@
   "conversation": "warp/WarpInnLimsaLominsa",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_MYTESYN_000_1", "hash": "5978A09A163599EF", "target": "Ti do il benvenuto alla Locanda della Mezzana! Hai appena cominciato la tua vita d'avventure, eh?" },
-    { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_MYTESYN_000_2", "hash": "AFF07722E8FA8996", "target": "Mi dispiace, <if(gnum4,ragazza,ragazzo)>, ma non posso farti alloggiare finché Baderon non dà il suo consenso. Tu continua a darti da fare e vedrai che presto aggiungerà il tuo nome alla mia lista! Ah ah ah!" },
+    { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_MYTESYN_000_1", "hash": "5978A09A163599EF", "target": "Ehi, ti do il benvenuto alla Locanda della Mezzana! Sei alle prime armi, eh?" },
+    { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_MYTESYN_000_2", "hash": "AFF07722E8FA8996", "target": "Mi spiace, <if(gnum4,ragazza,ragazzo)>, ma senza il permesso di Baderon non ti posso dare una camera. Continua a darti da fare, e vedrai che presto metterà anche il tuo nome sulla lista! Ah ah ah!" },
     { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_Q1_000_1", "hash": "A756519CFC041C2D", "target": "Cosa vuoi fare?" },
     { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_A1_000_1", "hash": "ADEA4B616F975D95", "target": "Informarsi sulla Locanda della Mezzana." },
     { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_A1_000_2", "hash": "C417CA86F9840A52", "target": "Niente." },
-    { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_MYTESYN_000_3", "hash": "5CCA6203D06C3582", "target": "La Locanda della Mezzana è il posto dove chi visita Limsa viene a riposare le stanche membra." },
-    { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_MYTESYN_000_4", "hash": "771128E237963322", "target": "I nostri letti soffici e le camere spaziose sono ben più comodi di un'amaca dondolante in una cabina angusta che puzza di pesce!" },
-    { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_MYTESYN_000_5", "hash": "E5CCB4DFC3CFF855", "target": "Ma siamo un po' esigenti con la clientela, sai, quindi posso offrire una camera soltanto a chi ha il sigillo d'approvazione di Baderon in persona." },
-    { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_MYTESYN_000_6", "hash": "9714C3BE1AD6F4F3", "target": "Continua a fare la differenza per la gente qui a Limsa e presto dormirai anche tu all'Albero di Mezzana! Ah ah ah!" },
+    { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_MYTESYN_000_3", "hash": "5CCA6203D06C3582", "target": "Chi passa per Limsa e ha bisogno di riposo viene alla Locanda della Mezzana." },
+    { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_MYTESYN_000_4", "hash": "771128E237963322", "target": "Letti soffici, camere spaziose: si sta ben più comodi qui che su un'amaca che balla, in una cabina stretta che puzza di pesce!" },
+    { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_MYTESYN_000_5", "hash": "E5CCB4DFC3CFF855", "target": "Siamo un po' schizzinosi con gli ospiti, sai. Una camera la do solo a chi ha il benestare di Baderon in persona." },
+    { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_MYTESYN_000_6", "hash": "9714C3BE1AD6F4F3", "target": "Continua a dare una mano alla gente di Limsa e vedrai che presto avrai un letto qui alla Locanda della Mezzana! Ah ah ah!" },
     { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_MYTESYN_000_10", "hash": "DC93E73E1756A783", "target": "Salve, <if(gnum4,ragazza,ragazzo)>! Cosa posso fare per te in questa bella <if([gnum11<12],<if([gnum11<4],serata,mattinata)>,<if([gnum11<17],giornata,serata)>)>?" },
     { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_Q2_000_1", "hash": "311140EA60DAD47C", "target": "Cosa vuoi fare?" },
     { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_A2_000_1", "hash": "8023CDDB3F1F10D9", "target": "Ritirarsi in una camera della locanda." },
@@ -18,11 +18,11 @@
     { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_A2_000_4", "hash": "EE79C7B9906C2E94", "target": "Informarsi sulla Locanda della Mezzana." },
     { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_A2_000_5", "hash": "D50CEC8547C3F504", "target": "Niente." },
     { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_MYTESYN_000_11", "hash": "C748F6F879A15E1C", "target": "Buon riposo! Ah ah ah!" },
-    { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_MYTESYN_000_17", "hash": "ECBCBE8945E7D277", "target": "Regole? Nel mio locale c'è <italic(1)>una sola<italic(0)> regola: qui non si fa artigianato. I miei clienti non vogliono restare svegli tutta la notte a sentirti incerare manici, lucidare ottone o martellare acciaio." },
+    { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_MYTESYN_000_17", "hash": "ECBCBE8945E7D277", "target": "Regole? Qui ne ho <italic(1)>una sola<italic(0)>: niente artigianato. I miei ospiti non vogliono passare la notte a sentirti incerare manici, lucidare ottone o martellare acciaio." },
     { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_SYSTEM_000_18", "hash": "03207601DFD0C01B", "target": "La sintesi, le riparazioni e l'innesto di materia non possono essere eseguiti nelle camere delle locande." },
-    { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_MYTESYN_000_19", "hash": "28D229CC1665D79C", "target": "La Locanda della Mezzana è il posto dove chi visita Limsa viene a riposare le stanche membra." },
-    { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_MYTESYN_000_20", "hash": "291BE285EAA09D63", "target": "I nostri letti soffici e le camere spaziose sono ben più comodi di un'amaca dondolante in una cabina angusta che puzza di pesce!" },
-    { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_MYTESYN_000_21", "hash": "508D68FA1C04F6AB", "target": "Puoi prenderti un momento tranquillo per ripensare alla giornata e dormire sonni profondi senza temere che le onde ti rivoltino lo stomaco." },
-    { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_MYTESYN_000_22", "hash": "B3EA7D4FF06577F9", "target": "E scommetto che chi vive di avventure come te ha bisogno di un po' di pace ogni tanto." }
+    { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_MYTESYN_000_19", "hash": "28D229CC1665D79C", "target": "Chi passa per Limsa e ha bisogno di riposo viene alla Locanda della Mezzana." },
+    { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_MYTESYN_000_20", "hash": "291BE285EAA09D63", "target": "Letti soffici, camere spaziose: si sta ben più comodi qui che su un'amaca che balla, in una cabina stretta che puzza di pesce!" },
+    { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_MYTESYN_000_21", "hash": "508D68FA1C04F6AB", "target": "Puoi stare un po' in pace a ripensare alla giornata e dormire come un sasso, senza paura che le onde ti rivoltino lo stomaco." },
+    { "gameKey": "warp/WarpInnLimsaLominsa#TEXT_WARPINNLIMSALOMINSA_MYTESYN_000_22", "hash": "B3EA7D4FF06577F9", "target": "Scommetto che anche chi va sempre all'avventura come te, ogni tanto, ha bisogno di un po' di pace." }
   ]
 }

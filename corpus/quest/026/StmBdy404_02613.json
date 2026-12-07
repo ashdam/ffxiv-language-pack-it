@@ -7,6 +7,6 @@
     { "gameKey": "quest/026/StmBdy404_02613#TEXT_STMBDY404_02613_RODNEY_000_001", "hash": "C7D1A124E65E26CD", "target": "Ma non perdiamo altro tempo. Quando vorrete partire, avvertitemi e vi aiuterò a mettervi in viaggio. La signorina Krile è impaziente di riprendere le ricerche con il vostro aiuto!" },
     { "gameKey": "quest/026/StmBdy404_02613#TEXT_STMBDY404_02613_SYSTEM_000_010", "hash": "BCB29CE4DAB9C2AB", "target": "Ora puoi accedere alla Terra Proibita, Eureka Hydatos. Come Anemos, Pagos e Pyros, Hydatos si può esplorare in gruppi fino a otto giocatori oppure individualmente." },
     { "gameKey": "quest/026/StmBdy404_02613#TEXT_STMBDY404_02613_SYSTEM_000_011", "hash": "6958A0E4901AB786", "target": "Per partire alla volta di Hydatos, parla con Rodney al Molo #1 di Kugane." },
-    { "gameKey": "quest/026/StmBdy404_02613#TEXT_STMBDY404_02613_SYSTEM_000_012", "hash": "527CFBFFA7CB4123", "target": "Tieni presente che il livello degli oggetti è sincronizzato in tutte le spedizioni a <sheet(ContentFinderCondition,lnum2,43)>. L'equipaggiamento con un livello oggetti superiore a <sheet(ContentFinderCondition,lnum1,20)> verrà adeguato." }
+    { "gameKey": "quest/026/StmBdy404_02613#TEXT_STMBDY404_02613_SYSTEM_000_012", "hash": "527CFBFFA7CB4123", "target": "Tieni presente che il livello degli oggetti è sincronizzato in tutte le spedizioni verso <sheet(ContentFinderCondition,lnum2,43)>. L'equipaggiamento con un livello oggetti superiore a <sheet(ContentFinderCondition,lnum1,20)> verrà adeguato." }
   ]
 }
