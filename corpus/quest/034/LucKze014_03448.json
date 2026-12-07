@@ -31,6 +31,6 @@
     { "gameKey": "quest/034/LucKze014_03448#TEXT_LUCKZE014_03448_MENTOR03448_000_075", "hash": "EB95D475D95D04B6", "target": "\\<sigh> ...Lasciamoli andare. Dobbiamo ancora trovare l'anemone. Prima devo tornare a Fendiscoglio. Senz'altro il mio allievo sarà fuori di sé dalla preoccupazione." },
     { "gameKey": "quest/034/LucKze014_03448#TEXT_LUCKZE014_03448_MENTOR03448_000_080", "hash": "9E0F5EDABD4E2252", "target": "Non preoccuparti per il mio allievo. È tornato e sollevato di sapere che sto bene." },
     { "gameKey": "quest/034/LucKze014_03448#TEXT_LUCKZE014_03448_MENTOR03448_000_081", "hash": "9427E459AB2AA78D", "target": "Per l'anemone, ho parlato con i superiori e mi hanno incaricato di catturarlo." },
-    { "gameKey": "quest/034/LucKze014_03448#TEXT_LUCKZE014_03448_MENTOR03448_000_082", "hash": "07CC759168AEF231", "target": "Vorrei il tuo aiuto, ma credo che chi accompagna la maestra Matoya abbia impegni più urgenti. Se hai un momento libero, cercami. Mi servirebbe <if(gnum4,una donna,un uomo)> con le tue capacità." }
+    { "gameKey": "quest/034/LucKze014_03448#TEXT_LUCKZE014_03448_MENTOR03448_000_082", "hash": "07CC759168AEF231", "target": "Vorrei il tuo aiuto, ma credo che chi accompagna la Maestra Matoya abbia impegni più urgenti. Se hai un momento libero, cercami. Mi servirebbe <if(gnum4,una donna,un uomo)> con le tue capacità." }
   ]
 }
