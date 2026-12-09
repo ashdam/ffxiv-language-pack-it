@@ -29,7 +29,7 @@
     { "gameKey": "cut_scene/030/VoiceMan_03000#TEXT_VOICEMAN_03000_300040_GILGAMESH", "hash": "419D960E77CEE8FF", "target": "Comunque, mi arrendo alla tua impareggiabile potenza!<br>Ti prego, risparmia la mia insignificante vita!" },
     { "gameKey": "cut_scene/030/VoiceMan_03000#TEXT_VOICEMAN_03000_400010_GILGAMESH", "hash": "EE6A81653D229037", "target": "...NEANCHE PER SOGNO! Ah, ho mentito... di nuovo! Mento come respiro! Ah, mi faccio morire dal ridere!" },
     { "gameKey": "cut_scene/030/VoiceMan_03000#TEXT_VOICEMAN_03000_400020_GILGAMESH", "hash": "35ACD90FC66C04F2", "target": "Tientela pure, quella vecchia spada ammuffita! Io bramo il <italic(1)>vero<italic(0)><br>potere, e solo la più potente delle spade potrà soddisfarmi!" },
-    { "gameKey": "cut_scene/030/VoiceMan_03000#TEXT_VOICEMAN_03000_400030_GILGAMESH", "hash": "97AEADC5DE12BFFB", "target": "<if(gnum4,Guerriera,Guerriero)> della Luce, <if(gnum4,ti sei dimostrata un'avversaria degna,ti sei dimostrato un avversario degno)>.<br>Ma ti avverto: assapora ogni istante con la tua arma." },
+    { "gameKey": "cut_scene/030/VoiceMan_03000#TEXT_VOICEMAN_03000_400030_GILGAMESH", "hash": "97AEADC5DE12BFFB", "target": "<if(gnum4,Guerriera,Guerriero)> della Luce, <if(gnum4,ti sei dimostrata una degna avversaria,ti sei dimostrato un degno avversario)>.<br>Ma ti avverto: assapora ogni istante con la tua arma." },
     { "gameKey": "cut_scene/030/VoiceMan_03000#TEXT_VOICEMAN_03000_400040_GILGAMESH", "hash": "7887384FF038A729", "target": "Perché, come il giorno segue la notte, verrà il momento in cui<br>me ne impadronirò! Alla prossima!" }
   ]
 }

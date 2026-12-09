@@ -4,13 +4,13 @@
   "entries": [
     { "gameKey": "custom/000/RegWilDrybone_00058#TEXT_REGWILDRYBONE_00058_RAULIN_000", "hash": "506C80239C59B057", "target": "Sei <if(gnum4,un'avventuriera,un avventuriero)>, <if(gnum4,ragazza,ragazzo)>? Ne hai proprio l'aria. Ti serve una mano a orientarti?" },
     { "gameKey": "custom/000/RegWilDrybone_00058#TEXT_REGWILDRYBONE_00058_SCENE00000Q", "hash": "CCD84B874E62CE32", "target": "Cosa vuoi chiedere?" },
-    { "gameKey": "custom/000/RegWilDrybone_00058#TEXT_REGWILDRYBONE_00058_SCENE00000A1", "hash": "5E2CE82E4F8BF414", "target": "Informarsi sul lavoro svolto qui." },
+    { "gameKey": "custom/000/RegWilDrybone_00058#TEXT_REGWILDRYBONE_00058_SCENE00000A1", "hash": "5E2CE82E4F8BF414", "target": "Di cosa ti occupi qui?" },
     { "gameKey": "custom/000/RegWilDrybone_00058#TEXT_REGWILDRYBONE_00058_SCENE00000A2", "hash": "F3CB9A7C26D189F1", "target": "Che posto è Campo Ossasecca?" },
     { "gameKey": "custom/000/RegWilDrybone_00058#TEXT_REGWILDRYBONE_00058_SCENE00000A3", "hash": "4C723CD0A6041E61", "target": "Niente." },
-    { "gameKey": "custom/000/RegWilDrybone_00058#TEXT_REGWILDRYBONE_00058_RAULIN_010", "hash": "406679DF73B02647", "target": "Dopo che mia moglie è stata sepolta nel cimitero, quasi dieci estati fa, ho cominciato a passare più tempo qui. Volevo starle vicino, capisci?" },
+    { "gameKey": "custom/000/RegWilDrybone_00058#TEXT_REGWILDRYBONE_00058_RAULIN_010", "hash": "406679DF73B02647", "target": "Mia moglie riposa in quel cimitero da quasi dieci estati. Da quando l'hanno sepolta, ho cominciato a passare più tempo qui. Volevo starle vicino, capisci?" },
     { "gameKey": "custom/000/RegWilDrybone_00058#TEXT_REGWILDRYBONE_00058_RAULIN_011", "hash": "43D5316BCB562E18", "target": "Un giorno ho cominciato a dare una mano con i riti funebri. Un rito tira l'altro e alla fine è diventato il mio mestiere." },
-    { "gameKey": "custom/000/RegWilDrybone_00058#TEXT_REGWILDRYBONE_00058_RAULIN_012", "hash": "BFE6F4D6BD8B2F88", "target": "Dimostra proprio che non sai mai cosa ti riserva il fato, eh. Mi piace pensare che mia moglie sia fiera del lavoro che faccio." },
-    { "gameKey": "custom/000/RegWilDrybone_00058#TEXT_REGWILDRYBONE_00058_RAULIN_020", "hash": "3EEC4D7A8808F7FA", "target": "È un posto perlopiù tranquillo. Qui sono sepolte molte delle persone morte durante la Calamità: in città non c'era più posto, capisci. I loro cari vengono a rendere omaggio ai defunti." },
-    { "gameKey": "custom/000/RegWilDrybone_00058#TEXT_REGWILDRYBONE_00058_RAULIN_021", "hash": "4B097DF4DEB11DE2", "target": "Naturalmente c'è anche chi porta qui le salme di chi è morto da poco, e la chiesa è sempre impegnata ad assistere tutti." }
+    { "gameKey": "custom/000/RegWilDrybone_00058#TEXT_REGWILDRYBONE_00058_RAULIN_012", "hash": "BFE6F4D6BD8B2F88", "target": "Non sai mai cosa ti riserva il destino, eh? Mi piace pensare che mia moglie sarebbe fiera del mio lavoro." },
+    { "gameKey": "custom/000/RegWilDrybone_00058#TEXT_REGWILDRYBONE_00058_RAULIN_020", "hash": "3EEC4D7A8808F7FA", "target": "Di solito è un posto tranquillo. Qui riposano molti di quelli che sono morti durante la Calamità, perché in città non c'era più posto. I loro cari vengono a trovarli." },
+    { "gameKey": "custom/000/RegWilDrybone_00058#TEXT_REGWILDRYBONE_00058_RAULIN_021", "hash": "4B097DF4DEB11DE2", "target": "C'è anche chi porta le salme di persone morte da poco. In chiesa hanno sempre il loro bel daffare a prendersi cura di tutti." }
   ]
 }

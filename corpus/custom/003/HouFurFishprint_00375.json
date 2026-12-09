@@ -7,6 +7,6 @@
     { "gameKey": "custom/003/HouFurFishprint_00375#TEXT_HOUFURFISHPRINT_00375_A1_000_002", "hash": "27BAAECED231AFF9", "target": "Esponi una stampa di pesca" },
     { "gameKey": "custom/003/HouFurFishprint_00375#TEXT_HOUFURFISHPRINT_00375_A1_000_003", "hash": "86A20769D04801CF", "target": "Rimuovi la stampa di pesca" },
     { "gameKey": "custom/003/HouFurFishprint_00375#TEXT_HOUFURFISHPRINT_00375_A1_000_004", "hash": "120E27AE548A34E3", "target": "Esci" },
-    { "gameKey": "custom/003/HouFurFishprint_00375#TEXT_HOUFURFISHPRINT_00375_Q2_000_000", "hash": "58916E998BB03A7F", "target": "Rimuovere <head(<ennoun(Item,3,lnum1,1,1)>)> dalla cornice ne comporterà l'eliminazione. Vuoi davvero procedere?" }
+    { "gameKey": "custom/003/HouFurFishprint_00375#TEXT_HOUFURFISHPRINT_00375_Q2_000_000", "hash": "58916E998BB03A7F", "target": "Se rimuovi <head(<ennoun(Item,3,lnum1,1,1)>)> dalla cornice, non potrai più recuperare l'oggetto. Vuoi davvero procedere?" }
   ]
 }

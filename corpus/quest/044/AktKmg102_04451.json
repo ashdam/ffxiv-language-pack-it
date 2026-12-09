@@ -1,10 +1,6 @@
 {
-  "conversation":
-"quest/044/AktKmg102_04451"
-,
-  "gameVersion":
-"2026.11.25.0000.0000"
-,
+  "conversation": "quest/044/AktKmg102_04451",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/044/AktKmg102_04451#TEXT_AKTKMG102_04451_SEQ_00", "hash": "E1BF49DE7D801501", "target": "Tataru è lieta che tu abbia fatto visita alla sua boutique, ma sa che hai ancora da fare." },
     { "gameKey": "quest/044/AktKmg102_04451#TEXT_AKTKMG102_04451_TODO_00", "hash": "31A74111FEFA60FA", "target": "Parla con Krile" },
@@ -41,7 +37,7 @@
     { "gameKey": "quest/044/AktKmg102_04451#TEXT_AKTKMG102_04451_YSHTOLA_000_071", "hash": "8442335689A2A160", "target": "Direi che anche gli altri gradirebbero la tua compagnia. Sempre che tu riesca a trovarli." },
     { "gameKey": "quest/044/AktKmg102_04451#TEXT_AKTKMG102_04451_YSHTOLA_000_072", "hash": "B42D1EBCAF1627B0", "target": "In ogni caso, ciò che conta è che tu approfitti al meglio del tuo tempo." },
     { "gameKey": "quest/044/AktKmg102_04451#TEXT_AKTKMG102_04451_YSHTOLA_000_080", "hash": "2F6C1E358F1EA298", "target": "Noi resteremo ancora un po'. Almeno finché Urianger non si reggerà di nuovo sulle gambe." },
-    { "gameKey": "quest/044/AktKmg102_04451#TEXT_AKTKMG102_04451_GRAHATIA_000_085", "hash": "B57E077034A38DDF", "target": "\\<snore>" },
+    { "gameKey": "quest/044/AktKmg102_04451#TEXT_AKTKMG102_04451_GRAHATIA_000_085", "hash": "B57E077034A38DDF", "target": "\\<ronf>" },
     { "gameKey": "quest/044/AktKmg102_04451#TEXT_AKTKMG102_04451_ESTINIEN_000_090", "hash": "EAC90183FEFA8D23", "target": "Che c'è...? Non è certo la prima volta che mi vedi senza armatura." },
     { "gameKey": "quest/044/AktKmg102_04451#TEXT_AKTKMG102_04451_SYSTEM_000_100", "hash": "20A2F0F0B16CB157", "target": "Provi a parlare con Alisaie, ma dorme profondamente." },
     { "gameKey": "quest/044/AktKmg102_04451#TEXT_AKTKMG102_04451_ALISAIE_000_110", "hash": "6DA94F83E98905E9", "target": "Per gli dèi, non mi ero accorta di essere così stanca. Avevo appena chiuso gli occhi per un istante, e poi..." },

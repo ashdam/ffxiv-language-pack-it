@@ -2,8 +2,8 @@
   "conversation": "custom/008/CtsDdd1Entrance_00821",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "custom/008/CtsDdd1Entrance_00821#TEXT_CTSDDD1ENTRANCE_00821_WOODWAILERCAPTAIN01556_000_000", "hash": "951BAF65DE8465C0", "target": "Qui nel Velo Nero si è manifestata una grave minaccia alla pace e sono stato inviato per aiutare a respingerla. Che tu sia <if(gnum4,un'avventuriera,un avventuriero)> o meno, non permetterò a nessuno di intralciare il mio lavoro. Ora, per favore, passa oltre." },
-    { "gameKey": "custom/008/CtsDdd1Entrance_00821#TEXT_CTSDDD1ENTRANCE_00821_WOODWAILERCAPTAIN01556_000_020", "hash": "E440444D28FE400F", "target": "Per fortuna il curatore di quel luogo maledetto è stato tanto incauto da lasciare i suoi appunti dove potessimo trovarli. Forse ora scopriremo le sue vere intenzioni." },
+    { "gameKey": "custom/008/CtsDdd1Entrance_00821#TEXT_CTSDDD1ENTRANCE_00821_WOODWAILERCAPTAIN01556_000_000", "hash": "951BAF65DE8465C0", "target": "Nel Velo Nero è emersa una grave minaccia alla pace e mi hanno mandato qui a dare man forte per debellarla. Che tu sia <if(gnum4,un'avventuriera,un avventuriero)> o meno, non permetterò a nessuno di intralciarmi. Ora va' per la tua strada, per favore." },
+    { "gameKey": "custom/008/CtsDdd1Entrance_00821#TEXT_CTSDDD1ENTRANCE_00821_WOODWAILERCAPTAIN01556_000_020", "hash": "E440444D28FE400F", "target": "Per fortuna il curatore di quel posto maledetto è stato tanto incauto da lasciare gli appunti dove potevamo trovarli. Forse ora capiremo che cosa aveva davvero in mente." },
     { "gameKey": "custom/008/CtsDdd1Entrance_00821#TEXT_CTSDDD1ENTRANCE_00821_TEST_START_MENU_ENTER", "hash": "AC221B2C60020B76", "target": "Entrare nel Palazzo dei Morti" },
     { "gameKey": "custom/008/CtsDdd1Entrance_00821#TEXT_CTSDDD1ENTRANCE_00821_TEST_START_MENU_RESET", "hash": "EAC6089459C265D4", "target": "Azzerare i progressi" },
     { "gameKey": "custom/008/CtsDdd1Entrance_00821#TEXT_CTSDDD1ENTRANCE_00821_TEST_START_MENU_BREAKUP", "hash": "F720979E0103AEC0", "target": "Sciogliere il gruppo fisso" },
@@ -15,13 +15,13 @@
     { "gameKey": "custom/008/CtsDdd1Entrance_00821#TEXT_CTSDDD1ENTRANCE_00821_TEST_ENTER_MENU_BACK", "hash": "B9694A757FEE7223", "target": "Indietro" },
     { "gameKey": "custom/008/CtsDdd1Entrance_00821#TEXT_CTSDDD1ENTRANCE_00821_TEST_ENTER_FIXED_Q", "hash": "30D50D511BD07192", "target": "Vuoi davvero entrare con un gruppo fisso?" },
     { "gameKey": "custom/008/CtsDdd1Entrance_00821#TEXT_CTSDDD1ENTRANCE_00821_TEST_ENTER_MATCHING_Q", "hash": "9BE81FDAFFF86489", "target": "Vuoi davvero entrare con un gruppo abbinato?" },
-    { "gameKey": "custom/008/CtsDdd1Entrance_00821#TEXT_CTSDDD1ENTRANCE_00821_WOODWAILERCAPTAIN01556_000_050", "hash": "7C772C2E971CDB89", "target": "Vorresti entrare nelle rovine <if(gnum4,da sola,da solo)>!? La magia di quel luogo ti indebolirà, lasciandoti soltanto le armi eteriche dei Padjal ad aiutarti. E senza potenziarle, potrebbero non bastare nemmeno quelle." },
+    { "gameKey": "custom/008/CtsDdd1Entrance_00821#TEXT_CTSDDD1ENTRANCE_00821_WOODWAILERCAPTAIN01556_000_050", "hash": "7C772C2E971CDB89", "target": "Vuoi entrare nelle rovine <if(gnum4,da sola,da solo)>?! La magia di quel luogo ti indebolirà e potrai contare solo sulle armi eteriche dei Padjal. Se non le potenzi, potrebbero non bastare nemmeno quelle." },
     { "gameKey": "custom/008/CtsDdd1Entrance_00821#TEXT_CTSDDD1ENTRANCE_00821_TEST_ENTER_SOLO", "hash": "1A51FF6350853447", "target": "Vuoi davvero entrare <if(gnum4,da sola,da solo)>?" },
-    { "gameKey": "custom/008/CtsDdd1Entrance_00821#TEXT_CTSDDD1ENTRANCE_00821_ENTER_WHICH_Q", "hash": "9C6434E77438A313", "target": "Da quale piano vuoi entrare?" },
+    { "gameKey": "custom/008/CtsDdd1Entrance_00821#TEXT_CTSDDD1ENTRANCE_00821_ENTER_WHICH_Q", "hash": "9C6434E77438A313", "target": "Da quale piano vuoi partire?" },
     { "gameKey": "custom/008/CtsDdd1Entrance_00821#TEXT_CTSDDD1ENTRANCE_00821_ENTER_A1", "hash": "238619F3FA11F6FF", "target": "Primo piano." },
     { "gameKey": "custom/008/CtsDdd1Entrance_00821#TEXT_CTSDDD1ENTRANCE_00821_ENTER_A2", "hash": "463B41927F915084", "target": "Cinquantunesimo piano." },
     { "gameKey": "custom/008/CtsDdd1Entrance_00821#TEXT_CTSDDD1ENTRANCE_00821_MIDDLE_TOP_MENU_NEXT", "hash": "D6376D58EADA3366", "target": "Proseguire al piano successivo" },
-    { "gameKey": "custom/008/CtsDdd1Entrance_00821#TEXT_CTSDDD1ENTRANCE_00821_MIDDLE_TOP_MENU_EXPLAIN", "hash": "AA24B30BB576384F", "target": "Rivedere le regole del Palazzo dei Morti" },
-    { "gameKey": "custom/008/CtsDdd1Entrance_00821#TEXT_CTSDDD1ENTRANCE_00821_MIDDLE_Q", "hash": "66DD6C625498CD67", "target": "Procedere al piano successivo con il gruppo attuale?" }
+    { "gameKey": "custom/008/CtsDdd1Entrance_00821#TEXT_CTSDDD1ENTRANCE_00821_MIDDLE_TOP_MENU_EXPLAIN", "hash": "AA24B30BB576384F", "target": "Consultare le regole del Palazzo dei Morti" },
+    { "gameKey": "custom/008/CtsDdd1Entrance_00821#TEXT_CTSDDD1ENTRANCE_00821_MIDDLE_Q", "hash": "66DD6C625498CD67", "target": "Vuoi passare al piano successivo con il gruppo attuale?" }
   ]
 }

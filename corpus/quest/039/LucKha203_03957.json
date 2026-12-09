@@ -1,6 +1,10 @@
 {
-  "conversation": "quest/039/LucKha203_03957",
-  "gameVersion": "2026.11.25.0000.0000",
+  "conversation":
+"quest/039/LucKha203_03957"
+,
+  "gameVersion":
+"2026.11.25.0000.0000"
+,
   "entries": [
     { "gameKey": "quest/039/LucKha203_03957#TEXT_LUCKHA203_03957_SEQ_00", "hash": "052B0D4F5C7CE2D0", "target": "Francel è pronto per l'ultima tappa del viaggio." },
     { "gameKey": "quest/039/LucKha203_03957#TEXT_LUCKHA203_03957_SEQ_01", "hash": "6D136E5B30293123", "target": "Incoraggiato dal successo a Gridania e Ul'dah, Francel spera che anche le trattative a Limsa Lominsa, ultima tappa del viaggio, diano buoni frutti. A Lord Charlemend, ancora amareggiato per la scomparsa in mare del figlio vent'anni prima, non va affatto di visitare un covo di pirati. Mette però da parte l'orgoglio, nella speranza di riscattare la perdita con un accordo commerciale che porti prosperità alla casata e alla patria. Tra apprensione e curiosità, parti per la Sala del Baluardo di Limsa, dove ritroverai i tuoi compagni." },
@@ -94,7 +98,7 @@
     { "gameKey": "quest/039/LucKha203_03957#TEXT_LUCKHA203_03957_FRANCEL_000_120", "hash": "86D36E8E957BEDBD", "target": "Mi fido ciecamente di te, <split(<string(gstr1)>, ,1)>. Che le trattative vadano a buon fine!" },
     { "gameKey": "quest/039/LucKha203_03957#TEXT_LUCKHA203_03957_CHARLEMEND_000_125", "hash": "43A3F21B4E68F826", "target": "Non so che cosa abbiate fatto per guadagnarvi la fiducia di un capitano pirata. Per una volta, però, ve ne sono molto grato." },
     { "gameKey": "quest/039/LucKha203_03957#TEXT_LUCKHA203_03957_CARVALLAIN_000_130", "hash": "C87E61E9F1243666", "target": "La mia collaboratrice mi ha messo al corrente. Dunque la delegazione della Santa Sede vorrebbe avviare rapporti commerciali con noi, è così?" },
-    { "gameKey": "quest/039/LucKha203_03957#TEXT_LUCKHA203_03957_CARVALLAIN_000_131", "hash": "4D81182FE93635B0", "target": "Gli ishgardiani... ossessionati dalla loro meschina guerra, trascorrono la vita in quella terra gelida e tetra, senza passione né immaginazione. Mi basta ripensare ai giorni che ho passato in quel luogo miserabile per sentirmi male." },
+    { "gameKey": "quest/039/LucKha203_03957#TEXT_LUCKHA203_03957_CARVALLAIN_000_131", "hash": "4D81182FE93635B0", "target": "Gli Ishgardiani... ossessionati dalla loro meschina guerra, trascorrono la vita in quella terra gelida e tetra, senza passione né immaginazione. Mi basta ripensare ai giorni che ho passato in quel luogo miserabile per sentirmi male." },
     { "gameKey": "quest/039/LucKha203_03957#TEXT_LUCKHA203_03957_CARVALLAIN_000_132", "hash": "AEAD55206B9873CE", "target": "Eppure, ora che la guerra è finita, pare che nella mia patria soffi un vento nuovo..." },
     { "gameKey": "quest/039/LucKha203_03957#TEXT_LUCKHA203_03957_CARVALLAIN_000_133", "hash": "2DE3751CFA44ABE0", "target": "Non sono tanto ingenuo da credere che si siano lasciati il passato completamente alle spalle. Ma voglio dar credito al desiderio di cambiare della Santa Sede e dell'uomo che è venuto qui a rappresentarla." },
     { "gameKey": "quest/039/LucKha203_03957#TEXT_LUCKHA203_03957_CARVALLAIN_000_134", "hash": "90F99C66C6283459", "target": "...E poi non guasterebbe <if(gnum4,che una delle più grandi eroine,che uno dei più grandi eroi)> di Eorzea mi dovesse un favore, no?" },

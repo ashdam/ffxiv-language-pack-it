@@ -71,8 +71,8 @@
     { "gameKey": "cut_scene/040/VoiceMan_04005#TEXT_VOICEMAN_04005_000690_ALPHINAUD", "hash": "C6E00A4C5BB57866", "target": "Credo che abbiamo sentito abbastanza. Per quanto il momento sia inopportuno, se un primale è stato davvero evocato non possiamo certo ignorarlo.<br>Dobbiamo discutere il modo migliore per risolvere la situazione." },
     { "gameKey": "cut_scene/040/VoiceMan_04005#TEXT_VOICEMAN_04005_000700_QALYANAPATRIARCH", "hash": "2F2C32595407A6DB", "target": "Perché, Padrona... Perché la mia Anamika dorme ancora cossì?" },
     { "gameKey": "cut_scene/040/VoiceMan_04005#TEXT_VOICEMAN_04005_000710_LAKSHMI", "hash": "CBB65D3DAD52296C", "target": "Guardala in volto, sssupplice. La tua preghiera è ssstata esaudita." },
-    { "gameKey": "cut_scene/040/VoiceMan_04005#TEXT_VOICEMAN_04005_000720_LAKSHMI", "hash": "1AED3E6703B888B6", "target": "La carne sssquarciata è stata ricomposta. Il sangue sssversato scorre nelle sue vene. Il respiro sssottratto le riempie il petto." },
-    { "gameKey": "cut_scene/040/VoiceMan_04005#TEXT_VOICEMAN_04005_000730_QALYANAPATRIARCH", "hash": "EE6390D72EF2E357", "target": "Ma non ode le parole di sua madre, né vede il volto di sua madre!<br>Lei... lei è sssilenziosa... e vuota..." },
+    { "gameKey": "cut_scene/040/VoiceMan_04005#TEXT_VOICEMAN_04005_000720_LAKSHMI", "hash": "1AED3E6703B888B6", "target": "La carne sssquarciata è stata ricomposta. Il sangue sssparso scorre nelle sue vene. Il respiro sssottratto le riempie il petto." },
+    { "gameKey": "cut_scene/040/VoiceMan_04005#TEXT_VOICEMAN_04005_000730_QALYANAPATRIARCH", "hash": "EE6390D72EF2E357", "target": "Ma non ode le parole di sua madre, né vede il volto di sssua madre!<br>Lei... lei è sssilenziosa... e vuota..." },
     { "gameKey": "cut_scene/040/VoiceMan_04005#TEXT_VOICEMAN_04005_000740_LAKSHMI", "hash": "0AC5312C3D30BF71", "target": "Sssolo l'involucro può essere ricreato. Non la fiamma che tremolava al suo interno.<br>La sua anima è stata dispersa ai quattro venti." },
     { "gameKey": "cut_scene/040/VoiceMan_04005#TEXT_VOICEMAN_04005_000750_ALISAIE", "hash": "EAE59AB5A26D6B71", "target": "Ora vedete le sue promesse per ciò che sono?!" },
     { "gameKey": "cut_scene/040/VoiceMan_04005#TEXT_VOICEMAN_04005_000760_ALPHINAUD", "hash": "FC2C643CBC77C0EA", "target": "Alisaie! Sei impazzita?!" },
@@ -98,7 +98,7 @@
     { "gameKey": "cut_scene/040/VoiceMan_04005#TEXT_VOICEMAN_04005_000970_LYSE", "hash": "C873A28A138DA2FF", "target": "I vostri cristalli sono importanti per voi, vero? Sono il riflesso delle vostre anime, no? Non dovreste sacrificare qualcosa di così prezioso a un primale..." },
     { "gameKey": "cut_scene/040/VoiceMan_04005#TEXT_VOICEMAN_04005_000980_QALYANAPATRIARCH", "hash": "178D26684E81A75D", "target": "Chi sssei tu per mettere in dubbio la nostra scelta? Tu che combatti senza paura? Vogliamo solo vivere in pace, e se questo è il prezzo da pagare, così sia!" },
     { "gameKey": "cut_scene/040/VoiceMan_04005#TEXT_VOICEMAN_04005_000990_LYSE", "hash": "87E35FA767C6E472", "target": "So che non posso dire nulla per convincervi. Ma spero che un giorno vi voltiate indietro e capiate che abbiamo sempre desiderato la stessa cosa." },
-    { "gameKey": "cut_scene/040/VoiceMan_04005#TEXT_VOICEMAN_04005_001000_QALYANAPATRIARCH", "hash": "2B31161DFC31A5BB", "target": "Vattene, maledetta! Risssparmiami le tue vuote parole e lasciami piangere." },
+    { "gameKey": "cut_scene/040/VoiceMan_04005#TEXT_VOICEMAN_04005_001000_QALYANAPATRIARCH", "hash": "2B31161DFC31A5BB", "target": "Sssparisci, maledizione! Risssparmiami le tue vuote parole e lasciami piangere." },
     { "gameKey": "cut_scene/040/VoiceMan_04005#TEXT_VOICEMAN_04005_001010_LYSE", "hash": "114E8A377AF7AF05", "target": "Me ne andrò... ma non significa che mi arrenda." },
     { "gameKey": "cut_scene/040/VoiceMan_04005#TEXT_VOICEMAN_04005_001020_LYSE", "hash": "297AEB4DF5592C22", "target": "Gyr Abania è anche casa nostra, e in un modo o nell'altro dovremo imparare a vivere insieme." },
     { "gameKey": "cut_scene/040/VoiceMan_04005#TEXT_VOICEMAN_04005_001030_LYSE", "hash": "6A610F2787A691B2", "target": "Andiamo. Alphinaud e Alisaie ci aspettano." },
@@ -256,10 +256,10 @@
     { "gameKey": "cut_scene/040/VoiceMan_04005#TEXT_VOICEMAN_04005_A1_000_001_NONE_VOICE", "hash": "86072A6B340A214F", "target": "Ti sta bene." },
     { "gameKey": "cut_scene/040/VoiceMan_04005#TEXT_VOICEMAN_04005_A1_000_002_NONE_VOICE", "hash": "569184D0EFC30312", "target": "Non è proprio il tuo stile..." },
     { "gameKey": "cut_scene/040/VoiceMan_04005#TEXT_VOICEMAN_04005_A1_000_003_NONE_VOICE", "hash": "2C825823EC1B46BE", "target": "..." },
-    { "gameKey": "cut_scene/040/VoiceMan_04005#TEXT_VOICEMAN_04005_002520_LYSE", "hash": "8E1784C103D2C60F", "target": "È gentile da parte tua dirlo. Eeeh... un po' imbarazzante, ma soprattutto mi fa piacere." },
+    { "gameKey": "cut_scene/040/VoiceMan_04005#TEXT_VOICEMAN_04005_002520_LYSE", "hash": "8E1784C103D2C60F", "target": "È gentile da parte tua dirlo. Eee... un po' imbarazzante, ma soprattutto mi fa piacere." },
     { "gameKey": "cut_scene/040/VoiceMan_04005#TEXT_VOICEMAN_04005_002530_LYSE", "hash": "15DA139927D65D80", "target": "Eh, già, vero? Tutti questi stupidi fronzoli..." },
     { "gameKey": "cut_scene/040/VoiceMan_04005#TEXT_VOICEMAN_04005_002540_LYSE", "hash": "22A96029797AB498", "target": "Beh, non restare lì a fissarmi! Se non ti piace, dillo e basta!" },
-    { "gameKey": "cut_scene/040/VoiceMan_04005#TEXT_VOICEMAN_04005_002550_LYSE", "hash": "7ACEA6CA6FC12532", "target": "Comunque, il vero motivo per cui ti ho <if(gnum4,chiamata,chiamato)> qui era farti fare un po' di riscaldamento prima della battaglia finale." },
+    { "gameKey": "cut_scene/040/VoiceMan_04005#TEXT_VOICEMAN_04005_002550_LYSE", "hash": "7ACEA6CA6FC12532", "target": "Comunque, il vero motivo per cui ti ho <if(gnum4,chiamata,chiamato)> qui era fare un po' di riscaldamento prima della battaglia finale." },
     { "gameKey": "cut_scene/040/VoiceMan_04005#TEXT_VOICEMAN_04005_002560_LYSE", "hash": "CABBAA57B724D313", "target": "Conosco un posto dove i monaci si allenavano al combattimento. Ti va di venire?" }
   ]
 }

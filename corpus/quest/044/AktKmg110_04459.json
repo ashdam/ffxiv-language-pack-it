@@ -23,7 +23,7 @@
     { "gameKey": "quest/044/AktKmg110_04459#TEXT_AKTKMG110_04459_ALPHINAUD_000_031", "hash": "BFB4D217D6297DD1", "target": "Questo è un portale, senza dubbio. Vediamo dove conduce." },
     { "gameKey": "quest/044/AktKmg110_04459#TEXT_AKTKMG110_04459_ALPHINAUD_000_040", "hash": "9B802419151CBC7E", "target": "Mi domando che genere di luogo ci attenda..." },
     { "gameKey": "quest/044/AktKmg110_04459#TEXT_AKTKMG110_04459_Q1_000_041", "hash": "1BD40DCDC1DD239C", "target": "Attraversare il portale?" },
-    { "gameKey": "quest/044/AktKmg110_04459#TEXT_AKTKMG110_04459_BALLOON_000_050", "hash": "871EB36DF0DE6CF0", "target": "\\<whirr> Allarme intrusione." },
+    { "gameKey": "quest/044/AktKmg110_04459#TEXT_AKTKMG110_04459_BALLOON_000_050", "hash": "871EB36DF0DE6CF0", "target": "\\<vrrr> Allarme intrusione." },
     { "gameKey": "quest/044/AktKmg110_04459#TEXT_AKTKMG110_04459_BALLOON_000_051", "hash": "F4B54179FEBF3B4C", "target": "Eliminare. Eliminare." },
     { "gameKey": "quest/044/AktKmg110_04459#TEXT_AKTKMG110_04459_ALPHINAUD_000_060", "hash": "9B5C7AB51A0BE83B", "target": "Incredibile... Ancora un'altra civiltà..." },
     { "gameKey": "quest/044/AktKmg110_04459#TEXT_AKTKMG110_04459_ALISAIE_000_061", "hash": "11E33A535603B881", "target": "Ti hanno <if(gnum4,attaccata appena arrivata,attaccato appena arrivato)>!? Bell'accoglienza..." },
