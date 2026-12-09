@@ -37,7 +37,7 @@
     { "gameKey": "quest/020/JobPld501_02032#TEXT_JOBPLD501_02032_PAPASHAN_000_042", "hash": "F83E4C334FBBD32A", "target": "(-???-)Chiedo scusa, <split(<string(gstr1)>, ,1)>." },
     { "gameKey": "quest/020/JobPld501_02032#TEXT_JOBPLD501_02032_PAPASHAN_000_043", "hash": "21326109C7947A91", "target": "(-???-)Chiedo scusa, <split(<string(gstr1)>, ,1)>." },
     { "gameKey": "quest/020/JobPld501_02032#TEXT_JOBPLD501_02032_PAPASHAN_000_044", "hash": "F0E8BFEA2F5FA6B9", "target": "Dobbiamo parlare, ma non qui. Allo Scalo di Smistamento, fuori città." },
-    { "gameKey": "quest/020/JobPld501_02032#TEXT_JOBPLD501_02032_JENLYNS_100_045", "hash": "6A6FF5D183A0EE49", "target": "Era mastro Papashan, poco fa? Be', se desidera parlarvi, non vi trattengo." },
+    { "gameKey": "quest/020/JobPld501_02032#TEXT_JOBPLD501_02032_JENLYNS_100_045", "hash": "6A6FF5D183A0EE49", "target": "Era Mastro Papashan, poco fa? Be', se desidera parlarvi, non vi trattengo." },
     { "gameKey": "quest/020/JobPld501_02032#TEXT_JOBPLD501_02032_PAPASHAN_000_050", "hash": "344643823B480903", "target": "Grazie di essere <if(gnum4,venuta,venuto)>, <split(<string(gstr1)>, ,1)>. Vi chiederete perché vi abbia convocat<if(gnum4,a,o)> qui..." },
     { "gameKey": "quest/020/JobPld501_02032#TEXT_JOBPLD501_02032_PAPASHAN_000_051", "hash": "A46C98B2484AD189", "target": "Riguarda Solkzagyl, il predecessore di Jenlyns." },
     { "gameKey": "quest/020/JobPld501_02032#TEXT_JOBPLD501_02032_PAPASHAN_000_052", "hash": "881FBA017AB1844C", "target": "Come forse ricordate, continua a cercare il Custode del Giuramento, la spada rubataci dagli scagnozzi dei Monetaristi. Di tanto in tanto mi manda lettere con le sue ultime scoperte." },

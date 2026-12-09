@@ -1,10 +1,6 @@
 {
-  "conversation":
-"quest/039/LucKha203_03957"
-,
-  "gameVersion":
-"2026.11.25.0000.0000"
-,
+  "conversation": "quest/039/LucKha203_03957",
+  "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/039/LucKha203_03957#TEXT_LUCKHA203_03957_SEQ_00", "hash": "052B0D4F5C7CE2D0", "target": "Francel è pronto per l'ultima tappa del viaggio." },
     { "gameKey": "quest/039/LucKha203_03957#TEXT_LUCKHA203_03957_SEQ_01", "hash": "6D136E5B30293123", "target": "Incoraggiato dal successo a Gridania e Ul'dah, Francel spera che anche le trattative a Limsa Lominsa, ultima tappa del viaggio, diano buoni frutti. A Lord Charlemend, ancora amareggiato per la scomparsa in mare del figlio vent'anni prima, non va affatto di visitare un covo di pirati. Mette però da parte l'orgoglio, nella speranza di riscattare la perdita con un accordo commerciale che porti prosperità alla casata e alla patria. Tra apprensione e curiosità, parti per la Sala del Baluardo di Limsa, dove ritroverai i tuoi compagni." },
@@ -34,7 +30,7 @@
     { "gameKey": "quest/039/LucKha203_03957#TEXT_LUCKHA203_03957_CHARLEMEND_000_011", "hash": "9C92D58DADD396B5", "target": "Malgrado l'accaduto, o meglio, proprio <italic(1)>per<italic(0)> quel che è accaduto, non mi sottrarrò al mio dovere di signore della Casata Durendaire." },
     { "gameKey": "quest/039/LucKha203_03957#TEXT_LUCKHA203_03957_CHARLEMEND_000_012", "hash": "177AB570CC78F91B", "target": "Entrerò in quel maledetto covo di assassini e canaglie e ne trarrò una nuova era di prosperità per la mia casata. Sarà il giusto compenso per tutto ciò che mi hanno tolto." },
     { "gameKey": "quest/039/LucKha203_03957#TEXT_LUCKHA203_03957_FRANCEL_000_013", "hash": "EAC18F138E854295", "target": "Se è ciò che desiderate, mio signore. Mettiamoci in viaggio." },
-    { "gameKey": "quest/039/LucKha203_03957#TEXT_LUCKHA203_03957_FRANCEL_000_014", "hash": "6C05D502BCDC0E4A", "target": "Stando a quel che ho letto, la Sala del Baluardo, a due passi dall'approdo delle aeronavi, sarebbe un buon punto di partenza." },
+    { "gameKey": "quest/039/LucKha203_03957#TEXT_LUCKHA203_03957_FRANCEL_000_014", "hash": "6C05D502BCDC0E4A", "target": "Stando a quel che ho letto, la Sala del Baluardo, a due passi dall'attracco delle Aeronavi, sarebbe un buon punto di partenza." },
     { "gameKey": "quest/039/LucKha203_03957#TEXT_LUCKHA203_03957_CHARLEMEND_000_020", "hash": "F3FDF8510FF24C39", "target": "Una città di ubriaconi e canaglie. Al diavolo le voci. Come si può anche solo pensare che mio figlio sia tra loro?" },
     { "gameKey": "quest/039/LucKha203_03957#TEXT_LUCKHA203_03957_CHARLEMEND_000_021", "hash": "6FEF9534C14D6321", "target": "Ricordo ancora come gli brillavano gli occhi il giorno in cui mi disse che avrebbe lasciato la Santa Sede per girare il..." },
     { "gameKey": "quest/039/LucKha203_03957#TEXT_LUCKHA203_03957_CHARLEMEND_000_022", "hash": "FF145B86C401C543", "target": "...Ehm. Vi sarei grato se mi lasciaste solo con i miei pensieri per un po'." },

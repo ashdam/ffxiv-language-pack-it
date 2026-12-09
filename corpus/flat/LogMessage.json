@@ -1331,7 +1331,7 @@
     { "gameKey": "LogMessage#1360", "hash": "7B3B2BBBC2C047DF", "target": "Tempo limite per «<sheet(Leve,lnum1,0)>» scaduto." },
     { "gameKey": "LogMessage#1361", "hash": "4E4496366293A864", "target": "<head(<if(lnum1,<if([lnum1<=10],<switch(lnum1,un,due,tre,quattro,cinque,sei,sette,otto,nove,dieci)>,<num(lnum1)>)>,<num(lnum1)>)>)> <if([lnum1==1],minuto rimanente,minuti rimanenti)>." },
     { "gameKey": "LogMessage#1362", "hash": "0E4DF2E3DBD27B93", "target": "Hai accettato “<sheet(Leve,lnum2,0)>”." },
-    { "gameKey": "LogMessage#1363", "hash": "1B855549DC705A89", "target": "Ritorno all'ufficiale degli incarichi." },
+    { "gameKey": "LogMessage#1363", "hash": "1B855549DC705A89", "target": "Ritorno all'ufficiale dei mandati." },
     { "gameKey": "LogMessage#1365", "hash": "DE89B332B1CF2323", "target": "Non puoi eseguire il comando. Il bersaglio fa parte dell'incarico di un altro giocatore." },
     { "gameKey": "LogMessage#1366", "hash": "7A6BC59CB03F5E12", "target": "Una nuova destinazione dell'Eternet è ora accessibile:<br><sheet(PlaceName,<sheet(Aetheryte,lnum1,9)>,0)>" },
     { "gameKey": "LogMessage#1367", "hash": "805C6911CA161080", "target": "Uccidi <ennoun(BNpcName,3,lnum1,1,1)>. (<num(lnum2)>/<num(lnum3)>)" },

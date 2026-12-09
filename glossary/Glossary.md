@@ -208,7 +208,7 @@ La decisione non riguarda la lavorazione dei metalli, il carattere, l'allenament
 | Aetheryte Tickets | Buoni Eterite | `corpus/flat/Addon.json#Addon#8501:target` | Oggetti per il teletrasporto; tradurre «Aetheryte» come «Eterite». |
 | Aetheryte Ticket Usage | Uso dei Buoni Eterite | `corpus/flat/Addon.json#Addon#8522:target` | Etichetta della funzione. |
 | Chocobo Porter | Noleggio Chocobo | `corpus/flat/Addon.json#Addon#2730:target` | Servizio di noleggio del Chocobo. Varianti ammesse in prosa: «chocobo da trasporto». |
-| Levemete | Ufficiale degli Incarichi | `corpus/flat/Addon.json#Addon#678:target` | PNG che assegna Mandati; resa contestuale. |
+| Levemete | Ufficiale dei Mandati | `corpus/flat/Addon.json#Addon#678:target` | PNG che assegna Mandati; resa contestuale. |
 | Advanced Materia Melding | Innesto Avanzato di Materia | `corpus/flat/HowTo.json#HowTo#99:target` | Nome della funzione di innesto avanzato. |
 | Familiar | Famiglio | Decisione dell'utente | Forma singolare nel testo dinamico di `system/addon.json#17657`: usare quando il conteggio è 1. |
 | Familiars | Famigli | Decisione dell'utente | Forma plurale nel testo dinamico di `system/addon.json#17657`: usare quando il conteggio è diverso da 1. |
@@ -643,7 +643,7 @@ Per le etichette delle armi, *One<hex:021F0103>handed* e *Two<hex:021F0103>hande
 | Dated (gear) | obsoleto / obsoleta | Decisione dell'utente | Controllo automatico: suffisso equipaggiamento. Equipaggiamento della versione 1.0 (es. gladio di bronzo obsoleto, spatha di bronzo obsoleta). Sostituisce la dicitura «d'epoca». |
 | Cesti | Tirapugni | Decisione dell'utente | Categoria d'arma per pugile/monaco (es. paio di tirapugni in pelle di dodo). Sostituisce «cesti». |
 | Gridanian (gear/items) | gridaniano / gridaniana | Decisione dell'utente | Controllo automatico: suffisso equipaggiamento. Aggettivo relativo a Gridania (es. macuahuitl gridaniano, spatha gridaniana). |
-| Lominsan | lominsano / lominsana | Decisione dell'utente | Controllo automatico: suffisso equipaggiamento. Aggettivo relativo a Limsa Lominsa (es. spada corta lominsana, arco lominsano). Sostituisce la formula perifrastica «di Limsa Lominsa». |
+| Lominsan | Lominsano / Lominsana | Decisione dell'utente | Controllo automatico: suffisso equipaggiamento e gentilizio. Seguire le maiuscole della sorgente EN (es. `Lominsan shortsword` → `Spada corta Lominsana`, `Item#1646.0`); sostituisce le occorrenze minuscole `lominsano/a` quando `Lominsan` è maiuscolo in EN. |
 | Ul'dahn (gear/items) | ul'dahno / ul'dahna | Decisione dell'utente | Controllo automatico: suffisso equipaggiamento. Aggettivo relativo a Ul'dah (es. falchione ul'dahno, scimitarra ul'dahna). Sostituisce la formula perifrastica «di Ul'dahn». |
 | GC Factions (short form) | della Fiamma / Vipera Gemella / della Tempesta; della Vipera (equipaggiamento e gradi) | Decisione dell'utente | «Twin Adder(s)» come nome breve della Grande Compagnia di Gridania si rende «Vipera Gemella» e concorda al femminile singolare; «Order of the Twin Adder» resta «Ordine della Vipera Gemella». «Della Vipera» resta ammessa nelle etichette compatte di equipaggiamento e gradi (es. «libro del sergente della Fiamma», «pugnale del soldato semplice della Vipera», «spadone dell'ufficiale della Tempesta»). La coppia di serpenti sullo stendardo si chiama «Due Vipere». Nei gradi di Gridania il nome breve è «della Vipera», non «del Serpente» (`corpus/flat/GCRankGridaniaFemaleText.json#GCRankGridaniaFemaleText#1.0:target`). |
 | Elm (material) | d'olmo | Decisione dell'utente | Controllo automatico: suffisso equipaggiamento. Forma elisa obbligatoria (es. «tronco d'olmo», «tavola d'olmo», «macuahuitl d'olmo»). Evitare la forma non elisa «di olmo». |
@@ -1654,3 +1654,25 @@ Decisione esplicita dell'utente del 3 dicembre 2026: usare **Borgocancello** (se
 ## Il capitano Lyna (Captain Lyna)
 
 Decisione esplicita dell'utente del 3 dicembre 2026: il titolo militare **capitano** per Lyna e la carica di comando della guardia del Crystarium resta al maschile fisso come **Ammiraglio** (**il capitano Lyna**, **al capitano**, **un altro capitano**, **buon capitano**, **capitano della guardia del Crystarium**), sostituendo `capitana` in questi riferimenti. Gli accordi personali e predicativi riferiti a Lyna stessa restano femminili *a senso* (*Il capitano Lyna può stare tranquilla*, *La nostra fiero* → *Il nostro fiero capitano ... lei* / *è andata* / *famosa per*). Non estendere ad altre capitane (Rhoswen, H'rhanbolo, Alpa, Makoto, Radlia, Yedlihmad, Eulmore `DefaultTalk#595418.20`, Guardia Radiosa) né al titolo variabile del giocatore (`<if(gnum4,capitana,capitano)>`).
+
+## Riconciliazione revisione quest (7 dicembre 2026)
+
+Decisioni esplicite dell'utente sul ramo `revisione/quest`, applicate all'intero pack (incluse etichette flat, quest, testi di sistema, `ui/banners.json#120290`/`#120291` e relative texture):
+- **Maiuscole di gentilizi e appellativi (`Lominsan`, `Sharlayan`, ecc.)**: allineare le maiuscole italiane alla sorgente EN (regola generale).
+- **Mistress / Miss Momodi**: **Signora Momodi** con articolo determinativo o preposizione articolata in terza persona (`la Signora Momodi`, `della Signora Momodi`, `alla Signora Momodi`), sostituendo `Madama Momodi`, `Dama Momodi` e `signora Momodi`.
+- **Forgemaster**: **mastro di forgia** / **maestra di forgia** (maiuscola/minuscola secondo la sorgente EN), conservando `Mastro Fabbro` dove già canonizzato per Brithael/Iola/equipaggiamento/LeveClient (`DECISIONS.md`).
+- **millioncorn seedling**: **germoglio di Milionmais** (`EventItem#2000342`, `EObjName#2001255`, `SubSea105_00402`), con accordo al maschile (`il germoglio`).
+- **Foreign Levy**: **Truppe Straniere** (`DescriptionString#580`, `ENpcResident#1009236/#1011820/#1032414`, `LeveClient#100`, `ComLim011_01131`, `ComLim002_01528`), sostituendo `Leva Straniera`.
+- **Yellowbelly / Yellowbellies**: **Pancia Gialla** / **Pance Gialle** come soprannome dispregiativo e gioco di parole per le Giubbe Gialle (`ManSea007_00544`, `ClsRog301_00155`).
+- **Master Papashan**: **Mastro Papashan** ovunque senza articolo determinativo (`di Mastro Papashan`, `a Mastro Papashan`), allineando anche i residui `mastro Garlond` a `Mastro Garlond`.
+- **airship landing**: uniformare a `PlaceName` (**Attracco delle Aeronavi** / **attracco delle Aeronavi**; **attracco/attracchi per aeronavi** nei riferimenti generici), superando `Approdo delle aeronavi`, `aerodromo`, `imbarcadero delle aeronavi` e `scali per aeronavi`; escluso `ui/banners.json#124954` (*The Royal Airship Landing* = `Il Serraglio Reale`).
+- **flame / storm / serpent honor guard**: forma breve (**guardia d'onore della fiamma** / **della Fiamma**, **della Tempesta**, **della Vipera**).
+- **Farreach**: **Litorale Remoto** (`ManWil200_00528`, `FesVlt003_01299`).
+- **Gelmorran**: **Gelmorrano / Gelmorrana / Gelmorrani / Gelmorrane** (seguendo le maiuscole EN), sostituendo `Gelmorriano/a/i/e`.
+- **mongrel(s)** (canidi): **cane randagio / cani randagi** in `BNpcName#2756.0/.2`, `#5860.0/.2`, `SubWil110_00618` e `SubWil112_00620`; invariata `la Meticcia` (Hilda) e gli usi figurati umani.
+- **Isembard's note(s)**: **Appunti di Isembard** / **appunti di Isembard** (`EventItem#2000515.0/.2/.9`, `SubWil111_00619`).
+- **lizardman / lizardmen**: **uomo lucertola / uomini lucertola** senza trattino.
+- **Bloodsworn** (Fiamme Immortali): **Giurati del Sangue delle Fiamme Immortali** (`LeveClient#110`), distinto dal rango tribale `Patto di Sangue`.
+- **Horizon's Edge**: uniformare a `PlaceName#244` (**Bordo dell'Orizzonte**), sostituendo `Confini di Orizzonte`.
+- **Grado Private delle Grandi Compagnie**: aggiungere **Semplice** (`Soldato/Soldatessa Semplice ...`, `soldato/soldatessa semplice`) in tutte e tre le Grandi Compagnie (`GCRankGridania*Text`, `GCRankLimsa*Text`, `GCRankUldah*Text`, `HowToPage#410.4`, `BNpcName#816.0/.2` e missioni collegate).
+
