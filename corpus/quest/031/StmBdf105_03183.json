@@ -14,7 +14,7 @@
     { "gameKey": "quest/031/StmBdf105_03183#TEXT_STMBDF105_03183_TODO_03", "hash": "92EF12488BFD23A3", "target": "Parla con Masso Vetusto alle Pietre Risorte" },
     { "gameKey": "quest/031/StmBdf105_03183#TEXT_STMBDF105_03183_RAUBAHN_000_000", "hash": "0F53E88BE526F3AD", "target": "Come comandante sul campo devo restare al mio posto, ma so che la prima linea è in buone mani." },
     { "gameKey": "quest/031/StmBdf105_03183#TEXT_STMBDF105_03183_RESISTANCEGATEKEEPER_100_001", "hash": "56B9987681CF773E", "target": "Salve, <if(gnum4,signora,signore)>. Ho ordine di scortarvi al Quartier Generale dell'Alleanza, se siete <if(gnum4,pronta,pronto)> a partire." },
-    { "gameKey": "quest/031/StmBdf105_03183#TEXT_STMBDF105_03183_Q1_100_002", "hash": "8DCEB36BC4B11BD6", "target": "Seguire il Combattente della Resistenza al Quartier Generale dell'Alleanza?" },
+    { "gameKey": "quest/031/StmBdf105_03183#TEXT_STMBDF105_03183_Q1_100_002", "hash": "8DCEB36BC4B11BD6", "target": "Vuoi seguire il combattente della Resistenza fino al Quartier Generale dell'Alleanza?" },
     { "gameKey": "quest/031/StmBdf105_03183#TEXT_STMBDF105_03183_HIEN_000_000", "hash": "A7ABF94F2677B3ED", "target": "Alisaie è in infermeria. Se solo potessimo fare di più per lei..." },
     { "gameKey": "quest/031/StmBdf105_03183#TEXT_STMBDF105_03183_RAUBAHN_000_010", "hash": "1BB7BC32BBE43B8B", "target": "Allora avete sbaragliato i Garleani? Ben fatto." },
     { "gameKey": "quest/031/StmBdf105_03183#TEXT_STMBDF105_03183_RAUBAHN_000_011", "hash": "F9FBC818B9955BF4", "target": "Probabilmente questo scontro serviva soltanto a saggiare la nostra forza. Ora che l'Imperatore è sceso in campo, non correranno rischi inutili e si prenderanno il tempo necessario per logorare le nostre difese..." },

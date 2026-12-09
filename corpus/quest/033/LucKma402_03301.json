@@ -82,7 +82,7 @@
     { "gameKey": "quest/033/LucKma402_03301#TEXT_LUCKMA402_03301_CYELLA_000_135", "hash": "A431775DFE42283F", "target": "Tornate quando volete, le nostre porte sono sempre aperte... o lo sarebbero, se ne avessimo." },
     { "gameKey": "quest/033/LucKma402_03301#TEXT_LUCKMA402_03301_GUIDEOFTHEPENDANTS_000_140", "hash": "DCA705D7AF74D0FB", "target": "<if(gnum4,Bentornata,Bentornato)>, <if(gnum4,signorina,signore)>." },
     { "gameKey": "quest/033/LucKma402_03301#TEXT_LUCKMA402_03301_GUIDEOFTHEPENDANTS_000_141", "hash": "FD4834C44F3CF996", "target": "Mi chiedo se si riesca a dormire con la città in tale fermento. Desiderate ritirarvi nei vostri alloggi?" },
-    { "gameKey": "quest/033/LucKma402_03301#TEXT_LUCKMA402_03301_Q1_000_000", "hash": "F09C4D066C27865E", "target": "Ritirarsi nei propri alloggi?" },
+    { "gameKey": "quest/033/LucKma402_03301#TEXT_LUCKMA402_03301_Q1_000_000", "hash": "F09C4D066C27865E", "target": "Vuoi ritirarti nella tua suite?" },
     { "gameKey": "quest/033/LucKma402_03301#TEXT_LUCKMA402_03301_GUIDEOFTHEPENDANTS_000_142", "hash": "A9E1584D25D23F4D", "target": "Molto bene. Alla luce... ehm... della situazione attuale, ho fatto predisporre l'illuminazione in tutte le camere. Non c'è bisogno di correre ai mercati a cercare lanterne o candele. Buon riposo, <if(gnum4,signorina,signore)>." }
   ]
 }

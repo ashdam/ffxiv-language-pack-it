@@ -13,11 +13,11 @@
     { "gameKey": "quest/013/BanSah205_01394#TEXT_BANSAH205_01394_HOUU_000_002", "hash": "248429A904165840", "target": "Dai fuoco alle cassse di armamenti rubati, <if(gnum4,camminatrice della cosssta,camminatore della cosssta)>. Ti ssservono solo queste pietre focaie: gli armamenti sono infiammabili. Attenzione, i Tridenti del Corallo potrebbero essere in zona. Pshhh..." },
     { "gameKey": "quest/013/BanSah205_01394#TEXT_BANSAH205_01394_HOUU_000_010", "hash": "B4D07E70A8DC149B", "target": "Pshhh... Prendi queste pietre focaie e dai fuoco agli armamenti sssottratti nelle Terre di Riproduzione di Sssapsa. I Tridenti del Corallo non devono entrarne in possesso." },
     { "gameKey": "quest/013/BanSah205_01394#TEXT_BANSAH205_01394_HOUU_000_020", "hash": "40D4CCA8522937FA", "target": "Hai bruciato fino all'ultima cassa? Bene. Bene. Il fuoco è innaturale. Lottare contro l'acqua sssembra inutile. Non ha bisogno di combustibile... Sì, è paziente." },
-    { "gameKey": "quest/013/BanSah205_01394#TEXT_BANSAH205_01394_HOUU_000_021", "hash": "34E2EB68D6E71854", "target": "Voi essseri di terraferma non avete pazienza, mi sssembra. Interferite con gli alberi e la terra, costringendo il legno e il metallo a diventare armi. Siete impazienti e crudeli... e molto soli. Pshhh..." },
+    { "gameKey": "quest/013/BanSah205_01394#TEXT_BANSAH205_01394_HOUU_000_021", "hash": "34E2EB68D6E71854", "target": "Voi camminatori della cosssta non avete pazienza, mi sssembra. Interferite con gli alberi e la terra, costringendo il legno e il metallo a diventare armi. Siete impazienti e crudeli... e molto soli. Pshhh..." },
     { "gameKey": "quest/013/BanSah205_01394#TEXT_BANSAH205_01394_HOUU_000_022", "hash": "220BF1B6E6AA1A67", "target": "Quest'ultima qualità della vostra specie... mi commuove. È una sssorpresa. Pshhh..." },
     { "gameKey": "quest/013/BanSah205_01394#TEXT_BANSAH205_01394_POPMESSAGE_000_000", "hash": "26DFBCDFBF201F60", "target": "Avverti una presenza ostile!" },
     { "gameKey": "quest/013/BanSah205_01394#TEXT_BANSAH205_01394_BALLOON_000_030", "hash": "BC26FD1CAE550431", "target": "Pshhh... Giù le zampe!" },
-    { "gameKey": "quest/013/BanSah205_01394#TEXT_BANSAH205_01394_BALLOON_000_031", "hash": "05B8269C19C03C2D", "target": "Esssere di terraferma della peggior ssspecie!" },
+    { "gameKey": "quest/013/BanSah205_01394#TEXT_BANSAH205_01394_BALLOON_000_031", "hash": "05B8269C19C03C2D", "target": "<if(gnum4,Camminatrice della cosssta,Camminatore della cosssta)> della peggior ssspecie!" },
     { "gameKey": "quest/013/BanSah205_01394#TEXT_BANSAH205_01394_BALLOON_000_032", "hash": "B6385531FF774D0E", "target": "I nostri armamenti! Come osi intrometterti!" }
   ]
 }

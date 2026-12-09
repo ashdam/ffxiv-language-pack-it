@@ -36,7 +36,7 @@
     { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_GUIDEOFTHEPENDANTS_000_080", "hash": "99B6C6E8283D1D82", "target": "Ah, <if(gnum4,bentornata,bentornato)>, <if(gnum4,signorina,signore)>. Vi stavamo aspettando." },
     { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_GUIDEOFTHEPENDANTS_000_081", "hash": "07B885A4F574351B", "target": "Troverete cibo e bevande nei vostri alloggi. Speriamo che siano di vostro gradimento." },
     { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_GUIDEOFTHEPENDANTS_000_082", "hash": "0219F224D1892BEB", "target": "Desiderate ritirarvi ora?" },
-    { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_Q1_000_000", "hash": "EF41E5ED5C840D32", "target": "Ritirarsi nei propri alloggi?" },
+    { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_Q1_000_000", "hash": "EF41E5ED5C840D32", "target": "Vuoi ritirarti nella tua suite?" },
     { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_GUIDEOFTHEPENDANTS_000_083", "hash": "CEC026252A806A1C", "target": "Molto bene, <if(gnum4,signorina,signore)>. Vi auguro una buona serata." }
   ]
 }

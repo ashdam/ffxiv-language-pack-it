@@ -2,9 +2,9 @@
   "conversation": "quest/006/ManSea303_00684",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/006/ManSea303_00684#TEXT_MANSEA303_00684_SEQ_00", "hash": "1A40D47158C88C5D", "target": "L'ufficiale del personale è pronto a completare la tua ammissione nei ranghi." },
+    { "gameKey": "quest/006/ManSea303_00684#TEXT_MANSEA303_00684_SEQ_00", "hash": "1A40D47158C88C5D", "target": "L'ufficiale del personale è pronto ad accoglierti nei ranghi." },
     { "gameKey": "quest/006/ManSea303_00684#TEXT_MANSEA303_00684_SEQ_01", "hash": "D92A4F0F79E8CAD8", "target": "Hai prestato giuramento al servizio della Grande Compagnia di Limsa Lominsa, la Tempesta. Pochi istanti dopo l'assegnazione del nuovo grado, Minfilia ti contatta tramite fonoperla e chiede la tua presenza. Torna alle Sabbie del Risveglio." },
-    { "gameKey": "quest/006/ManSea303_00684#TEXT_MANSEA303_00684_SEQ_02", "hash": "52E90826302D50F2", "target": "Alle Sabbie del Risveglio, Minfilia annuncia che gli ingegneri delle Officine Garlond Biggs e Wedge sono ora protetti dagli Eredi della Settima Alba. Con nuovi alleati al tuo fianco, riparti per combattere per il bene di tutta Eorzea." },
+    { "gameKey": "quest/006/ManSea303_00684#TEXT_MANSEA303_00684_SEQ_02", "hash": "52E90826302D50F2", "target": "Alle Sabbie del Risveglio, Minfilia ti annuncia che gli Eredi della Settima Alba hanno preso sotto la loro protezione Biggs e Wedge, due ingegneri delle Officine Garlond. Ora che hai due nuovi alleati al tuo fianco, rimettiti in cammino e continua a batterti per il bene di tutta Eorzea." },
     { "gameKey": "quest/006/ManSea303_00684#TEXT_MANSEA303_00684_TODO_00", "hash": "C1D3C4A09378FEB6", "target": "Parla con l'Erede della Settima Alba alle Sabbie del Risveglio" },
     { "gameKey": "quest/006/ManSea303_00684#TEXT_MANSEA303_00684_STORMPERSONNEL_000_1", "hash": "08CA2D61151704F0", "target": "Ricominciamo da capo, d'accordo?" },
     { "gameKey": "quest/006/ManSea303_00684#TEXT_MANSEA303_00684_STORMPERSONNEL_000_2", "hash": "B4BCCF0690A784DB", "target": "<if(gnum4,Sei la benvenuta,Sei il benvenuto)>, <string(gstr1)>. Ci rincuora molto che <if(gnum4,un'avventuriera tanto stimata,un avventuriero tanto stimato)> abbia scelto di unirsi a noi. Prima che tu ci giuri fedeltà, però, è giusto che ti spieghi esattamente di cosa stai per entrare a far parte." },
@@ -31,7 +31,7 @@
     { "gameKey": "quest/006/ManSea303_00684#TEXT_MANSEA303_00684_STORMPERSONNEL_000_023", "hash": "EEE28C9C0723A13A", "target": "Non c'è mai un attimo di tregua, eh?" },
     { "gameKey": "quest/006/ManSea303_00684#TEXT_MANSEA303_00684_STORMPERSONNEL_000_024", "hash": "A0E3DEE50BAFAC54", "target": "Prima di sparire, ti consiglio di parlare con la Comandante Rhiki. Potrebbe valerne la pena..." },
     { "gameKey": "quest/006/ManSea303_00684#TEXT_MANSEA303_00684_SYSTEM_000_025", "hash": "C911403A6F023600", "target": "Ora puoi accettare la missione «Il Mio Piccolo Chocobo (La Tempesta)» parlando con R'ashaht Rhiki." },
-    { "gameKey": "quest/006/ManSea303_00684#TEXT_MANSEA303_00684_SYSTEM_000_026", "hash": "7C8421CB76E4757D", "target": "Devi completare questa missione per proseguire fino alla fine dello scenario principale di A Realm Reborn." },
-    { "gameKey": "quest/006/ManSea303_00684#TEXT_MANSEA303_00684_GUIDE_000_200", "hash": "FBDB1CA351164436", "target": "<if(gnum4,Bentornata,Bentornato)>, <split(<string(gstr1)>, ,1)>! La Signora Minfilia vi attende all'interno." }
+    { "gameKey": "quest/006/ManSea303_00684#TEXT_MANSEA303_00684_SYSTEM_000_026", "hash": "7C8421CB76E4757D", "target": "Completa questa missione per poter proseguire fino alla fine dello scenario principale di A Realm Reborn." },
+    { "gameKey": "quest/006/ManSea303_00684#TEXT_MANSEA303_00684_GUIDE_000_200", "hash": "FBDB1CA351164436", "target": "<if(gnum4,Bentornata,Bentornato)>, <split(<string(gstr1)>, ,1)>! La Signora Minfilia vi aspetta dentro." }
   ]
 }

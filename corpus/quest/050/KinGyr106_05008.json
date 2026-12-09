@@ -2,13 +2,13 @@
   "conversation": "quest/050/KinGyr106_05008",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/050/KinGyr106_05008#TEXT_KINGYR106_05008_RHODINA_000_000", "hash": "CB3EAA5DDDCE338F", "target": "Ma guarda un po' chi si vede! Credevo di conoscere tutti gli artigiani e i raccoglitori di spicco che passano per Soluzione Nove. Sei qui per firmare un contratto, immagino?" },
-    { "gameKey": "quest/050/KinGyr106_05008#TEXT_KINGYR106_05008_RHODINA_000_001", "hash": "EC44C5BD03064C51", "target": "Non preoccuparti dei dettagli. L'accordo è semplicissimo: tu mi consegni la merce e io ti pago in valute. Con la tua esperienza, saprai riconoscere un affare quando te lo propongono." },
-    { "gameKey": "quest/050/KinGyr106_05008#TEXT_KINGYR106_05008_RHODINA_000_002", "hash": "6F8E9F8CA0EFF913", "target": "In realtà furono i Turali a farmi scoprire i tanti vantaggi del commercio basato sulle valute. Un sistema introdotto da un'artigiana di nome Rowena. Ma non divaghiamo." },
-    { "gameKey": "quest/050/KinGyr106_05008#TEXT_KINGYR106_05008_RHODINA_000_003", "hash": "228A18FD905190AB", "target": "Ti pagherò bene, in valute, naturalmente. Potrai usarle per comprare quel che ti piace fra le nostre merci. Allora, che ne dici?" },
-    { "gameKey": "quest/050/KinGyr106_05008#TEXT_KINGYR106_05008_RHODINA_000_004", "hash": "41E4AA0168CFBA9C", "target": "Splendido! Semplicemente splendido. E stai <if(gnum4,tranquilla,tranquillo)>, non ci sono quote da rispettare. Fai le consegne quando ti viene l'ispirazione!" },
-    { "gameKey": "quest/050/KinGyr106_05008#TEXT_KINGYR106_05008_RHODINA_000_006", "hash": "70F0A72BF3144F73", "target": "Alla nostra splendida e proficua collaborazione! Non vedo l'ora di fare affari con te." },
-    { "gameKey": "quest/050/KinGyr106_05008#TEXT_KINGYR106_05008_RHODINA_000_007", "hash": "2B3277573BCA72F9", "target": "\\<sigh> Che cosa darei per qualcuno che sappia il fatto suo! E adesso come faccio a smaltire tutta questa merce?" },
+    { "gameKey": "quest/050/KinGyr106_05008#TEXT_KINGYR106_05008_RHODINA_000_000", "hash": "CB3EAA5DDDCE338F", "target": "Toh, chi abbiamo qui? Credevo di conoscere tutti gli artigiani e i raccoglitori di spicco che passano per Soluzione Nove. Sei qui per un contratto, vero?" },
+    { "gameKey": "quest/050/KinGyr106_05008#TEXT_KINGYR106_05008_RHODINA_000_001", "hash": "EC44C5BD03064C51", "target": "Non perderti nei dettagli. L'accordo è semplice. Tu mi porti la merce, io ti pago in gettoni. Con la tua esperienza saprai riconoscere un affare così al volo." },
+    { "gameKey": "quest/050/KinGyr106_05008#TEXT_KINGYR106_05008_RHODINA_000_002", "hash": "6F8E9F8CA0EFF913", "target": "Sono stati i Turali a farmi scoprire quanto è comodo fare affari con i gettoni. Il sistema gliel'ha fatto conoscere un'artigiana di nome Rowena. Ma questa è un'altra storia." },
+    { "gameKey": "quest/050/KinGyr106_05008#TEXT_KINGYR106_05008_RHODINA_000_003", "hash": "228A18FD905190AB", "target": "Ti pagherò bene, in gettoni, s'intende. Poi puoi spenderli per comprare quello che ti piace tra la nostra merce. Allora, ci stai?" },
+    { "gameKey": "quest/050/KinGyr106_05008#TEXT_KINGYR106_05008_RHODINA_000_004", "hash": "41E4AA0168CFBA9C", "target": "Splendido! Semplicemente splendido. E stai <if(gnum4,tranquilla,tranquillo)>, non devi raggiungere alcuna quota. Consegna quando ti viene l'ispirazione!" },
+    { "gameKey": "quest/050/KinGyr106_05008#TEXT_KINGYR106_05008_RHODINA_000_006", "hash": "70F0A72BF3144F73", "target": "Alla nostra splendida collaborazione! Che ci faccia guadagnare un bel po'. Non vedo l'ora di fare affari con te." },
+    { "gameKey": "quest/050/KinGyr106_05008#TEXT_KINGYR106_05008_RHODINA_000_007", "hash": "2B3277573BCA72F9", "target": "\\<sigh> Che cosa darei per qualcuno che sappia il fatto suo. Come faccio a venderla tutta, questa merce?" },
     { "gameKey": "quest/050/KinGyr106_05008#TEXT_KINGYR106_05008_SYSTEM_000_008", "hash": "62A15AB3BED7C7BE", "target": "Per intraprendere questa missione, devi essere <if(gnum4,una Discepola,un Discepolo)> della Mano o della Terra di livello 90 o superiore." }
   ]
 }

@@ -14,8 +14,8 @@
     { "gameKey": "quest/014/BanSah304_01403#TEXT_BANSAH304_01403_SEWW_000_005", "hash": "FB2720271355C046", "target": "Prendi la ssselce e usala per bruciare il carico sssottratto sulle banchine del Nascondiglio dei Razziatori." },
     { "gameKey": "quest/014/BanSah304_01403#TEXT_BANSAH304_01403_SEWW_000_006", "hash": "FE3E46F57B1C09C5", "target": "Potresti dover affrontare diversi Tridenti, ma è vitale ostacolare i loro sssforzi bellici in ogni modo possibile!" },
     { "gameKey": "quest/014/BanSah304_01403#TEXT_BANSAH304_01403_POP_MESSAGE_000_000", "hash": "929EDEF047C42D72", "target": "Le fiamme attirano l'attenzione delle guardie del molo!" },
-    { "gameKey": "quest/014/BanSah304_01403#TEXT_BANSAH304_01403_SEWW_000_010", "hash": "196AF1F4F21B018B", "target": "\\<sniff> La puzza di fumo ti resta addosso, esssere di terraferma. L'olio per lampade brucia con intensssità, vero?" },
+    { "gameKey": "quest/014/BanSah304_01403#TEXT_BANSAH304_01403_SEWW_000_010", "hash": "196AF1F4F21B018B", "target": "\\<sniff> La puzza di fumo ti resta addosso, <if(gnum4,camminatrice della cosssta,camminatore della cosssta)>. L'olio per lampade brucia con intensssità, vero?" },
     { "gameKey": "quest/014/BanSah304_01403#TEXT_BANSAH304_01403_SEWW_000_011", "hash": "E2F0A5113EB0D8D9", "target": "Pshhh... Hai fatto bene a privare i Tridenti di provvissste, ma temo che abbiano preso gusssto al saccheggio. Terrò gli occhi aperti in cerca di altra selce..." },
-    { "gameKey": "quest/014/BanSah304_01403#TEXT_BANSAH304_01403_BALLOON_000_020", "hash": "3C439F4A58E7070E", "target": "Ti arrossstiremo nelle tue stesse fiamme, esssere di terraferma!" }
+    { "gameKey": "quest/014/BanSah304_01403#TEXT_BANSAH304_01403_BALLOON_000_020", "hash": "3C439F4A58E7070E", "target": "Ti arrossstiremo nelle tue stesse fiamme, <if(gnum4,camminatrice della cosssta,camminatore della cosssta)>!" }
   ]
 }

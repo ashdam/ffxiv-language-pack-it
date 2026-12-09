@@ -40,7 +40,7 @@
     { "gameKey": "quest/052/BanMam004_05258#TEXT_BANMAM004_05258_RUVOLLJA_000_042", "hash": "90B505AE60A329CC", "target": "Potrei restare ad ammirare questo posto per <if([gnum11<12],<if([gnum11<4],tutta la notte,tutto il giorno)>,<if([gnum11<17],tutto il giorno,tutta la notte)>)>, ma abbiamo un compito da svolgere. Dobbiamo chiedere agli abitanti quali tecniche usino per coltivare." },
     { "gameKey": "quest/052/BanMam004_05258#TEXT_BANMAM004_05258_RUVOLLJA_000_043", "hash": "D9BD8A220C4F54CE", "target": "Noi siamo pronti, quindi quando vuoi facci strada!" },
     { "gameKey": "quest/052/BanMam004_05258#TEXT_BANMAM004_05258_RUVOLLJA_000_050", "hash": "8B95D1295B2293CD", "target": "Diamo un'occhiata in giro." },
-    { "gameKey": "quest/052/BanMam004_05258#TEXT_BANMAM004_05258_SYSTEM_000_055", "hash": "D02E7FB190E5DC37", "target": "I tuoi compagni non sono ancora arrivati. Assicurati di averli al tuo fianco prima di proseguire." },
+    { "gameKey": "quest/052/BanMam004_05258#TEXT_BANMAM004_05258_SYSTEM_000_055", "hash": "D02E7FB190E5DC37", "target": "I tuoi compagni non sono ancora arrivati. Aspetta che ti raggiungano prima di proseguire." },
     { "gameKey": "quest/052/BanMam004_05258#TEXT_BANMAM004_05258_SYSTEM_000_060", "hash": "CF6672A721B0D91F", "target": "Cosa vuoi fare?" },
     { "gameKey": "quest/052/BanMam004_05258#TEXT_BANMAM004_05258_SYSTEM_000_061", "hash": "DFB780EF34DCA623", "target": "Fare due chiacchiere." },
     { "gameKey": "quest/052/BanMam004_05258#TEXT_BANMAM004_05258_SYSTEM_000_062", "hash": "51D4E29180BD1284", "target": "Separarsi." },

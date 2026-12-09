@@ -21,6 +21,6 @@
     { "gameKey": "quest/013/BanSah107_01385#TEXT_BANSAH107_01385_POPMESSAGE_000_000", "hash": "CACB9A04997B9ED5", "target": "Un uragnite cerca di rubarti le vongole!" },
     { "gameKey": "quest/013/BanSah107_01385#TEXT_BANSAH107_01385_FYUU_000_020", "hash": "BF18C422E026E767", "target": "Hai raggiunto l'Isola d'Ombraluna? Mossstrami il tuo bottino." },
     { "gameKey": "quest/013/BanSah107_01385#TEXT_BANSAH107_01385_FYUU_000_025", "hash": "5C98C73B75815011", "target": "Pshhh! Quesssto è un bottino raro! Oggi hai guadagnato molti amici nella covata." },
-    { "gameKey": "quest/013/BanSah107_01385#TEXT_BANSAH107_01385_FYUU_000_026", "hash": "EC8802A056017E05", "target": "Metterò queste vongole in una pozza fra gli scogli per mantenerle fresssche. <italic(1)>Cuocerle<italic(0)>? No, no, si mangiano crude, esssere di terraferma!" }
+    { "gameKey": "quest/013/BanSah107_01385#TEXT_BANSAH107_01385_FYUU_000_026", "hash": "EC8802A056017E05", "target": "Metterò queste vongole in una pozza fra gli scogli per mantenerle fresssche. <italic(1)>Cuocerle<italic(0)>? No, no, si mangiano crude, <if(gnum4,camminatrice della cosssta,camminatore della cosssta)>!" }
   ]
 }

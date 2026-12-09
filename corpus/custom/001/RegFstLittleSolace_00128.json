@@ -2,8 +2,8 @@
   "conversation": "custom/001/RegFstLittleSolace_00128",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "custom/001/RegFstLittleSolace_00128#TEXT_REGFSTLITTLESOLACE_00128_KNOLEXIA_000_000", "hash": "01D9D31657FC4BC5", "target": "Questa qui saluta <if(gnum4,la camminante,il camminante)>! <if(gnum4,La camminante,Il camminante)> ha bisogno di questa qui?" },
-    { "gameKey": "custom/001/RegFstLittleSolace_00128#TEXT_REGFSTLITTLESOLACE_00128_KNOLEXIA_000_010", "hash": "A85E93B29CD42CFD", "target": "Questa qui si chiama Knolexia. Questa qui tesse per tutte le altre." },
+    { "gameKey": "custom/001/RegFstLittleSolace_00128#TEXT_REGFSTLITTLESOLACE_00128_KNOLEXIA_000_000", "hash": "01D9D31657FC4BC5", "target": "Questa qui saluta <if(gnum4,la camminante,il camminante)>! <if(gnum4,La camminante,Il camminante)> ha bisogno di qualcosa da questa qui?" },
+    { "gameKey": "custom/001/RegFstLittleSolace_00128#TEXT_REGFSTLITTLESOLACE_00128_KNOLEXIA_000_010", "hash": "A85E93B29CD42CFD", "target": "Questa qui si chiama Knolexia. Questa qui tesse per tutte queste qui." },
     { "gameKey": "custom/001/RegFstLittleSolace_00128#TEXT_REGFSTLITTLESOLACE_00128_KNOLEXIA_000_011", "hash": "2D8169FE6BDDF44A", "target": "Queste qui sanno tessere molto bene. Con ago e filo, queste qui sanno fare quasi tutto, perfino le case!" },
     { "gameKey": "custom/001/RegFstLittleSolace_00128#TEXT_REGFSTLITTLESOLACE_00128_KNOLEXIA_000_012", "hash": "635A5C95FF3F71A1", "target": "<if(gnum4,La camminante,Il camminante)> ha notato i ricami sulle case? Sono disegni incantati per tenere lontane le cose oscure!" },
     { "gameKey": "custom/001/RegFstLittleSolace_00128#TEXT_REGFSTLITTLESOLACE_00128_KNOLEXIA_000_020", "hash": "0E0827151F09EB6F", "target": "Questo posto si chiama Piccolo Rifugio. È la nuova casa di queste qui." },

@@ -24,7 +24,7 @@
     { "gameKey": "quest/013/BanSah106_01384#TEXT_BANSAH106_01384_POPMESSAGE_000_000", "hash": "F3A1A82116BDE5A4", "target": "Un crostaceo famelico emerge da sotto la sabbia!" },
     { "gameKey": "quest/013/BanSah106_01384#TEXT_BANSAH106_01384_POPMESSAGE_000_001", "hash": "B20E49C242B2F17E", "target": "Il nemico è ancora nei paraggi!" },
     { "gameKey": "quest/013/BanSah106_01384#TEXT_BANSAH106_01384_FYUU_000_010", "hash": "42E058C0BD409CEC", "target": "Pshhh... Come procede quesssta tua grande caccia ai carapaci dei pizzicatori?" },
-    { "gameKey": "quest/013/BanSah106_01384#TEXT_BANSAH106_01384_FYUU_000_015", "hash": "707C92BE34EA7277", "target": "Sssì, sono proprio dei begli esssemplari. Benché difficili da spezzare, le ssschegge risultanti sono insolitamente affilate e rigide, perfette per le punte di lancia. Grazie, esssere di terraferma." },
+    { "gameKey": "quest/013/BanSah106_01384#TEXT_BANSAH106_01384_FYUU_000_015", "hash": "707C92BE34EA7277", "target": "Sssì, sono proprio dei begli esssemplari. Benché difficili da spezzare, le ssschegge risultanti sono insolitamente affilate e rigide, perfette per le punte di lancia. Grazie, <if(gnum4,camminatrice della cosssta,camminatore della cosssta)>." },
     { "gameKey": "quest/013/BanSah106_01384#TEXT_BANSAH106_01384_FYUU_000_016", "hash": "B1E6C58CB59D81D2", "target": "Imparare a sssferrare affondi e valutare la dissstanza dalla preda sono abilità che tutti i Sssahagin devono acquisire. La parte più difficile nell'istruire i piccoli, però, è asssicurarsi che non infilzino se ssstessi o i compagni..." }
   ]
 }

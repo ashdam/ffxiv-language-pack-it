@@ -126,8 +126,8 @@
     { "gameKey": "quest/005/ManFst408_00522#TEXT_MANFST408_00522_SYSTEM_000_042", "hash": "7F247ACDA51BCDBF", "target": "Puoi farlo completando la missione di livello 30 della classe associata e poi intraprendendo le missioni del job parlando con un PNG nelle vicinanze." },
     { "gameKey": "quest/005/ManFst408_00522#TEXT_MANFST408_00522_SYSTEM_000_043", "hash": "169F36DCFD8021B5", "target": "Per prepararti meglio all'imminente scontro con l'Impero, è consigliabile prima sbloccare un job e ottenere azioni più potenti." },
     { "gameKey": "quest/005/ManFst408_00522#TEXT_MANFST408_00522_SYSTEM_000_044", "hash": "1526BAD75FBBAAF7", "target": "Puoi farlo completando la missione di livello 30 della classe associata e poi intraprendendo le missioni del job parlando con un PNG nelle vicinanze." },
-    { "gameKey": "quest/005/ManFst408_00522#TEXT_MANFST408_00522_ELYENORA_050_100", "hash": "843CA510777CEC07", "target": "Salve, <if(gnum4,signora,signore)>. Desiderate raggiungere la vostra aeronave?" },
-    { "gameKey": "quest/005/ManFst408_00522#TEXT_MANFST408_00522_Q2_000_100", "hash": "AE736325CA4430D3", "target": "Accedere all'area d'imbarco?" },
+    { "gameKey": "quest/005/ManFst408_00522#TEXT_MANFST408_00522_ELYENORA_050_100", "hash": "843CA510777CEC07", "target": "Salve, <if(gnum4,signora,signore)>. Volete raggiungere la vostra aeronave?" },
+    { "gameKey": "quest/005/ManFst408_00522#TEXT_MANFST408_00522_Q2_000_100", "hash": "AE736325CA4430D3", "target": "Vuoi raggiungere l'area d'imbarco?" },
     { "gameKey": "quest/005/ManFst408_00522#TEXT_MANFST408_00522_A2_000_101", "hash": "BE06048BFB97B38E", "target": "Sì" },
     { "gameKey": "quest/005/ManFst408_00522#TEXT_MANFST408_00522_A2_000_102", "hash": "A213BC0C84089865", "target": "No" }
   ]

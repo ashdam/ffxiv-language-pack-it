@@ -14,7 +14,7 @@
     { "gameKey": "quest/031/StmBdg102_03185#TEXT_STMBDG102_03185_TODO_03", "hash": "1B295BB363B699F0", "target": "Parla con Tataru" },
     { "gameKey": "quest/031/StmBdg102_03185#TEXT_STMBDG102_03185_RESISTANCEGATEKEEPER_000", "hash": "C3CC90DA5B0CBB51", "target": "Il comandante Aldynn vi attende, <if(gnum4,signora,signore)>. Sarà meglio raggiungere subito il Quartier Generale dell'Alleanza." },
     { "gameKey": "quest/031/StmBdg102_03185#TEXT_STMBDG102_03185_RESISTANCEGATEGUARD_001", "hash": "26E1D93A94DDC2D0", "target": "Siete <if(gnum4,pronta,pronto)>?" },
-    { "gameKey": "quest/031/StmBdg102_03185#TEXT_STMBDG102_03185_Q1_000_002", "hash": "6BF1804BB6FDB3BD", "target": "Seguire il combattente della Resistenza fino al Quartier Generale dell'Alleanza?" },
+    { "gameKey": "quest/031/StmBdg102_03185#TEXT_STMBDG102_03185_Q1_000_002", "hash": "6BF1804BB6FDB3BD", "target": "Vuoi seguire il combattente della Resistenza fino al Quartier Generale dell'Alleanza?" },
     { "gameKey": "quest/031/StmBdg102_03185#TEXT_STMBDG102_03185_RAUBAHN_000_010", "hash": "1267F8F760FF0140", "target": "Sei qui. Bene. Ti ho <if(gnum4,convocata,convocato)> per discutere la strategia, ma prima voglio informarti sui movimenti dei Garleani." },
     { "gameKey": "quest/031/StmBdg102_03185#TEXT_STMBDG102_03185_SYSTEM_000_011", "hash": "5F592799B70C5618", "target": "Dopo il dialogo con Raubahn inizierà una sequenza di più filmati." },
     { "gameKey": "quest/031/StmBdg102_03185#TEXT_STMBDG102_03185_SYSTEM_000_012", "hash": "9A5D085C98BC3407", "target": "Assicurati di avere il tempo di guardarli tutti per intero." },
@@ -38,7 +38,7 @@
     { "gameKey": "quest/031/StmBdg102_03185#TEXT_STMBDG102_03185_RAUBAHN_000_031", "hash": "20A3CE8116E6D06E", "target": "\\<ehm> Ma ora non è il momento di stare a preoccuparsi delle misure. Devo andare a parlare con i ricercatori del Ritrovamento di San Coinach: voi riposatevi mentre noi rintracciamo quel faro." },
     { "gameKey": "quest/031/StmBdg102_03185#TEXT_STMBDG102_03185_SYSTEM_000_040", "hash": "22243C16102B0A45", "target": "Hai completato il capitolo dopo la liberazione di Ala Mhigo. In Shadowbringers, il prossimo capitolo dello Scenario Principale, gli eventi delle missioni della Torre di Cristallo hanno un ruolo importante." },
     { "gameKey": "quest/031/StmBdg102_03185#TEXT_STMBDG102_03185_SYSTEM_000_041", "hash": "AB577EDC7C3F8087", "target": "Si consiglia di completare le missioni della Torre di Cristallo prima di iniziare Shadowbringers." },
-    { "gameKey": "quest/031/StmBdg102_03185#TEXT_STMBDG102_03185_SYSTEM_000_042", "hash": "4D8303F660FE6BFF", "target": "Puoi intraprendere la missione iniziale, «L'Eredità di Allag», parlando con l'uomo eccentrico al Pedaggio del Redivivo." },
-    { "gameKey": "quest/031/StmBdg102_03185#TEXT_STMBDG102_03185_SYSTEM_000_043", "hash": "68DB6F03D76CC06D", "target": "Puoi controllare i tuoi progressi sotto «Cronache di una Nuova Era - La Torre di Cristallo» nel diario." }
+    { "gameKey": "quest/031/StmBdg102_03185#TEXT_STMBDG102_03185_SYSTEM_000_042", "hash": "4D8303F660FE6BFF", "target": "Per iniziare «L'Eredità di Allag», parla con l'uomo eccentrico al Pedaggio del Redivivo." },
+    { "gameKey": "quest/031/StmBdg102_03185#TEXT_STMBDG102_03185_SYSTEM_000_043", "hash": "68DB6F03D76CC06D", "target": "Nel Diario di Viaggio puoi verificare i tuoi progressi alla voce «Cronache di una Nuova Era - La Torre di Cristallo»." }
   ]
 }

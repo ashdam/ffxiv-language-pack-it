@@ -2,18 +2,18 @@
   "conversation": "quest/038/XxaUsa302_03861",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_SEQ_00", "hash": "09BA0FB37AB9B993", "target": "Teteroon ha posti dove mandarti e cosine da farti prendere." },
-    { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_SEQ_01", "hash": "A2C5A272A290D066", "target": "Teteroon ti ha chiesto di aiutarlo a preparare l'acquavite Qiqirn. Sconfiggi i cuccioli di iaguaro per ottenere tre baffi di cucciolo di iaguaro." },
-    { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_SEQ_02", "hash": "6A957518EFD926E6", "target": "Hai procurato gli ingredienti richiesti. Portali a Teteroon." },
-    { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_SEQ_03", "hash": "42323AF3B1BBBA5C", "target": "Teteroon si è messo a preparare l'acquavite Qiqirn con gli ingredienti che gli hai portato. Ma per fare una buona acquavite ci vuole tempo. Ripassa più tardi per scoprire com'è venuto il suo intruglio." },
+    { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_SEQ_00", "hash": "09BA0FB37AB9B993", "target": "Teteroon ha qualche posto da farti visitare e qualche cosina da farti cercare." },
+    { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_SEQ_01", "hash": "A2C5A272A290D066", "target": "Teteroon ti chiede una mano a preparare l'acquavite Qiqirn. Sconfiggi i cuccioli di iaguaro e raccogli tre dei loro baffi." },
+    { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_SEQ_02", "hash": "6A957518EFD926E6", "target": "Hai trovato tutti gli ingredienti. Riportali a Teteroon." },
+    { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_SEQ_03", "hash": "42323AF3B1BBBA5C", "target": "Teteroon si mette a preparare l'acquavite Qiqirn con gli ingredienti che gli hai portato. Per farla come si deve ci vuole tempo. Ripassa più tardi e chiedigli com'è venuta." },
     { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_TODO_00", "hash": "5F3321D4C8709D4B", "target": "Sconfiggi i cuccioli di iaguaro e raccogli i baffi di cucciolo di iaguaro" },
     { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_TODO_01", "hash": "F36A2D4C0E24D872", "target": "Consegna i baffi di cucciolo di iaguaro a Teteroon" },
     { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_SYSTEM_100_000", "hash": "B019C69C076DDABE", "target": "Per accettare questa missione, devi abbandonare quella dello scenario principale in corso. Apri la voce corrispondente nel Diario o nella Lista degli Incarichi e seleziona «Abbandona»." },
-    { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_TETEROON_000_000", "hash": "1FB9E5EB2A14D3DF", "target": "Buon Buscaroon aiutato Teteroon. Teteroon morto senza buon Buscaroon. Bisogna dire grazie. Tante, tante grazie. Teteroon fa acquavite Qiqirn per Buscaroon! Buscaroon ama acquavite!" },
-    { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_TETEROON_000_001", "hash": "9DCAEE3A08AA562B", "target": "Vuoi aiutare Teteroon a preparare l'acquavite? Teteroon ha bisogno di cosine per prepararla. Tante, tante cosine." },
+    { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_TETEROON_000_000", "hash": "1FB9E5EB2A14D3DF", "target": "Buon Buscaroon ha aiutato Teteroon. Senza buon Buscaroon, Teteroon morto. Dire grazie, bisogna. Tante, tante grazie! Teteroon fa acquavite Qiqirn per Buscaroon! Buscaroon va matto per acquavite!" },
+    { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_TETEROON_000_001", "hash": "9DCAEE3A08AA562B", "target": "Aiuti Teteroon a fare acquavite? Servono cosine. Tante, tante cosine." },
     { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_TETEROON_000_002", "hash": "ED5B5777EECA8F8C", "target": "Servono baffi di cucciolo di iaguaro. Tre bei baffi di cucciolo di iaguaro." },
-    { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_TETEROON_000_020", "hash": "54BE89880C1BDD18", "target": "Teteroon prepara l'acquavite per Buscaroon. Hai portato le cosine che servono a Teteroon?" },
-    { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_TETEROON_000_021", "hash": "B527E7C07918B0CA", "target": "Hai portato tutte le cosine! Teteroon prepara l'acquavite adesso. Teteroon prepara una buona acquavite per il buon Buscaroon!" },
-    { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_TETEROON_000_022", "hash": "E46658E0AC3276B3", "target": "Teteroon inizia subito a preparare l'acquavite. Una buona acquavite richiede tempo. Più tempo passa, più diventa buona. Torna più tardi." }
+    { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_TETEROON_000_020", "hash": "54BE89880C1BDD18", "target": "Teteroon fa acquavite per Buscaroon. Hai portato cosine che servono a Teteroon?" },
+    { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_TETEROON_000_021", "hash": "B527E7C07918B0CA", "target": "Hai portato tutte le cosine! Adesso Teteroon fa acquavite. Buona acquavite per buon Buscaroon!" },
+    { "gameKey": "quest/038/XxaUsa302_03861#TEXT_XXAUSA302_03861_TETEROON_000_022", "hash": "E46658E0AC3276B3", "target": "Ora Teteroon fa acquavite. Acquavite buona vuole tempo. Più tempo, più buona. Torna più tardi." }
   ]
 }

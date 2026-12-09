@@ -43,7 +43,7 @@
     { "gameKey": "GuildleveAssignmentTalk#7.37", "hash": "A89ACA3B710F15C6", "target": "Ah, e queste monete in più: sono la taglia che avete guadagnato sconfiggendo il ricercato. Le Lame d'Ottone vi ringraziano per il servizio reso al sultanato." },
     { "gameKey": "GuildleveAssignmentTalk#8.30", "hash": "3510AAE530A10AD3", "target": "Per sbrigare quelle faccende che nessuno vuol fare, al regno serve sempre gente volenterosa. E di buona volontà voi sembrate averne eccome. Che ne dite di un mandato?" },
     { "gameKey": "GuildleveAssignmentTalk#8.31", "hash": "32DF6B837BF84680", "target": "Il vostro desiderio di servire il regno è evidente. Ottimo! Purtroppo, non sembrate avere il fisico <italic(1)>né<italic(0)> la mente per servirlo così bene. Pessimo. Parlate con <switch(lnum1,Baderon,Madre Miounne,Momodi)> per vedere se c'è un modo di sbrogliare questa intricata situazione." },
-    { "gameKey": "GuildleveAssignmentTalk#8.32", "hash": "D9F6E2FB1EAD97C7", "target": "Per il denaro e per la patria!" },
+    { "gameKey": "GuildleveAssignmentTalk#8.32", "hash": "D9F6E2FB1EAD97C7", "target": "Per il denaro e la patria!" },
     { "gameKey": "GuildleveAssignmentTalk#8.33", "hash": "35967B617A4721D2", "target": "Il vostro desiderio di servire il regno è evidente. Ottimo! Purtroppo, non sembrate avere il fisico <italic(1)>né<italic(0)> la mente per servirlo così bene. Pessimo. Fatevi la mano con la vostra lama... o il vostro arco, o il vostro bastone, insomma, con l'arma che preferite. Là fuori c'è qualche povera creatura su cui fare pratica. Tornate a parlarmi quando potrete affrontare il mondo... o almeno il mondo appena fuori dalle mura." },
     { "gameKey": "GuildleveAssignmentTalk#8.34", "hash": "2EF61A89A10D6163", "target": "I sorveglianti dei mandati sono rimasti colpiti, <split(<string(gstr1)>, ,1)>! Ecco la vostra meritata ricompensa!" },
     { "gameKey": "GuildleveAssignmentTalk#8.37", "hash": "C6729DF85DEF0298", "target": "Ah, e non fatemi dimenticare questa taglia. Avete dato una nobile prova là fuori!" },
@@ -219,8 +219,8 @@
     { "gameKey": "GuildleveAssignmentTalk#36.33", "hash": "EBD0E052A99D4DC1", "target": "Se conosci <if(gnum4,un'artigiana,un artigiano)> capace in cerca di lavoro, ti prego di mandarci questa persona." },
     { "gameKey": "GuildleveAssignmentTalk#36.34", "hash": "94AC0C9E3882CFFC", "target": "Sembra tutto in ordine. Molto bene, ecco il tuo compenso." },
     { "gameKey": "GuildleveAssignmentTalk#37.30", "hash": "D1B116ECBC61594C", "target": "Avreste tempo di occuparvi di qualche commissione? La nostra città ha sempre bisogno di artigiani di talento." },
-    { "gameKey": "GuildleveAssignmentTalk#37.31", "hash": "3697CD0E3D7DE438", "target": "Come faremo mai a soddisfare tutte queste richieste? \\<sigh> Ci servirebbe qualcuno con esperienza nell'artigianato." },
-    { "gameKey": "GuildleveAssignmentTalk#37.33", "hash": "7F2755660F753EA1", "target": "Come faremo mai a soddisfare tutte queste richieste? \\<sigh> Ci servirebbe qualcuno con esperienza nell'artigianato." },
+    { "gameKey": "GuildleveAssignmentTalk#37.31", "hash": "3697CD0E3D7DE438", "target": "Come le smaltiamo tutte, queste richieste? \\<sigh> Ci vorrebbe qualcuno che si intenda di artigianato e di raccolta." },
+    { "gameKey": "GuildleveAssignmentTalk#37.33", "hash": "7F2755660F753EA1", "target": "Come le smaltiamo tutte, queste richieste? \\<sigh> Ci vorrebbe qualcuno che si intenda di artigianato e di raccolta." },
     { "gameKey": "GuildleveAssignmentTalk#37.34", "hash": "30D64998F9429DDE", "target": "Il vostro contributo ci fa grande onore. Accettate questo come segno della nostra gratitudine." }
   ]
 }
