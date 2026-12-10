@@ -18,7 +18,7 @@
     { "gameKey": "quest/020/JobMnk501_02026#TEXT_JOBMNK501_02026_TODO_03", "hash": "CF6CF0F598668FE4", "target": "Parla con D'zentsa." },
     { "gameKey": "quest/020/JobMnk501_02026#TEXT_JOBMNK501_02026_TODO_04", "hash": "83F296F94868C64A", "target": "Parla con O'tchakha e sconfiggi i nemici che compariranno." },
     { "gameKey": "quest/020/JobMnk501_02026#TEXT_JOBMNK501_02026_TODO_05", "hash": "88073ED92C9EA55A", "target": "Parla con O'tchakha." },
-    { "gameKey": "quest/020/JobMnk501_02026#TEXT_JOBMNK501_02026_TODO_06", "hash": "BC38CE21924DE232", "target": "Parla con Widargelt." },
+    { "gameKey": "quest/020/JobMnk501_02026#TEXT_JOBMNK501_02026_TODO_06", "hash": "BC38CE21924DE232", "target": "Parla con Widargelt" },
     { "gameKey": "quest/020/JobMnk501_02026#TEXT_JOBMNK501_02026_TODO_07", "hash": "6098EB4FB9E8EAB4", "target": "Parla con Widargelt al Pedaggio del Redivivo." },
     { "gameKey": "quest/020/JobMnk501_02026#TEXT_JOBMNK501_02026_ERIK_000_000", "hash": "A98029B0B16AE853", "target": "Ah, <split(<string(gstr1)>, ,1)>! Il tuo tempismo è impeccabile come sempre! Peccato che la tua mente non sia mai stata altrettanto affidabile." },
     { "gameKey": "quest/020/JobMnk501_02026#TEXT_JOBMNK501_02026_ERIK_000_001", "hash": "1531C16C5BE36DED", "target": "Ma non temere: il compito che vorrei affidarti non metterà alla prova il tuo limitato intelletto. Riguarda il tuo amico monaco, Widargelt." },
@@ -83,6 +83,6 @@
     { "gameKey": "quest/020/JobMnk501_02026#TEXT_JOBMNK501_02026_WIDARGELT_100_406", "hash": "B246F8F23EE10127", "target": "D'zentsa, O'tchakha. Tornate ad allenarvi." },
     { "gameKey": "quest/020/JobMnk501_02026#TEXT_JOBMNK501_02026_WIDARGELT_000_407", "hash": "1EC512CF2872A581", "target": "<split(<string(gstr1)>, ,1)>. Potrebbe essere una nuova fonte di potere. Se è così, vorrei condividerne con voi i segreti. Se scoprirò qualcosa, ve lo farò sapere." },
     { "gameKey": "quest/020/JobMnk501_02026#TEXT_JOBMNK501_02026_SYSTEM_000_500", "hash": "E68AB22725FEBDC6", "target": "La prossima missione da monaco sarà disponibile presso Widargelt al raggiungimento del livello 52." },
-    { "gameKey": "quest/020/JobMnk501_02026#TEXT_JOBMNK501_02026_SYSTEM_000_501", "hash": "1D732FE02CF9245C", "target": "Puoi consultare i requisiti delle missioni successive nel diario." }
+    { "gameKey": "quest/020/JobMnk501_02026#TEXT_JOBMNK501_02026_SYSTEM_000_501", "hash": "1D732FE02CF9245C", "target": "Puoi consultare nel diario i requisiti per accettare le missioni successive." }
   ]
 }

@@ -57,7 +57,7 @@
     { "gameKey": "quest/020/ClsBsm600_02011#TEXT_CLSBSM600_02011_LAURISSE_000_605", "hash": "381CF6D619BCDB82", "target": "Avrei dovuto restare, Ser? Ho perso al primo incontro." },
     { "gameKey": "quest/020/ClsBsm600_02011#TEXT_CLSBSM600_02011_ESQUIRE02011_000_606", "hash": "89A847BECEDC9304", "target": "Gli allori della campionessa vi sono sfuggiti, mia signora, ma <italic(1)>avete<italic(0)> conquistato un riconoscimento, quello per il vostro valore." },
     { "gameKey": "quest/020/ClsBsm600_02011#TEXT_CLSBSM600_02011_ESQUIRE02011_000_607", "hash": "F264E25788A53307", "target": "Avete affrontato un avversario tre volte più grosso di voi senza arretrare né esitare. A dirla tutta, pensavamo che lo avreste ammazzato di botte! Chi ha visto il torneo ricorderà a lungo la vostra furia, signora." },
-    { "gameKey": "quest/020/ClsBsm600_02011#TEXT_CLSBSM600_02011_ESQUIRE02011_000_608", "hash": "7F8DA343C24DEBB6", "target": "Ser Handeloup in persona è rimasto colpito. Desidera parlare del vostro potenziale al lord comandante." },
+    { "gameKey": "quest/020/ClsBsm600_02011#TEXT_CLSBSM600_02011_ESQUIRE02011_000_608", "hash": "7F8DA343C24DEBB6", "target": "Ser Handeloup in persona è rimasto colpito. Desidera parlare del vostro potenziale al Lord Comandante." },
     { "gameKey": "quest/020/ClsBsm600_02011#TEXT_CLSBSM600_02011_LAURISSE_000_609", "hash": "3191EA88120232E3", "target": "Io... io... con Ser Aymeric!?" },
     { "gameKey": "quest/020/ClsBsm600_02011#TEXT_CLSBSM600_02011_ESQUIRE02011_000_610", "hash": "E256C2F5F5020EE0", "target": "Proprio così. Ser Handeloup ha anche chiesto che siate subito nominata apprendista scudiera. È un titolo modesto, ma molti dei migliori cavalieri del Tempio l'hanno portato." },
     { "gameKey": "quest/020/ClsBsm600_02011#TEXT_CLSBSM600_02011_FREMONDAIN_000_611", "hash": "B22CCB506A6AFE7C", "target": "Mia signora! Non è tutto ciò che avete sognato?" },
@@ -68,7 +68,7 @@
     { "gameKey": "quest/020/ClsBsm600_02011#TEXT_CLSBSM600_02011_LAURISSE_000_616", "hash": "A5974351CBE50330", "target": "Vi ho <if(gnum4,chiamata maestra,chiamato maestro)> perché lo siete, <split(<string(gstr1)>, ,1)>. E senza il vostro aiuto non avrei ottenuto nulla. Noi..." },
     { "gameKey": "quest/020/ClsBsm600_02011#TEXT_CLSBSM600_02011_LAURISSE_000_617", "hash": "D167668D7E0FF11E", "target": "Non occorre aggiungere altro. Saranno le nostre imprese, le nostre <italic(1)>vittorie<italic(0)>, a passare alla storia. E sono certa che le vostre gesta saranno memorabili. Possiate spingervi sempre più lontano, <if(gnum4,amica mia,amico mio)>." },
     { "gameKey": "quest/020/ClsBsm600_02011#TEXT_CLSBSM600_02011_SYSTEM_000_500", "hash": "09AF12674BE86426", "target": "Si concludono qui le missioni per Fabbro di FINAL FANTASY XIV: Verso il cielo. Per iniziare la prossima serie di missioni, devi prima soddisfare i seguenti requisiti:" },
-    { "gameKey": "quest/020/ClsBsm600_02011#TEXT_CLSBSM600_02011_SYSTEM_000_501", "hash": "8D6293AE5FBBE520", "target": "※Devi aver completato la missione dello scenario principale «Ai Confini del Destino»." },
+    { "gameKey": "quest/020/ClsBsm600_02011#TEXT_CLSBSM600_02011_SYSTEM_000_501", "hash": "8D6293AE5FBBE520", "target": "※Completa la missione dello scenario principale «Ai Confini del Destino»." },
     { "gameKey": "quest/020/ClsBsm600_02011#TEXT_CLSBSM600_02011_SYSTEM_000_502", "hash": "268DDF1BBEB96A8F", "target": "Dopo averlo fatto, la prossima missione per Fabbro sarà disponibile presso Brithael." }
   ]
 }

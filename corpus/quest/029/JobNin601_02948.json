@@ -83,6 +83,6 @@
     { "gameKey": "quest/029/JobNin601_02948#TEXT_JOBNIN601_02948_JACKE_000_107", "hash": "CBB117AD1F229703", "target": "Su questo sono d'accordo, ma bada che <split(<string(gstr1)>, ,1)> ha un bel po' da fare. Facciamo così: io e Oboro andiamo avanti e ti mandiamo a chiamare quando avremo perlustrato il posto e deciso come procedere." },
     { "gameKey": "quest/029/JobNin601_02948#TEXT_JOBNIN601_02948_OBORO_000_108", "hash": "E9D1E828A8546F38", "target": "Mi pare sensato, capitano Jacke. <split(<string(gstr1)>, ,1)>, passa ogni tanto al Magazzino della Darsena. Avviserò Yomei quando avremo bisogno di te. Nel frattempo, che i kami guidino il tuo addestramento!" },
     { "gameKey": "quest/029/JobNin601_02948#TEXT_JOBNIN601_02948_SYSTEM_000_110", "hash": "EC6E5C7202CD761E", "target": "La prossima missione per ninja sarà disponibile presso Yomei al raggiungimento del livello 63." },
-    { "gameKey": "quest/029/JobNin601_02948#TEXT_JOBNIN601_02948_SYSTEM_000_111", "hash": "A4FA40D2FEFD684B", "target": "Puoi consultare i requisiti delle missioni successive nel diario." }
+    { "gameKey": "quest/029/JobNin601_02948#TEXT_JOBNIN601_02948_SYSTEM_000_111", "hash": "A4FA40D2FEFD684B", "target": "Puoi consultare nel diario i requisiti per accettare le missioni successive." }
   ]
 }

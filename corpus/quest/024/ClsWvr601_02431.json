@@ -67,6 +67,6 @@
     { "gameKey": "quest/024/ClsWvr601_02431#TEXT_CLSWVR601_02431_KEIMEI_000_054", "hash": "01790F30D5B4288A", "target": "Senza alcun dubbio. Ora però sarà meglio metterci in viaggio verso casa. Maestro Rosa Profumata, <if(gnum4,maestra,maestro)> <split(<string(gstr1)>, ,2)>, ci attende una collaborazione lunga e fruttuosa." },
     { "gameKey": "quest/024/ClsWvr601_02431#TEXT_CLSWVR601_02431_REDOLENTROSE_000_055", "hash": "44D80A31EA50BEBF", "target": "Ottimo lavoro, <split(<string(gstr1)>, ,1)>! Sì, credo proprio che questo segni l'inizio di una nuova era per la nostra gilda. Badate, significa che dobbiamo lavorare più sodo che mai, e con <italic(1)>dobbiamo<italic(0)> intendo soprattutto <italic(1)>dovete<italic(0)>. Dopotutto, i vostri prodotti rappresenteranno la nostra gilda in una terra del tutto nuova e dobbiamo assolutamente fare una buona impressione!" },
     { "gameKey": "quest/024/ClsWvr601_02431#TEXT_CLSWVR601_02431_SYSTEM_000_100", "hash": "6B29CC00E3844262", "target": "La prossima missione per Tessitore sarà disponibile presso Rosa Profumata al raggiungimento del livello 63." },
-    { "gameKey": "quest/024/ClsWvr601_02431#TEXT_CLSWVR601_02431_SYSTEM_000_101", "hash": "8F8BD47DE8AF71BB", "target": "Puoi consultare i requisiti per le missioni successive nel diario." }
+    { "gameKey": "quest/024/ClsWvr601_02431#TEXT_CLSWVR601_02431_SYSTEM_000_101", "hash": "8F8BD47DE8AF71BB", "target": "Puoi consultare nel diario i requisiti per accettare le missioni successive." }
   ]
 }

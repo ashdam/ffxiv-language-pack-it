@@ -76,6 +76,6 @@
     { "gameKey": "quest/050/KinGla505_05000#TEXT_KINGLA505_05000_PASHENINE_000_114", "hash": "5290B7F7A62BC824", "target": "Grazie. Non vi deluderò!" },
     { "gameKey": "quest/050/KinGla505_05000#TEXT_KINGLA505_05000_DONUHANU_000_115", "hash": "7D33B5ACF6DB8CC9", "target": "Quando saprò che Pashenine sta per tornare ti farò un fischio. Grazie, <split(<string(gstr1)>, ,1)>." },
     { "gameKey": "quest/050/KinGla505_05000#TEXT_KINGLA505_05000_SYSTEM_000_120", "hash": "F9E9DD6A845C004A", "target": "La prossima missione di Donuhanu sarà disponibile al livello 98 come <if(gnum4,pescatrice,pescatore)>." },
-    { "gameKey": "quest/050/KinGla505_05000#TEXT_KINGLA505_05000_SYSTEM_000_121", "hash": "65674758A72FA285", "target": "Per intraprendere la missione successiva, devi prima completare la missione dello scenario principale «La Lunga Strada per Xak Tural»." }
+    { "gameKey": "quest/050/KinGla505_05000#TEXT_KINGLA505_05000_SYSTEM_000_121", "hash": "65674758A72FA285", "target": "Per accettare la prossima missione, completa prima la missione dello scenario principale «La Lunga Strada per Xak Tural»." }
   ]
 }

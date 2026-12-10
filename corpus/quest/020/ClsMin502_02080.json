@@ -32,7 +32,7 @@
     { "gameKey": "quest/020/ClsMin502_02080#TEXT_CLSMIN502_02080_BABYCHOCO_000_096", "hash": "DD875614913E7A71", "target": "\\<sigh> Il capitano appioppa a tutti soprannomi <italic(1)>divertenti<italic(0)>. Dice che è la tradizione. E il tuo quale sarà? Sei <if(gnum4,una professoressa,un professore)> o qualcosa del genere, no? E allora... che ne dici di «<if(gnum4,Professoressa,Professore)>»?" },
     { "gameKey": "quest/020/ClsMin502_02080#TEXT_CLSMIN502_02080_HEIMIRICH_000_097", "hash": "FE729987D8D489F9", "target": "... Accidenti, semplice davvero. Almeno sarà facile da ricordare. E <if(gnum4,Professoressa,Professore)> sia! E con questo l'iniziazione è finita. Al momento non abbiamo niente da fare. Presto arriverà un incarico dalla Casata Fortemps, quindi preparati a partire quando arriverà." },
     { "gameKey": "quest/020/ClsMin502_02080#TEXT_CLSMIN502_02080_SYSTEM_000_900", "hash": "D14C7BDBA170B310", "target": "La prossima missione per Minatore sarà disponibile presso Haimirich al raggiungimento del livello 53." },
-    { "gameKey": "quest/020/ClsMin502_02080#TEXT_CLSMIN502_02080_SYSTEM_000_901", "hash": "D4DBB71363BC38A8", "target": "Puoi consultare nel diario i requisiti delle missioni successive." },
+    { "gameKey": "quest/020/ClsMin502_02080#TEXT_CLSMIN502_02080_SYSTEM_000_901", "hash": "D4DBB71363BC38A8", "target": "Puoi consultare nel diario i requisiti per accettare le missioni successive." },
     { "gameKey": "quest/020/ClsMin502_02080#TEXT_CLSMIN502_02080_SYSTEM_000_910", "hash": "DC06D29874C111A6", "target": "La tua esperienza nella raccolta ti sarà utile per procurarti oggetti collezionabili. Parla con Morgayne al Foro di Santa Reinette, a Ishgard, per saperne di più su questa redditizia opportunità." }
   ]
 }

@@ -2,7 +2,7 @@
   "conversation": "quest/001/ClsThm001_00183",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/001/ClsThm001_00183#TEXT_CLSTHM001_00183_YAYAKE_000_1", "hash": "5722689E9A78FFAA", "target": "Salve! La Gilda dei Taumaturghi vi accoglie. Il fato vi ha condotto qui, a quanto pare." },
+    { "gameKey": "quest/001/ClsThm001_00183#TEXT_CLSTHM001_00183_YAYAKE_000_1", "hash": "5722689E9A78FFAA", "target": "<if(gnum4,Benvenuta,Benvenuto)> alla Gilda dei Taumaturghi. Il destino vi ha condotto fin qui." },
     { "gameKey": "quest/001/ClsThm001_00183#TEXT_CLSTHM001_00183_YAYAKE_000_2", "hash": "5024E652B966CEBB", "target": "In queste sale sacre si insegnano arti devastanti: magie primordiali con cui annientare i nemici." },
     { "gameKey": "quest/001/ClsThm001_00183#TEXT_CLSTHM001_00183_YAYAKE_000_3", "hash": "3D316975BEBA2C78", "target": "Se volete unirvi a noi e impugnare il potere della taumaturgia, vi esorto a cogliere l'occasione e a confidarmi le vostre ambizioni arcane." },
     { "gameKey": "quest/001/ClsThm001_00183#TEXT_CLSTHM001_00183_Q1_000_1", "hash": "84F2BF45E2862E0B", "target": "Vuoi unirti alla Gilda dei Taumaturghi?" },
@@ -12,7 +12,7 @@
     { "gameKey": "quest/001/ClsThm001_00183#TEXT_CLSTHM001_00183_YAYAKE_000_12", "hash": "A46034EFE34DCFE2", "target": "Ah, ma vedo che le stelle non erano ancora allineate. Verrà il vostro momento, e io sarò qui ad aspettarvi." },
     { "gameKey": "quest/001/ClsThm001_00183#TEXT_CLSTHM001_00183_YAYAKE_000_21", "hash": "E19060B4D0BDF883", "target": "Temo che le mie parole su destino e desideri siano state affrettate. La vostra aura rivela una certa... impreparazione, come se il vostro spirito esitasse ad abbandonare un cammino appena intrapreso." },
     { "gameKey": "quest/001/ClsThm001_00183#TEXT_CLSTHM001_00183_YAYAKE_000_22", "hash": "3BE7B501EB217616", "target": "Proseguite lungo quel cammino finché non incontrerete un bivio. Forse la scelta che farete allora vi condurrà alle porte della taumaturgia." },
-    { "gameKey": "quest/001/ClsThm001_00183#TEXT_CLSTHM001_00183_SYSTEM_000_23", "hash": "706F0E14E8C4A061", "target": "Prima di dedicarti a un'altra disciplina, devi completare la missione di livello 10 della tua classe iniziale." },
+    { "gameKey": "quest/001/ClsThm001_00183#TEXT_CLSTHM001_00183_SYSTEM_000_23", "hash": "706F0E14E8C4A061", "target": "Completa la missione di livello 10 della tua classe iniziale prima di apprendere un'altra disciplina." },
     { "gameKey": "quest/001/ClsThm001_00183#TEXT_CLSTHM001_00183_YAYAKE_000_31", "hash": "731AB72029F5A434", "target": "Sì, non potevate dare altra risposta, vero? Avvicinatevi: vi sussurrerò le origini della taumaturgia." },
     { "gameKey": "quest/001/ClsThm001_00183#TEXT_CLSTHM001_00183_YAYAKE_000_32", "hash": "4A2C117EF9542723", "target": "La nazione di Ul'dah ha ereditato le sue tradizioni dall'antica Belah'dia, città fondata dai discendenti dei primi maghi." },
     { "gameKey": "quest/001/ClsThm001_00183#TEXT_CLSTHM001_00183_YAYAKE_000_33", "hash": "939C3D5284699B27", "target": "I segreti di questi illustri stregoni furono infine affidati ai sacerdoti dell'Ordine di Nald'thal, che da allora li tramandano di generazione in generazione." },

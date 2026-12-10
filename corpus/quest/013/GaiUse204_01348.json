@@ -91,7 +91,7 @@
     { "gameKey": "quest/013/GaiUse204_01348#TEXT_GAIUSE204_01348_GYOSHA01348_000_087", "hash": "4F2638D0300130AD", "target": "Però sta' in guardia, <if(gnum4,signorina,ragazzo)>. Quelli non ti ridanno la roba solo perché gliela chiedi per favore." },
     { "gameKey": "quest/013/GaiUse204_01348#TEXT_GAIUSE204_01348_GYOSHA01348_000_088", "hash": "3E9AC3737E70F704", "target": "Ah, e occhio al pezzo grosso! Lo riconoscerai appena lo vedrai." },
     { "gameKey": "quest/013/GaiUse204_01348#TEXT_GAIUSE204_01348_DOUJINDAN1348_000_090", "hash": "3DDC915E5C7CAD95", "target": "...Non mi piace la tua faccia, <if(gnum4,ragazzina,ragazzino)>. Mi viene voglia di rifartela. E mi sa che i miei compari non vedono l'ora di darmi una mano. Vero, ragazzi!?" },
-    { "gameKey": "quest/013/GaiUse204_01348#TEXT_GAIUSE204_01348_POP_MESSAGE", "hash": "E67BB840296FB3BC", "target": "Senti avvicinarsi diversi passi..." },
+    { "gameKey": "quest/013/GaiUse204_01348#TEXT_GAIUSE204_01348_POP_MESSAGE", "hash": "E67BB840296FB3BC", "target": "Senti avvicinarsi i passi di più persone..." },
     { "gameKey": "quest/013/GaiUse204_01348#TEXT_GAIUSE204_01348_POP_MESSAGE_000_001", "hash": "804FC73D77A087F3", "target": "Il nemico è ancora nei paraggi!" },
     { "gameKey": "quest/013/GaiUse204_01348#TEXT_GAIUSE204_01348_BALLOON_000_091", "hash": "467CB582EC5B9D82", "target": "Buoni a nulla! Levatevi di mezzo!" },
     { "gameKey": "quest/013/GaiUse204_01348#TEXT_GAIUSE204_01348_BALLOON_000_092", "hash": "057F18FC890F84AA", "target": "M-Ma chi <italic(1)>è<italic(0)> <if(gnum4,quest'arpia maledetta,questo bastardo maledetto)>!? <if(gnum4,La dannata Guerriera della Luce,Il dannato Guerriero della Luce)> in persona!?" },
