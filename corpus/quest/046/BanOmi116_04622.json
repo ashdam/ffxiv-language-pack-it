@@ -2,7 +2,7 @@
   "conversation": "quest/046/BanOmi116_04622",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/046/BanOmi116_04622#TEXT_BANOMI116_04622_SEQ_00", "hash": "8BAAA2AEFFB089EA", "target": "Stigma-4 sembra rimuginare su qualcosa, rigorosamente in senso metaforico.<br><br>※La difficoltà di questa missione è stata adeguata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
+    { "gameKey": "quest/046/BanOmi116_04622#TEXT_BANOMI116_04622_SEQ_00", "hash": "8BAAA2AEFFB089EA", "target": "Stigma-4 sembra rimuginare su qualcosa, rigorosamente in senso metaforico.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
     { "gameKey": "quest/046/BanOmi116_04622#TEXT_BANOMI116_04622_SEQ_01", "hash": "A52A0BFF7DD40D94", "target": "Consegna gli oggetti richiesti all'Ea incuriosito" },
     { "gameKey": "quest/046/BanOmi116_04622#TEXT_BANOMI116_04622_SEQ_02", "hash": "F4869C3DC44AE193", "target": "Fai rapporto a Stigma-4" },
     { "gameKey": "quest/046/BanOmi116_04622#TEXT_BANOMI116_04622_TODO_00", "hash": "7022281A00460024", "target": "<if([lnum4==16],<if([lnum1<lnum2],Estrai <ennoun(Item,3,lnum5,2,1)> nei Campi Elisi,Consegna <ennoun(Item,3,lnum5,2,1)> all'Ea incuriosito)>,<if([lnum4==17],<if([lnum1<lnum2],Raccogli <ennoun(Item,3,lnum5,2,1)> nei Campi Elisi,Consegna <ennoun(Item,3,lnum5,2,1)> all'Ea incuriosito)>,<if([lnum4==18],<if([lnum1<lnum2],Pesca <ennoun(Item,3,lnum5,1,1)> nei Campi Elisi,Consegna <ennoun(Item,3,lnum5,1,1)> all'Ea incuriosito)>,)>)>)>" },

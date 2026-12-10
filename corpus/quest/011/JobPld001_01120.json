@@ -28,7 +28,7 @@
     { "gameKey": "quest/011/JobPld001_01120#TEXT_JOBPLD001_01120_TODO_02", "hash": "67191F1A01549032", "target": "Consegna a Gerolt la scimitarra eolica potenziata con le materie." },
     { "gameKey": "quest/011/JobPld001_01120#TEXT_JOBPLD001_01120_TODO_03", "hash": "6ADB5E5109602604", "target": "Esamina la destinazione al Santo Piangente e usa la Ricerca Incarichi per completare la prova «Una Reliquia Rinata: la Chimera» come <if(gnum4,paladina,paladino)>." },
     { "gameKey": "quest/011/JobPld001_01120#TEXT_JOBPLD001_01120_TODO_04", "hash": "883C36DA959FC873", "target": "Consegna i sali di allumina a Gerolt." },
-    { "gameKey": "quest/011/JobPld001_01120#TEXT_JOBPLD001_01120_TODO_05", "hash": "F15FEAD6002B5F8C", "target": "Parla con Rowena al Pedaggio del Redivivo." },
+    { "gameKey": "quest/011/JobPld001_01120#TEXT_JOBPLD001_01120_TODO_05", "hash": "F15FEAD6002B5F8C", "target": "Parla con Rowena al Pedaggio del Redivivo" },
     { "gameKey": "quest/011/JobPld001_01120#TEXT_JOBPLD001_01120_TODO_06", "hash": "B8AE5055E1F8DC2C", "target": "Ottieni un glifo di Amdapor completando la Roccaforte di Amdapor come <if(gnum4,paladina,paladino)>." },
     { "gameKey": "quest/011/JobPld001_01120#TEXT_JOBPLD001_01120_TODO_07", "hash": "88BC3D2C00D7271C", "target": "Consegna il glifo di Amdapor a Rowena." },
     { "gameKey": "quest/011/JobPld001_01120#TEXT_JOBPLD001_01120_TODO_08", "hash": "8F55903B6032BDA6", "target": "Consegna la copia de <italic(1)>La Canzone di Tristram<italic(0)> a Gerolt." },

@@ -2,7 +2,7 @@
   "conversation": "quest/045/BanArk123_04573",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/045/BanArk123_04573#TEXT_BANARK123_04573_SEQ_00", "hash": "6EC2B44028FD3997", "target": "Maru ti aspetta con uno sguardo indagatore.<br><br>※La difficoltà di questa missione è stata adeguata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
+    { "gameKey": "quest/045/BanArk123_04573#TEXT_BANARK123_04573_SEQ_00", "hash": "6EC2B44028FD3997", "target": "Maru ti aspetta con uno sguardo indagatore.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
     { "gameKey": "quest/045/BanArk123_04573#TEXT_BANARK123_04573_TODO_00", "hash": "C92957F0789A9C88", "target": "Raccogli ciuffi di muschio appiccicoso alla Fonte di Maya" },
     { "gameKey": "quest/045/BanArk123_04573#TEXT_BANARK123_04573_TODO_01", "hash": "48547D3E9E96F238", "target": "Consegna i cestini di muschio appiccicoso a Maru" },
     { "gameKey": "quest/045/BanArk123_04573#TEXT_BANARK123_04573_MARU_000_000", "hash": "0976CEA641911054", "target": "Ti cercavo, <split(<string(gstr1)>, ,1)>. Mi serve <if(gnum4,una nuotatrice provetta,un nuotatore provetto)>, e tu sembri capace di stare al passo con un ippopotamo in acqua." },

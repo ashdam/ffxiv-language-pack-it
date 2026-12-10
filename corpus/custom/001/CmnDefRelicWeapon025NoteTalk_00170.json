@@ -2,8 +2,8 @@
   "conversation": "custom/001/CmnDefRelicWeapon025NoteTalk_00170",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "custom/001/CmnDefRelicWeapon025NoteTalk_00170#TEXT_CMNDEFRELICWEAPON025NOTETALK_00170_GJUSANA_000_000", "hash": "61782EFFCE0A6D39", "target": "Le Prove dei Valorosi sono un'opera in nove volumi che racconta le gesta degli Eroi dello Zodiaco." },
-    { "gameKey": "custom/001/CmnDefRelicWeapon025NoteTalk_00170#TEXT_CMNDEFRELICWEAPON025NOTETALK_00170_GJUSANA_000_001", "hash": "E2159C834EFA1C94", "target": "Come ho già detto, sono disposta a cederti ciascun libro al prezzo scontato di 100 <ennoun(Item,3,　28,2,1)>." },
+    { "gameKey": "custom/001/CmnDefRelicWeapon025NoteTalk_00170#TEXT_CMNDEFRELICWEAPON025NOTETALK_00170_GJUSANA_000_000", "hash": "61782EFFCE0A6D39", "target": "Le Prove dei Valorosi sono un'opera in nove volumi che rrracconta le gesta degli Eroi dello Zodiaco." },
+    { "gameKey": "custom/001/CmnDefRelicWeapon025NoteTalk_00170#TEXT_CMNDEFRELICWEAPON025NOTETALK_00170_GJUSANA_000_001", "hash": "E2159C834EFA1C94", "target": "Come ho già detto, sono disposta a cederti ciascun libro al prrrezzo scontato di 100 <ennoun(Item,3,　28,2,1)>." },
     { "gameKey": "custom/001/CmnDefRelicWeapon025NoteTalk_00170#TEXT_CMNDEFRELICWEAPON025NOTETALK_00170_SYSTEM_000_010", "hash": "624C573CA6C2923F", "target": "Quando avrai sconfitto tutti i nemici indicati in un libro delle Prove dei Valorosi, gli attributi della tua arma reliquia atma aumenteranno." },
     { "gameKey": "custom/001/CmnDefRelicWeapon025NoteTalk_00170#TEXT_CMNDEFRELICWEAPON025NOTETALK_00170_SYSTEM_000_011", "hash": "29D4780DB9CBC06D", "target": "Ogni reliquia ha la sua serie di libri delle Prove dei Valorosi. Le serie contano nove libri ciascuna. Inizialmente se ne possono acquistare solo quattro." },
     { "gameKey": "custom/001/CmnDefRelicWeapon025NoteTalk_00170#TEXT_CMNDEFRELICWEAPON025NOTETALK_00170_SYSTEM_000_012", "hash": "89A5A7352EDE8B69", "target": "La serie del paladino comprende sette libri per Curtana e due per lo Scudo Sacro. Inizialmente se ne possono acquistare solo sei." },

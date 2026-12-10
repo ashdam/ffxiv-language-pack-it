@@ -20,7 +20,7 @@
     { "gameKey": "quest/045/XxcUsc901_04521#TEXT_XXCUSC901_04521_KANRIKAN_000_050", "hash": "B1247F71C6F2D0BA", "target": "È un piacere avervi qui, <string(gstr1)> degli Eredi. Spetta a me, come ufficiale delle comunicazioni, darvi gli ordini e guidarvi nelle prossime missioni." },
     { "gameKey": "quest/045/XxcUsc901_04521#TEXT_XXCUSC901_04521_KANRIKAN_000_051", "hash": "31D863AC1766C87E", "target": "La vostra prima missione è infiltrarvi nell'avamposto imperiale di Capo Ponente ed eliminare il Prefetto Rhitahtyn sas Arvina." },
     { "gameKey": "quest/045/XxcUsc901_04521#TEXT_XXCUSC901_04521_KANRIKAN_000_052", "hash": "D9C50D7269D430F1", "target": "Le unità sono tutte in posizione e vi aspettano. Raggiungete il punto di raccolta e fate rapporto al Tenente Adalbert." },
-    { "gameKey": "quest/045/XxcUsc901_04521#TEXT_XXCUSC901_04521_KANRIKAN_000_053", "hash": "C467281B3C8BEEAA", "target": "È solo il primo passo per liberare il regno dalla minaccia garleana. Pregherò per la vostra vittoria!" },
+    { "gameKey": "quest/045/XxcUsc901_04521#TEXT_XXCUSC901_04521_KANRIKAN_000_053", "hash": "C467281B3C8BEEAA", "target": "È solo il primo passo per liberare il regno dalla minaccia Garleana. Pregherò per la vostra vittoria!" },
     { "gameKey": "quest/045/XxcUsc901_04521#TEXT_XXCUSC901_04521_ADALBERT_000_400", "hash": "F1D75F7C80220BB6", "target": "Ora va', <split(<string(gstr1)>, ,1)>, e portaci la testa di Rhitahtyn! Che Rhalgr ti conceda la forza!" },
     { "gameKey": "quest/045/XxcUsc901_04521#TEXT_XXCUSC901_04521_SYSTEM_000_450", "hash": "47E08D084BF94D9A", "target": "Per proseguire, devi appartenere ai Discepoli della Guerra o della Magia e avere un livello pari o superiore a 49." },
     { "gameKey": "quest/045/XxcUsc901_04521#TEXT_XXCUSC901_04521_RHITAHTYN_200_600", "hash": "ADE1FDEC40C74EB3", "target": "\\<anf> \\<anf> Sei più forte di quanto mi aspettassi..." },
@@ -30,6 +30,6 @@
     { "gameKey": "quest/045/XxcUsc901_04521#TEXT_XXCUSC901_04521_KANRIKAN_000_252", "hash": "058A303692A7C97D", "target": "E, molto più a est, nel Velo Nero, l'Ordine della Vipera Gemella avanza verso Castrum Oriens." },
     { "gameKey": "quest/045/XxcUsc901_04521#TEXT_XXCUSC901_04521_KANRIKAN_000_253", "hash": "2E5C932CEDF47954", "target": "Avete già fatto molto per la nostra causa. Delle vostre imprese si faranno canzoni. Ma se vogliamo che il piano riesca, ci occorre ancora il vostro aiuto." },
     { "gameKey": "quest/045/XxcUsc901_04521#TEXT_XXCUSC901_04521_KANRIKAN_000_254", "hash": "224BA96F82BB3B07", "target": "Quando avrete finito i preparativi, fatemelo sapere e vi darò le istruzioni per la prossima missione." },
-    { "gameKey": "quest/045/XxcUsc901_04521#TEXT_XXCUSC901_04521_KANRIKAN_000_270", "hash": "A0230E05323756AD", "target": "L'assalto a Capo Ponente è solo il primo passo per liberare il regno dalla minaccia garleana. Pregherò per la vostra vittoria!" }
+    { "gameKey": "quest/045/XxcUsc901_04521#TEXT_XXCUSC901_04521_KANRIKAN_000_270", "hash": "A0230E05323756AD", "target": "L'assalto a Capo Ponente è solo il primo passo per liberare il regno dalla minaccia Garleana. Pregherò per la vostra vittoria!" }
   ]
 }

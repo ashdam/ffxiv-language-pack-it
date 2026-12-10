@@ -2,7 +2,7 @@
   "conversation": "quest/046/BanOmi121_04627",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/046/BanOmi121_04627#TEXT_BANOMI121_04627_SEQ_00", "hash": "7371C7579726B0DA", "target": "Stigma-4 sogna Miw Miisv elettrici? La tua immaginazione si pone queste domande.<br><br>※La difficoltà di questa missione è stata adeguata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
+    { "gameKey": "quest/046/BanOmi121_04627#TEXT_BANOMI121_04627_SEQ_00", "hash": "7371C7579726B0DA", "target": "Stigma-4 sogna Miw Miisv elettrici? La tua immaginazione si pone queste domande.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
     { "gameKey": "quest/046/BanOmi121_04627#TEXT_BANOMI121_04627_SEQ_01", "hash": "721D008FF92E4BE6", "target": "Consegna gli oggetti richiesti alla tata premurosa" },
     { "gameKey": "quest/046/BanOmi121_04627#TEXT_BANOMI121_04627_SEQ_02", "hash": "84F864990F12860C", "target": "Fai rapporto a Stigma-4" },
     { "gameKey": "quest/046/BanOmi121_04627#TEXT_BANOMI121_04627_TODO_00", "hash": "A809980F31FBB158", "target": "<if([lnum4==16],<if([lnum1<lnum2],Estrai <ennoun(Item,3,lnum5,2,1)> negli Spazi Ricreativi Elisi,Consegna <ennoun(Item,3,lnum5,2,1)> alla tata premurosa)>,<if([lnum4==17],<if([lnum1<lnum2],Raccogli <ennoun(Item,3,lnum5,2,1)> negli Spazi Ricreativi Elisi,Consegna <ennoun(Item,3,lnum5,2,1)> alla tata premurosa)>,<if([lnum4==18],<if([lnum1<lnum2],Pesca <ennoun(Item,3,lnum5,1,1)> negli Spazi Ricreativi Elisi,Consegna <ennoun(Item,3,lnum5,1,1)> alla tata premurosa)>,)>)>)>" },

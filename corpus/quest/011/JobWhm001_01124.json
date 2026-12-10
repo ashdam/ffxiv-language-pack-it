@@ -28,7 +28,7 @@
     { "gameKey": "quest/011/JobWhm001_01124#TEXT_JOBWHM001_01124_TODO_02", "hash": "E5B0B849F9283DD5", "target": "Consegna a Gerolt una verga sussurrante del folle potenziata con la materia." },
     { "gameKey": "quest/011/JobWhm001_01124#TEXT_JOBWHM001_01124_TODO_03", "hash": "6750E9CC7536C899", "target": "Esamina la destinazione al Santo Piangente e, come <if(gnum4,maga bianca,mago bianco)>, usa la Ricerca Incarichi per completare la prova «Una Reliquia Rinata: la Chimera»." },
     { "gameKey": "quest/011/JobWhm001_01124#TEXT_JOBWHM001_01124_TODO_04", "hash": "BCEEBA398AEFE87B", "target": "Consegna i sali d'allumina a Gerolt." },
-    { "gameKey": "quest/011/JobWhm001_01124#TEXT_JOBWHM001_01124_TODO_05", "hash": "8429E3C4E7BB20BD", "target": "Parla con Rowena al Pedaggio del Redivivo." },
+    { "gameKey": "quest/011/JobWhm001_01124#TEXT_JOBWHM001_01124_TODO_05", "hash": "8429E3C4E7BB20BD", "target": "Parla con Rowena al Pedaggio del Redivivo" },
     { "gameKey": "quest/011/JobWhm001_01124#TEXT_JOBWHM001_01124_TODO_06", "hash": "7C95D4844ACFB260", "target": "Ottieni un glifo di Amdapor completando la Roccaforte di Amdapor come <if(gnum4,maga bianca,mago bianco)>." },
     { "gameKey": "quest/011/JobWhm001_01124#TEXT_JOBWHM001_01124_TODO_07", "hash": "DB58983EC2CDCA50", "target": "Consegna il glifo di Amdapor a Rowena." },
     { "gameKey": "quest/011/JobWhm001_01124#TEXT_JOBWHM001_01124_TODO_08", "hash": "A850699D79BA5F07", "target": "Consegna la copia di <italic(1)>Intervista al Padjal<italic(0)> a Gerolt." },

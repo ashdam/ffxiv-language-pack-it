@@ -28,7 +28,7 @@
     { "gameKey": "quest/011/JobBrd001_01125#TEXT_JOBBRD001_01125_TODO_02", "hash": "A0336256A588CBAB", "target": "Consegna a Gerolt un arco composito di Longarm potenziato con la materia." },
     { "gameKey": "quest/011/JobBrd001_01125#TEXT_JOBBRD001_01125_TODO_03", "hash": "68C5063FBABC8F7C", "target": "Esamina la destinazione al Santo Piangente e, come <if(gnum4,barda,bardo)>, usa la Ricerca Incarichi per completare la prova «Una Reliquia Rinata: la Chimera»" },
     { "gameKey": "quest/011/JobBrd001_01125#TEXT_JOBBRD001_01125_TODO_04", "hash": "3D02DA3083D850BE", "target": "Consegna i sali d'allumina a Gerolt." },
-    { "gameKey": "quest/011/JobBrd001_01125#TEXT_JOBBRD001_01125_TODO_05", "hash": "510D07A73778CE7D", "target": "Parla con Rowena al Pedaggio del Redivivo." },
+    { "gameKey": "quest/011/JobBrd001_01125#TEXT_JOBBRD001_01125_TODO_05", "hash": "510D07A73778CE7D", "target": "Parla con Rowena al Pedaggio del Redivivo" },
     { "gameKey": "quest/011/JobBrd001_01125#TEXT_JOBBRD001_01125_TODO_06", "hash": "A9C69D425F2E4ACF", "target": "Ottieni un glifo di Amdapor completando la Roccaforte di Amdapor come <if(gnum4,barda,bardo)>." },
     { "gameKey": "quest/011/JobBrd001_01125#TEXT_JOBBRD001_01125_TODO_07", "hash": "4E640C7F25934E07", "target": "Consegna il glifo di Amdapor a Rowena." },
     { "gameKey": "quest/011/JobBrd001_01125#TEXT_JOBBRD001_01125_TODO_08", "hash": "A438C0547BDA9783", "target": "Consegna la copia di <italic(1)>Arco degli Dei<italic(0)> a Gerolt." },

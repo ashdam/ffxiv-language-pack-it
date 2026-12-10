@@ -12,7 +12,7 @@
     { "gameKey": "quest/055/KinGkw399_05507#TEXT_KINGKW399_05507_SYSTEM_000_011", "hash": "D57C7DB64851B5E0", "target": "Quando i valori ti soddisfano, seleziona «Conferma» per applicarli." },
     { "gameKey": "quest/055/KinGkw399_05507#TEXT_KINGKW399_05507_SYSTEM_000_012", "hash": "B260683951585D4B", "target": "Per reimpostare gli attributi ti servirà un altro pezzo di arcanite eclittica. Scegli con attenzione." },
     { "gameKey": "quest/055/KinGkw399_05507#TEXT_KINGKW399_05507_BRIGID_000_020", "hash": "E58D74ACEBC16D06", "target": "Per ricalibrare l'arma mi occorre un solo pezzo di arcanite eclittica. Confido che saprai procurartelo." },
-    { "gameKey": "quest/055/KinGkw399_05507#TEXT_KINGKW399_05507_SYSTEM_000_021", "hash": "8C10B3B3DF8DA77B", "target": "Puoi ottenere pezzi di arcanite eclittica da Ermina al Villaggio Fantasma." },
+    { "gameKey": "quest/055/KinGkw399_05507#TEXT_KINGKW399_05507_SYSTEM_000_021", "hash": "8C10B3B3DF8DA77B", "target": "Trovi i pezzi di arcanite eclittica da Ermina, al Villaggio Fantasma." },
     { "gameKey": "quest/055/KinGkw399_05507#TEXT_KINGKW399_05507_BRIGID_000_030", "hash": "AD9EF2482B7B2584", "target": "Temo di poter ricalibrare soltanto le armi fantasma. Equipaggiane una e potremo cominciare." },
     { "gameKey": "quest/055/KinGkw399_05507#TEXT_KINGKW399_05507_BRIGID_000_040", "hash": "31FE44535718A6BE", "target": "La ricalibrazione è perfettamente riuscita! Se un giorno volessi ritoccare ancora gli attributi, sai a chi rivolgerti." },
     { "gameKey": "quest/055/KinGkw399_05507#TEXT_KINGKW399_05507_SYSTEM_000_106", "hash": "6E4AC061EE75DCCE", "target": "La tua arma fantasma (<if([gnum68<8],<sheet(ClassJob,gnum68,0)>,<if([gnum68>18],<sheet(ClassJob,gnum68,0)>,)>)>) è stata ricalibrata." }

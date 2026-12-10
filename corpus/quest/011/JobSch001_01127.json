@@ -28,7 +28,7 @@
     { "gameKey": "quest/011/JobSch001_01127#TEXT_JOBSCH001_01127_TODO_02", "hash": "9B79DDA61DC1E2FE", "target": "Consegna un picatrix dell'erudito della cura potenziato con le materie a Gerolt." },
     { "gameKey": "quest/011/JobSch001_01127#TEXT_JOBSCH001_01127_TODO_03", "hash": "4CF6D6B37B399311", "target": "Esamina la destinazione al Santo Piangente e completa la prova «Una Reliquia Rinata: la Chimera» tramite la Ricerca Incarichi come <if(gnum4,studiosa,studioso)>." },
     { "gameKey": "quest/011/JobSch001_01127#TEXT_JOBSCH001_01127_TODO_04", "hash": "D581DF0CA7926F8F", "target": "Consegna i sali di allumina a Gerolt." },
-    { "gameKey": "quest/011/JobSch001_01127#TEXT_JOBSCH001_01127_TODO_05", "hash": "648E0A432EB2DB9A", "target": "Parla con Rowena al Pedaggio del Redivivo." },
+    { "gameKey": "quest/011/JobSch001_01127#TEXT_JOBSCH001_01127_TODO_05", "hash": "648E0A432EB2DB9A", "target": "Parla con Rowena al Pedaggio del Redivivo" },
     { "gameKey": "quest/011/JobSch001_01127#TEXT_JOBSCH001_01127_TODO_06", "hash": "660F22554470E8B5", "target": "Ottieni un glifo di Amdapor completando la Roccaforte di Amdapor come <if(gnum4,studiosa,studioso)>." },
     { "gameKey": "quest/011/JobSch001_01127#TEXT_JOBSCH001_01127_TODO_07", "hash": "5A5CE6047F13F10A", "target": "Consegna il glifo di Amdapor a Rowena." },
     { "gameKey": "quest/011/JobSch001_01127#TEXT_JOBSCH001_01127_TODO_08", "hash": "FE9F648390A00D22", "target": "Consegna la copia della <italic(1)>Guerra dei Magi<italic(0)> a Gerolt." },

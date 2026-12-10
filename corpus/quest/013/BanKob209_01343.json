@@ -20,7 +20,7 @@
     { "gameKey": "quest/013/BanKob209_01343#TEXT_BANKOB209_01343_KOBOLD_000_012", "hash": "5FF7CA6E90EC1864", "target": "No, no! Zo Ga n-non mi aveva detto che avrei dovuto combattere!" },
     { "gameKey": "quest/013/BanKob209_01343#TEXT_BANKOB209_01343_BOGU_000_020", "hash": "1227F64301BE15C8", "target": "Oh, grazie, <if(gnum4,avventuriera,avventuriero)>! Questo darà una lezione a Zo Ga: un messaggio, una morale, una lezione. Sì, per quanto tu sia intelligente c'è sempre qualcuno più intelligente di te." },
     { "gameKey": "quest/013/BanKob209_01343#TEXT_BANKOB209_01343_BOGU_000_021", "hash": "80606D0FE2E6274F", "target": "Siamo una bella squadra, sì, tu e io, io e tu. Con il cervello di Bo Gu e i tuoi muscoli non c'è nulla, no, no, nulla che non possiamo fare!" },
-    { "gameKey": "quest/013/BanKob209_01343#TEXT_BANKOB209_01343_SCENE00009_EVENTAREA_WARP_YESNO_TITLE", "hash": "C0ABCDA9218FED94", "target": "Entrare nell'officina del 13º Ordine?" },
+    { "gameKey": "quest/013/BanKob209_01343#TEXT_BANKOB209_01343_SCENE00009_EVENTAREA_WARP_YESNO_TITLE", "hash": "C0ABCDA9218FED94", "target": "Vuoi entrare nell'officina del 13º Ordine?" },
     { "gameKey": "quest/013/BanKob209_01343#TEXT_BANKOB209_01343_SCENE00009_EVENTAREA_WARP_YESNO_YES", "hash": "53F0F7774F4CAB00", "target": "Sì" },
     { "gameKey": "quest/013/BanKob209_01343#TEXT_BANKOB209_01343_SCENE00009_EVENTAREA_WARP_YESNO_NO", "hash": "D98A2A55605F3BAB", "target": "No" },
     { "gameKey": "quest/013/BanKob209_01343#TEXT_BANKOB209_01343_POPMESSAGE_000_000", "hash": "D66BABC5D31BFB5F", "target": "Il koboldo si avventa su di te!" },
