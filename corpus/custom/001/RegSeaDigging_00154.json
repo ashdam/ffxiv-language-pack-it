@@ -2,7 +2,7 @@
   "conversation": "custom/001/RegSeaDigging_00154",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "custom/001/RegSeaDigging_00154#TEXT_REGSEADIGGING_00154_BAGO_000_200", "hash": "A74AD036B625369C", "target": "<if(gnum4,Una sopraterrana,Un sopraterrano)>...? Alle bellezze di Ba Go non piacciono i sopraterrani. No, no, nemmeno un pochino. Ba Go dice che è meglio se te ne vai. Va', prima che faccia caldo. Rovente, ustionante, caldo." },
+    { "gameKey": "custom/001/RegSeaDigging_00154#TEXT_REGSEADIGGING_00154_BAGO_000_200", "hash": "A74AD036B625369C", "target": "<if(gnum4,Una sopraterra,Un sopraterra)>...? Alle bellezze di Ba Go non piacciono i sopraterra. No, no, nemmeno un pochino. Ba Go dice che è meglio se te ne vai. Va', prima che faccia caldo. Rovente, ustionante, caldo." },
     { "gameKey": "custom/001/RegSeaDigging_00154#TEXT_REGSEADIGGING_00154_BAGO_000_000", "hash": "0897E6BE899BE759", "target": "Vuoi qualcosa da Ba Go e dalle sue bellezze? Mmm? <italic(1)>Mmmmmm<italic(0)>?" },
     { "gameKey": "custom/001/RegSeaDigging_00154#TEXT_REGSEADIGGING_00154_Q1_000_000", "hash": "F3B7A99E3A1B03EE", "target": "Cosa vuoi chiedere?" },
     { "gameKey": "custom/001/RegSeaDigging_00154#TEXT_REGSEADIGGING_00154_A1_000_001", "hash": "5BCD85EAAB7D9E98", "target": "Di cosa ti occupi qui?" },

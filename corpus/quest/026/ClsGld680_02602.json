@@ -15,7 +15,7 @@
     { "gameKey": "quest/026/ClsGld680_02602#TEXT_CLSGLD680_02602_TODO_02", "hash": "0912DFFFEE6FB756", "target": "Parla con J'khebica." },
     { "gameKey": "quest/026/ClsGld680_02602#TEXT_CLSGLD680_02602_TODO_03", "hash": "A46EBD77FD9AE0E6", "target": "Parla con Wido." },
     { "gameKey": "quest/026/ClsGld680_02602#TEXT_CLSGLD680_02602_TODO_04", "hash": "B1B5655612FB0DFD", "target": "Parla con Hal." },
-    { "gameKey": "quest/026/ClsGld680_02602#TEXT_CLSGLD680_02602_TODO_05", "hash": "E618E0F5CCBEAEEE", "target": "Attendi nel luogo indicato." },
+    { "gameKey": "quest/026/ClsGld680_02602#TEXT_CLSGLD680_02602_TODO_05", "hash": "E618E0F5CCBEAEEE", "target": "Attendi nel luogo indicato" },
     { "gameKey": "quest/026/ClsGld680_02602#TEXT_CLSGLD680_02602_TODO_06", "hash": "4F2B8B76B187F8DF", "target": "Parla con Emeloth alla Presa di Rhalgr." },
     { "gameKey": "quest/026/ClsGld680_02602#TEXT_CLSGLD680_02602_TODO_07", "hash": "0C2C67AB5C38C16D", "target": "<if([lnum1<lnum2],Realizza un cronometro da tavolo campione <sheet(Addon,9,0)>,Consegna il cronometro da tavolo campione <sheet(Addon,9,0)> a Emeloth)>." },
     { "gameKey": "quest/026/ClsGld680_02602#TEXT_CLSGLD680_02602_EMELOTH_000_030", "hash": "B8485F5E50444364", "target": "<if(gnum4,Maestra,Maestro)>, spero che stiate bene. Sono lieta di dirvi che gli apprendisti stanno facendo buoni progressi. Si impegnano tanto che hanno persino deciso di studiare insieme per conto loro." },

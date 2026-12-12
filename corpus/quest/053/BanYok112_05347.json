@@ -2,7 +2,7 @@
   "conversation": "quest/053/BanYok112_05347",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/053/BanYok112_05347#TEXT_BANYOK112_05347_SEQ_00", "hash": "4F0F348F1D752DDC", "target": "Vuyargur vorrebbe prendere due piccioni con uno scalpellino.<br><br>※La difficoltà di questa missione è stata adeguata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
+    { "gameKey": "quest/053/BanYok112_05347#TEXT_BANYOK112_05347_SEQ_00", "hash": "4F0F348F1D752DDC", "target": "Vuyargur vorrebbe prendere due piccioni con uno scalpellino.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
     { "gameKey": "quest/053/BanYok112_05347#TEXT_BANYOK112_05347_SEQ_01", "hash": "00B3BA7A93796878", "target": "Parla con la recuperatrice di pietre a Zirgorteh dalle Braccia Aperte" },
     { "gameKey": "quest/053/BanYok112_05347#TEXT_BANYOK112_05347_SEQ_02", "hash": "672224ECA9A80601", "target": "Consegna gli oggetti richiesti alla recuperatrice di pietre." },
     { "gameKey": "quest/053/BanYok112_05347#TEXT_BANYOK112_05347_SEQ_03", "hash": "D69B185CE6BEC022", "target": "Parla con Vuyargur" },
@@ -16,7 +16,7 @@
     { "gameKey": "quest/053/BanYok112_05347#TEXT_BANYOK112_05347_CITIZENA05347_000_010", "hash": "6974D85BA5F844B0", "target": "A questo scopo, ti chiederei di ricavare della ghiaia da questi frammenti di pietra avanzati. Se esaurisci i materiali, in questa cassa ce ne sono sempre altri." },
     { "gameKey": "quest/053/BanYok112_05347#TEXT_BANYOK112_05347_CITIZENA05347_000_011", "hash": "17D63ABB463DA37C", "target": "A questo scopo, ti chiederei di trasformare questi frammenti di pietra avanzati in materiale per pavimentare le strade. Se esaurisci i materiali, in quella cassa laggiù ce ne sono sempre altri." },
     { "gameKey": "quest/053/BanYok112_05347#TEXT_BANYOK112_05347_CITIZENA05347_000_012", "hash": "A8E7D7333454D26F", "target": "A questo scopo, ti chiederei di mescolare questi frammenti di pietra avanzati con del calcare per ottenere materiali da riparazione. Se esaurisci i materiali, in quella cassa laggiù ce ne sono sempre altri." },
-    { "gameKey": "quest/053/BanYok112_05347#TEXT_BANYOK112_05347_SYSTEM_000_020", "hash": "0EE0030E6F62E230", "target": "La cassa sembra colma di materiali di ogni genere, nessuno dei quali ti serve al momento." },
+    { "gameKey": "quest/053/BanYok112_05347#TEXT_BANYOK112_05347_SYSTEM_000_020", "hash": "0EE0030E6F62E230", "target": "La cassa è piena zeppa di materiali, ma per ora non ti serve nulla." },
     { "gameKey": "quest/053/BanYok112_05347#TEXT_BANYOK112_05347_SYSTEM_000_030", "hash": "7CC805FFAC6EBDE3", "target": "Ottieni altri materiali per la fabbricazione dalla cassa." },
     { "gameKey": "quest/053/BanYok112_05347#TEXT_BANYOK112_05347_CITIZENA05347_000_040", "hash": "CB4BEB345948E2CC", "target": "Hai finito? Spero non sia stato troppo difficile." },
     { "gameKey": "quest/053/BanYok112_05347#TEXT_BANYOK112_05347_CITIZENA05347_000_041", "hash": "0FE8B7DCF0B474D1", "target": "Bene, esattamente come richiesto! Il mucchio di detriti è un po' più piccolo e abbiamo scorte per continuare a costruire. Un uso efficiente delle risorse, direi." },

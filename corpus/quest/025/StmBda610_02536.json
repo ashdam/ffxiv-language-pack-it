@@ -6,7 +6,7 @@
     { "gameKey": "quest/025/StmBda610_02536#TEXT_STMBDA610_02536_TODO_00", "hash": "21AC4C03C90C8ACA", "target": "Pattuglia la Roccia Spettrale in cerca di forze imperiali" },
     { "gameKey": "quest/025/StmBda610_02536#TEXT_STMBDA610_02536_TODO_01", "hash": "2F23A23CD9F37831", "target": "Raggiungi Alisaie" },
     { "gameKey": "quest/025/StmBda610_02536#TEXT_STMBDA610_02536_ALISAIE_000_001", "hash": "CF7EA01691BA6612", "target": "Abbiamo parecchia strada da fare, quindi dividiamoci. Se incontri soldati imperiali, sai che fare." },
-    { "gameKey": "quest/025/StmBda610_02536#TEXT_STMBDA610_02536_ALISAIE_000_002", "hash": "8C968B641F5B3D71", "target": "Ah, ho avvertito il reparto di Arenvald. Stanno già perlustrando i dintorni. Se troviamo qualcosa che non possiamo affrontare da soli, ci daranno una mano." },
+    { "gameKey": "quest/025/StmBda610_02536#TEXT_STMBDA610_02536_ALISAIE_000_002", "hash": "8C968B641F5B3D71", "target": "Ah, e sappi che ho avvertito la squadra di Arenvald: sta già perlustrando i dintorni, così avremo manforte se ci imbattiamo in qualcosa di troppo grosso per noi." },
     { "gameKey": "quest/025/StmBda610_02536#TEXT_STMBDA610_02536_BALLOON_000_010", "hash": "6B43B53B4733E8B1", "target": "Forze nemiche avvistate!" },
     { "gameKey": "quest/025/StmBda610_02536#TEXT_STMBDA610_02536_BALLOON_000_015", "hash": "98555A158F391AC8", "target": "All'attacco! All'attacco!" },
     { "gameKey": "quest/025/StmBda610_02536#TEXT_STMBDA610_02536_ALISAIE_000_020", "hash": "6B0E4DC19C0A5BE3", "target": "Ah, dammi un momento, <split(<string(gstr1)>, ,1)>." },
@@ -16,8 +16,8 @@
     { "gameKey": "quest/025/StmBda610_02536#TEXT_STMBDA610_02536_ALISAIE_000_022", "hash": "EA2EBCF4E93D3714", "target": "E tu, <split(<string(gstr1)>, ,1)>? Problemi?" },
     { "gameKey": "quest/025/StmBda610_02536#TEXT_STMBDA610_02536_ALISAIE_000_023", "hash": "8F64A4763FFFFCA4", "target": "...E io che pensavo che avremmo avuto un po' di pace. Meno male che te ne sei <if(gnum4,occupata,occupato)> tu." },
     { "gameKey": "quest/025/StmBda610_02536#TEXT_STMBDA610_02536_ALISAIE_000_024", "hash": "956DE7AF29B35555", "target": "Spero che l'assalto a Specula Imperatoris stia andando bene..." },
-    { "gameKey": "quest/025/StmBda610_02536#TEXT_STMBDA610_02536_ALISAIE_000_025", "hash": "7C539CE7E491E78B", "target": "Per i Dodici, hai visto?! La torre principale è crollata!" },
-    { "gameKey": "quest/025/StmBda610_02536#TEXT_STMBDA610_02536_ALISAIE_000_026", "hash": "910CC5B0C09E5B1E", "target": "L'hai sentito anche tu, vero? Dev'essere stato il cannone di Castrum Abania. Ma è un'installazione imperiale e c'erano ancora i loro soldati..." },
+    { "gameKey": "quest/025/StmBda610_02536#TEXT_STMBDA610_02536_ALISAIE_000_025", "hash": "7C539CE7E491E78B", "target": "Per i Dodici, hai visto!? La torre principale è crollata!" },
+    { "gameKey": "quest/025/StmBda610_02536#TEXT_STMBDA610_02536_ALISAIE_000_026", "hash": "910CC5B0C09E5B1E", "target": "L'hai sentito anche tu, vero? Dev'essere stato il cannone di Castrum Abania. Ma quella era una base imperiale, e dentro c'erano ancora le loro truppe..." },
     { "gameKey": "quest/025/StmBda610_02536#TEXT_STMBDA610_02536_ALISAIE_000_027", "hash": "FD44AC87437BDC08", "target": "Dannazione, non risponde nessuno! Forse stanno disturbando il segnale della fonoperla, o..." },
     { "gameKey": "quest/025/StmBda610_02536#TEXT_STMBDA610_02536_ALISAIE_000_028", "hash": "F34095D19F3BBB23", "target": "Dobbiamo andare, subito! Hanno bisogno di noi!" }
   ]

@@ -4,7 +4,7 @@ Sintesi delle scelte specifiche conservate dalla riconciliazione conclusa. Le re
 
 Il trasferimento generale dalla memoria legacy e' concluso: non e' un ordine di rieseguire importazioni o sostituzioni. Vale il corpus corrente.
 
-Scelte successive confermate: Highlander = Altomonte; Midlander = Mezzocolle; Warring Triad = Triade della Discordia; Ultima Weapon = Ultima Arma. Non ripristinare le forme storiche superate.
+Scelte successive confermate: Highlander = Altomonte; Midlander = Mezzocolle; Warring Triad = Triade della Discordia; Ultima Weapon = Arma Ultima. Non ripristinare le forme storiche superate.
 
 | Inglese | Decisione | Ambito |
 | --- | --- | --- |
@@ -63,7 +63,7 @@ Scelte successive confermate: Highlander = Altomonte; Midlander = Mezzocolle; Wa
 | Topaz Titan | Titano di Topazio | Evocazione e nome della creatura; sostituisce Titan di Topazio. Fonti: Pet#31, BNpcName#10264.0; scelta dell'utente. |
 | Holy Sheltron | Egida Sacra | Azione e stato del Paladino; sostituisce Sheltron Sacro e Sancta Scudo Protettivo per questo referente. Fonti: Action#25746, Status#2674.0, ActionTransient#29067; scelta dell'utente. |
 | Veraero | Veraero | Incantesimo del Mago Rosso e livelli numerati; sostituisce «Veraria» in questo ambito. Fonti: Action#7507, Action#25856, ActionTransient#7526; scelta dell'utente. |
-| Enchanted Riposte | Riposte Incantata | Azione del Mago Rosso e relativi riferimenti; sostituisce «Risposta Incantata». Fonti: Action#7527, ActionTransient#7504; scelta dell'utente. |
+| Enchanted Riposte | Riposte Incantato | Azione del Mago Rosso e relativi riferimenti; sostituisce «Risposta Incantata». Fonti: Action#7527, ActionTransient#7504; scelta dell'utente. |
 | Nastrond Ready | Nastrond Pronto | Stato del Dragone; sostituisce «Riva dei Cadaveri Pronta». Fonti: Status#3844.0, ActionTransient#3555; scelta dell'utente. L'azione e le sue varianti si chiamano Nastrond per decisione esplicita successiva dell'utente (28 novembre 2026). Fonti: Action#7400 e Action#29492. |
 | Durability | Integrità | Proprietà dell'oggetto durante la fabbricazione; sostituisce «durabilità» e «resistenza» in questo ambito. Fonti: ActionTransient#278, CraftAction#100003.1, Addon#1430; scelta dell'utente. Non riguarda l'usura dell'equipaggiamento o la resistenza generica. |
 | Battery Gauge | Indicatore Batteria | Risorsa del Artificiere; sostituisce «Indicatore della Batteria» e «Barra della Batteria». Fonti: ActionTransient#2864, GuidePageString#63; scelta dell'utente. |
@@ -74,7 +74,9 @@ Scelte successive confermate: Highlander = Altomonte; Midlander = Mezzocolle; Wa
 | The Wolves' Den | L'Antro dei Lupi | Destinazione e arena PvP |
 | Brayflox's Runstop / Brayflox's Longstop | L'Arresto di Brayflox / Accampamento di Brayflox | Decisione dell'utente del 14 novembre 2026: usare le rese descrittive, Runstop = Arresto e Longstop = Accampamento. Riconciliare i riferimenti allo stesso luogo, comprese porte, sezioni, equipaggiamento e dialoghi; conservare il titolo musicale «Lipflaps on Longstops» e il gioco di parole su «longstop». Riferimenti EN/hash: `PlaceName#683.0/.2`, `#685.0/.2`, `#1057.0/.2`; `EObjName#2001462.0`, `#2001465.0`; `ContentFinderCondition#8.43`; `Item#31468.0`; `quest/048/KinGba251_04829`. |
 | Archon egg (uovo stagionale) | Uovo di Arconte; attributi concordati | Decisione dell'utente del 14 novembre 2026: «Uovo di Arconte» per i nomi delle uova decorative stagionali e le relative varianti, comprese le etichette d'oro, d'argento e di bronzo. Scelta specifica per gli oggetti; la prosa «uova degli Arconti» resta contestuale. Riferimenti EN/hash: `EObjName#2003598.0/.2`, `#2003600.0/.2`, `Item#5849.0/.9`, `Item#5852.0/.9`, `EventItem#2001972.9`, `Addon#3609`–`#3611`. |
-| Ultima Weapon | Ultima Arma | Etichetta Open Content Candidate che rimanda all'arma Ultima Weapon |
+| Ultima Weapon | Arma Ultima | Nome della macchina da guerra in nomi, dialoghi e altri riferimenti. Fonti: BNpcName#2137.0 e OpenContentCandidateName#17. |
+| Heavensward | Heavensward / Verso il cielo | «Heavensward» per l'espansione. «Verso il cielo» per il titolo della missione, i relativi rimandi e le memorie di Edmont. Fonti: ExVersion#1, Quest#67205 e DefaultTalk#598448.20. |
+| overdweller | sopraterra | Appellativo di koboldi e Titano per gli abitanti della superficie. Invariabile per genere e numero. Fonte: GaiUsb401_00857, battute di Za Da e Titano. |
 | Jade Heartstone | Pietracuore di Giada | EventItem#2002545 e i riferimenti al Pietracuore di Toddia; distinguere le pietre del cuore generiche di altre gemme. |
 | Unending Coil of Bahamut | Spire Infinite di Bahamut | Titolo dell'Ultimate; usare la forma già attestata in Achievement#1993.2, ContentFinderCondition#280.43 e CompleteJournal#7554 anche nelle etichette di banner e scheda. L'utente conferma il canone del corpus. |
 | Dragonsong's Reprise | Requiem del Canto del Drago | Titolo dell'Ultimate; sostituisce «Ripresa del Canto dei Draghi» nei riferimenti allo stesso contenuto. Decisione dell'utente del 13 novembre 2026. Non modifica Dragonsong War = «Guerra del Canto dei Draghi». Riferimenti: BannerDesignPreset#56, BannerBg#89, ContentFinderCondition#788.43. |
@@ -844,7 +846,7 @@ L'utente ha confermato **Cristallo Memoria** (plurale **Cristalli Memoria**) per
 
 ## Luna Gialla
 
-L'utente ha confermato **Luna Gialla** per Yellow Moon, la donna che Bitter Snow aspetta alla Gilda dei Tessitori di Ul'dah. La scelta vale per il nome, le battute, i diari di missione e i riferimenti ai suoi ammiratori. Conservare l'allungamento delle vocali quando il personaggio viene chiamato a gran voce. Riferimenti: `ENpcResident#1001691.0/.2`, `DefaultTalk#590333.21`, `Balloon#2125/#2128` e `quest/003/SubWil019_00392`.
+L'utente ha confermato **Luna Gialla** per Yellow Moon, la donna che Neve Amara aspetta alla Gilda dei Tessitori di Ul'dah. La scelta vale per il nome, le battute, i diari di missione e i riferimenti ai suoi ammiratori. Conservare l'allungamento delle vocali quando il personaggio viene chiamato a gran voce. Riferimenti: `ENpcResident#1001691.0/.2`, `DefaultTalk#590333.21`, `Balloon#2125/#2128` e `quest/003/SubWil019_00392`.
 
 
 ## Trionfo (nave)
@@ -942,3 +944,27 @@ Forme confermate dall'utente, con riferimenti per identificare gli stessi refere
 - Decisione dell'utente del 7 dicembre 2026: invertita e canonizzata la distinzione delle mosse: `Bad Breath` = **Alito Fetido** (mossa iconica del molboro; sostituisce «Alito Cattivo» in `Action.json` [28 voci], `ActionTransient#45012`, `AozActionTransient#6.3`, `CompanionTransient#12.3`, `Fate#1833.0`, `KTGTypeWordTextData#492` e nei riferimenti a molboro/stroper `CompanionTransient#12.1`, `EventItemHelp#2000862`, `Leve#904.1`); `Foul Breath` = **Alito Mefitico** (sostituisce «Alito Fetido» in `Action#317/#6954/#18146/#24435/#39263/#45002` e `ActionTransient#45002`, senza collisioni con altre azioni `Alito/Respiro/Soffio`); `Rancid Breath` in `KTGTypeWordTextData#1451` diventa **Alito Rancido** per evitare collisione con `Bad Breath`. Restano invariati gli usi comuni di alitosi umana/chocobo (`Item#9899.8`, `Item#33212.8`, `GaiUse111_01185`) e i descrittori comuni di stroper e draghi.
 - Decisione dell'utente del 7 dicembre 2026: uniformare `Alexandrian` a **Alexandriano / Alexandriana / Alexandriani / Alexandriane** (al posto della precedente alternanza con *Alexandrino/a/i/e*) in tutto il corpus (35 file tra `custom/`, `cut_scene/`, `flat/` e `quest/` per 477 voci) e nei glossari (`Glossary.md`, `overrides.json`, `demonyms.json`), adeguando le maiuscole alla sorgente e lasciando invariato il toponimo **Alexandria**.
 - Decisione dell'utente del 7 dicembre 2026: **Maestra Matoya** con entrambe le iniziali maiuscole secondo la sorgente EN (`Master Matoya` / `Mistress Matoya`) in tutto il corpus (`160` occorrenze aggiornate in `73` file, oltre alle `51` già maiuscole); resta «padrona Matoya» nei dialoghi dei servitori poroggo e l'alias di Y'shtola nel Primo segue il contesto. Riferimenti: `VoiceMan_05100#000160_KRILE`, `VoiceMan_05300#004430_RUNAR`, `VoiceMan_06000#006740_YSHTOLA`, `VoiceMan_06003#003610_YSHTOLA`.
+## Riconciliazione flag della revisione quest (7 dicembre 2026)
+
+Decisioni confermate dall'utente sul ramo `revisione/quest` (610 voci riconciliate in 259 file del corpus, piu' banner procedurali `120290` e `120291` rigenerati e installati):
+- **Maiuscole da sorgente EN (regola generale)**: allineati `Lominsan` → `Lominsano/a/i/e`, `Sharlayan` → `Sharlayano/a/i/e`, `Gelmorran` → `Gelmorrano/a/i/e`, titoli e appellativi (`Master Garlond` → `Mastro Garlond`, `Mastro Fabbro Brithael` nei TODO `ClsBsm630`/`650`/`680`, `Le Facce di Pesce` → `Le facce di pesce` in `NpcYell#1212`/`ManSea203_00245`/`ManFst203_00675`, `L'Eredità di Leia` in `SubFst055_00161`).
+- **Appellativi e titoli**: `Mistress Momodi` / `Miss Momodi` → **Signora Momodi** (con articolo/preposizione articolata in terza persona); `Forgemaster` → **mastro/maestra di forgia** (conservato `Mastro Fabbro` dove gia' canonizzato); `Master Papashan` → **Mastro Papashan** senza articolo; `Lord Lolorito` senza articolo (`il/del Lord Lolorito` → `Lord Lolorito` / `di Lord Lolorito`); `flame/storm/serpent honor guard` → forma breve (`guardia d'onore della fiamma` / `della Fiamma`, `della Tempesta`, `della Vipera`); grado `Private` delle tre Grandi Compagnie con **Semplice** (`Soldato/Soldatessa Semplice ...`).
+- **Toponimi e luoghi**: `Carteneau Flats` → **le Piane di Carteneau** (con accordi al femminile plurale, banner `120290`/`120291` inclusi); `Dispatch Yard` → **Scalo di Smistamento**; `airship landing` uniformato a `PlaceName` (**Attracco delle Aeronavi** / **attracco delle Aeronavi** / **attracco per aeronavi**, escluso `banners.json#124954` *Il Serraglio Reale*); `Farreach` → **Litorale Remoto**; `Horizon's Edge` → **Bordo dell'Orizzonte** (`PlaceName#244`).
+- **Fazioni, oggetti e lessico**: `Foreign Levy` → **Truppe Straniere**; `The Immortal Flames Bloodsworn` (`LeveClient#110`) → **Giurati del Sangue delle Fiamme Immortali**; `Yellowbelly` → **Pancia Gialla** / **Pance Gialle**; `millioncorn seedling` (`SubSea105_00402`) → **germoglio di Milionmais**; `Isembard's note(s)` (`EventItem#2000515`, `SubWil111_00619`) → **Appunti di Isembard** / **appunti di Isembard**; `Gelmorran` → **Gelmorrano/a/i/e**; `lizardman/lizardmen` → **uomo lucertola / uomini lucertola** senza trattino; `mongrel` canidi (`BNpcName#2756`, `#5860`, `SubWil110_00618`, `SubWil112_00620`) → **cane randagio / cani randagi** (invariata `la Meticcia` per Hilda); `bushels` plurali → **staia di ...**; allineamenti `SubFst038_00175`, `XxaWil063_03852`, `SubFst058_00379`, `ManSea007_00544`, `ManSea006_00689`, `ManSea302_00681`, `ManWil302_00682`.
+
+## Riconciliazione con Final Fantasy Pixel Remaster (12 dicembre 2026)
+
+Scelte confermate dall'utente. Riferimenti EN e IT nelle stesse chiavi delle [tabelle Pixel Remaster](https://github.com/ashdam/gubal-collaborator-tools/tree/136a27f789da9a28c2dc4da3807865ec010894e9/lore/FFPixelRemaster).
+
+| Riferimento | Resa | Fonte Pixel Remaster | Ambito FFXIV |
+| --- | --- | --- | --- |
+| Typhon | Tyfon | `FFVI/story_cha#E0565_00_119_b_09` | Compagno di Ultros, carta, cavalcatura e riferimenti del Gold Saucer. `BNpcName#3046`, `Mount#154`. |
+| Air Force | Aerocannone | `FFVI/system#MSG_MON_NAME_270` | Velivolo di Sigmascape, modello del Gold Saucer e cavalcatura. `BNpcName#7108`, `Mount#156`. Il GATE si chiama Air Force One. |
+| Halicarnassus | Alicarnasso | `FFV/system#MSG_MON_NAME_197` | Regina del Castello Dimensionale e ricostruzione di Omega. `BNpcName#5633`. La figura di Villa Haukke mantiene Halicarnassus (`BNpcName#2346`). |
+| Octomammoth | Octomammut | `FFIV/system#MSG_MON_NAME_163` | Boss di Lapis Manalis e carta associata. `BNpcName#12334`, `Item#40605`, `TripleTriadCard#381`, `InstanceContentTextData#36605`. Il pesce Ottomammut e' in `Item#7707`. |
+| Phantom Forest | Foresta dei Fantasmi | `FFVI/system#MSG_MAP_NAME_24` | Luogo di Sigmascape. `PlaceName#2721`. |
+| The Interdimensional Rift | La Crepa Interdimensionale | `FFV/system#MSG_MAP_NAME_76` | Luogo creato da Omega. Forma breve «la crepa» nel contesto. `PlaceName#2284/#2727/#2737/#4288`. Distinguere la fenditura generica fra i mondi. |
+| Forsaken | Derelitto | `FFVI/system#MSG_MAGIC_NAME_257` | Attacco di Kefka. `Action#10473/#47804`. |
+| Trine | Triade | `FFVI/system#MSG_MAGIC_NAME_246` | Attacco di Kefka. `Action#10509/#10510/#10511/#47839/#47840`. Il toponimo Anyx Trino segue la propria decisione. |
+| Barnabas | Barnaba | `FFIV/system#MSG_MON_NAME_181` | Automa di Lugae. `BNpcName#10279`, `TripleTriadCard#372.8`. |
+| The Lunar Subterrane | La Gola Lunare | `FFIV/system#MSG_MAP_NAME_40` | Spedizione, nome della zona e riferimenti all'incarico. `ContentFinderCondition#823.43`, `PlaceName#4431/#4432/#4438`. |

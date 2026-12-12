@@ -2,7 +2,7 @@
   "conversation": "quest/053/BanYok110_05345",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/053/BanYok110_05345#TEXT_BANYOK110_05345_SEQ_00", "hash": "A491848E601486D7", "target": "Vuyargur deve affrontare una grave carenza di attrezzi.<br><br>※La difficoltà di questa missione è stata adeguata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
+    { "gameKey": "quest/053/BanYok110_05345#TEXT_BANYOK110_05345_SEQ_00", "hash": "A491848E601486D7", "target": "Vuyargur deve affrontare una grave carenza di attrezzi.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
     { "gameKey": "quest/053/BanYok110_05345#TEXT_BANYOK110_05345_SEQ_01", "hash": "B2D09196F5CA46CA", "target": "Parla con il supervisore delle opere in muratura a Zirgorteh dalle Braccia Aperte" },
     { "gameKey": "quest/053/BanYok110_05345#TEXT_BANYOK110_05345_SEQ_02", "hash": "304D30FE35F6EF4F", "target": "Consegna gli oggetti richiesti al supervisore delle opere in muratura." },
     { "gameKey": "quest/053/BanYok110_05345#TEXT_BANYOK110_05345_SEQ_03", "hash": "50798C8B840690FC", "target": "Parla con Vuyargur" },
@@ -15,7 +15,7 @@
     { "gameKey": "quest/053/BanYok110_05345#TEXT_BANYOK110_05345_CITIZENA05345_000_010", "hash": "B64B3DEB1078D0B1", "target": "Ci servono martelli, e tanti. Per fortuna, in questa cassa dovrebbero esserci materiali più che sufficienti." },
     { "gameKey": "quest/053/BanYok110_05345#TEXT_BANYOK110_05345_CITIZENA05345_000_011", "hash": "78D2557505181332", "target": "Ci servono strumenti di misurazione, e tanti. Per fortuna, in questa cassa dovrebbero esserci materiali più che sufficienti." },
     { "gameKey": "quest/053/BanYok110_05345#TEXT_BANYOK110_05345_CITIZENA05345_000_012", "hash": "4ECAA08FF4033855", "target": "Ci serve del prodotto per lucidare la pietra, e tanto. Per fortuna, in questa cassa dovrebbero esserci materiali più che sufficienti." },
-    { "gameKey": "quest/053/BanYok110_05345#TEXT_BANYOK110_05345_SYSTEM_000_020", "hash": "F8A2E9C022583632", "target": "La cassa sembra colma di materiali di ogni genere, nessuno dei quali ti serve al momento." },
+    { "gameKey": "quest/053/BanYok110_05345#TEXT_BANYOK110_05345_SYSTEM_000_020", "hash": "F8A2E9C022583632", "target": "La cassa è piena zeppa di materiali, ma per ora non ti serve nulla." },
     { "gameKey": "quest/053/BanYok110_05345#TEXT_BANYOK110_05345_SYSTEM_000_030", "hash": "87C542A70906B9B0", "target": "Ottieni altri materiali per la fabbricazione dalla cassa." },
     { "gameKey": "quest/053/BanYok110_05345#TEXT_BANYOK110_05345_CITIZENA05345_000_040", "hash": "4375459D76A37DB0", "target": "Hai finito? Lo spero. Chi è rimasto senza attrezzi scalpita per rimettersi al lavoro." },
     { "gameKey": "quest/053/BanYok110_05345#TEXT_BANYOK110_05345_CITIZENA05345_000_041", "hash": "A0FABE757F214F6E", "target": "Ah, questi vanno bene. Più che bene! Li distribuirò subito." },

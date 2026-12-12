@@ -18,7 +18,7 @@
     { "gameKey": "quest/003/SubWil066_00320#TEXT_SUBWIL066_00320_TODO_04", "hash": "64CA7E6172FEF8E1", "target": "Parla con Wystan" },
     { "gameKey": "quest/003/SubWil066_00320#TEXT_SUBWIL066_00320_TODO_05", "hash": "9861951024DE2B8D", "target": "Parla con Wystan" },
     { "gameKey": "quest/003/SubWil066_00320#TEXT_SUBWIL066_00320_TODO_06", "hash": "82BB02B808FBD1B6", "target": "Parla con Momodi a Ul'dah" },
-    { "gameKey": "quest/003/SubWil066_00320#TEXT_SUBWIL066_00320_SYSTEM_100_000", "hash": "4439E0A62F8C558B", "target": "Per accettare questa missione devi abbandonare la missione dello scenario principale in corso. Apri la voce corrispondente nel Diario o nella Lista degli Incarichi e seleziona «Abbandona»." },
+    { "gameKey": "quest/003/SubWil066_00320#TEXT_SUBWIL066_00320_SYSTEM_100_000", "hash": "4439E0A62F8C558B", "target": "Per accettare questa missione, devi abbandonare quella dello scenario principale in corso. Apri la voce corrispondente nel Diario o nella Lista degli Incarichi e seleziona «Abbandona»." },
     { "gameKey": "quest/003/SubWil066_00320#TEXT_SUBWIL066_00320_ZUZUMEDA_000_1", "hash": "9EDF4E91DBD70069", "target": "Ah, <if(gnum4,l'avventuriera,l'avventuriero)> altruista! Speravo proprio di incontrarvi. Perché? Perché di recente mi è giunta all'orecchio una notizia davvero affascinante, e non vedo l'ora di raccontarvela! Permettete?" },
     { "gameKey": "quest/003/SubWil066_00320#TEXT_SUBWIL066_00320_ZUZUMEDA_000_2", "hash": "785BF91DCCFF730A", "target": "Si dice che sotto le rovine di Sil'dih ci sia una vena di minerale immensa e mai sfruttata." },
     { "gameKey": "quest/003/SubWil066_00320#TEXT_SUBWIL066_00320_ZUZUMEDA_000_3", "hash": "1D974481B542635F", "target": "Ma non è tutto! Incredibilmente, pare che l'Impresa ne ignori del tutto l'esistenza. E proprio mentre parliamo un giovane arrivista, un mercante fattosi da sé di <italic(1)>Tirodisasso<italic(0)> per giunta, si sta muovendo per accaparrarsela!" },
@@ -137,7 +137,7 @@
     { "gameKey": "quest/003/SubWil066_00320#TEXT_SUBWIL066_00320_SYSTEM_000_152", "hash": "3DEF2A43AAB51667", "target": "Il grande reame di Eorzea custodisce ancora innumerevoli strade inesplorate e luoghi mai visti. Prosegui sul cammino dell'avventura e scopri quali meraviglie ti attendono!" },
     { "gameKey": "quest/003/SubWil066_00320#TEXT_SUBWIL066_00320_WYSTAN_000_120", "hash": "FDF91F5D3595F4D2", "target": "Se non sparisco, tutti quelli che conosco saranno in pericolo, e questo vale anche per te, <if(gnum4,amica mia,amico mio)>." },
     { "gameKey": "quest/003/SubWil066_00320#TEXT_SUBWIL066_00320_WYSTAN_000_121", "hash": "EC9B896A15631916", "target": "Prego che non ti accada nulla di male per causa mia." },
-    { "gameKey": "quest/003/SubWil066_00320#TEXT_SUBWIL066_00320_SYSTEM_000_160", "hash": "01AE4C714638AA32", "target": "Ora puoi accedere a Consigliati. Questa funzione elenca missioni e attività attualmente disponibili nella tua zona." },
+    { "gameKey": "quest/003/SubWil066_00320#TEXT_SUBWIL066_00320_SYSTEM_000_160", "hash": "01AE4C714638AA32", "target": "Ora puoi accedere a Consigliati. Questa funzione elenca missioni o incarichi attualmente disponibili nella tua zona." },
     { "gameKey": "quest/003/SubWil066_00320#TEXT_SUBWIL066_00320_SYSTEM_000_161", "hash": "8B1CF07213BA69E3", "target": "Puoi aprire l'elenco Consigliati dalla sezione Incarichi del menu principale; comparirà automaticamente anche all'accesso. Se non sai cosa fare, questa funzione ti aiuta a trovare attività adatte alla tua classe e al tuo livello." }
   ]
 }

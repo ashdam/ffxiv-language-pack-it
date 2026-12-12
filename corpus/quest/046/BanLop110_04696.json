@@ -2,7 +2,7 @@
   "conversation": "quest/046/BanLop110_04696",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/046/BanLop110_04696#TEXT_BANLOP110_04696_SEQ_00", "hash": "5D1D4617927E7B78", "target": "Organízzalo vorrebbe dare una mano, o forse un orecchio, a un'impresa che suona bene.<br><br>※La difficoltà di questa missione è stata adeguata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
+    { "gameKey": "quest/046/BanLop110_04696#TEXT_BANLOP110_04696_SEQ_00", "hash": "5D1D4617927E7B78", "target": "Organízzalo vorrebbe dare una mano, o forse un orecchio, a un'impresa che suona bene.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
     { "gameKey": "quest/046/BanLop110_04696#TEXT_BANLOP110_04696_SEQ_01", "hash": "B4009F18B565F4B9", "target": "Parla con Custódilo" },
     { "gameKey": "quest/046/BanLop110_04696#TEXT_BANLOP110_04696_SEQ_02", "hash": "4DC6F9F77EFA660B", "target": "Consegna l'oggetto richiesto a Sálvalo nel Carrotorium" },
     { "gameKey": "quest/046/BanLop110_04696#TEXT_BANLOP110_04696_SEQ_03", "hash": "48A629E736ABAD34", "target": "Fai rapporto a Organízzalo" },
@@ -38,6 +38,6 @@
     { "gameKey": "quest/046/BanLop110_04696#TEXT_BANLOP110_04696_LOPORRIT04696_000_031", "hash": "9B6E8191A0F536C0", "target": "Continuerò a lavorare perché tutti possano ascoltare i loro suoni preferiti, dalla voce di una persona cara a una canzone, ovunque si trovino. Spero che mi darai ancora una mano!" },
     { "gameKey": "quest/046/BanLop110_04696#TEXT_BANLOP110_04696_MANAGINGWAY_000_031", "hash": "7B8823143C80BC85", "target": "Dunque, non vi siete <if(gnum4,limitata,limitato)> a fabbricare e consegnare il componente, ma avete anche assistito alla prova di avvio? Di certo Sálvalo l'avrà apprezzato. Vi ringrazio anch'io." },
     { "gameKey": "quest/046/BanLop110_04696#TEXT_BANLOP110_04696_MANAGINGWAY_000_032", "hash": "A25FB647623CA2E2", "target": "Dal brusio delle nostre attività alle canzoni che amiamo, molti suoni meritano di essere conservati. Con una gestione efficiente ed efficace, farò la mia parte per aiutare Sálvalo a realizzare il suo sogno!" },
-    { "gameKey": "quest/046/BanLop110_04696#TEXT_BANLOP110_04696_SYSTEM_000_040", "hash": "16A2EA0B7C85F0F3", "target": "Gli oggetti di qualità normale fabbricati durante questa missione non hanno alcuna utilità e non possono essere venduti. Si consiglia di scartarli." }
+    { "gameKey": "quest/046/BanLop110_04696#TEXT_BANLOP110_04696_SYSTEM_000_040", "hash": "16A2EA0B7C85F0F3", "target": "Non puoi usare né vendere gli oggetti di qualità normale che fabbrichi per questa missione. Puoi scartarli." }
   ]
 }

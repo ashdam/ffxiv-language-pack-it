@@ -2,7 +2,7 @@
   "conversation": "quest/047/BanLop116_04702",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/047/BanLop116_04702#TEXT_BANLOP116_04702_SEQ_00", "hash": "80E2E23000088C06", "target": "Un certo dispositivo culinario ha bisogno di riparazioni, e lo sguardo disperato di Organízzalo può significare soltanto una cosa.<br><br>※La difficoltà di questa missione è stata adeguata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
+    { "gameKey": "quest/047/BanLop116_04702#TEXT_BANLOP116_04702_SEQ_00", "hash": "80E2E23000088C06", "target": "Un certo dispositivo culinario ha bisogno di riparazioni, e lo sguardo disperato di Organízzalo può significare soltanto una cosa.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
     { "gameKey": "quest/047/BanLop116_04702#TEXT_BANLOP116_04702_SEQ_01", "hash": "F865913561662CDC", "target": "Parla con il Meccanico Loporrit nel Carrotorium" },
     { "gameKey": "quest/047/BanLop116_04702#TEXT_BANLOP116_04702_SEQ_02", "hash": "5E1ACD4EA8BD93AB", "target": "Consegna l'oggetto richiesto al Meccanico Loporrit" },
     { "gameKey": "quest/047/BanLop116_04702#TEXT_BANLOP116_04702_SEQ_03", "hash": "002624D9A495C96C", "target": "Fai rapporto a Organízzalo" },
@@ -33,6 +33,6 @@
     { "gameKey": "quest/047/BanLop116_04702#TEXT_BANLOP116_04702_MANAGINGWAY_000_040", "hash": "43B5043497D6EBED", "target": "Oh, splendide notizie, <split(<string(gstr1)>, ,1)>. Sembra che la macchina sarà pronta molto prima del previsto. Non potrò mai ringraziarvi abbastanza." },
     { "gameKey": "quest/047/BanLop116_04702#TEXT_BANLOP116_04702_MANAGINGWAY_000_041", "hash": "B6452FC91DDC6F2F", "target": "Perché il raffreddacarote è tanto richiesto, domandate? Be', permettetemi di rispondervi con un'altra domanda: come reagireste <italic(1)>voi<italic(0)> a una bevanda deliziosa fatta di carote ghiacciate e tritate?" },
     { "gameKey": "quest/047/BanLop116_04702#TEXT_BANLOP116_04702_MANAGINGWAY_000_042", "hash": "AF9F3E19C9AC693A", "target": "Come immaginavo. Il personale della postazione di cucina può persino combinare le vostre carote preferite e frullarle in una bevanda originale per tenervi all'erta e darvi una rinfrescata, o per qualunque altro effetto desideriate, suppongo. Mmm, forse dovrei fare la prossima ordinazione prima che sia troppo tardi..." },
-    { "gameKey": "quest/047/BanLop116_04702#TEXT_BANLOP116_04702_SYSTEM_000_050", "hash": "2113807D257E2CB8", "target": "Gli oggetti di qualità normale fabbricati durante questa missione non hanno alcuna utilità e non possono essere venduti. Si consiglia di scartarli." }
+    { "gameKey": "quest/047/BanLop116_04702#TEXT_BANLOP116_04702_SYSTEM_000_050", "hash": "2113807D257E2CB8", "target": "Non puoi usare né vendere gli oggetti di qualità normale che fabbrichi per questa missione. Puoi scartarli." }
   ]
 }

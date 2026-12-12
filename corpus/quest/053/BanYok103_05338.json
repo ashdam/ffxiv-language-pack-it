@@ -2,7 +2,7 @@
   "conversation": "quest/053/BanYok103_05338",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/053/BanYok103_05338#TEXT_BANYOK103_05338_SEQ_00", "hash": "9325290BB6AF8205", "target": "Vuyargur desidera ottenere materiali in cambio dei tuoi servizi.<br><br>※La difficoltà di questa missione è stata adeguata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
+    { "gameKey": "quest/053/BanYok103_05338#TEXT_BANYOK103_05338_SEQ_00", "hash": "9325290BB6AF8205", "target": "Vuyargur desidera ottenere materiali in cambio dei tuoi servizi.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
     { "gameKey": "quest/053/BanYok103_05338#TEXT_BANYOK103_05338_SEQ_01", "hash": "E7753FD1A91A1616", "target": "Parla con il mercante itinerante all'Eco di Worlar" },
     { "gameKey": "quest/053/BanYok103_05338#TEXT_BANYOK103_05338_SEQ_02", "hash": "CBDDBB5298D7F28A", "target": "Consegna gli oggetti richiesti al mercante itinerante." },
     { "gameKey": "quest/053/BanYok103_05338#TEXT_BANYOK103_05338_SEQ_03", "hash": "2C5888580241C820", "target": "Consegna le forniture edili essenziali a Vuyargur" },
@@ -20,7 +20,7 @@
     { "gameKey": "quest/053/BanYok103_05338#TEXT_BANYOK103_05338_PELUPELU05338_000_009", "hash": "E7D957DB2CBF1918", "target": "Questa volta cerco targhe per case in stile Eorzeano, diciamo tre. Questi materiali dovrebbero bastare per tutte e tre, ma se ve ne servissero altri, servitevi pure del contenuto di quella cassa." },
     { "gameKey": "quest/053/BanYok103_05338#TEXT_BANYOK103_05338_PELUPELU05338_000_010", "hash": "1A15ED124582FCD0", "target": "Questa volta cerco decorazioni da parete in stile Eorzeano, diciamo tre. Questi materiali dovrebbero bastare per tutte e tre, ma se ve ne servissero altri, servitevi pure del contenuto di quella cassa." },
     { "gameKey": "quest/053/BanYok103_05338#TEXT_BANYOK103_05338_PELUPELU05338_000_011", "hash": "FFFF5C4761FCEB22", "target": "Questa volta cerco una vernice di un colore insolito a Tural, diciamo tre barattoli. Questi ingredienti dovrebbero bastare per tutti e tre, ma se ve ne servissero altri, servitevi pure del contenuto di quella cassa." },
-    { "gameKey": "quest/053/BanYok103_05338#TEXT_BANYOK103_05338_SYSTEM_000_012", "hash": "31CD24D13DCCB577", "target": "La cassa sembra colma di materiali di ogni genere, nessuno dei quali ti serve al momento." },
+    { "gameKey": "quest/053/BanYok103_05338#TEXT_BANYOK103_05338_SYSTEM_000_012", "hash": "31CD24D13DCCB577", "target": "La cassa è piena zeppa di materiali, ma per ora non ti serve nulla." },
     { "gameKey": "quest/053/BanYok103_05338#TEXT_BANYOK103_05338_SYSTEM_000_013", "hash": "F53E746F791EF364", "target": "Ottieni altri materiali per la fabbricazione dalla cassa." },
     { "gameKey": "quest/053/BanYok103_05338#TEXT_BANYOK103_05338_PELUPELU05338_000_014", "hash": "9F115FBB098D5FFC", "target": "Posso sperare che gli oggetti richiesti siano pronti?" },
     { "gameKey": "quest/053/BanYok103_05338#TEXT_BANYOK103_05338_PELUPELU05338_000_015", "hash": "75880B51FC72DD95", "target": "Oh, magnifico! Questi si venderanno senz'altro a un ottimo prezzo! Ecco, accettate queste scorte come pagamento per i vostri servizi." },

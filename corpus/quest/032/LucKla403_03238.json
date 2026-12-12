@@ -12,7 +12,7 @@
     { "gameKey": "quest/032/LucKla403_03238#TEXT_LUCKLA403_03238_TODO_01", "hash": "FEFACB33E6752D19", "target": "<if([lnum1<lnum2],Raccogli sabbia eterea nera al Ghiaione,Consegna la sabbia eterea nera a Qeshi-Rae)>." },
     { "gameKey": "quest/032/LucKla403_03238#TEXT_LUCKLA403_03238_TODO_02", "hash": "646E0DE8BBD92463", "target": "Usa il dissolvi-illusione nel luogo indicato." },
     { "gameKey": "quest/032/LucKla403_03238#TEXT_LUCKLA403_03238_TODO_03", "hash": "598961FB32CF2608", "target": "Parla con Qeshi-Rae al Giusto Mezzo Cristallino." },
-    { "gameKey": "quest/032/LucKla403_03238#TEXT_LUCKLA403_03238_SYSTEM_000_900", "hash": "7A7594AB1793A165", "target": "Per intraprendere questa missione, devi prima completare la missione dello scenario principale «Il Panorama dall'Alto»." },
+    { "gameKey": "quest/032/LucKla403_03238#TEXT_LUCKLA403_03238_SYSTEM_000_900", "hash": "7A7594AB1793A165", "target": "Per accettare questa missione, completa prima la missione dello scenario principale «Il Panorama dall'Alto»." },
     { "gameKey": "quest/032/LucKla403_03238#TEXT_LUCKLA403_03238_QESHIRAE_000_000", "hash": "7533012668637AA0", "target": "Sei qui. Bene! Ora possiamo partire!" },
     { "gameKey": "quest/032/LucKla403_03238#TEXT_LUCKLA403_03238_YALANA_000_001", "hash": "0384B3E152985146", "target": "Responsabile... Credo sia consuetudine dire alla gente dove la si porta e perché." },
     { "gameKey": "quest/032/LucKla403_03238#TEXT_LUCKLA403_03238_YALANA_000_002", "hash": "5A142B9920834820", "target": "Permettete, <split(<string(gstr1)>, ,1)>. In base alla mia analisi della pelle, abbiamo identificato l'habitat principale del samiel." },

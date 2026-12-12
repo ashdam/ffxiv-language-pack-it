@@ -96,7 +96,7 @@
     { "gameKey": "quest/004/ManFst009_00449#TEXT_MANFST009_00449_BEATINE_000_20", "hash": "32B05D962B264DB0", "target": "I Dodici mi siano testimoni... Non voglio neanche immaginare come abbiate perso la maschera, ma fatico a credere che non l'abbiate fatto <italic(1)>apposta<italic(0)>." },
     { "gameKey": "quest/004/ManFst009_00449#TEXT_MANFST009_00449_BEATINE_000_21", "hash": "DF4800F6AB0FF936", "target": "Vedete di non perdere <italic(1)>questa<italic(0)>. Ora non sprecate altro tempo e continuate la vostra missione. Il racconto del menestrello non può giungere al culmine senza tutti gli attori in scena." },
     { "gameKey": "quest/004/ManFst009_00449#TEXT_MANFST009_00449_DOORMANLOTUS_000_140", "hash": "CBF79167802757FE", "target": "Ah, voi siete <string(gstr1)>, vero? Vi do il benvenuto, <if(gnum4,mia signora,messere)>. L'Anziana Veggente mi ha avvertito che l'avreste raggiunta alla Tribuna del Loto. Posso accompagnarvi dentro?" },
-    { "gameKey": "quest/004/ManFst009_00449#TEXT_MANFST009_00449_Q2_000_1", "hash": "3A2D428EB99B24C6", "target": "Accedere alla Tribuna del Loto?" },
+    { "gameKey": "quest/004/ManFst009_00449#TEXT_MANFST009_00449_Q2_000_1", "hash": "3A2D428EB99B24C6", "target": "Vuoi raggiungere la Tribuna del Loto?" },
     { "gameKey": "quest/004/ManFst009_00449#TEXT_MANFST009_00449_A2_000_1", "hash": "6A8DCDAF32B6DF61", "target": "Sì" },
     { "gameKey": "quest/004/ManFst009_00449#TEXT_MANFST009_00449_A2_000_2", "hash": "C611A6B635BE5457", "target": "No" },
     { "gameKey": "quest/004/ManFst009_00449#TEXT_MANFST009_00449_DOORMANLOTUS_000_141", "hash": "FBB228900386B56D", "target": "Molto bene. Ma sappiate che non è opportuno far attendere l'Anziana Veggente." },
