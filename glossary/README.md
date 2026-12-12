@@ -13,7 +13,7 @@ Il corpus e' la memoria delle traduzioni correnti, senza implicare approvazione 
 | `proper-names.json` | Nomi propri attestati nel corpus. `gameKey` limita una forma alla riga del PNG, `evidence` cita le attestazioni. |
 | `placename-aliases.json` | Nomi alternativi per chiave `PlaceName`. Le etichette della mappa sono in `corpus/flat/PlaceName.json`. |
 | `register.json` | Registro degli interlocutori e attestazioni; non e' un elenco di sostituzioni. |
-| `onomatopoeias.json`, `expressions.json`, `spelling.json` | Forme ammesse e risorse linguistiche per i controlli; non attestano da sole qualita' o approvazione. |
+| `gubal-validator/grammar-onomatopoeias.json`, `gubal-validator/grammar-expressions.json`, `gubal-validator/grammar-spelling.json` | Dizionari del correttore. |
 
 Le istruzioni dell'utente e le decisioni specifiche successive prevalgono sulle attestazioni storiche.
 Una regola per gameKey o referente preciso non si estende automaticamente a omonimi o parole comuni.
