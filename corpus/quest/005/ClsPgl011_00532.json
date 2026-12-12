@@ -27,6 +27,6 @@
     { "gameKey": "quest/005/ClsPgl011_00532#TEXT_CLSPGL011_00532_HAMON_000_50", "hash": "CD7984931EF9E992", "target": "Eh!? Ma sei... f-fin troppo <if(gnum4,sincera,sincero)>, <if(gnum4,ragazza,figliolo)>! Peccato che tu non ti senta <if(gnum4,pronta,pronto)>. Mi piacciono gli allievi che parlano chiaro." },
     { "gameKey": "quest/005/ClsPgl011_00532#TEXT_CLSPGL011_00532_SYSTEM_000_60", "hash": "C92AF293CC37989F", "target": "Hai sbloccato una nuova classe! Per passare a questa classe in qualsiasi momento, equipaggia l'arma che hai ricevuto con la missione." },
     { "gameKey": "quest/005/ClsPgl011_00532#TEXT_CLSPGL011_00532_SYSTEM_000_61", "hash": "0128A2F2A8F948D0", "target": "Puoi salvare il tuo equipaggiamento nei <colortype(500)><edgecolortype(501)>set di equipaggiamento<edgecolortype(0)><colortype(0)>. Così passi da una classe all'altra in un attimo, senza equipaggiare a mano armi o altri oggetti." },
-    { "gameKey": "quest/005/ClsPgl011_00532#TEXT_CLSPGL011_00532_SYSTEM_000_62", "hash": "C037818497325636", "target": "Trovi il pulsante dei set di equipaggiamento in alto nella finestra <colortype(500)><edgecolortype(501)>Personaggio<edgecolortype(0)><colortype(0)>." }
+    { "gameKey": "quest/005/ClsPgl011_00532#TEXT_CLSPGL011_00532_SYSTEM_000_62", "hash": "C037818497325636", "target": "Trovi il pulsante della Lista dei Set in alto nella finestra <colortype(500)><edgecolortype(501)>Personaggio<edgecolortype(0)><colortype(0)>." }
   ]
 }

@@ -12,7 +12,8 @@ Il corpus e' la memoria delle traduzioni correnti, senza implicare approvazione 
 | `creature-families.json` | Famiglie di creature, forme e distinzioni semantiche. |
 | `proper-names.json` | Nomi propri attestati nel corpus. `gameKey` limita una forma alla riga del PNG, `evidence` cita le attestazioni. |
 | `placename-aliases.json` | Nomi alternativi per chiave `PlaceName`. Le etichette della mappa sono in `corpus/flat/PlaceName.json`. |
-| `register.json` | Registro degli interlocutori e attestazioni; non e' un elenco di sostituzioni. |
+| `forms-of-address.json` | Riferimento italiano per le forme allocutive per parlante, destinatario e scena. Indica le fonti manuali e automatiche nel corpus EN. |
+| `register.json` | Archivio storico delle attestazioni allocutive. |
 | `gubal-validator/grammar-onomatopoeias.json`, `gubal-validator/grammar-expressions.json`, `gubal-validator/grammar-spelling.json` | Dizionari del correttore. |
 
 Le istruzioni dell'utente e le decisioni specifiche successive prevalgono sulle attestazioni storiche.

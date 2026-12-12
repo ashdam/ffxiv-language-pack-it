@@ -26,6 +26,6 @@
     { "gameKey": "quest/002/ClsGla011_00285#TEXT_CLSGLA011_00285_MYLLA_000_24", "hash": "8F1EFD9220B1501D", "target": "Considerala pure un regalo. Ora portala al fianco come faccio io e dimostrami che sei <if(gnum4,pronta,pronto)> a cominciare l'addestramento!" },
     { "gameKey": "quest/002/ClsGla011_00285#TEXT_CLSGLA011_00285_SYSTEM_000_30", "hash": "AE669080E7DABCB4", "target": "Hai sbloccato una nuova classe! Per passare a questa classe in qualsiasi momento, equipaggia l'arma che hai ricevuto con la missione." },
     { "gameKey": "quest/002/ClsGla011_00285#TEXT_CLSGLA011_00285_SYSTEM_000_31", "hash": "EDA8FA2108E0195B", "target": "Puoi salvare il tuo equipaggiamento nei <colortype(500)><edgecolortype(501)>set di equipaggiamento<edgecolortype(0)><colortype(0)>. Così passi da una classe all'altra in un attimo, senza equipaggiare a mano armi o altri oggetti." },
-    { "gameKey": "quest/002/ClsGla011_00285#TEXT_CLSGLA011_00285_SYSTEM_000_32", "hash": "2D7B5A3705999EB8", "target": "Trovi il pulsante dei set di equipaggiamento in alto nella finestra <colortype(500)><edgecolortype(501)>Personaggio<edgecolortype(0)><colortype(0)>." }
+    { "gameKey": "quest/002/ClsGla011_00285#TEXT_CLSGLA011_00285_SYSTEM_000_32", "hash": "2D7B5A3705999EB8", "target": "Trovi il pulsante della Lista dei Set in alto nella finestra <colortype(500)><edgecolortype(501)>Personaggio<edgecolortype(0)><colortype(0)>." }
   ]
 }
