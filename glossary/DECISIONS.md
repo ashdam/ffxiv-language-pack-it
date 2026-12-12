@@ -968,3 +968,8 @@ Scelte confermate dall'utente. Riferimenti EN e IT nelle stesse chiavi delle [ta
 | Trine | Triade | `FFVI/system#MSG_MAGIC_NAME_246` | Attacco di Kefka. `Action#10509/#10510/#10511/#47839/#47840`. Il toponimo Anyx Trino segue la propria decisione. |
 | Barnabas | Barnaba | `FFIV/system#MSG_MON_NAME_181` | Automa di Lugae. `BNpcName#10279`, `TripleTriadCard#372.8`. |
 | The Lunar Subterrane | La Gola Lunare | `FFIV/system#MSG_MAP_NAME_40` | Spedizione, nome della zona e riferimenti all'incarico. `ContentFinderCondition#823.43`, `PlaceName#4431/#4432/#4438`. |
+
+## Riconciliazione CI: Adamantoise e Carbuncle (12 dicembre 2026)
+
+- 2026-12-12, decisione dell'utente: **Adamantoise** resta la forma della prosa generica (`Fate#626.1`, `Item#10078.8`, `TripleTriadCard#170.8`); **tartaruga adamantina / tartarughe adamantine** restano la forma delle label di `BNpcName#34`, `#12628` e `#14431`. I warning `terminology-drift-bnpcname` sulla prosa sono falsi positivi documentati in `gubal-validator/false-positive-reviews.json`.
+- 2026-12-12, decisione dell'utente: **Carbuncle** non si traduce mai con «Carbuncolo», nemmeno nei composti (`GroupPoseStamp#509` = «Carbuncle Peridoto», come `BNpcName#11671` e `Item#12066`). Fonte: `glossary/overrides.json`.
