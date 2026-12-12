@@ -2,7 +2,7 @@
   "source": ["ffxiv-corpus-en/glossary/placename-aliases-manual.json"],
   "entries": [
     {"gameKey":"PlaceName#23.0","aliases":[{"en":"Black Shroud","it":"Velo Nero"},{"en":"Shroud","it":"Velo Nero"}]},
-    {"gameKey":"PlaceName#27.0","aliases":[{"en":"Limsa","it":"Limsa"},{"en":"Limsa","it":"Limsa Lominsa"}]},
+    {"gameKey":"PlaceName#27.0","aliases":[{"en":"Limsa","it":"Limsa"}]},
     {"gameKey":"PlaceName#29.0","aliases":[{"en":"Lower Decks","it":"Ponti Inferiori"}]},
     {"gameKey":"PlaceName#36.0","aliases":[{"en":"Longstop","it":"Accampamento"}]},
     {"gameKey":"PlaceName#40.0","aliases":[{"en":"Steps of Nald","it":"Foro di Nald"}]},
@@ -98,7 +98,7 @@
     {"gameKey":"PlaceName#472.0","aliases":[{"en":"Waking Sands","it":"Sabbie del Risveglio"}]},
     {"gameKey":"PlaceName#481.0","aliases":[{"en":"Rising Stones","it":"Pietre Risorte"}]},
     {"gameKey":"PlaceName#497.0","aliases":[],"notes":["PlaceName#497.2: Forma autonoma prescritta dal glossario legacy, glossary/Glossary.md#741."]},
-    {"gameKey":"PlaceName#500.0","aliases":[{"en":"Limsa","it":"Limsa"},{"en":"Limsa","it":"Limsa Lominsa"}]},
+    {"gameKey":"PlaceName#500.0","aliases":[{"en":"Limsa","it":"Limsa"}]},
     {"gameKey":"PlaceName#507.0","aliases":[{"en":"Black Shroud","it":"Velo Nero"}]},
     {"gameKey":"PlaceName#510.0","aliases":[],"notes":["PlaceName#510.2: Forma autonoma prescritta dal glossario legacy, glossary/Glossary.md#741."]},
     {"gameKey":"PlaceName#516.0","aliases":[{"en":"Crystarium","it":"Crystarium"}],"variants":["Crystarium"],"notes":["Nome canonico in prosa con articolo o preposizione secondo la frase. Glossary.md, Crystarium."]},
