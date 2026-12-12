@@ -25,7 +25,7 @@
     { "gameKey": "quest/031/BanAll210_03161#TEXT_BANALL210_03161_APPRENTICE03161_000_001", "hash": "55A90BAF939DF744", "target": "Ah, <if(gnum4,signora,signor)> <split(<string(gstr1)>, ,2)>! Hancock mi ha mandato a cercarvi. Che fortuna trovarvi qui vicino!" },
     { "gameKey": "quest/031/BanAll210_03161#TEXT_BANALL210_03161_APPRENTICE03161_000_002", "hash": "0E8C7710723A816C", "target": "Ha detto che deve vedervi. Sul resto è rimasto vago. Vorrà spiegarvelo di persona." },
     { "gameKey": "quest/031/BanAll210_03161#TEXT_BANALL210_03161_APPRENTICE03161_000_003", "hash": "2B159069902C1AC0", "target": "Gli potreste dedicare un momento? È al porto." },
-    { "gameKey": "quest/031/BanAll210_03161#TEXT_BANALL210_03161_APPRENTICE03161_000_004", "hash": "38C8A64A827E08FE", "target": "Grazie! Andate pure al Molo #2. Gli farò sapere che lo aspettate lì." },
+    { "gameKey": "quest/031/BanAll210_03161#TEXT_BANALL210_03161_APPRENTICE03161_000_004", "hash": "38C8A64A827E08FE", "target": "Grazie! Andate pure al Molo #2. Farò sapere a Hancock che vi troverà lì." },
     { "gameKey": "quest/031/BanAll210_03161#TEXT_BANALL210_03161_HANCOCK_000_010", "hash": "B8E0F6C4F273A627", "target": "<split(<string(gstr1)>, ,1)>, <if(gnum4,amica mia,amico mio)>! Che piacere rivedervi." },
     { "gameKey": "quest/031/BanAll210_03161#TEXT_BANALL210_03161_HANCOCK_000_011", "hash": "1A856D0E805401AA", "target": "Grazie di essere qui. Confesso che non avevo dubbi. Siete sempre una persona così disponibile con gli amici e le persone a voi più vicine..." },
     { "gameKey": "quest/031/BanAll210_03161#TEXT_BANALL210_03161_HANCOCK_000_012", "hash": "E73A5878926E9A5D", "target": "Non fate quella faccia. Vi chiedo una cosa semplicissima." },
