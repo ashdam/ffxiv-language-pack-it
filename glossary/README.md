@@ -8,9 +8,10 @@ Il corpus e' la memoria delle traduzioni correnti, senza implicare approvazione 
 | `Glossary.md` | Decisioni editoriali, varianti, accordi, registri e limiti d'uso. Include le regole discorsive e composte non rappresentabili da una coppia letterale. |
 | `DECISIONS.md` | Scelte specifiche confermate durante la riconciliazione; risolve la precedenza rispetto alle forme storiche. |
 | `overrides.json` | Termini, varianti e protezioni; leggere sempre la nota contestuale. |
-| `demonyms.json`, `tribes.json` | Demonimi e nomi dei popoli. |
+| `demonyms.json`, `peoples.json` | Demonimi e nomi dei popoli. |
 | `creature-families.json` | Famiglie di creature, forme e distinzioni semantiche. |
-| `bnpc-canonical-names.json`, `enpc-canonical-names.json` | Eccezioni nominali legate alla gameKey del PNG. |
+| `proper-names.json` | Nomi propri attestati nel corpus. `gameKey` limita una forma alla riga del PNG, `evidence` cita le attestazioni. |
+| `placename-aliases.json` | Nomi alternativi per chiave `PlaceName`. Le etichette della mappa sono in `corpus/flat/PlaceName.json`. |
 | `register.json` | Registro degli interlocutori e attestazioni; non e' un elenco di sostituzioni. |
 | `onomatopoeias.json`, `expressions.json`, `spelling.json` | Forme ammesse e risorse linguistiche per i controlli; non attestano da sole qualita' o approvazione. |
 
