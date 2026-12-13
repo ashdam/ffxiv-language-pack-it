@@ -10,7 +10,6 @@ Il corpus e' la memoria delle traduzioni correnti, senza implicare approvazione 
 | `overrides.json` | Termini, varianti e protezioni; leggere sempre la nota contestuale. |
 | `demonyms.json`, `peoples.json` | Demonimi e nomi dei popoli. |
 | `creature-families.json` | Famiglie di creature, forme e distinzioni semantiche. |
-| `proper-names.json` | Nomi propri attestati nel corpus. `gameKey` limita una forma alla riga del PNG, `evidence` cita le attestazioni. |
 | `placename-aliases.json` | Nomi alternativi per chiave `PlaceName`. Le etichette della mappa sono in `corpus/flat/PlaceName.json`. |
 | `forms-of-address.json` | Riferimento italiano per le forme allocutive per parlante, destinatario e scena. Indica le fonti manuali e automatiche nel corpus EN. |
 | `register.json` | Archivio storico delle attestazioni allocutive. |
