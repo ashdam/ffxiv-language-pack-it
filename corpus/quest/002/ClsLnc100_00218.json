@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/002/ClsLnc100_00218#TEXT_CLSLNC100_00218_SEQ_00", "hash": "833395AFB70D2C8A", "target": "Ywain ha in serbo la tua prima prova nella Gilda dei Lancieri." },
-    { "gameKey": "quest/002/ClsLnc100_00218#TEXT_CLSLNC100_00218_SEQ_01", "hash": "5FF11D1F5BADFAA0", "target": "Per la tua prima prova, Ywain vuole che tu sconfigga tre scoiattoli, tre piccole coccinelle e tre funguar della foresta." },
+    { "gameKey": "quest/002/ClsLnc100_00218#TEXT_CLSLNC100_00218_SEQ_01", "hash": "5FF11D1F5BADFAA0", "target": "Per la tua prima prova nella Gilda dei Lancieri, Ywain vuole che tu sconfigga tre scoiattoli, tre piccole coccinelle e tre funguar della foresta." },
     { "gameKey": "quest/002/ClsLnc100_00218#TEXT_CLSLNC100_00218_SEQ_02", "hash": "D1A9C4AC608DF6CD", "target": "Hai sconfitto tutte le creature richieste. Torna da Ywain alla Gilda dei Lancieri e fai rapporto." },
     { "gameKey": "quest/002/ClsLnc100_00218#TEXT_CLSLNC100_00218_SEQ_03", "hash": "7F003A61D8B5A51B", "target": "Ywain ti spiega che dimostrare quanto vale un lanciere è il modo in cui riesce a sfondare le difese nemiche. Se vuoi diventare <if(gnum4,una lanciera degna,un lanciere degno)> del nome, dovrai allenarti senza risparmiarti. Con le sue parole in mente, ti metti in cammino.<br><br>※Al livello 5, potrai accettare da Ywain la prossima missione da lanciere." },
     { "gameKey": "quest/002/ClsLnc100_00218#TEXT_CLSLNC100_00218_TODO_00", "hash": "92AEA4B02D2E23CA", "target": "Sconfiggi gli scoiattoli terrestri come lanciere" },
