@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/023/BanMog606_02318#TEXT_BANMOG606_02318_SEQ_00", "hash": "A9E2076F8A3B5D82", "target": "<colortype(508)><edgecolortype(509)> Sincromissione<edgecolortype(0)><colortype(0)><br>Mogek sembra riflettere su qualcosa." },
-    { "gameKey": "quest/023/BanMog606_02318#TEXT_BANMOG606_02318_SEQ_01", "hash": "96CB1BB4CA3FB001", "target": "Mogek è in pensiero per Mogwon, responsabile del restauro di Asah. È tanto esasperato che sembra sul punto di strapparsi tutta la pelliccia. Vai ad Asah e scopri che cosa lo turba.<br><br>※La difficoltà di questa missione è stata adeguata al tuo livello attuale." },
+    { "gameKey": "quest/023/BanMog606_02318#TEXT_BANMOG606_02318_SEQ_01", "hash": "96CB1BB4CA3FB001", "target": "Mogek è in pensiero per Mogwon, responsabile del restauro di Asah. È tanto esasperato che sembra sul punto di strapparsi tutta la pelliccia. Vai ad Asah e scopri che cosa lo turba.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale." },
     { "gameKey": "quest/023/BanMog606_02318#TEXT_BANMOG606_02318_SEQ_02", "hash": "C6EA6D3750B25B87", "target": "Mogwon spiega che il restauro procede molto più lentamente del previsto per colpa di un moguri particolarmente pigro. Questi trova ogni scusa per rimandare il lavoro assegnato. Mogwon ti supplica di parlargli, da restauratore a restauratore." },
     { "gameKey": "quest/023/BanMog606_02318#TEXT_BANMOG606_02318_SEQ_03", "hash": "045DD24D9A957F65", "target": "Cerchi di parlare con il moguri, impegnato in esercizi di stretching che chiama «routine preparatoria». Ti rimprovera di averne turbato la quiete e vola a nascondersi dietro un altro edificio. Trovalo e prova a incoraggiarlo con /psych perché torni al lavoro." },
     { "gameKey": "quest/023/BanMog606_02318#TEXT_BANMOG606_02318_SEQ_04", "hash": "F0155844A4BAAB9F", "target": "Fai del tuo meglio per spronarlo a riprendere i suoi compiti, ma non ne vuole sapere. Minaccia di non fare più nulla se lo disturberai ancora, poi vola a nascondersi dietro un altro edificio. Visto che incoraggiarlo non serve, passa alle maniere forti e dagli uno schiaffo con /slap." },
@@ -56,6 +56,6 @@
     { "gameKey": "quest/023/BanMog606_02318#TEXT_BANMOG606_02318_MOGEK_000_080", "hash": "44F16DB2F783EF80", "target": "Avete scoperto cosa turbava Mogwon?" },
     { "gameKey": "quest/023/BanMog606_02318#TEXT_BANMOG606_02318_MOGEK_000_081", "hash": "7A9C8FF13B252383", "target": "Non mi sorprende, ce n'è uno in ogni gruppo." },
     { "gameKey": "quest/023/BanMog606_02318#TEXT_BANMOG606_02318_MOGEK_000_082", "hash": "7EC681DF29BFBF15", "target": "È però inatteso che un moguri serio come Mogwon chieda consigli a mastro Tarresson. Rabbrividisco al pensiero di quali altri trucchi possa imparare." },
-    { "gameKey": "quest/023/BanMog606_02318#TEXT_BANMOG606_02318_SYSTEM_000_083", "hash": "977D423C7A94B029", "target": "Gli oggetti di qualità normale fabbricati durante questa missione non hanno alcuna utilità e non possono essere venduti. Si consiglia di scartarli." }
+    { "gameKey": "quest/023/BanMog606_02318#TEXT_BANMOG606_02318_SYSTEM_000_083", "hash": "977D423C7A94B029", "target": "Non puoi usare né vendere gli oggetti di qualità normale che fabbrichi per questa missione. Puoi scartarli." }
   ]
 }

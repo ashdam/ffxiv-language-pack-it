@@ -77,6 +77,6 @@
     { "gameKey": "quest/024/JobAst601_02409#TEXT_JOBAST601_02409_LEVEVA_000_073", "hash": "EB578EB16BC9DC13", "target": "Ora capisco che ho fatto bene ad affidarvelo. Posso ancora contare su di voi, <split(<string(gstr1)>, ,1)>?" },
     { "gameKey": "quest/024/JobAst601_02409#TEXT_JOBAST601_02409_LEVEVA_000_074", "hash": "11CC3428C225A61B", "target": "Vi prometto che, finito il simposio, mi occuperò io dell'istruzione di Kyokuho. Le nostre stelle mi fanno pensare che ci aspetti la buona sorte, <if(gnum4,amica mia,amico mio)>. Davvero una buona sorte." },
     { "gameKey": "quest/024/JobAst601_02409#TEXT_JOBAST601_02409_SYSTEM_000_300", "hash": "B595CACA8B9CFE88", "target": "La prossima missione per astrologo sarà disponibile presso Leveva al raggiungimento del livello 63." },
-    { "gameKey": "quest/024/JobAst601_02409#TEXT_JOBAST601_02409_SYSTEM_000_301", "hash": "3A02576458E354ED", "target": "Puoi consultare nel diario i requisiti per intraprendere le missioni successive." }
+    { "gameKey": "quest/024/JobAst601_02409#TEXT_JOBAST601_02409_SYSTEM_000_301", "hash": "3A02576458E354ED", "target": "Puoi consultare nel diario i requisiti per accettare le missioni successive." }
   ]
 }

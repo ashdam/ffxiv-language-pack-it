@@ -85,8 +85,8 @@
     { "gameKey": "quest/020/ClsFsh600_02089#TEXT_CLSFSH600_02089_REYNA_000_118", "hash": "D945D507AC5614F1", "target": "Oh, voglio esserci anch'io! La prossima gara possiamo farla laggiù. C'è tanta pace che ci si dimentica di tutti i guai e si pensa solo ai pesci!" },
     { "gameKey": "quest/020/ClsFsh600_02089#TEXT_CLSFSH600_02089_TONAVANU_000_119", "hash": "86F616BA99874E69", "target": "Proprio così! Come la brezza mite scaccia le nubi di tempesta, i Vortici spazzano via ogni pena dall'anima. È il paradiso dei pescatori!" },
     { "gameKey": "quest/020/ClsFsh600_02089#TEXT_CLSFSH600_02089_SYSTEM_000_120", "hash": "81AAA833E7151EF8", "target": "Esplorando nuove acque come <if(gnum4,pescatrice,pescatore)>, hai imparato «Pazienza II»!" },
-    { "gameKey": "quest/020/ClsFsh600_02089#TEXT_CLSFSH600_02089_SYSTEM_000_500", "hash": "0645D692DE1A8518", "target": "Si concludono qui le missioni per Pescatore di FINAL FANTASY XIV: Verso il cielo. Per iniziare la prossima serie devi soddisfare i seguenti requisiti:" },
-    { "gameKey": "quest/020/ClsFsh600_02089#TEXT_CLSFSH600_02089_SYSTEM_000_501", "hash": "261CB4BB5367860A", "target": "※Devi aver completato la missione dello scenario principale «Ai Confini del Destino»." },
+    { "gameKey": "quest/020/ClsFsh600_02089#TEXT_CLSFSH600_02089_SYSTEM_000_500", "hash": "0645D692DE1A8518", "target": "Si concludono qui le missioni per Pescatore di FINAL FANTASY XIV: Heavensward. Per iniziare la prossima serie devi soddisfare i seguenti requisiti:" },
+    { "gameKey": "quest/020/ClsFsh600_02089#TEXT_CLSFSH600_02089_SYSTEM_000_501", "hash": "261CB4BB5367860A", "target": "※Completa la missione dello scenario principale «Ai Confini del Destino»." },
     { "gameKey": "quest/020/ClsFsh600_02089#TEXT_CLSFSH600_02089_SYSTEM_000_502", "hash": "7C5E745E51837F5C", "target": "Dopodiché, la prossima missione per Pescatore sarà disponibile presso Sisipu." }
   ]
 }

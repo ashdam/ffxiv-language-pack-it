@@ -2,7 +2,7 @@
   "conversation": "quest/052/BanMam111_05271",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/052/BanMam111_05271#TEXT_BANMAM111_05271_SEQ_00", "hash": "558FF67AA12A66BE", "target": "A Kageel Ja servono materiali per una mistura.<br><br>※La difficoltà di questa missione è stata adeguata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
+    { "gameKey": "quest/052/BanMam111_05271#TEXT_BANMAM111_05271_SEQ_00", "hash": "558FF67AA12A66BE", "target": "A Kageel Ja servono materiali per una mistura.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
     { "gameKey": "quest/052/BanMam111_05271#TEXT_BANMAM111_05271_SEQ_01", "hash": "867E511556A45BAC", "target": "Consegna i materiali richiesti a Kageel Ja." },
     { "gameKey": "quest/052/BanMam111_05271#TEXT_BANMAM111_05271_TODO_00", "hash": "49D89BF9FF6EA9F4", "target": "<if([lnum4==16],<if([lnum1<lnum2],Estrai <ennoun(Item,3,lnum5,2,1)> nei pressi del Cenote Jayunja,Consegna <ennoun(Item,3,lnum5,2,1)> a Kageel Ja)>,<if([lnum4==17],<if([lnum1<lnum2],Raccogli <ennoun(Item,3,lnum5,2,1)> nei pressi del Cenote Jayunja,Consegna <ennoun(Item,3,lnum5,2,1)> a Kageel Ja)>,<if([lnum4==18],<if([lnum1<lnum2],Pesca <ennoun(Item,3,lnum5,1,1)> al Cenote Jayunja,Consegna <ennoun(Item,3,lnum5,1,1)> a Kageel Ja)>,)>)>)>" },
     { "gameKey": "quest/052/BanMam111_05271#TEXT_BANMAM111_05271_KAGEELJA_000_001", "hash": "AE31EF1092A26C82", "target": "Dopo aver consultato Anggir, abbiamo deciso di usare sulle colture una formula di crescita sviluppata a Sharlayan." },

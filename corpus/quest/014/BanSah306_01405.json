@@ -24,6 +24,6 @@
     { "gameKey": "quest/014/BanSah306_01405#TEXT_BANSAH306_01405_SYSTEM_000_030", "hash": "200A9621B007F78F", "target": "La coda gommosa di axolotl si ammorbidisce lentamente nel brodo bollente..." },
     { "gameKey": "quest/014/BanSah306_01405#TEXT_BANSAH306_01405_SEWW_000_010", "hash": "92E48576619964EB", "target": "Torni per sssalvarci dalla nostra infinita dieta di pesssce?" },
     { "gameKey": "quest/014/BanSah306_01405#TEXT_BANSAH306_01405_SEWW_000_011", "hash": "CDD444739055CE44", "target": "Pshhh! Che profumo meraviglioso! Hai ssstufato la carne! Quesssto potrebbe essere il tuo più grossso contributo alla covata finora!" },
-    { "gameKey": "quest/014/BanSah306_01405#TEXT_BANSAH306_01405_BALLOON_000_020", "hash": "FF7CA380A6D35EBA", "target": "Pshhh! Ssscostati dalla vasca, esssere di terraferma!" }
+    { "gameKey": "quest/014/BanSah306_01405#TEXT_BANSAH306_01405_BALLOON_000_020", "hash": "FF7CA380A6D35EBA", "target": "Pshhh! Ssscostati dalla vasca, <if(gnum4,camminatrice della cosssta,camminatore della cosssta)>!" }
   ]
 }

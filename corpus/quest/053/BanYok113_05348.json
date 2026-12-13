@@ -2,7 +2,7 @@
   "conversation": "quest/053/BanYok113_05348",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/053/BanYok113_05348#TEXT_BANYOK113_05348_SEQ_00", "hash": "4DD7D6CCF676F7EA", "target": "Vuyargur vorrebbe azzerare gli incidenti sulla montagna.<br><br>※La difficoltà di questa missione è stata adeguata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
+    { "gameKey": "quest/053/BanYok113_05348#TEXT_BANYOK113_05348_SEQ_00", "hash": "4DD7D6CCF676F7EA", "target": "Vuyargur vorrebbe azzerare gli incidenti sulla montagna.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
     { "gameKey": "quest/053/BanYok113_05348#TEXT_BANYOK113_05348_SEQ_01", "hash": "0C9B125AD994DB66", "target": "Parla con Garharlor" },
     { "gameKey": "quest/053/BanYok113_05348#TEXT_BANYOK113_05348_SEQ_02", "hash": "C6B874AD147C8F93", "target": "Consegna gli oggetti richiesti a Vuyargur." },
     { "gameKey": "quest/053/BanYok113_05348#TEXT_BANYOK113_05348_TODO_00", "hash": "487B83D6FBC2F4B6", "target": "Parla con Garharlor" },
@@ -22,6 +22,6 @@
     { "gameKey": "quest/053/BanYok113_05348#TEXT_BANYOK113_05348_VUYARGUR_000_031", "hash": "757EE2C2CD912293", "target": "Grazie. Vi assicuro che ripareremo il sentiero con la stessa cura che avete messo voi nel vostro lavoro." },
     { "gameKey": "quest/053/BanYok113_05348#TEXT_BANYOK113_05348_VUYARGUR_000_032", "hash": "24425F31985E1816", "target": "Gli incidenti possono passare inosservati troppo a lungo su un terreno montuoso e innevato. In molti casi, quando i feriti vengono trovati non c'è più modo di salvarli. Una ragione in più per fare di tutto per evitare incidenti." },
     { "gameKey": "quest/053/BanYok113_05348#TEXT_BANYOK113_05348_VUYARGUR_000_033", "hash": "29997C38200097ED", "target": "E sebbene chi percorre il sentiero sia, in ultima analisi, responsabile della propria sicurezza, dobbiamo fare tutto il possibile per ridurre i rischi che affronta." },
-    { "gameKey": "quest/053/BanYok113_05348#TEXT_BANYOK113_05348_SYSTEM_000_050", "hash": "D30A5DE03BD7A07F", "target": "Gli oggetti di qualità normale fabbricati durante questa missione non hanno alcuna utilità e non possono essere venduti. Si consiglia di scartarli." }
+    { "gameKey": "quest/053/BanYok113_05348#TEXT_BANYOK113_05348_SYSTEM_000_050", "hash": "D30A5DE03BD7A07F", "target": "Non puoi usare né vendere gli oggetti di qualità normale che fabbrichi per questa missione. Puoi scartarli." }
   ]
 }

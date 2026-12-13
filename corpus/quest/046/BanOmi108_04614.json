@@ -2,7 +2,7 @@
   "conversation": "quest/046/BanOmi108_04614",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/046/BanOmi108_04614#TEXT_BANOMI108_04614_SEQ_00", "hash": "8238F3734187DABE", "target": "Stigma-4 ha ancora molto da imparare sulla nuova dimora dei Grebuloff.<br><br>※La difficoltà di questa missione è stata adeguata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
+    { "gameKey": "quest/046/BanOmi108_04614#TEXT_BANOMI108_04614_SEQ_00", "hash": "8238F3734187DABE", "target": "Stigma-4 ha ancora molto da imparare sulla nuova dimora dei Grebuloff.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
     { "gameKey": "quest/046/BanOmi108_04614#TEXT_BANOMI108_04614_SEQ_01", "hash": "560D8F2BBCE5D44E", "target": "Consegna il campione richiesto all'unità di analisi" },
     { "gameKey": "quest/046/BanOmi108_04614#TEXT_BANOMI108_04614_SEQ_02", "hash": "ABE9601E10022AD6", "target": "Fai rapporto a Stigma-4" },
     { "gameKey": "quest/046/BanOmi108_04614#TEXT_BANOMI108_04614_TODO_00", "hash": "53FA522710990181", "target": "<if([lnum4==16],<if([lnum1<lnum2],Estrai <ennoun(Item,3,lnum5,2,1)> nei Mari Elisi,Consegna <ennoun(Item,3,lnum5,2,1)> all'unità di analisi)>,<if([lnum4==17],<if([lnum1<lnum2],Raccogli <ennoun(Item,3,lnum5,2,1)> nei Mari Elisi,Consegna <ennoun(Item,3,lnum5,2,1)> all'unità di analisi)>,<if([lnum4==18],<if([lnum1<lnum2],Pesca <ennoun(Item,3,lnum5,1,1)> nei Mari Elisi,Consegna <ennoun(Item,3,lnum5,1,1)> all'unità di analisi)>,)>)>)>" },

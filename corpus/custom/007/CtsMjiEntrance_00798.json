@@ -26,7 +26,7 @@
     { "gameKey": "custom/007/CtsMjiEntrance_00798#TEXT_CTSMJIENTRANCE_00798_SYSTEM_200_005", "hash": "54A230D1B548CDB7", "target": "Per sbloccare la tua isola personale, devi arrivare a un certo punto di «In Cerca di un Rifugio». Per iniziare la missione, parla con il banditore ignaro a Vecchia Sharlayan." },
     { "gameKey": "custom/007/CtsMjiEntrance_00798#TEXT_CTSMJIENTRANCE_00798_BARDIN_300_000", "hash": "DFAB85234679858A", "target": "L'Ammiraglio ha dato il permesso ad alcuni avventurieri di coltivare le Cieldalaes. Sono un gran bell'arcipelago di isole disabitate nel Mare di Rhotano, nel caso non lo sapessi. Conosco quelle acque come le mie tasche: fammi un cenno e leviamo l'ancora." },
     { "gameKey": "custom/007/CtsMjiEntrance_00798#TEXT_CTSMJIENTRANCE_00798_SYSTEM_300_000", "hash": "A70E44F008B23EAB", "target": "Puoi visitare l'isola di chi ha già sbloccato questa funzione, purché faccia parte del tuo gruppo, della tua Compagnia Libera o della tua lista amici." },
-    { "gameKey": "custom/007/CtsMjiEntrance_00798#TEXT_CTSMJIENTRANCE_00798_SYSTEM_300_005", "hash": "E19AA19B08B9DF4F", "target": "Non puoi visitare un'isola se chi la possiede ha vietato le visite, se sull'isola non c'è nessuno o se è già al completo." },
-    { "gameKey": "custom/007/CtsMjiEntrance_00798#TEXT_CTSMJIENTRANCE_00798_SYSTEM_300_010", "hash": "4DB795307AA2B389", "target": "Inoltre, per visitare l'isola di un conoscente, devi trovarti nel suo mondo di origine." }
+    { "gameKey": "custom/007/CtsMjiEntrance_00798#TEXT_CTSMJIENTRANCE_00798_SYSTEM_300_005", "hash": "E19AA19B08B9DF4F", "target": "Puoi visitare il rifugio solo se chi lo possiede consente le visite, sull'isola c'è almeno una persona e c'è ancora posto." },
+    { "gameKey": "custom/007/CtsMjiEntrance_00798#TEXT_CTSMJIENTRANCE_00798_SYSTEM_300_010", "hash": "4DB795307AA2B389", "target": "Per visitare il rifugio di un conoscente devi anche trovarti sul suo Mondo d'Origine." }
   ]
 }

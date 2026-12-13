@@ -2,7 +2,7 @@
   "conversation": "quest/047/BanLop120_04706",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/047/BanLop120_04706#TEXT_BANLOP120_04706_SEQ_00", "hash": "1480FF34E60D684F", "target": "Mantenere i Lo in forma è ora uno dei tanti obiettivi di Organízzalo.<br><br>※La difficoltà di questa missione è stata adeguata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
+    { "gameKey": "quest/047/BanLop120_04706#TEXT_BANLOP120_04706_SEQ_00", "hash": "1480FF34E60D684F", "target": "Mantenere i Lo in forma è ora uno dei tanti obiettivi di Organízzalo.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
     { "gameKey": "quest/047/BanLop120_04706#TEXT_BANLOP120_04706_SEQ_01", "hash": "4C0416457442E032", "target": "Parla con Custódilo" },
     { "gameKey": "quest/047/BanLop120_04706#TEXT_BANLOP120_04706_SEQ_02", "hash": "8CB1C0ACA3A9C075", "target": "Consegna l'oggetto richiesto al Loporrit in fase di crescita nella Valle Suprema" },
     { "gameKey": "quest/047/BanLop120_04706#TEXT_BANLOP120_04706_SEQ_03", "hash": "0EDFD9F7C7D28AF1", "target": "Fai rapporto a Organízzalo" },
@@ -32,6 +32,6 @@
     { "gameKey": "quest/047/BanLop120_04706#TEXT_BANLOP120_04706_LOPORRIT04706_000_035", "hash": "16A3B6B46636B2D7", "target": "Con questo, il nostro sogno di superare i limiti dei Loporrit e raggiungere la perfezione divina di quei «Roegadyn» potrebbe realizzarsi!<switch(gnum71,,,,, Basta <italic(1)>guardare<italic(0)> il tuo fisico scolpito!,,,)> Devo andare a dirlo agli altri!" },
     { "gameKey": "quest/047/BanLop120_04706#TEXT_BANLOP120_04706_MANAGINGWAY_000_040", "hash": "0025A2246AC593D1", "target": "Sembra che abbiate reso molto felici dei Lo davvero energici! Vi ringrazio, <split(<string(gstr1)>, ,1)>. Qualcosa mi dice che sentiremo ancora parlare delle loro richieste." },
     { "gameKey": "quest/047/BanLop120_04706#TEXT_BANLOP120_04706_MANAGINGWAY_000_041", "hash": "DE3C3207970709B2", "target": "Forse anch'io valuterò di fare culturame, come si dice. ...O era «culturismo»? Ehm!" },
-    { "gameKey": "quest/047/BanLop120_04706#TEXT_BANLOP120_04706_SYSTEM_000_050", "hash": "EA58D0AA97424022", "target": "Gli oggetti di qualità normale fabbricati durante questa missione non hanno alcuna utilità e non possono essere venduti. Si consiglia di scartarli." }
+    { "gameKey": "quest/047/BanLop120_04706#TEXT_BANLOP120_04706_SYSTEM_000_050", "hash": "EA58D0AA97424022", "target": "Non puoi usare né vendere gli oggetti di qualità normale che fabbrichi per questa missione. Puoi scartarli." }
   ]
 }

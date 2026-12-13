@@ -16,8 +16,8 @@
     { "gameKey": "quest/014/BanSah309_01408#TEXT_BANSAH309_01408_Q1_000_000", "hash": "3335201E499D7AED", "target": "Raggiungere la nave pirata in groppa all'elbst?" },
     { "gameKey": "quest/014/BanSah309_01408#TEXT_BANSAH309_01408_A1_000_001", "hash": "7F204C96FD33B9DA", "target": "Sì" },
     { "gameKey": "quest/014/BanSah309_01408#TEXT_BANSAH309_01408_A1_000_002", "hash": "0C54FB51AF5BEFB4", "target": "No" },
-    { "gameKey": "quest/014/BanSah309_01408#TEXT_BANSAH309_01408_SEWW_000_020", "hash": "A4EC474C8FDBCF7D", "target": "Pshhh... Quanto devono urlare i Predoni per la perdita del bottino! Ottimo lavoro, esssere di terraferma." },
-    { "gameKey": "quest/014/BanSah309_01408#TEXT_BANSAH309_01408_SEWW_000_021", "hash": "8DEB2B16A43CD5B1", "target": "Senza le provvissste dei loro alleati senza pinne, gli sssforzi bellici dei Tridenti rallenteranno a passo di lumaca. E meno riusciranno a provocare gli essseri di terraferma, meglio sarà per il mio popolo..." },
+    { "gameKey": "quest/014/BanSah309_01408#TEXT_BANSAH309_01408_SEWW_000_020", "hash": "A4EC474C8FDBCF7D", "target": "Pshhh... Quanto devono urlare i Predoni per la perdita del bottino! Ottimo lavoro, <if(gnum4,camminatrice della cosssta,camminatore della cosssta)>." },
+    { "gameKey": "quest/014/BanSah309_01408#TEXT_BANSAH309_01408_SEWW_000_021", "hash": "8DEB2B16A43CD5B1", "target": "Senza le provvissste dei loro alleati senza pinne, gli sssforzi bellici dei Tridenti rallenteranno a passo di lumaca. E meno riusciranno a provocare i camminatori della cosssta, meglio sarà per il mio popolo..." },
     { "gameKey": "quest/014/BanSah309_01408#TEXT_BANSAH309_01408_POPMESSAGE_000_000", "hash": "3CDB6996DB173E53", "target": "Il fumo e le fiamme richiamano una sentinella!" }
   ]
 }

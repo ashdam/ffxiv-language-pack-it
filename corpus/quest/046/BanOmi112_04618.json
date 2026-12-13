@@ -2,7 +2,7 @@
   "conversation": "quest/046/BanOmi112_04618",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/046/BanOmi112_04618#TEXT_BANOMI112_04618_SEQ_00", "hash": "C91E16AAB765F557", "target": "Stigma-4 ha ricevuto un segnale di soccorso dal caffè «Gli Ultimi Fondi».<br><br>※La difficoltà di questa missione è stata adeguata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
+    { "gameKey": "quest/046/BanOmi112_04618#TEXT_BANOMI112_04618_SEQ_00", "hash": "C91E16AAB765F557", "target": "Stigma-4 ha ricevuto un segnale di soccorso dal caffè «Gli Ultimi Fondi».<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
     { "gameKey": "quest/046/BanOmi112_04618#TEXT_BANOMI112_04618_SEQ_01", "hash": "6968AC49A83F0B51", "target": "Consegna le scorte richieste all'unità di lavorazione alimentare" },
     { "gameKey": "quest/046/BanOmi112_04618#TEXT_BANOMI112_04618_SEQ_02", "hash": "2B41ABBF34E8B7E2", "target": "Fai rapporto a Stigma-4" },
     { "gameKey": "quest/046/BanOmi112_04618#TEXT_BANOMI112_04618_TODO_00", "hash": "84C22D603450B651", "target": "<if([lnum4==16],<if([lnum1<lnum2],Estrai <ennoun(Item,3,lnum5,2,1)> nei Mari Elisi,Consegna <ennoun(Item,3,lnum5,2,1)> all'unità di lavorazione alimentare)>,<if([lnum4==17],<if([lnum1<lnum2],Raccogli <ennoun(Item,3,lnum5,2,1)> nei Mari Elisi,Consegna <ennoun(Item,3,lnum5,2,1)> all'unità di lavorazione alimentare)>,<if([lnum4==18],<if([lnum1<lnum2],Pesca <ennoun(Item,3,lnum5,1,1)> nei Mari Elisi,Consegna <ennoun(Item,3,lnum5,1,1)> all'unità di lavorazione alimentare)>,)>)>)>" },

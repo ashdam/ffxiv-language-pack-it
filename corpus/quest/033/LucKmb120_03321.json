@@ -14,7 +14,7 @@
     { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_THANCRED_000_021", "hash": "60E14657825DFB55", "target": "Abbiamo sconfitto il Guardiano, qui abbiamo finito. È ora di andare. <italic(1)>Insieme<italic(0)>, s'intende." },
     { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_THANCRED_000_022", "hash": "64C1527AA04124F4", "target": "...Fino in fondo, visto che c'è in gioco il destino dei nostri due mondi e tutto il resto." },
     { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_THANCRED_000_023", "hash": "C71518FAEBEF658A", "target": "Direi di tornare di corsa al Crystarium. Chissà cos'è successo mentre giocavamo col popolo fatato." },
-    { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_THANCRED_000_024", "hash": "81ADF7E54ABF8B57", "target": "Ran'jit ha scelto di inseguirci, quindi spero che Eulmore abbia lasciato in pace la città. Preferisco comunque accertarmene di persona." },
+    { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_THANCRED_000_024", "hash": "81ADF7E54ABF8B57", "target": "Il fatto che Ran'jit abbia scelto di inseguirci fa sperare che Eulmore abbia risparmiato la città, ma preferisco comunque accertarmene di persona." },
     { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_THANCRED_000_025", "hash": "EEE293186F7D9EA0", "target": "E credo di parlare per tutti quando dico che di Il Mheg ne ho fin sopra i capelli. Andiamocene prima che ai fatati venga di nuovo voglia di giocare con noi." },
     { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_ALPHINAUD_000_030", "hash": "F555B94FB21A7E3E", "target": "Non vedo nulla di insolito." },
     { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_THANCRED_000_035", "hash": "D8D85495D0C213AC", "target": "Anche se abbiamo trascorso quasi tutto il tempo in viaggio, Minfilia e io abbiamo degli appartamenti qui. Forse ora potremo finalmente usarli." },
@@ -36,7 +36,7 @@
     { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_GUIDEOFTHEPENDANTS_000_080", "hash": "99B6C6E8283D1D82", "target": "Ah, <if(gnum4,bentornata,bentornato)>, <if(gnum4,signorina,signore)>. Vi stavamo aspettando." },
     { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_GUIDEOFTHEPENDANTS_000_081", "hash": "07B885A4F574351B", "target": "Troverete cibo e bevande nei vostri alloggi. Speriamo che siano di vostro gradimento." },
     { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_GUIDEOFTHEPENDANTS_000_082", "hash": "0219F224D1892BEB", "target": "Desiderate ritirarvi ora?" },
-    { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_Q1_000_000", "hash": "EF41E5ED5C840D32", "target": "Ritirarsi nei propri alloggi?" },
+    { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_Q1_000_000", "hash": "EF41E5ED5C840D32", "target": "Vuoi ritirarti nella tua suite?" },
     { "gameKey": "quest/033/LucKmb120_03321#TEXT_LUCKMB120_03321_GUIDEOFTHEPENDANTS_000_083", "hash": "CEC026252A806A1C", "target": "Molto bene, <if(gnum4,signorina,signore)>. Vi auguro una buona serata." }
   ]
 }

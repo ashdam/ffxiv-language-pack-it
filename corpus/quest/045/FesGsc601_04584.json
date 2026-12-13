@@ -109,7 +109,7 @@
     { "gameKey": "quest/045/FesGsc601_04584#TEXT_FESGSC601_04584_SYSTEM_000_093", "hash": "0C704B37A1146858", "target": "Il tuo discorso non ha fatto centro. Forse con un altro argomento avrai più fortuna." },
     { "gameKey": "quest/045/FesGsc601_04584#TEXT_FESGSC601_04584_LYNGSATH_000_094", "hash": "D1D2BC97C7146F99", "target": "Ma davvero? Mmm... Una rinfrescata alla mia ispirazione non guasterebbe..." },
     { "gameKey": "quest/045/FesGsc601_04584#TEXT_FESGSC601_04584_LYNGSATH_000_095", "hash": "272EF2243BF129F2", "target": "Va bene, ci faccio un salto, al tuo Gold Saucer... appena sono sicuro che i miei apprendisti non mandino a fuoco il locale in mia assenza." },
-    { "gameKey": "quest/045/FesGsc601_04584#TEXT_FESGSC601_04584_RHOSWEN_000_100", "hash": "DEC6AB718B46D2A6", "target": "Che diavolo vuoi, terricolo? Sputa il rospo, e spera che ne valga la pena!" },
+    { "gameKey": "quest/045/FesGsc601_04584#TEXT_FESGSC601_04584_RHOSWEN_000_100", "hash": "DEC6AB718B46D2A6", "target": "Che diavolo vuoi, <if(gnum4,terricola,terricolo)>? Sputa il rospo, e spera che ne valga la pena!" },
     { "gameKey": "quest/045/FesGsc601_04584#TEXT_FESGSC601_04584_RHOSWEN_000_101", "hash": "98567469ED51EC68", "target": "Il Gold <italic(1)>maledetto<italic(0)> Saucer!? Perché mai una pirata sana di mente dovrebbe mettere piede in quell'inferno scintillante!?" },
     { "gameKey": "quest/045/FesGsc601_04584#TEXT_FESGSC601_04584_Q7_000_000", "hash": "BF0216A6BE00369A", "target": "Che cosa dirai?" },
     { "gameKey": "quest/045/FesGsc601_04584#TEXT_FESGSC601_04584_A7_000_001", "hash": "2C826871A9C688B2", "target": "Non hai mai sognato di vincere una fortuna al Cactpot!?" },

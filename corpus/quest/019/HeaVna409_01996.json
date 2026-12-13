@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/019/HeaVna409_01996#TEXT_HEAVNA409_01996_SEQ_00", "hash": "60F4245EDD6C8AA3", "target": "Gibrillont sembra soppesare ogni parola con la massima cura." },
     { "gameKey": "quest/019/HeaVna409_01996#TEXT_HEAVNA409_01996_SEQ_01", "hash": "0F55AFFBFFDFF230", "target": "Non possiamo sfuggire all'eredità dei nostri genitori. La Meticcia e i suoi cuccioli hanno scelto di fare propria questa verità... Ma come può aiutarti a trovarla?" },
-    { "gameKey": "quest/019/HeaVna409_01996#TEXT_HEAVNA409_01996_SEQ_02", "hash": "D2636909498DF4BF", "target": "Ora che hai capito a cosa servivano le commissioni di Gibrillont, deduci che la Meticcia è proprio la bambina dai capelli corvini e dagli occhi color rubino nata dal nobile Elezen e dalla donna Hyur. La reazione della popolana che interroghi conferma i tuoi sospetti. Racconta la scoperta ad Alphinaud al Cavaliere Dimenticato." },
+    { "gameKey": "quest/019/HeaVna409_01996#TEXT_HEAVNA409_01996_SEQ_02", "hash": "D2636909498DF4BF", "target": "Compreso il senso delle commissioni di Gibrillont, deduci che la Meticcia è proprio la bambina dai capelli corvini e dagli occhi color rubino nata dal nobile Elezen e dalla donna Hyur. La reazione della popolana che interroghi conferma i tuoi sospetti. Riferisci la scoperta ad Alphinaud al Cavaliere Dimenticato." },
     { "gameKey": "quest/019/HeaVna409_01996#TEXT_HEAVNA409_01996_SEQ_03", "hash": "EC37B5396340D8AD", "target": "Ancora non sai dove si trovi la Meticcia, ma Alphinaud è convinto che conoscerne l'aspetto vi aiuterà molto nelle ricerche." },
     { "gameKey": "quest/019/HeaVna409_01996#TEXT_HEAVNA409_01996_TODO_00", "hash": "3F349BF94873EA6F", "target": "Parla con la popolana affamata della Bruma" },
     { "gameKey": "quest/019/HeaVna409_01996#TEXT_HEAVNA409_01996_TODO_01", "hash": "1ED1E5F156DA80B0", "target": "Parla con Alphinaud" },
@@ -23,6 +23,6 @@
     { "gameKey": "quest/019/HeaVna409_01996#TEXT_HEAVNA409_01996_THEPOORA01996_000_031", "hash": "308931E5756CC0B7", "target": "Che c'è, lo iaguaro ti ha mangiato la lingua? Allora fila via." },
     { "gameKey": "quest/019/HeaVna409_01996#TEXT_HEAVNA409_01996_ALPHINAUD_000_040", "hash": "54C224639318D07D", "target": "Hai fatto progressi, <split(<string(gstr1)>, ,1)>?" },
     { "gameKey": "quest/019/HeaVna409_01996#TEXT_HEAVNA409_01996_ALPHINAUD_000_041", "hash": "33678D4C48EB5266", "target": "Mh... Dunque la nostra Meticcia è nata da un nobile Elezen e da una domestica Hyur." },
-    { "gameKey": "quest/019/HeaVna409_01996#TEXT_HEAVNA409_01996_ALPHINAUD_000_042", "hash": "FB8970F17A954977", "target": "Certo, non sappiamo dove sia, ma almeno ne sappiamo molto più di prima. Sì... ora che sappiamo riconoscerla, forse basterà tenere gli occhi aperti." }
+    { "gameKey": "quest/019/HeaVna409_01996#TEXT_HEAVNA409_01996_ALPHINAUD_000_042", "hash": "FB8970F17A954977", "target": "Certo, non conosciamo ancora il suo rifugio, ma è già molto più di quanto avessimo prima. Sì... ora che sappiamo quali tratti cercare, forse basterà tenere gli occhi aperti." }
   ]
 }

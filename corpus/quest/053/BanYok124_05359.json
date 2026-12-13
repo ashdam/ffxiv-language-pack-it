@@ -2,7 +2,7 @@
   "conversation": "quest/053/BanYok124_05359",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/053/BanYok124_05359#TEXT_BANYOK124_05359_SEQ_00", "hash": "FEB09D8BE97289D2", "target": "Vuyargur desidera accogliere visitatori Pelupelu sulla montagna.<br><br>※La difficoltà di questa missione è stata adeguata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
+    { "gameKey": "quest/053/BanYok124_05359#TEXT_BANYOK124_05359_SEQ_00", "hash": "FEB09D8BE97289D2", "target": "Vuyargur desidera accogliere visitatori Pelupelu sulla montagna.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
     { "gameKey": "quest/053/BanYok124_05359#TEXT_BANYOK124_05359_SEQ_01", "hash": "0296C110D5CDF48A", "target": "Parla con la guida alpina Yok Huy all'Eco di Worlar" },
     { "gameKey": "quest/053/BanYok124_05359#TEXT_BANYOK124_05359_SEQ_02", "hash": "9B4AC94E13F29BCE", "target": "Consegna l'oggetto richiesto all'escursionista intrepido" },
     { "gameKey": "quest/053/BanYok124_05359#TEXT_BANYOK124_05359_SEQ_03", "hash": "9F66E43285BD5F32", "target": "Parla con Vuyargur" },
@@ -23,7 +23,7 @@
     { "gameKey": "quest/053/BanYok124_05359#TEXT_BANYOK124_05359_MTYOK05359_000_016", "hash": "18C277701A87F51E", "target": "In cambio, ti fornirò i materiali necessari. Dimmi se dovessero finire." },
     { "gameKey": "quest/053/BanYok124_05359#TEXT_BANYOK124_05359_MTYOK05359_000_017", "hash": "8DF91CA9D30EDBCC", "target": "Consegna pure l'attrezzatura direttamente al nostro amico Pelu qui accanto." },
     { "gameKey": "quest/053/BanYok124_05359#TEXT_BANYOK124_05359_MTYOK05359_000_020", "hash": "878C15AE1E827690", "target": "Qualche difficoltà? Ti capisco perfettamente. Prendi questi." },
-    { "gameKey": "quest/053/BanYok124_05359#TEXT_BANYOK124_05359_SYSTEM_000_023", "hash": "6CC0A81D0FE36D6D", "target": "Gli oggetti di qualità normale fabbricati durante questa missione non hanno alcuna utilità e non possono essere venduti. Si consiglia di scartarli." },
+    { "gameKey": "quest/053/BanYok124_05359#TEXT_BANYOK124_05359_SYSTEM_000_023", "hash": "6CC0A81D0FE36D6D", "target": "Non puoi usare né vendere gli oggetti di qualità normale che fabbrichi per questa missione. Puoi scartarli." },
     { "gameKey": "quest/053/BanYok124_05359#TEXT_BANYOK124_05359_MTPEL05359_000_025", "hash": "BFC9C26A5C645BBD", "target": "Oh, non vedo l'ora di vedere cosa avete realizzato per me!" },
     { "gameKey": "quest/053/BanYok124_05359#TEXT_BANYOK124_05359_MTPEL05359_000_026", "hash": "C03D2F23E7FDC143", "target": "Com'è andata? Posso vederlo?" },
     { "gameKey": "quest/053/BanYok124_05359#TEXT_BANYOK124_05359_MTPEL05359_000_027", "hash": "E5EFC887EE5414E9", "target": "Un investimento ben fatto, lasciatemelo dire. Finché avrò questo, non dovrò temere nessun sentiero montano ghiacciato!" },

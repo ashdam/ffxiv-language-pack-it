@@ -65,11 +65,11 @@
     { "gameKey": "quest/054/JobXbm001_05490#TEXT_JOBXBM001_05490_CUSITH_000_061", "hash": "67984FECE80D2AC4", "target": "Ghrlll!" },
     { "gameKey": "quest/054/JobXbm001_05490#TEXT_JOBXBM001_05490_SYSTEM_000_062", "hash": "3C29CF2382FD6A80", "target": "Il Cu Sith divora la carne in un istante. Deve essere rimasto a digiuno per un bel po'." },
     { "gameKey": "quest/054/JobXbm001_05490#TEXT_JOBXBM001_05490_JYHUHTIA_000_063", "hash": "C1097DFD363DD6D3", "target": "È abituato a prendere il cibo dalla mano di qualcuno. Potrebbe davvero essere stato il famiglio di qualcuno." },
-    { "gameKey": "quest/054/JobXbm001_05490#TEXT_JOBXBM001_05490_JYHUHTIA_000_064", "hash": "0BAA2B05E93BD836", "target": "Proveresti a usare <colortype(500)><edgecolortype(501)>Accarezzare<edgecolortype(0)><colortype(0)> su di lui?" },
+    { "gameKey": "quest/054/JobXbm001_05490#TEXT_JOBXBM001_05490_JYHUHTIA_000_064", "hash": "0BAA2B05E93BD836", "target": "Proveresti ad accarezzarlo con <colortype(500)><edgecolortype(501)>/pet<edgecolortype(0)><colortype(0)>?" },
     { "gameKey": "quest/054/JobXbm001_05490#TEXT_JOBXBM001_05490_LOOSEFROX_000_065", "hash": "957F8CE749672C60", "target": "Pshhh... Il carnespuntino lo capisco, ma si ritrarrà alle manococcole. Sta' a vedere." },
     { "gameKey": "quest/054/JobXbm001_05490#TEXT_JOBXBM001_05490_JYHUHTIA_000_067", "hash": "EC1B07252DED85B2", "target": "Con calma, per non spaventarlo. Basta una semplice carezza." },
     { "gameKey": "quest/054/JobXbm001_05490#TEXT_JOBXBM001_05490_CUSITH_000_068", "hash": "8E8DA2C4B5A2B0C0", "target": "Ghhh?" },
-    { "gameKey": "quest/054/JobXbm001_05490#TEXT_JOBXBM001_05490_SYSTEM_000_069", "hash": "0D15121188BB1230", "target": "Il Cu Sith ti fissa intensamente. Prova a usare <colortype(500)><edgecolortype(501)>Accarezzare<edgecolortype(0)><colortype(0)> su di lui." },
+    { "gameKey": "quest/054/JobXbm001_05490#TEXT_JOBXBM001_05490_SYSTEM_000_069", "hash": "0D15121188BB1230", "target": "Il Cu Sith ti fissa intensamente. Prova ad accarezzarlo con <colortype(500)><edgecolortype(501)>/pet<edgecolortype(0)><colortype(0)>." },
     { "gameKey": "quest/054/JobXbm001_05490#TEXT_JOBXBM001_05490_CUSITH_000_070", "hash": "F9CCA693F29DD009", "target": "Ghrlll!♪ Ghrlrlrl!♪" },
     { "gameKey": "quest/054/JobXbm001_05490#TEXT_JOBXBM001_05490_JYHUHTIA_000_071", "hash": "51357B12EA6FAE82", "target": "Davvero!?" },
     { "gameKey": "quest/054/JobXbm001_05490#TEXT_JOBXBM001_05490_LOOSEFROX_000_072", "hash": "36C2DE9FB96D9E9D", "target": "Shkohhh... Non ci posso credere... Si <italic(1)>fida<italic(0)> di te!" },
@@ -116,7 +116,7 @@
     { "gameKey": "quest/054/JobXbm001_05490#TEXT_JOBXBM001_05490_SYSTEM_100_119", "hash": "2D8D1A34C855A9B1", "target": "Hai ottenuto la zucca del Cu Sith. Devi usarla per completare il tuo patto con il Cu Sith." },
     { "gameKey": "quest/054/JobXbm001_05490#TEXT_JOBXBM001_05490_SYSTEM_110_119", "hash": "A0F247665122C5CA", "target": "Una volta indossato l'equipaggiamento da domatore e concluso il tuo patto con il Cu Sith, parla con J'yhuh Tia." },
     { "gameKey": "quest/054/JobXbm001_05490#TEXT_JOBXBM001_05490_SYSTEM_000_120", "hash": "8892571375EC78B1", "target": "Hai sbloccato un nuovo job! Puoi passare a questo job in qualsiasi momento equipaggiando l'arma ricevuta da questa missione." },
-    { "gameKey": "quest/054/JobXbm001_05490#TEXT_JOBXBM001_05490_SYSTEM_000_121", "hash": "401FF6CD871D7036", "target": "Quando cambi job, i <colortype(500)><edgecolortype(501)>set di equipaggiamento<edgecolortype(0)><colortype(0)> ti permettono di registrare e salvare diverse configurazioni. Puoi così passare istantaneamente da un job all'altro senza dover equipaggiare manualmente armi o altri oggetti." },
-    { "gameKey": "quest/054/JobXbm001_05490#TEXT_JOBXBM001_05490_SYSTEM_000_122", "hash": "EC641D67D7561217", "target": "Il pulsante per l'interfaccia dei Set di Equipaggiamento si trova nella parte superiore della finestra <colortype(500)><edgecolortype(501)>Personaggio<edgecolortype(0)><colortype(0)>." }
+    { "gameKey": "quest/054/JobXbm001_05490#TEXT_JOBXBM001_05490_SYSTEM_000_121", "hash": "401FF6CD871D7036", "target": "Puoi salvare il tuo equipaggiamento nei <colortype(500)><edgecolortype(501)>set di equipaggiamento<edgecolortype(0)><colortype(0)>. Così passi da un job all'altro in un attimo, senza equipaggiare a mano armi o altri oggetti." },
+    { "gameKey": "quest/054/JobXbm001_05490#TEXT_JOBXBM001_05490_SYSTEM_000_122", "hash": "EC641D67D7561217", "target": "Trovi il pulsante della Lista dei Set in alto nella finestra <colortype(500)><edgecolortype(501)>Personaggio<edgecolortype(0)><colortype(0)>." }
   ]
 }

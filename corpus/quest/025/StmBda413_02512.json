@@ -15,12 +15,12 @@
     { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_GOSETSU_000_022", "hash": "390D81379E36D849", "target": "...In ogni caso, siamo venuti qui in cerca di informazioni. Non possiamo andarcene senza parlare con la sua gente." },
     { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_GOSETSU_000_030", "hash": "6BED8B31F118C8E2", "target": "Ehm... quindi, in sostanza, la morte non conta nulla?" },
     { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_KOKO_000_040", "hash": "48518EFE67A01EF4", "target": "Ti conosco! A Piazzamercato! Eri tra i viaggiatori con la ragazza Mol!" },
-    { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_KOKO_000_041", "hash": "3CA88D50B3F8DE40", "target": "Vi ho notati dopo che mi sono allontanato dagli Oronir. Alcuni venivano da Doma, altri non sapevo da dove venissero." },
+    { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_KOKO_000_041", "hash": "3CA88D50B3F8DE40", "target": "Vi ho notati dopo essermi allontanato dagli Oronir: alcuni erano di Doma, altri non riuscivo proprio a collocarli." },
     { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_KOKO_000_042", "hash": "B9C13F544CA57948", "target": "Mi chiamo Koko. Ti do il benvenuto a Dotharl Khaa." },
     { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_KOKO_000_043", "hash": "888166E836FBF672", "target": "Mmh? Koko ti sembra un nome da donna? Certo. Lo è." },
     { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_KOKO_000_044", "hash": "0EB8C906F63E5C8F", "target": "Sono morto da donna e rinato uomo. E che importa? L'anima è l'anima, la carne è la carne." },
     { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_KOKO_000_045", "hash": "B0F166C5668F37DE", "target": "Ti viene da ridere? Capita a molti. Vedono soltanto il nome e la carne e da quelli si fanno un'idea di chi hanno davanti." },
-    { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_KOKO_000_046", "hash": "C43946ACCDDDA196", "target": "Prendi Sadu Khatun. Per tre volte è morta da uomo e alla quarta vita è tornata come donna. È feroce quanto prima. Il primo forestiero tanto sciocco da sottovalutarla lo imparerà a sue spese." },
+    { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_KOKO_000_046", "hash": "C43946ACCDDDA196", "target": "Prendi Sadu Khatun: per tre volte è morta uomo e nella quarta vita è tornata donna, ma non per questo è meno feroce. Il forestiero abbastanza sciocco da sottovalutarla lo imparerà a sue spese." },
     { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_KOKO_000_047", "hash": "3B84AAE5B739A516", "target": "La khatun è donna o uomo? Una domanda stupida. È Sadu." },
     { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_QOYAR_000_050", "hash": "290E5CA83184F3B6", "target": "Il ciclo di morte e rinascita? È semplice. Prendi me: sono morta in battaglia contro gli Hotgo. Ho combattuto con ferocia, e per questo sono tornata." },
     { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_QOYAR_000_051", "hash": "2C17EB5D47EEEF2F", "target": "Purtroppo delle nostre vite passate non sappiamo nulla. Ogni volta devo imparare di nuovo che cosa vuol dire essere Qoyar. Tenere tutto a mente è difficile, ma è importante." },
@@ -30,7 +30,7 @@
     { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_MERGEN_000_062", "hash": "492D872BCC9B3A2D", "target": "Facevamo a gara nelle battute di caccia. Lo sapevo che sarebbe tornato, ma chi si sarebbe mai aspettato di ritrovarselo come figlio!" },
     { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_GOSETSU_000_070", "hash": "F0947B7F1CDD6C60", "target": "Ah, <split(<string(gstr1)>, ,1)>. Avete finito di fare domande?" },
     { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_GOSETSU_000_071", "hash": "0EAC273A3C4BC92D", "target": "Sì, è come diceva. Sono convinti fino in fondo che i loro guerrieri più valorosi rinasceranno." },
-    { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_GOSETSU_000_072", "hash": "613311960E8EFBC9", "target": "Io ho osservato alcuni dei loro guerrieri mentre si addestravano. Sono formidabili quanto gli Oronir, se non di più. E anche le loro armi sono all'altezza." },
-    { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_GOSETSU_000_073", "hash": "9362A7AE34874972", "target": "Eppure, non mancano di abilità né di risorse, ma è chiaro che sono inferiori di numero..." }
+    { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_GOSETSU_000_072", "hash": "613311960E8EFBC9", "target": "Da parte mia, ho osservato alcuni dei loro guerrieri in addestramento: valgono quanto gli Oronir, se non di più, e le loro armi non sono da meno." },
+    { "gameKey": "quest/025/StmBda413_02512#TEXT_STMBDA413_02512_GOSETSU_000_073", "hash": "9362A7AE34874972", "target": "Non mancano di abilità né di risorse, eppure è chiaro che sono inferiori di numero..." }
   ]
 }

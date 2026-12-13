@@ -2,7 +2,7 @@
   "conversation": "quest/052/BanMam107_05267",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/052/BanMam107_05267#TEXT_BANMAM107_05267_SEQ_00", "hash": "DE39DB7AD2D8ED73", "target": "Kageel Ja guarda i campi con preoccupazione.<br><br>※La difficoltà di questa missione è stata adeguata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
+    { "gameKey": "quest/052/BanMam107_05267#TEXT_BANMAM107_05267_SEQ_00", "hash": "DE39DB7AD2D8ED73", "target": "Kageel Ja guarda i campi con preoccupazione.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
     { "gameKey": "quest/052/BanMam107_05267#TEXT_BANMAM107_05267_SEQ_01", "hash": "129EBDBF4C18B0F7", "target": "Consegna i materiali richiesti a Kageel Ja." },
     { "gameKey": "quest/052/BanMam107_05267#TEXT_BANMAM107_05267_TODO_00", "hash": "EE858830B2A21B7C", "target": "<if([lnum4==16],<if([lnum1<lnum2],Estrai <ennoun(Item,3,lnum5,2,1)> al Campo di Ceneri di Xobr'it,Consegna <ennoun(Item,3,lnum5,2,1)> a Kageel Ja)>,<if([lnum4==17],<if([lnum1<lnum2],Raccogli <ennoun(Item,3,lnum5,2,1)> al Campo di Ceneri di Xobr'it,Consegna <ennoun(Item,3,lnum5,2,1)> a Kageel Ja)>,<if([lnum4==18],<if([lnum1<lnum2],Pesca <ennoun(Item,3,lnum5,1,1)> a Iq Rrax Tsoly,Consegna <ennoun(Item,3,lnum5,1,1)> a Kageel Ja)>,)>)>)>" },
     { "gameKey": "quest/052/BanMam107_05267#TEXT_BANMAM107_05267_KAGEELJA_000_001", "hash": "EB7C833A7DD7A47E", "target": "Mantenere la qualità del terreno dei nostri campi è un compito arduo, ma necessario, e vorrei il tuo aiuto, se non ti dispiace." },

@@ -2,7 +2,7 @@
   "conversation": "quest/047/BanLop127_04713",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/047/BanLop127_04713#TEXT_BANLOP127_04713_SEQ_00", "hash": "F0D461E02AFD2862", "target": "Che futuro attende la moda? I Loporrit curiosi, Organízzalo compreso, vogliono saperlo.<br><br>※La difficoltà di questa missione è stata adeguata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
+    { "gameKey": "quest/047/BanLop127_04713#TEXT_BANLOP127_04713_SEQ_00", "hash": "F0D461E02AFD2862", "target": "Che futuro attende la moda? I Loporrit curiosi, Organízzalo compreso, vogliono saperlo.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
     { "gameKey": "quest/047/BanLop127_04713#TEXT_BANLOP127_04713_SEQ_01", "hash": "EC7E58522C180C4F", "target": "Parla con il Loporrit irrequieto nel Carrotorium" },
     { "gameKey": "quest/047/BanLop127_04713#TEXT_BANLOP127_04713_SEQ_02", "hash": "2CAC06C6152457A2", "target": "Consegna l'oggetto richiesto a Organízzalo" },
     { "gameKey": "quest/047/BanLop127_04713#TEXT_BANLOP127_04713_TODO_00", "hash": "F3B814B317272132", "target": "Parla con il Loporrit irrequieto nel Carrotorium" },
@@ -27,6 +27,6 @@
     { "gameKey": "quest/047/BanLop127_04713#TEXT_BANLOP127_04713_MANAGINGWAY_000_031", "hash": "D3C981FD492342D4", "target": "Cielo, che audacia! Credo proprio che piacerebbe anche a me indossare qualcosa del genere." },
     { "gameKey": "quest/047/BanLop127_04713#TEXT_BANLOP127_04713_MANAGINGWAY_000_032", "hash": "4CAFF4114DDCB644", "target": "Chissà che tipo di abito aiuterà a creare. Fermandosi a riflettere, le possibilità sembrano infinite." },
     { "gameKey": "quest/047/BanLop127_04713#TEXT_BANLOP127_04713_MANAGINGWAY_000_033", "hash": "DDF5838507F1BFFF", "target": "Quel Lo è laborioso e determinato, quindi non dubito che il suo cammino sulla strada della moda sarà lungo e fruttuoso. Spero davvero che metterete ancora la vostra esperienza al suo servizio!" },
-    { "gameKey": "quest/047/BanLop127_04713#TEXT_BANLOP127_04713_SYSTEM_000_040", "hash": "3D4B3807F5CC3A73", "target": "Gli oggetti di qualità normale fabbricati durante questa missione non hanno alcuna utilità e non possono essere venduti. Si consiglia di scartarli." }
+    { "gameKey": "quest/047/BanLop127_04713#TEXT_BANLOP127_04713_SYSTEM_000_040", "hash": "3D4B3807F5CC3A73", "target": "Non puoi usare né vendere gli oggetti di qualità normale che fabbrichi per questa missione. Puoi scartarli." }
   ]
 }

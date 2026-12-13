@@ -2,13 +2,13 @@
   "conversation": "quest/041/AktKyr106_04175",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/041/AktKyr106_04175#TEXT_AKTKYR106_04175_OFPILONA_000_000", "hash": "F0816CDD29DAF315", "target": "Oh! Tu devi essere <split(<string(gstr1)>, ,1)>. Madama Rowena mi ha raccontato tutto di te. A quanto pare ti sei <if(gnum4,fatta,fatto)> un nome come <sheet(ClassJob,gnum68,0)>!" },
-    { "gameKey": "quest/041/AktKyr106_04175#TEXT_AKTKYR106_04175_OFPILONA_000_001", "hash": "BC2E99FA345B883E", "target": "A proposito, mi chiamo Ofpilona. Madama Rowena mi ha affidato la filiale di Radz-at-Han. Vedrai che faremo buoni affari!" },
-    { "gameKey": "quest/041/AktKyr106_04175#TEXT_AKTKYR106_04175_OFPILONA_000_002", "hash": "41188FA72C85152A", "target": "Io non ho nessun incarico speciale da darti. Voglio solo dirti che qui puoi trattare con noi come in qualsiasi altra filiale della Casa degli Splendori." },
-    { "gameKey": "quest/041/AktKyr106_04175#TEXT_AKTKYR106_04175_OFPILONA_000_003", "hash": "54CB6610470A3BD6", "target": "Certo, preferirei che facessi più affari qui che altrove. Clienti illustri come te attireranno anche più persone, capisci?" },
-    { "gameKey": "quest/041/AktKyr106_04175#TEXT_AKTKYR106_04175_OFPILONA_000_004", "hash": "956A64A493C8C368", "target": "E se continuiamo ad attirare clienti a questo ritmo, presto dovremo cambiare nome in Casa degli Splendori di Ofpilona... Quella vecchia megera non capirà nemmeno che cosa le è successo..." },
-    { "gameKey": "quest/041/AktKyr106_04175#TEXT_AKTKYR106_04175_OFPILONA_000_005", "hash": "4E0C0364AF02BE3C", "target": "Ehm, lascia perdere quest'ultima cosa. Dai un'occhiata alla merce e compra qualcosa, se ti va!" },
-    { "gameKey": "quest/041/AktKyr106_04175#TEXT_AKTKYR106_04175_OFPILONA_000_010", "hash": "8F1064892A820B54", "target": "\\<sigh> Quanto vorrei trovare un artigiano esperto..." },
-    { "gameKey": "quest/041/AktKyr106_04175#TEXT_AKTKYR106_04175_SYSTEM_000_011", "hash": "AC060166C4559D23", "target": "Per intraprendere questa missione, devi essere un Discepolo della Mano o della Terra di livello 80 o superiore." }
+    { "gameKey": "quest/041/AktKyr106_04175#TEXT_AKTKYR106_04175_OFPILONA_000_000", "hash": "F0816CDD29DAF315", "target": "Toh, <split(<string(gstr1)>, ,1)> in persona! Madama Rowena mi ha raccontato tutto di te. Dice che ti sei <if(gnum4,fatta,fatto)> un gran nome come <sheet(ClassJob,gnum68,0)>!" },
+    { "gameKey": "quest/041/AktKyr106_04175#TEXT_AKTKYR106_04175_OFPILONA_000_001", "hash": "BC2E99FA345B883E", "target": "Ah, io sono Ofpilona. Madama Rowena mi ha messo a capo della filiale di Radz-at-Han. Faremo ottimi affari, vedrai!" },
+    { "gameKey": "quest/041/AktKyr106_04175#TEXT_AKTKYR106_04175_OFPILONA_000_002", "hash": "41188FA72C85152A", "target": "...Non che abbia un incarico speciale per te. Volevo solo dirti che qui ci fa piacere fare affari con te, come in tutte le altre filiali della Casa degli Splendori." },
+    { "gameKey": "quest/041/AktKyr106_04175#TEXT_AKTKYR106_04175_OFPILONA_000_003", "hash": "54CB6610470A3BD6", "target": "Certo, se poi scegliessi di fare affari più qui che altrove, a me non dispiacerebbe. Con clienti del tuo calibro, sai quanta gente in più entra?" },
+    { "gameKey": "quest/041/AktKyr106_04175#TEXT_AKTKYR106_04175_OFPILONA_000_004", "hash": "956A64A493C8C368", "target": "E se gli affari vanno avanti così, tra poco qui si chiamerà Casa degli Splendori di Ofpilona... Quella vecchia megera non saprà nemmeno che cosa le è piombato addosso..." },
+    { "gameKey": "quest/041/AktKyr106_04175#TEXT_AKTKYR106_04175_OFPILONA_000_005", "hash": "4E0C0364AF02BE3C", "target": "...Ehm, lascia stare quest'ultima parte. Dai un'occhiata a quel che abbiamo e, se qualcosa ti stuzzica, compralo pure!" },
+    { "gameKey": "quest/041/AktKyr106_04175#TEXT_AKTKYR106_04175_OFPILONA_000_010", "hash": "8F1064892A820B54", "target": "\\<sigh> Che cosa darei per trovare un artigiano che sa il fatto suo..." },
+    { "gameKey": "quest/041/AktKyr106_04175#TEXT_AKTKYR106_04175_SYSTEM_000_011", "hash": "AC060166C4559D23", "target": "Per intraprendere questa missione, devi appartenere ai Discepoli della Mano o della Terra e avere livello 80 o superiore." }
   ]
 }

@@ -2,7 +2,7 @@
   "conversation": "quest/052/BanMam104_05264",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/052/BanMam104_05264#TEXT_BANMAM104_05264_SEQ_00", "hash": "9AAE959760084EEB", "target": "Kageel Ja è preoccupato per il terreno della fattoria.<br><br>※La difficoltà di questa missione è stata adeguata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
+    { "gameKey": "quest/052/BanMam104_05264#TEXT_BANMAM104_05264_SEQ_00", "hash": "9AAE959760084EEB", "target": "Kageel Ja è preoccupato per il terreno della fattoria.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
     { "gameKey": "quest/052/BanMam104_05264#TEXT_BANMAM104_05264_SEQ_01", "hash": "69C9ABF6A9DCB4B9", "target": "Consegna i materiali richiesti a Kubeel Ja." },
     { "gameKey": "quest/052/BanMam104_05264#TEXT_BANMAM104_05264_SEQ_02", "hash": "B5D75939688A41D6", "target": "Parla con Kageel Ja." },
     { "gameKey": "quest/052/BanMam104_05264#TEXT_BANMAM104_05264_TODO_00", "hash": "BC72C06E9BF95020", "target": "<if([lnum4==16],<if([lnum1<lnum2],Estrai <ennoun(Item,3,lnum5,2,1)> nei pressi del Cenote Neyozzote,Consegna <ennoun(Item,3,lnum5,2,1)> a Kubeel Ja)>,<if([lnum4==17],<if([lnum1<lnum2],Raccogli <ennoun(Item,3,lnum5,2,1)> nei pressi del Cenote Neyozzote,Consegna <ennoun(Item,3,lnum5,2,1)> a Kubeel Ja)>,<if([lnum4==18],<if([lnum1<lnum2],Pesca <ennoun(Item,3,lnum5,1,1)> a Cenote Moxutural,Consegna <ennoun(Item,3,lnum5,1,1)> a Kubeel Ja)>,)>)>)>" },

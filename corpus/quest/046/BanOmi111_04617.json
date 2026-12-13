@@ -2,7 +2,7 @@
   "conversation": "quest/046/BanOmi111_04617",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/046/BanOmi111_04617#TEXT_BANOMI111_04617_SEQ_00", "hash": "C00D62C698A4EBC7", "target": "Al caffè «Gli Ultimi Fondi» la situazione puzza di pesce.<br><br>※La difficoltà di questa missione è stata adeguata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
+    { "gameKey": "quest/046/BanOmi111_04617#TEXT_BANOMI111_04617_SEQ_00", "hash": "C00D62C698A4EBC7", "target": "Al caffè «Gli Ultimi Fondi» la situazione puzza di pesce.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
     { "gameKey": "quest/046/BanOmi111_04617#TEXT_BANOMI111_04617_SEQ_01", "hash": "037CAEB9D864F49C", "target": "Consegna i materiali richiesti all'unità di servizio multiuso" },
     { "gameKey": "quest/046/BanOmi111_04617#TEXT_BANOMI111_04617_SEQ_02", "hash": "2C72E38EC07843EF", "target": "Fai rapporto a Stigma-4" },
     { "gameKey": "quest/046/BanOmi111_04617#TEXT_BANOMI111_04617_TODO_00", "hash": "F106A1D2D287DB1A", "target": "<if([lnum4==16],<if([lnum1<lnum2],Estrai <ennoun(Item,3,lnum5,2,1)> nei Mari Elisi,Consegna <ennoun(Item,3,lnum5,2,1)> all'unità di servizio multiuso)>,<if([lnum4==17],<if([lnum1<lnum2],Raccogli <ennoun(Item,3,lnum5,2,1)> nei Mari Elisi,Consegna <ennoun(Item,3,lnum5,2,1)> all'unità di servizio multiuso)>,<if([lnum4==18],<if([lnum1<lnum2],Pesca <ennoun(Item,3,lnum5,1,1)> nei Mari Elisi,Consegna <ennoun(Item,3,lnum5,1,1)> all'unità di servizio multiuso)>,)>)>)>" },

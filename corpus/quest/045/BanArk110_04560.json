@@ -2,7 +2,7 @@
   "conversation": "quest/045/BanArk110_04560",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/045/BanArk110_04560#TEXT_BANARK110_04560_SEQ_00", "hash": "A89982A08A96D729", "target": "Maru spera che tu abbia voglia di andare a caccia di anemoni.<br><br>※La difficoltà di questa missione è stata adeguata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
+    { "gameKey": "quest/045/BanArk110_04560#TEXT_BANARK110_04560_SEQ_00", "hash": "A89982A08A96D729", "target": "Maru spera che tu abbia voglia di andare a caccia di anemoni.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
     { "gameKey": "quest/045/BanArk110_04560#TEXT_BANARK110_04560_TODO_00", "hash": "DB88366937D5A009", "target": "Raccogli gli anemoni dai fiori rossi" },
     { "gameKey": "quest/045/BanArk110_04560#TEXT_BANARK110_04560_TODO_01", "hash": "CAECB6DEB1824B10", "target": "Consegna gli anemoni dai fiori rossi a Maru" },
     { "gameKey": "quest/045/BanArk110_04560#TEXT_BANARK110_04560_MARU_000_000", "hash": "FBCCA5ED875EDFCA", "target": "<split(<string(gstr1)>, ,1)>, ti andrebbe di andare a staccarmi qualche anemone rosso? C'è una ricetta che voglio provare..." },

@@ -16,6 +16,6 @@
     { "gameKey": "quest/013/BanKob104_01328#TEXT_BANKOB104_01328_BOZU_000_010", "hash": "E52963AD504872E3", "target": "Un lavoro da spaccare tutto, da pestare duro, da fare faville! Ora quegli idioti sanno che quindici decine non contano. No, no, ciò che conta è la forza di <if(gnum4,un'avventuriera,un avventuriero)> che conosci." },
     { "gameKey": "quest/013/BanKob104_01328#TEXT_BANKOB104_01328_BOZU_000_011", "hash": "9B65EBCA1CB7BD9F", "target": "Solo guardarti mi fa sentire forte: robusto, saldo, forte, abbastanza forte da pestare io stesso quel sorvegliante tronfio! Ma lascerò farlo a te. Sì, sì, così fa molto meno male." },
     { "gameKey": "quest/013/BanKob104_01328#TEXT_BANKOB104_01328_POPMESSAGE_000_000", "hash": "0292379F934692CB", "target": "Un koboldo robusto entra in scena con fare spavaldo!" },
-    { "gameKey": "quest/013/BanKob104_01328#TEXT_BANKOB104_01328_BALLOON_000_020", "hash": "3E6CA4CB87E1BBEC", "target": "Ne risponderai, <if(gnum4,sopraterrana,sopraterrano)>.<br>Sì, sì, pagherai!" }
+    { "gameKey": "quest/013/BanKob104_01328#TEXT_BANKOB104_01328_BALLOON_000_020", "hash": "3E6CA4CB87E1BBEC", "target": "Ne risponderai, sopraterra.<br>Sì, sì, pagherai!" }
   ]
 }

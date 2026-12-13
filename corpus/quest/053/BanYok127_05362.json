@@ -2,7 +2,7 @@
   "conversation": "quest/053/BanYok127_05362",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_SEQ_00", "hash": "389564548EF20171", "target": "Vuyargur pensa al kirkahryar.<br><br>※La difficoltà di questa missione è stata adeguata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
+    { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_SEQ_00", "hash": "389564548EF20171", "target": "Vuyargur pensa al kirkahryar.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
     { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_SEQ_01", "hash": "2A7527C66FCE0737", "target": "Parla con Xarhorkur a Zirgorteh dalle Braccia Aperte" },
     { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_SEQ_02", "hash": "605C570DA12109A6", "target": "Consegna gli oggetti richiesti al fornitore di attrezzi" },
     { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_SEQ_03", "hash": "F69B8B79A4849B2C", "target": "Parla con Vuyargur" },
@@ -20,7 +20,7 @@
     { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_XARHORKUR_000_010", "hash": "BC6C57AF9BE21305", "target": "Una volta finito, portateli al fornitore di attrezzi. Buon lavoro!" },
     { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_XARHORKUR_000_011", "hash": "CA2A758A420EB42D", "target": "Avete finito i materiali, eh? ...Aspettate, sembra che ne abbiate ancora in abbondanza!" },
     { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_XARHORKUR_000_014", "hash": "FEE4667E4FB3EDB0", "target": "Ah, avete finito i materiali? Ecco, prendetene quanti ve ne servono!" },
-    { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_SYSTEM_000_017", "hash": "80617514AE2F21B1", "target": "Gli oggetti di qualità normale fabbricati durante questa missione non hanno alcuna utilità e non possono essere venduti. Si consiglia di scartarli." },
+    { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_SYSTEM_000_017", "hash": "80617514AE2F21B1", "target": "Non puoi usare né vendere gli oggetti di qualità normale che fabbrichi per questa missione. Puoi scartarli." },
     { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_SAKEYOK05362_000_020", "hash": "2A9D2FC3EBFC9FDE", "target": "Oh? Ti serviva qualcosa?" },
     { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_SAKEYOK05362_000_021", "hash": "F5B190D8E04F4473", "target": "Ah, è un lavoro splendido! Metterò subito alla prova questi attrezzi!" },
     { "gameKey": "quest/053/BanYok127_05362#TEXT_BANYOK127_05362_SAKEYOK05362_000_022", "hash": "6BFCC74BF738574A", "target": "La qualità del kirkahryar dipende dalla cura che si mette in ogni fase della preparazione, a partire dagli attrezzi. Con questi, la prossima partita sarà senz'altro tra le più deliziose mai prodotte!" },

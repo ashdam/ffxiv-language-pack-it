@@ -2,7 +2,7 @@
   "conversation": "quest/046/BanLop113_04699",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/046/BanLop113_04699#TEXT_BANLOP113_04699_SEQ_00", "hash": "26F048E147F42961", "target": "Un'insolita richiesta di Brívidolo ha lasciato Organízzalo del tutto perplesso.<br><br>※La difficoltà di questa missione è stata adeguata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
+    { "gameKey": "quest/046/BanLop113_04699#TEXT_BANLOP113_04699_SEQ_00", "hash": "26F048E147F42961", "target": "Un'insolita richiesta di Brívidolo ha lasciato Organízzalo del tutto perplesso.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
     { "gameKey": "quest/046/BanLop113_04699#TEXT_BANLOP113_04699_SEQ_01", "hash": "89DCC3649528F76E", "target": "Parla con Custódilo" },
     { "gameKey": "quest/046/BanLop113_04699#TEXT_BANLOP113_04699_SEQ_02", "hash": "097A9F9667A9CAE3", "target": "Consegna l'oggetto richiesto al Loporrit tremante" },
     { "gameKey": "quest/046/BanLop113_04699#TEXT_BANLOP113_04699_SEQ_03", "hash": "59577AF483E8B42E", "target": "Fai rapporto a Organízzalo" },
@@ -31,6 +31,6 @@
     { "gameKey": "quest/046/BanLop113_04699#TEXT_BANLOP113_04699_LOPORRIT04699_000_032", "hash": "F86DB47AA1CACE61", "target": "Oh, accidenti. D-Devo rispettare lo sforzo che avete fatto per realizzare il suo sogno. Glielo consegnerò come richiesto. P-Per favore, avvisate Organízzalo e magari, dico magari... pensate a mandare qualcuno in aiuto." },
     { "gameKey": "quest/046/BanLop113_04699#TEXT_BANLOP113_04699_MANAGINGWAY_000_040", "hash": "0381DC77C37B9760", "target": "Eccovi di ritorno! Completare una richiesta tanto insolita con tale disinvoltura dimostra che eravate proprio la persona giusta." },
     { "gameKey": "quest/046/BanLop113_04699#TEXT_BANLOP113_04699_MANAGINGWAY_000_041", "hash": "FEEA2ABABCA13985", "target": "Brívidolo sembra molto soddisfatto dell'oggetto, ma devo dire che si comporta in modo sempre più imprevedibile. Suppongo vada bene, purché lui sia felice e nessuno si faccia male... Nessuno si <italic(1)>è<italic(0)> fatto male, vero?" },
-    { "gameKey": "quest/046/BanLop113_04699#TEXT_BANLOP113_04699_SYSTEM_000_050", "hash": "84A31AC38C657A69", "target": "Gli oggetti di qualità normale fabbricati durante questa missione non hanno alcuna utilità e non possono essere venduti. Si consiglia di scartarli." }
+    { "gameKey": "quest/046/BanLop113_04699#TEXT_BANLOP113_04699_SYSTEM_000_050", "hash": "84A31AC38C657A69", "target": "Non puoi usare né vendere gli oggetti di qualità normale che fabbrichi per questa missione. Puoi scartarli." }
   ]
 }

@@ -2,7 +2,7 @@
   "conversation": "quest/053/BanYok115_05350",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/053/BanYok115_05350#TEXT_BANYOK115_05350_SEQ_00", "hash": "430E8994726846F7", "target": "Vuyargur cerca di assicurarsi una scorta sufficiente di spuntini.<br><br>※La difficoltà di questa missione è stata adeguata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
+    { "gameKey": "quest/053/BanYok115_05350#TEXT_BANYOK115_05350_SEQ_00", "hash": "430E8994726846F7", "target": "Vuyargur cerca di assicurarsi una scorta sufficiente di spuntini.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
     { "gameKey": "quest/053/BanYok115_05350#TEXT_BANYOK115_05350_SEQ_01", "hash": "0DD437F00B66D70B", "target": "Parla con la gastronoma creativa all'Eco di Worlar" },
     { "gameKey": "quest/053/BanYok115_05350#TEXT_BANYOK115_05350_SEQ_02", "hash": "2924EDA1631CB620", "target": "Consegna l'oggetto richiesto alla gastronoma creativa." },
     { "gameKey": "quest/053/BanYok115_05350#TEXT_BANYOK115_05350_SEQ_03", "hash": "6FE910DB5B6223B0", "target": "Parla con Vuyargur" },
@@ -24,7 +24,7 @@
     { "gameKey": "quest/053/BanYok115_05350#TEXT_BANYOK115_05350_MEALIMPROVEMENTYOKHUY05350_000_018", "hash": "24C6FF11DFE74CF6", "target": "Voglio aggiungere una delicata nota di sapore, così che i lavoratori non si stanchino delle provviste. Potresti preparare una miscela di spezie adatta? Se esaurisci i materiali, ne troverai altri in quella cassa." },
     { "gameKey": "quest/053/BanYok115_05350#TEXT_BANYOK115_05350_MEALIMPROVEMENTYOKHUY05350_000_019", "hash": "94850F85FC26A8F1", "target": "Quando avrai finito, sarò felice di prenderli in consegna. Prima mi metto all'opera, prima i lavoratori sulle montagne potranno riempirsi la pancia!" },
     { "gameKey": "quest/053/BanYok115_05350#TEXT_BANYOK115_05350_MEALIMPROVEMENTYOKHUY05350_000_020", "hash": "851ACB4C2146E9A7", "target": "Se esaurisci i materiali, puoi servirti ancora da quella cassa laggiù. Avvisami quando avrai finito il lavoro!" },
-    { "gameKey": "quest/053/BanYok115_05350#TEXT_BANYOK115_05350_SYSTEM_000_023", "hash": "B4BCCC9EC3ADB631", "target": "La cassa sembra colma di materiali di ogni genere, nessuno dei quali ti serve al momento." },
+    { "gameKey": "quest/053/BanYok115_05350#TEXT_BANYOK115_05350_SYSTEM_000_023", "hash": "B4BCCC9EC3ADB631", "target": "La cassa è piena zeppa di materiali, ma per ora non ti serve nulla." },
     { "gameKey": "quest/053/BanYok115_05350#TEXT_BANYOK115_05350_SYSTEM_000_026", "hash": "A7586A2617EA871E", "target": "Ottieni altri materiali per la fabbricazione dalla cassa." },
     { "gameKey": "quest/053/BanYok115_05350#TEXT_BANYOK115_05350_MEALIMPROVEMENTYOKHUY05350_000_030", "hash": "A3292E162C376D34", "target": "È pronto?" },
     { "gameKey": "quest/053/BanYok115_05350#TEXT_BANYOK115_05350_MEALIMPROVEMENTYOKHUY05350_000_031", "hash": "0659D803EFB9C1C9", "target": "È perfetto! Sapevo che valeva la pena chiedere aiuto a mani esperte. La qualità parla da sé." },
@@ -33,6 +33,6 @@
     { "gameKey": "quest/053/BanYok115_05350#TEXT_BANYOK115_05350_VUYARGUR_000_040", "hash": "E54E15443B375355", "target": "Grazie del vostro gentile aiuto. Non dubito che la carne conservata sarà molto apprezzata." },
     { "gameKey": "quest/053/BanYok115_05350#TEXT_BANYOK115_05350_VUYARGUR_000_041", "hash": "5EFB19AA7D13C4AA", "target": "Avere uno spuntino nutriente da portare su per la montagna è estremamente comodo. Ho sentito che si può persino sciogliere nell'acqua calda per preparare rapidamente uno stufato che scalda." },
     { "gameKey": "quest/053/BanYok115_05350#TEXT_BANYOK115_05350_VUYARGUR_000_042", "hash": "5C2D9143F7854D32", "target": "E la nostra amica pensa sempre a come perfezionare le ricette, quindi mi aspetto che la sua cucina migliori ancora. Basti dire che tanto lei quanto le sue creazioni sono molto amate dai lavoratori. Spero di potervi chiamare di nuovo se dovesse aver bisogno di altro aiuto!" },
-    { "gameKey": "quest/053/BanYok115_05350#TEXT_BANYOK115_05350_SYSTEM_000_050", "hash": "AF87E4442C5CBBE4", "target": "Gli oggetti di qualità normale fabbricati durante questa missione non hanno alcuna utilità e non possono essere venduti. Si consiglia di scartarli." }
+    { "gameKey": "quest/053/BanYok115_05350#TEXT_BANYOK115_05350_SYSTEM_000_050", "hash": "AF87E4442C5CBBE4", "target": "Non puoi usare né vendere gli oggetti di qualità normale che fabbrichi per questa missione. Puoi scartarli." }
   ]
 }

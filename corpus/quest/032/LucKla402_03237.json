@@ -8,7 +8,7 @@
     { "gameKey": "quest/032/LucKla402_03237#TEXT_LUCKLA402_03237_TODO_02", "hash": "E799DBC89A55C6CC", "target": "Cerca Mao-Ladd." },
     { "gameKey": "quest/032/LucKla402_03237#TEXT_LUCKLA402_03237_TODO_03", "hash": "85DA65C7AB30F9D0", "target": "<if([lnum1<lnum2],Raccogli un brandello di pelle d'animale antico a Timh Gyeus,Consegna il brandello di pelle d'animale antico a Qeshi-Rae)>." },
     { "gameKey": "quest/032/LucKla402_03237#TEXT_LUCKLA402_03237_TODO_04", "hash": "3999384E69D6E743", "target": "Parla con Qeshi-Rae al Giusto Mezzo Cristallino." },
-    { "gameKey": "quest/032/LucKla402_03237#TEXT_LUCKLA402_03237_SYSTEM_000_900", "hash": "C7135D6F2330BD39", "target": "Per intraprendere questa missione, devi prima completare la missione dello scenario principale «Acht-la Ormh Inn»." },
+    { "gameKey": "quest/032/LucKla402_03237#TEXT_LUCKLA402_03237_SYSTEM_000_900", "hash": "C7135D6F2330BD39", "target": "Per accettare questa missione, completa prima la missione dello scenario principale «Acht-la Ormh Inn»." },
     { "gameKey": "quest/032/LucKla402_03237#TEXT_LUCKLA402_03237_QESHIRAE_000_000", "hash": "C57AA264B5A26A49", "target": "Sì, è davvero un mistero... <italic(1)>Sappiamo<italic(0)> che il samiel è là fuori: ha lasciato moltissime tracce del suo passaggio. Allora perché non riusciamo a trovarlo?" },
     { "gameKey": "quest/032/LucKla402_03237#TEXT_LUCKLA402_03237_YALANA_000_001", "hash": "937F4B3C94A023A9", "target": "\\<anf> \\<anf> R-Responsabile! Abbiamo un problema!" },
     { "gameKey": "quest/032/LucKla402_03237#TEXT_LUCKLA402_03237_QESHIRAE_000_002", "hash": "13763B6B4460FF8E", "target": "Yalana, dovresti sapere che non devi correre a rotta di collo! Sei una studiosa, rischi di ammazzarti!" },
