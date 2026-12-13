@@ -4845,7 +4845,7 @@
     { "gameKey": "NpcYell#5032", "hash": "CC3AB95305E043EA", "target": "Fuori dai letti, mollaccioni!<br><if([gnum11<12],<if([gnum11<4],Stanotte,Oggi)>,<if([gnum11<17],Oggi,Stanotte)>)> perirete sotto la mia lama!" },
     { "gameKey": "NpcYell#5033", "hash": "79A6997BB4863ADB", "target": "Avete sentito qualcosa, ragazzi?" },
     { "gameKey": "NpcYell#5034", "hash": "F2858E4A8DBE2C24", "target": "Consegnate subito i vostri tesori.<br>Un colpo netto e vi prometto<br>una morte rapida." },
-    { "gameKey": "NpcYell#5035", "hash": "49722BB4C33D61D5", "target": "Eccolo di nuovo. Come mio<br>padre al cesso dopo un<br>piatto di peperoncini draconici!" },
+    { "gameKey": "NpcYell#5035", "hash": "49722BB4C33D61D5", "target": "Eccolo di nuovo. Come mio<br>padre al cesso dopo un<br>piatto di peperoncini del drago!" },
     { "gameKey": "NpcYell#5036", "hash": "1C16EF7624A2FCE2", "target": "Graaah! Morite! Tutti quanti!" },
     { "gameKey": "NpcYell#5037", "hash": "04240D6D49940E68", "target": "Hmpf!" },
     { "gameKey": "NpcYell#5038", "hash": "97312278CBB8DE70", "target": "I vostri tesori sono miei!" },
