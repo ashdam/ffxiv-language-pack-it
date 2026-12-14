@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/006/SubWil502_00640#TEXT_SUBWIL502_00640_SEQ_00", "hash": "016697E2BE9C05F2", "target": "Hai appreso che Mutamix custodisce tecniche segrete per la materia..." },
-    { "gameKey": "quest/006/SubWil502_00640#TEXT_SUBWIL502_00640_SEQ_01", "hash": "CE47C38E65786D2B", "target": "Mutamix è disposto a insegnarti le sue tecniche segrete per incastonare la materia. Il goblin vuole però una prova della tua esperienza. Dimostra la tua abilità incastonando otto unità di materia davanti a lui." },
-    { "gameKey": "quest/006/SubWil502_00640#TEXT_SUBWIL502_00640_SEQ_02", "hash": "F974F3A17923824D", "target": "Hai incastonato il numero richiesto di unità di materia. Parla nuovamente con Mutamix per apprendere le sue conoscenze segrete." },
-    { "gameKey": "quest/006/SubWil502_00640#TEXT_SUBWIL502_00640_SEQ_03", "hash": "488DD54479C7FDE2", "target": "Mutamix ti insegna tecniche avanzate d'incastonatura che permettono di applicare a un oggetto più materia del normale. Sappi però che il successo non è garantito e che, in caso di fallimento, la materia va perduta." },
+    { "gameKey": "quest/006/SubWil502_00640#TEXT_SUBWIL502_00640_SEQ_01", "hash": "CE47C38E65786D2B", "target": "Mutamix è pronto a svelarti le sue tecniche segrete di incastonatura della materia, ma prima pretende una prova della tua esperienza. Dimostra la tua maestria incastonando otto unità di materia sotto i suoi occhi." },
+    { "gameKey": "quest/006/SubWil502_00640#TEXT_SUBWIL502_00640_SEQ_02", "hash": "F974F3A17923824D", "target": "Hai incastonato tutte le unità di materia richieste. Torna da Mutamix per ricevere i suoi segreti." },
+    { "gameKey": "quest/006/SubWil502_00640#TEXT_SUBWIL502_00640_SEQ_03", "hash": "488DD54479C7FDE2", "target": "Mutamix ti trasmette tecniche avanzate di incastonatura che consentono di inserire in un oggetto più materia del consueto. Ricorda tuttavia che la riuscita non è garantita, e in caso di fallimento la materia andrà distrutta." },
     { "gameKey": "quest/006/SubWil502_00640#TEXT_SUBWIL502_00640_TODO_00", "hash": "9EB0C7716C23D6FF", "target": "Incastona materia davanti a Mutamix" },
     { "gameKey": "quest/006/SubWil502_00640#TEXT_SUBWIL502_00640_TODO_01", "hash": "F36EA481445D03FA", "target": "Parla con Mutamix" },
     { "gameKey": "quest/006/SubWil502_00640#TEXT_SUBWIL502_00640_MUTAMIX_000", "hash": "1332621D8EF764D7", "target": "Pshhh... Shkohhh...<br><if(gnum4,La Nongobba è un'uniscimateria?,Il Nongobbo è un uniscimateria?)>" },

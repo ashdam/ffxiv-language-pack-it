@@ -8,7 +8,7 @@
     { "gameKey": "quest/033/LucKza011_03353#TEXT_LUCKZA011_03353_TODO_02", "hash": "DCB27112199AABBF", "target": "Usa la bustina di salvia di Kholusia nel luogo indicato" },
     { "gameKey": "quest/033/LucKza011_03353#TEXT_LUCKZA011_03353_TODO_03", "hash": "63F1E538F3B280A0", "target": "Torna da Tio-Reeq" },
     { "gameKey": "quest/033/LucKza011_03353#TEXT_LUCKZA011_03353_TIOREEQ_000_001", "hash": "14D9418E035DB1C9", "target": "Ugh... Ah, il mio povero naso delicato! Non senti che <italic(1)>puzza<italic(0)> terribile!?" },
-    { "gameKey": "quest/033/LucKza011_03353#TEXT_LUCKZA011_03353_TIOREEQ_000_002", "hash": "825694AD764E6445", "target": "Ci vorrebbe una bustina di salvia di Kholusia macinata, piazzata nel punto giusto. Il guaio è che non ho alcuna intenzione di morire per un po' di salvia." },
+    { "gameKey": "quest/033/LucKza011_03353#TEXT_LUCKZA011_03353_TIOREEQ_000_002", "hash": "825694AD764E6445", "target": "Ci vorrebbe una bustina di salvia di Kholusia macinata, piazzata nel punto giusto. Il guaio è che non sono affatto disposto a morire per procurarmi quell'erba." },
     { "gameKey": "quest/033/LucKza011_03353#TEXT_LUCKZA011_03353_TIOREEQ_000_003", "hash": "A312638DF20B8D2E", "target": "E tu, <if(gnum4,signorina,signore)>? Vicino alla Chiave cresce salvia in abbondanza, se una ricompensa ti tenta più di quanto ti spaventino zanne e artigli. Dovrebbero bastare due bei mazzetti!" },
     { "gameKey": "quest/033/LucKza011_03353#TEXT_LUCKZA011_03353_TIOREEQ_000_004", "hash": "2915A66DB018F95D", "target": "Troverai la salvia verso ovest, vicino alla Chiave. Due belle manciate sarebbero graditissime!" },
     { "gameKey": "quest/033/LucKza011_03353#TEXT_LUCKZA011_03353_TIOREEQ_000_010", "hash": "9E11DAB6DFE58B06", "target": "Com'è andata la raccolta?" },
@@ -22,7 +22,7 @@
     { "gameKey": "quest/033/LucKza011_03353#TEXT_LUCKZA011_03353_TIOREEQ_000_030", "hash": "C21F6F4936BB4896", "target": "La mia bustina ha trionfato in quella battaglia di fragranze?" },
     { "gameKey": "quest/033/LucKza011_03353#TEXT_LUCKZA011_03353_TIOREEQ_000_031", "hash": "64E2C07FE153C136", "target": "Che soddisfazione! Continuerò a preparare queste bustine di salvia e ne nasconderò un po' dappertutto." },
     { "gameKey": "quest/033/LucKza011_03353#TEXT_LUCKZA011_03353_TIOREEQ_000_032", "hash": "3377221C120ECC59", "target": "Vedi, gli abitanti di Borgocancello spesso rovistano tra gli scarti dei cittadini liberi di Eulmore." },
-    { "gameKey": "quest/033/LucKza011_03353#TEXT_LUCKZA011_03353_TIOREEQ_000_033", "hash": "AC72D7CCABA602B2", "target": "Il guaio è che i loro ritrovamenti sono rimasti a marcire in mezzo alla spazzatura per chissà quanto. Ecco da dove viene quel fetore che ho dovuto sopportare finora. Ma d'ora in poi, basta!" },
+    { "gameKey": "quest/033/LucKza011_03353#TEXT_LUCKZA011_03353_TIOREEQ_000_033", "hash": "AC72D7CCABA602B2", "target": "Il guaio è che tutta quella roba recuperata è rimasta a marcire in mezzo ai rifiuti veri e propri per chissà quanto... Ecco da dove viene il fetore che ho dovuto sopportare finora. Ma d'ora in poi, basta!" },
     { "gameKey": "quest/033/LucKza011_03353#TEXT_LUCKZA011_03353_TIOREEQ_000_034", "hash": "3DCBDD8C2A596AEA", "target": "Grazie a te, il mio olfatto è salvo. Accetta questo per il disturbo!" }
   ]
 }

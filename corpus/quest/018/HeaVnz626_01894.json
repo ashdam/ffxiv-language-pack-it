@@ -2,18 +2,18 @@
   "conversation": "quest/018/HeaVnz626_01894",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/018/HeaVnz626_01894#TEXT_HEAVNZ626_01894_SEQ_00", "hash": "CAA50E7DED9AE668", "target": "Bonifoix fissa un punto in lontananza." },
-    { "gameKey": "quest/018/HeaVnz626_01894#TEXT_HEAVNZ626_01894_SEQ_01", "hash": "1262AC8EF24D78DF", "target": "Bonifoix era a caccia di draghi al Bordo Rosso con il suo reparto, ma qualcosa è andato storto. Solo lui è sopravvissuto. Ritrova gli effetti personali dei caduti, così che Bonifoix possa restituirli alle loro famiglie." },
-    { "gameKey": "quest/018/HeaVnz626_01894#TEXT_HEAVNZ626_01894_SEQ_02", "hash": "C292CEB03EE5363F", "target": "Trovi gli effetti personali degli uomini caduti. Riportali a Bonifoix." },
-    { "gameKey": "quest/018/HeaVnz626_01894#TEXT_HEAVNZ626_01894_SEQ_03", "hash": "85186D63F0890815", "target": "I compagni di Bonifoix hanno combattuto con valore fino alla fine. Restituire ai genitori gli effetti personali che hai recuperato potrebbe aiutarlo a farglielo capire." },
-    { "gameKey": "quest/018/HeaVnz626_01894#TEXT_HEAVNZ626_01894_TODO_00", "hash": "0C5E13AADBEBED63", "target": "Cerca gli effetti personali perduti." },
-    { "gameKey": "quest/018/HeaVnz626_01894#TEXT_HEAVNZ626_01894_TODO_01", "hash": "EDCFB75A215CA663", "target": "Consegna gli effetti personali a Bonifoix." },
-    { "gameKey": "quest/018/HeaVnz626_01894#TEXT_HEAVNZ626_01894_BONIFOIX_000_000", "hash": "B4BF02BBCF437630", "target": "Il mio reparto e io siamo andati... E-eravamo a caccia di draghi... al Bordo Rosso... Io... sono l'unico che è tornato..." },
-    { "gameKey": "quest/018/HeaVnz626_01894#TEXT_HEAVNZ626_01894_BONIFOIX_000_001", "hash": "300E6C1AC1C11156", "target": "Devo dirlo... Devo dare la notizia ai... ai loro genitori... Ma prima, potreste aiutarmi a recuperare le loro cose?" },
-    { "gameKey": "quest/018/HeaVnz626_01894#TEXT_HEAVNZ626_01894_BONIFOIX_000_010", "hash": "853344D6D38CA84C", "target": "Per favore, potreste... ehm... Potreste recuperare gli oggetti lasciati dai miei compagni?" },
-    { "gameKey": "quest/018/HeaVnz626_01894#TEXT_HEAVNZ626_01894_BONIFOIX_000_020", "hash": "D95BE5BF3626A851", "target": "Ci siete riusciti... Avete avuto difficoltà a trovare le loro cose?" },
-    { "gameKey": "quest/018/HeaVnz626_01894#TEXT_HEAVNZ626_01894_BONIFOIX_000_021", "hash": "BDFF6D9AFEF3B17E", "target": "Grazie. Grazie, questo è... queste sono proprio... Non sarei riuscito a recuperarle da solo. Sarei... avrei fatto la loro stessa fine." },
-    { "gameKey": "quest/018/HeaVnz626_01894#TEXT_HEAVNZ626_01894_BONIFOIX_000_022", "hash": "708876DB8AF5AAE8", "target": "Quasi tutti i soldati qui... fanno solo chiacchiere, sapete? Ma quei ragazzi erano davvero... davvero coraggiosi. Solo che... abbiamo fatto il passo più lungo della gamba." },
-    { "gameKey": "quest/018/HeaVnz626_01894#TEXT_HEAVNZ626_01894_BONIFOIX_000_023", "hash": "8DEC13641787AFA0", "target": "Restituirò le loro cose ai genitori e dirò loro... dirò loro che i loro figli hanno combattuto con coraggio fino alla fine." }
+    { "gameKey": "quest/018/HeaVnz626_01894#TEXT_HEAVNZ626_01894_SEQ_00", "hash": "CAA50E7DED9AE668", "target": "Bonifoix fissa il vuoto davanti a sé, assente." },
+    { "gameKey": "quest/018/HeaVnz626_01894#TEXT_HEAVNZ626_01894_SEQ_01", "hash": "1262AC8EF24D78DF", "target": "Bonifoix e la sua squadra erano a caccia di draghi al Bordo Rosso quando la spedizione è precipitata in tragedia, lasciandolo unico superstite. Raccogli gli effetti personali dei caduti perché possa restituirli alle famiglie." },
+    { "gameKey": "quest/018/HeaVnz626_01894#TEXT_HEAVNZ626_01894_SEQ_02", "hash": "C292CEB03EE5363F", "target": "Recuperi gli effetti personali dei soldati caduti. Riportali a Bonifoix." },
+    { "gameKey": "quest/018/HeaVnz626_01894#TEXT_HEAVNZ626_01894_SEQ_03", "hash": "85186D63F0890815", "target": "La squadra di Bonifoix ha tenuto fede al proprio valore fino all'ultimo: quegli oggetti potrebbero aiutarlo a darne testimonianza ai genitori." },
+    { "gameKey": "quest/018/HeaVnz626_01894#TEXT_HEAVNZ626_01894_TODO_00", "hash": "0C5E13AADBEBED63", "target": "Cerca gli effetti personali perduti" },
+    { "gameKey": "quest/018/HeaVnz626_01894#TEXT_HEAVNZ626_01894_TODO_01", "hash": "EDCFB75A215CA663", "target": "Consegna gli effetti personali a Bonifoix" },
+    { "gameKey": "quest/018/HeaVnz626_01894#TEXT_HEAVNZ626_01894_BONIFOIX_000_000", "hash": "B4BF02BBCF437630", "target": "Io e i miei compagni... E-Eravamo a caccia di draghi... al Bordo Rosso... Ma... sono tornato vivo solo io..." },
+    { "gameKey": "quest/018/HeaVnz626_01894#TEXT_HEAVNZ626_01894_BONIFOIX_000_001", "hash": "300E6C1AC1C11156", "target": "Devo... devo andare a dare la notizia ai loro genitori... Ma prima... mi aiutereste a raccogliere i loro effetti?" },
+    { "gameKey": "quest/018/HeaVnz626_01894#TEXT_HEAVNZ626_01894_BONIFOIX_000_010", "hash": "853344D6D38CA84C", "target": "Vi prego... ehm... Potreste recuperare le cose lasciate dai miei compagni?" },
+    { "gameKey": "quest/018/HeaVnz626_01894#TEXT_HEAVNZ626_01894_BONIFOIX_000_020", "hash": "D95BE5BF3626A851", "target": "Ce l'avete fatta... avete faticato molto a ritrovarli?" },
+    { "gameKey": "quest/018/HeaVnz626_01894#TEXT_HEAVNZ626_01894_BONIFOIX_000_021", "hash": "BDFF6D9AFEF3B17E", "target": "Grazie... grazie davvero, ecco... sono proprio i loro... Da solo non ce l'avrei mai fatta. Avrei... sarei finito anch'io come loro." },
+    { "gameKey": "quest/018/HeaVnz626_01894#TEXT_HEAVNZ626_01894_BONIFOIX_000_022", "hash": "708876DB8AF5AAE8", "target": "Tanti qui dentro sono... sono solo spacconi a parole, sapete? Ma quei ragazzi avevano fegato sul serio... Solo che... abbiamo puntato troppo in alto." },
+    { "gameKey": "quest/018/HeaVnz626_01894#TEXT_HEAVNZ626_01894_BONIFOIX_000_023", "hash": "8DEC13641787AFA0", "target": "Riporterò le loro cose alle famiglie e gli dirò... gli farò sapere che sono caduti da valorosi fino all'ultimo respiro." }
   ]
 }

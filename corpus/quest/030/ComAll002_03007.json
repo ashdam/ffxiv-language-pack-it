@@ -9,7 +9,7 @@
     { "gameKey": "quest/030/ComAll002_03007#TEXT_COMALL002_03007_SOFTKNOX_000_003", "hash": "962764C849A3D713", "target": "Se <if(gnum4,la Nongobba,il Nongobbo)> vuole riempirsi la scatolacervello di saperi su Ali Rivali, Softknox sarà felice di <if(gnum4,spiegarle,spiegargli)> tutto!" },
     { "gameKey": "quest/030/ComAll002_03007#TEXT_COMALL002_03007_SOFTKNOX_000_050", "hash": "36FD9946A9327B9B", "target": "Pshhh... Shkohhh... I Goblin fanno nuovo gioco-botte da far venire i batticuori. <if(gnum4,La Nongobba,Il Nongobbo)> ha la vescica abbastanza forte per provarlo?" },
     { "gameKey": "quest/030/ComAll002_03007#TEXT_COMALL002_03007_SYSTEM_000_051", "hash": "E9AADEA3E5B5FF08", "target": "Per affrontare questa missione, devi soddisfare i seguenti requisiti:" },
-    { "gameKey": "quest/030/ComAll002_03007#TEXT_COMALL002_03007_SYSTEM_000_052", "hash": "8136B34484D37098", "target": "※ Devi aver raggiunto almeno il livello 30 come Discepolo della Guerra o della Magia." },
+    { "gameKey": "quest/030/ComAll002_03007#TEXT_COMALL002_03007_SYSTEM_000_052", "hash": "8136B34484D37098", "target": "※ Devi aver raggiunto almeno il livello 30 come <if(gnum4,Discepola,Discepolo)> della Guerra o della Magia." },
     { "gameKey": "quest/030/ComAll002_03007#TEXT_COMALL002_03007_SYSTEM_000_053", "hash": "D413B943C72569BA", "target": "※ Devi appartenere a una Grande Compagnia e aver sbloccato il Banchetto." }
   ]
 }

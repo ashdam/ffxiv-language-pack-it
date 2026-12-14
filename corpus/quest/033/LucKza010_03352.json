@@ -6,8 +6,8 @@
     { "gameKey": "quest/033/LucKza010_03352#TEXT_LUCKZA010_03352_TODO_00", "hash": "FC58E4E8FE851A8D", "target": "Usa la corda da cattura su un tragopano indebolito" },
     { "gameKey": "quest/033/LucKza010_03352#TEXT_LUCKZA010_03352_TODO_01", "hash": "E9D03F8B61B10BE1", "target": "Consegna il tragopano legato al cercatore insoddisfatto" },
     { "gameKey": "quest/033/LucKza010_03352#TEXT_LUCKZA010_03352_GRIMYMAN03352_000_000", "hash": "D46F2CA1BF9DDAA1", "target": "Ah, cosa non darei per un solo boccone di carne succosa..." },
-    { "gameKey": "quest/033/LucKza010_03352#TEXT_LUCKZA010_03352_GRIMYMAN03352_000_001", "hash": "6CBC3181C3D343E1", "target": "Sono così tante lune che mangio solo meol che ho perso il conto! Per carità, sono grato che ci diano da mangiare, ma ogni tanto uno ha voglia di cambiare." },
-    { "gameKey": "quest/033/LucKza010_03352#TEXT_LUCKZA010_03352_GRIMYMAN03352_000_002", "hash": "0205AEB70146E697", "target": "Ah, se avessi qui un bel volatile arrosto, non ne lascerei che le ossa!" },
+    { "gameKey": "quest/033/LucKza010_03352#TEXT_LUCKZA010_03352_GRIMYMAN03352_000_001", "hash": "6CBC3181C3D343E1", "target": "Mangio solo meol da così tante lune che ho perso il conto! Per carità, sono grato delle razioni e tutto, ma ogni tanto uno ha pure voglia di cambiare." },
+    { "gameKey": "quest/033/LucKza010_03352#TEXT_LUCKZA010_03352_GRIMYMAN03352_000_002", "hash": "0205AEB70146E697", "target": "Ah, se avessi qui un bel volatile arrosto, lo spolperei fino all'osso!" },
     { "gameKey": "quest/033/LucKza010_03352#TEXT_LUCKZA010_03352_GRIMYMAN03352_000_003", "hash": "E7B9E03253B843F8", "target": "Ma tu hai mai provato a prendere un tragopano? È come andarsi a cercare una beccata in un occhio. ...Che c'è, pensi di saper fare di meglio?" },
     { "gameKey": "quest/033/LucKza010_03352#TEXT_LUCKZA010_03352_GRIMYMAN03352_000_004", "hash": "8FD2758BD5039D2A", "target": "Forza, fammi rimangiare quello che ho detto. Basta che ci sia anche un bel contorno di carne!" },
     { "gameKey": "quest/033/LucKza010_03352#TEXT_LUCKZA010_03352_GRIMYMAN03352_000_005", "hash": "A152C341B6ADA319", "target": "E assicurati di riportarlo vivo e vegeto, capito? Ecco una corda per legarlo e un sacco per trasportarlo. Forse prima dovrai, ehm, stordirlo un po'..." },
@@ -17,6 +17,6 @@
     { "gameKey": "quest/033/LucKza010_03352#TEXT_LUCKZA010_03352_GRIMYMAN03352_000_012", "hash": "64148449BEBBC178", "target": "Ah, vederlo tutto legato e pronto per la tavola mi ricorda i tempi di Rivaspenta..." },
     { "gameKey": "quest/033/LucKza010_03352#TEXT_LUCKZA010_03352_GRIMYMAN03352_000_013", "hash": "BE1276F76A2872BC", "target": "Sono passati anni da quando me ne sono andato dietro alle promesse di Eulmore, ma quel portone è ancora chiuso per me, come il primo giorno." },
     { "gameKey": "quest/033/LucKza010_03352#TEXT_LUCKZA010_03352_GRIMYMAN03352_000_014", "hash": "B6215F2272A0D760", "target": "Sono passati anni da quando me ne sono andato dietro alle promesse di Eulmore... Mi sa che ormai mi sono abituato fin troppo alla vita qui a Borgocancello." },
-    { "gameKey": "quest/033/LucKza010_03352#TEXT_LUCKZA010_03352_GRIMYMAN03352_000_015", "hash": "E74E55E07C4EE897", "target": "Forse è ora di lasciar perdere i sogni e tornare a casa dalla mia vecchia mamma...<br>Be', grazie del tragopano!" }
+    { "gameKey": "quest/033/LucKza010_03352#TEXT_LUCKZA010_03352_GRIMYMAN03352_000_015", "hash": "E74E55E07C4EE897", "target": "Forse è ora di lasciar perdere i sogni vuoti e tornare a casa dalla mia vecchia mamma...<br>Comunque, grazie del tragopano, <if(gnum4,amica,amico)>!" }
   ]
 }

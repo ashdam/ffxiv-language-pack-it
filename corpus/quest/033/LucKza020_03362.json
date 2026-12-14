@@ -2,7 +2,7 @@
   "conversation": "quest/033/LucKza020_03362",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_SEQ_00", "hash": "339B02A0B09ECB0D", "target": "<colortype(508)><edgecolortype(509)> Sincromissione<edgecolortype(0)><colortype(0)><br>Bhil Bil cerca un lavoratore ignaro per guadagnare qualche gil in fretta." },
+    { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_SEQ_00", "hash": "339B02A0B09ECB0D", "target": "<colortype(508)><edgecolortype(509)> Sincromissione<edgecolortype(0)><colortype(0)><br>Bhil Bil cerca uno sprovveduto che lo aiuti a guadagnare qualche gil in fretta." },
     { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_TODO_00", "hash": "623707EEDFF10CA8", "target": "Esamina il luogo indicato e uccidi i gigantender per ricavarne la carne" },
     { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_TODO_01", "hash": "6445DBB44B2F1A32", "target": "Consegna un pezzo di carne di gigantender fruttifero a Bhil Bil" },
     { "gameKey": "quest/033/LucKza020_03362#TEXT_LUCKZA020_03362_BHILBIL_000_001", "hash": "104A1E0195C20BAA", "target": "<if(gnum4,Peccatrice,Peccatore)>! Da questa parte! Li hai visti, i gigantender fruttiferi qui vicino, sì?" },

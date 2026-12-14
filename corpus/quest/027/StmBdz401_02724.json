@@ -2,15 +2,15 @@
   "conversation": "quest/027/StmBdz401_02724",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/027/StmBdz401_02724#TEXT_STMBDZ401_02724_SEQ_00", "hash": "A665C3A433C0FDFA", "target": "Fukata spera che tu sopporti i cattivi odori." },
+    { "gameKey": "quest/027/StmBdz401_02724#TEXT_STMBDZ401_02724_SEQ_00", "hash": "A665C3A433C0FDFA", "target": "Fukata spera che tu gradisca i cattivi odori." },
     { "gameKey": "quest/027/StmBdz401_02724#TEXT_STMBDZ401_02724_TODO_00", "hash": "C6EEE45DBF4E9EA4", "target": "Spargi il liquido puzzolente nei luoghi indicati" },
     { "gameKey": "quest/027/StmBdz401_02724#TEXT_STMBDZ401_02724_TODO_01", "hash": "31BF0D3989E5BD01", "target": "Fai rapporto a Fukata" },
-    { "gameKey": "quest/027/StmBdz401_02724#TEXT_STMBDZ401_02724_FUKATA_000_000", "hash": "11EC9129AB0E6600", "target": "Salve. Hai un momento per darmi una mano? Faccio parte del Fronte di Liberazione Domano, ma sono anche di Namai e ho dei doveri verso il villaggio." },
-    { "gameKey": "quest/027/StmBdz401_02724#TEXT_STMBDZ401_02724_FUKATA_000_001", "hash": "8379C20159EB1D3C", "target": "Mi hanno messo a guardia di questa fonte e per nessun motivo posso lasciare il mio posto. Però c'è un altro lavoro da fare per il villaggio." },
-    { "gameKey": "quest/027/StmBdz401_02724#TEXT_STMBDZ401_02724_FUKATA_000_002", "hash": "6E784407BA74522D", "target": "Speravo che potessi occupartene tu. Tieni, prendi questo liquido e spargilo tutt'intorno, laggiù. Grazie per l'aiuto!" },
-    { "gameKey": "quest/027/StmBdz401_02724#TEXT_STMBDZ401_02724_FUKATA_000_010", "hash": "2EB95D9D17DB6433", "target": "Spargi quel liquido tutt'intorno, laggiù. Mi faresti un favore!" },
+    { "gameKey": "quest/027/StmBdz401_02724#TEXT_STMBDZ401_02724_FUKATA_000_000", "hash": "11EC9129AB0E6600", "target": "Ehilà. Hai un momento per darmi una mano? Faccio parte del Fronte di Liberazione Domano, ma sono pur sempre fiero di essere di Namai e ho i miei doveri verso il villaggio." },
+    { "gameKey": "quest/027/StmBdz401_02724#TEXT_STMBDZ401_02724_FUKATA_000_001", "hash": "8379C20159EB1D3C", "target": "Mi hanno messo di guardia a questa fonte e per nessun motivo posso lasciare il mio posto. Però c'è un'altra faccenda che devo sbrigare per il villaggio." },
+    { "gameKey": "quest/027/StmBdz401_02724#TEXT_STMBDZ401_02724_FUKATA_000_002", "hash": "6E784407BA74522D", "target": "Speravo che potessi occupartene tu al posto mio. Tieni, prendi questo liquido e spargilo un po' dappertutto laggiù. Grazie mille!" },
+    { "gameKey": "quest/027/StmBdz401_02724#TEXT_STMBDZ401_02724_FUKATA_000_010", "hash": "2EB95D9D17DB6433", "target": "Spargi quel liquido un po' dappertutto laggiù. Te ne sono davvero grato!" },
     { "gameKey": "quest/027/StmBdz401_02724#TEXT_STMBDZ401_02724_FUKATA_000_020", "hash": "FC42EA6C7D25459B", "target": "Hai già finito? Ottimo!" },
-    { "gameKey": "quest/027/StmBdz401_02724#TEXT_STMBDZ401_02724_FUKATA_000_021", "hash": "2DFC784619920EE4", "target": "Ti chiederai perché quel liquido puzzi tanto. Be', ci ho messo dentro roba dall'odore forte, come interiora di bestie, resina e aglio. Per tenere lontane le bestie è una meraviglia." },
-    { "gameKey": "quest/027/StmBdz401_02724#TEXT_STMBDZ401_02724_FUKATA_000_022", "hash": "15F43482A4C99EF2", "target": "Mi ha insegnato a farlo un compagno della resistenza. Ah, ti conviene lavare i vestiti... vediamo, tre belle lavate <italic(1)>a fondo<italic(0)> dovrebbero bastare." }
+    { "gameKey": "quest/027/StmBdz401_02724#TEXT_STMBDZ401_02724_FUKATA_000_021", "hash": "2DFC784619920EE4", "target": "Ti starai chiedendo perché quel liquido puzzi tanto. Be', è un miscuglio di ingredienti dall'odore micidiale: interiora di animali, resina, aglio e chissà cos'altro. Ma per tenere lontane le bestie è una meraviglia." },
+    { "gameKey": "quest/027/StmBdz401_02724#TEXT_STMBDZ401_02724_FUKATA_000_022", "hash": "15F43482A4C99EF2", "target": "Un compagno della resistenza mi ha insegnato a prepararlo. Ah, e ti conviene dare una bella lavata ai vestiti... vediamo, tre passate <italic(1)>a fondo<italic(0)> dovrebbero bastare." }
   ]
 }

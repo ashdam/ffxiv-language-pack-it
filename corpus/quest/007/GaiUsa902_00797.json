@@ -2,15 +2,15 @@
   "conversation": "quest/007/GaiUsa902_00797",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/007/GaiUsa902_00797#TEXT_GAIUSA902_00797_SEQ_00", "hash": "12258195541F9C79", "target": "Ademar è al buio e ha bisogno dell'aiuto di un avventuriero." },
-    { "gameKey": "quest/007/GaiUsa902_00797#TEXT_GAIUSA902_00797_SEQ_01", "hash": "BE59409E9601549F", "target": "Ademar ha finito l'olio per lanterne e non può più cercare minerali di notte. Procuragli una luce alternativa indebolendo i palloni luminosi e catturandoli nelle sue lampade." },
-    { "gameKey": "quest/007/GaiUsa902_00797#TEXT_GAIUSA902_00797_SEQ_02", "hash": "B19222D47822FAA1", "target": "Hai preparato due lampade con palloni. Consegnale ad Ademar." },
-    { "gameKey": "quest/007/GaiUsa902_00797#TEXT_GAIUSA902_00797_SEQ_03", "hash": "EFC6A40BF4E36BE3", "target": "Ademar ti ringrazia e torna subito a scavare. La vita di un cercatore lascia poco tempo alle chiacchiere." },
+    { "gameKey": "quest/007/GaiUsa902_00797#TEXT_GAIUSA902_00797_SEQ_00", "hash": "12258195541F9C79", "target": "Ademar è rimasto al buio e cerca una mano." },
+    { "gameKey": "quest/007/GaiUsa902_00797#TEXT_GAIUSA902_00797_SEQ_01", "hash": "BE59409E9601549F", "target": "Ademar ha esaurito l'olio per le lanterne e non può continuare a cercare filoni di notte. Procuragli una fonte di luce alternativa indebolendo dei palloni luminosi e intrappolandoli dentro le sue lampade." },
+    { "gameKey": "quest/007/GaiUsa902_00797#TEXT_GAIUSA902_00797_SEQ_02", "hash": "B19222D47822FAA1", "target": "Sei <if(gnum4,riuscita,riuscito)> a confezionare due lampade a pallone. Consegnale ad Ademar." },
+    { "gameKey": "quest/007/GaiUsa902_00797#TEXT_GAIUSA902_00797_SEQ_03", "hash": "EFC6A40BF4E36BE3", "target": "Ademar ti ringrazia e si rituffa subito a scavare: la vita del cercatore lascia ben poco spazio alle chiacchiere." },
     { "gameKey": "quest/007/GaiUsa902_00797#TEXT_GAIUSA902_00797_TODO_00", "hash": "4CE0098DA67E29C2", "target": "Indebolisci e cattura i palloni luminosi con le lampade" },
     { "gameKey": "quest/007/GaiUsa902_00797#TEXT_GAIUSA902_00797_TODO_01", "hash": "0686AC5603340C02", "target": "Consegna le lampade ad Ademar" },
-    { "gameKey": "quest/007/GaiUsa902_00797#TEXT_GAIUSA902_00797_ADEMAR_000_000", "hash": "07B1F2AFE55C4081", "target": "Ti prego, aiutami. Ho finito il combustibile delle lanterne e temo di non poter lavorare <if([gnum11<12],<if([gnum11<4],per tutta la notte,a lungo dopo il tramonto)>,<if([gnum11<17],a lungo dopo il tramonto,per tutta la notte)>)>." },
-    { "gameKey": "quest/007/GaiUsa902_00797#TEXT_GAIUSA902_00797_ADEMAR_000_001", "hash": "E630D441ED4FA1BA", "target": "Non l'ho provato io, ma ho sentito che si fanno lanterne improvvisate sigillando quei palloni volanti in queste lampade. Certo, per farli entrare servirà un po' di persuasione, se capisci cosa intendo." },
-    { "gameKey": "quest/007/GaiUsa902_00797#TEXT_GAIUSA902_00797_ADEMAR_000_020", "hash": "C6EEA05C28D6B2F8", "target": "Hai potuto prepararmi delle lampade?" },
-    { "gameKey": "quest/007/GaiUsa902_00797#TEXT_GAIUSA902_00797_ADEMAR_000_025", "hash": "C98A3A8622D9178D", "target": "Ti manda il cielo. Grazie a te, <if([gnum11<12],<if([gnum11<4],posso tornare a scavare,stanotte scaverò a lungo dopo il tramonto)>,<if([gnum11<17],stanotte scaverò a lungo dopo il tramonto,posso tornare a scavare)>)>. C'è oro su quelle colline, oh oh!♪" }
+    { "gameKey": "quest/007/GaiUsa902_00797#TEXT_GAIUSA902_00797_ADEMAR_000_000", "hash": "07B1F2AFE55C4081", "target": "Ti prego, dammi una mano! Sono rimasto completamente a secco d'olio per le lanterne e temo che non reggerò <if([gnum11<12],<if([gnum11<4],tutta la notte,oltre il tramonto)>,<if([gnum11<17],oltre il tramonto,tutta la notte)>)>." },
+    { "gameKey": "quest/007/GaiUsa902_00797#TEXT_GAIUSA902_00797_ADEMAR_000_001", "hash": "E630D441ED4FA1BA", "target": "Non l'ho mai provato di persona, ma ho sentito dire che si possono ricavare lanterne di fortuna chiudendo quei palloni volanti dentro queste lampade. Certo, per convincerli a entrarci servirà un po' di persuasione, se capisci cosa intendo." },
+    { "gameKey": "quest/007/GaiUsa902_00797#TEXT_GAIUSA902_00797_ADEMAR_000_020", "hash": "C6EEA05C28D6B2F8", "target": "Allora, sei <if(gnum4,riuscita,riuscito)> a prepararmi qualche lampada?" },
+    { "gameKey": "quest/007/GaiUsa902_00797#TEXT_GAIUSA902_00797_ADEMAR_000_025", "hash": "C98A3A8622D9178D", "target": "Mi hai salvato! Grazie a te, <if([gnum11<12],<if([gnum11<4],posso rimettermi a scavare,stanotte scaverò ben oltre il tramonto)>,<if([gnum11<17],stanotte scaverò ben oltre il tramonto,posso rimettermi a scavare)>)>. C'è oro tra quelle colline, oh-issà!♪" }
   ]
 }

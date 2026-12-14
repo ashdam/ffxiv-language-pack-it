@@ -2,17 +2,17 @@
   "conversation": "quest/019/HeaVnz804_01934",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_SEQ_00", "hash": "E6DD06648EDA49AB", "target": "Feltsmox ha l'aria esasperata mentre scruta il fiume." },
-    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_SEQ_01", "hash": "36BC5B39BFDA4E9D", "target": "Feltsmox continua a pescare senza fortuna. Gli occhi di gnu che le hai procurato sono un'ottima esca e dovrebbero attirare pesci da malmi di distanza, eppure non ha avuto neanche un'abboccata. Sembra che a spaventare i pesci siano le damigelle che si aggirano lungo la riva. Sconfiggine cinque perché i pesci possano tornare tranquilli." },
-    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_SEQ_02", "hash": "300429FEF5B8C82C", "target": "Dopo che hai abbattuto alcune damigelle, le loro ali non ronzano più. Forse questa beata quiete attirerà i pesci, stanchi del baccano di dove si trovano adesso. Torna da Feltsmox a dirle che può smettere di gettare l'esca in acque vuote." },
-    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_SEQ_03", "hash": "E259CC35E39EAB0C", "target": "Feltsmox ti ringrazia, ma anche senza le damigelle non pesca nulla. Non vuole arrendersi e decide di ripensare da capo il suo piano." },
-    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_TODO_00", "hash": "3BE045DFEA138BDF", "target": "Sconfiggi delle damigelle." },
-    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_TODO_01", "hash": "DEC43F22DE11A256", "target": "Riferisci a Feltsmox." },
-    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_FELTSMOX_000_000", "hash": "9B93A9693236D74B", "target": "Pshhh... Shkohhh...<br>Feltsmox non pesca ancora niente! Esca è buona... Qualcosa deve spaventare i pesci." },
-    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_FELTSMOX_000_001", "hash": "6DB9B45ACBFC5012", "target": "Damigelle! Il ronzio delle ali deve far scappare i pesci!" },
-    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_FELTSMOX_000_002", "hash": "C5E8B29B5CBBA69E", "target": "Per favore, <if(gnum4,Nongobba,Nongobbo)>, togli di mezzo queste bestiacce! Abbatti cinque damigelle qui vicino, così Feltsmox pesca in pace!" },
+    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_SEQ_00", "hash": "E6DD06648EDA49AB", "target": "Feltsmox fissa il fiume con aria frustrata." },
+    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_SEQ_01", "hash": "36BC5B39BFDA4E9D", "target": "Feltsmox continua a non avere successo nella pesca. Gli occhi di gnu che le hai procurato sono un'esca eccellente e dovrebbero richiamare pesci da malmi intorno, ma non ha visto neppure un'abboccata. A quanto pare, sono le damigelle che volteggiano lungo la riva a spaventare i pesci del fiume: abbattine cinque affinché tornino senza paura." },
+    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_SEQ_02", "hash": "300429FEF5B8C82C", "target": "Abbattute diverse damigelle, il ronzio incessante delle loro ali non riempie più l'aria. Con un po' di fortuna, questa beata quiete attirerà pesci desiderosi di fuggire dal frastuono di altrove. Torna da Feltsmox per annunciarle che non sta più pescando in acque deserte." },
+    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_SEQ_03", "hash": "E259CC35E39EAB0C", "target": "Pur apprezzando i tuoi sforzi, anche senza le damigelle tra i piedi Feltsmox continua a restare a mani vuote. Decisa a non darsi per vinta, sceglie di ripensare da zero la propria strategia." },
+    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_TODO_00", "hash": "3BE045DFEA138BDF", "target": "Sconfiggi delle damigelle" },
+    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_TODO_01", "hash": "DEC43F22DE11A256", "target": "Riferisci a Feltsmox" },
+    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_FELTSMOX_000_000", "hash": "9B93A9693236D74B", "target": "Pshhh... Shkohhh...<br>Feltsmox non prende ancora niente! Esca non ha problemi... Qualcosa di sicuro spaventa i pesci." },
+    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_FELTSMOX_000_001", "hash": "6DB9B45ACBFC5012", "target": "Damigelle! Il ronzio d'ali fa scappare via i pesci!" },
+    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_FELTSMOX_000_002", "hash": "C5E8B29B5CBBA69E", "target": "Ti prego, <if(gnum4,Nongobba,Nongobbo)>, elimina queste bestiacce rumorose! Abbatti cinque damigelle qui vicino, così Feltsmox pesca in pace!" },
     { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_FELTSMOX_000_010", "hash": "B6E13B9203D14B71", "target": "Feltsmox non pesca ancora niente! Le damigelle fanno scappare i pesci. Abbattine cinque, per favore." },
     { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_FELTSMOX_000_020", "hash": "29B7F826F9B657A0", "target": "Pshhh... Shkohhh...<br>Hai già abbattuto le damigelle? Grazie, ma Feltsmox non pesca ancora niente!" },
-    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_FELTSMOX_000_021", "hash": "C5B14EEE89C5DA55", "target": "Colpa dell'esca? O del pescaposto? Feltsmox deve rifare il pescapiano..." }
+    { "gameKey": "quest/019/HeaVnz804_01934#TEXT_HEAVNZ804_01934_FELTSMOX_000_021", "hash": "C5B14EEE89C5DA55", "target": "Colpa dell'esca? O del pescaposto? Feltsmox deve rivedere il pescapiano..." }
   ]
 }

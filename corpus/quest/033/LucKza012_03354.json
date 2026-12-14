@@ -22,11 +22,11 @@
     { "gameKey": "quest/033/LucKza012_03354#TEXT_LUCKZA012_03354_PHARMACIST03354_000_022", "hash": "656EA1DDF4E0C1A4", "target": "Hai raccolto davvero la corteccia!? Ma... che cos'hai da guadagnarci? In questo postaccio la gentilezza non paga mica!" },
     { "gameKey": "quest/033/LucKza012_03354#TEXT_LUCKZA012_03354_PHARMACIST03354_000_023", "hash": "75F8B40A44A4C73A", "target": "\\<sigh> Di gente come te se ne trova poca...<br>Mi sa che mi tocca preparare la medicina che ho promesso." },
     { "gameKey": "quest/033/LucKza012_03354#TEXT_LUCKZA012_03354_PHARMACIST03354_000_024", "hash": "4A52545741D2BA71", "target": "Ho mescolato erbe e polveri alla corteccia che hai portato. Qualche granulo al giorno dovrebbe calmare presto il mal di pancia del bambino." },
-    { "gameKey": "quest/033/LucKza012_03354#TEXT_LUCKZA012_03354_PHARMACIST03354_000_025", "hash": "748CA202CFB14749", "target": "Non preoccuparti del pagamento. Dopotutto, il grosso del lavoro l'hai fatto tu." },
+    { "gameKey": "quest/033/LucKza012_03354#TEXT_LUCKZA012_03354_PHARMACIST03354_000_025", "hash": "748CA202CFB14749", "target": "Lascia perdere il compenso. Dopotutto, la sfacchinata l'hai fatta quasi tutta tu." },
     { "gameKey": "quest/033/LucKza012_03354#TEXT_LUCKZA012_03354_PHARMACIST03354_000_026", "hash": "75CD042798D6AFF4", "target": "Sai, speravo che l'arte di guarire mi valesse una vita a Eulmore, ma... forse il mio posto è qui, tra i poveri e i disperati. Aiutare per il gusto di farlo. Sentirsi utili. Sì, non è affatto male..." },
-    { "gameKey": "quest/033/LucKza012_03354#TEXT_LUCKZA012_03354_POORGIRKL03354_000_030", "hash": "091A7743F3B072DA", "target": "Sei <if(gnum4,andata,andato)> a parlare con il preparatore di pozioni...?" },
+    { "gameKey": "quest/033/LucKza012_03354#TEXT_LUCKZA012_03354_POORGIRKL03354_000_030", "hash": "091A7743F3B072DA", "target": "Allora, hai parlato con il preparatore di pozioni...?" },
     { "gameKey": "quest/033/LucKza012_03354#TEXT_LUCKZA012_03354_POORGIRKL03354_000_031", "hash": "0F81B89261FC2590", "target": "...Per mio fratello!? Oh, grazie, <if(gnum4,signora,signore)>! Gli hai salvato la vita!" },
-    { "gameKey": "quest/033/LucKza012_03354#TEXT_LUCKZA012_03354_POORGIRKL03354_000_032", "hash": "D8974C4B0C251D8F", "target": "Dovremo pagarti, vero? Ehm, non so se noi..." },
+    { "gameKey": "quest/033/LucKza012_03354#TEXT_LUCKZA012_03354_POORGIRKL03354_000_032", "hash": "D8974C4B0C251D8F", "target": "Vorrai dei soldi, vero? Ehm, non so se abbiamo..." },
     { "gameKey": "quest/033/LucKza012_03354#TEXT_LUCKZA012_03354_POORGIRKL03354_000_033", "hash": "5A026E1937964296", "target": "...Come sarebbe, «niente»? Allora prendi almeno questi. Li ho raccolti io! Grazie ancora!" }
   ]
 }

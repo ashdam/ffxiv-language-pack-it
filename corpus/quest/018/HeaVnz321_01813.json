@@ -3,15 +3,15 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/018/HeaVnz321_01813#TEXT_HEAVNZ321_01813_SEQ_00", "hash": "FBCBD9BA00F967E7", "target": "Ess Khas sembra molto turbato da qualcosa." },
-    { "gameKey": "quest/018/HeaVnz321_01813#TEXT_HEAVNZ321_01813_SEQ_01", "hash": "547E9EF799402CC9", "target": "La caverna di Lutto, luogo di sepoltura dei draghi, è invasa da bestie che profanano le sue sale sacre. Ess Khas ti chiede di abbatterne cinque fra i tirannosauri, gli uropigi e le syrictae che vi scorrazzano." },
-    { "gameKey": "quest/018/HeaVnz321_01813#TEXT_HEAVNZ321_01813_SEQ_02", "hash": "A99352427B4FECF8", "target": "Uccidi le bestie che imperversano nella caverna. Torna ad Anyx Trino e parla con Ess Khas." },
-    { "gameKey": "quest/018/HeaVnz321_01813#TEXT_HEAVNZ321_01813_SEQ_03", "hash": "DC3FF87CA7DE26B9", "target": "Ess Khas è felice che nelle sale di Lutto torni la pace, anche solo per poco. I draghi minori si radunano per la guerra, ti racconta, e attirano nella caverna bestie d'ogni sorta. Solo creature spregevoli profanerebbero un luogo simile. Ti ringrazia per averlo liberato dagli intrusi." },
-    { "gameKey": "quest/018/HeaVnz321_01813#TEXT_HEAVNZ321_01813_TODO_00", "hash": "4D08AA140A43A8FF", "target": "Sconfiggi i nemici nella caverna di Lutto." },
-    {"gameKey": "quest/018/HeaVnz321_01813#TEXT_HEAVNZ321_01813_TODO_01", "hash": "E4F54B280EC86353", "target": "Riferisci a Ess Khas."},
-    { "gameKey": "quest/018/HeaVnz321_01813#TEXT_HEAVNZ321_01813_ESSKHAS_000_000", "hash": "988CB90B720BA74B", "target": "La caverna di Lutto, luogo di riposo dei draghi, è profanata da bestie immonde. Vanno eliminate." },
-    { "gameKey": "quest/018/HeaVnz321_01813#TEXT_HEAVNZ321_01813_ESSKHAS_000_001", "hash": "C2982ADD4B03A276", "target": "Tirannosauri, uropigi, syrictae. Non importa quali. Abbattine cinque per sfoltirne il numero." },
-    { "gameKey": "quest/018/HeaVnz321_01813#TEXT_HEAVNZ321_01813_ESSKHAS_000_010", "hash": "3699319662C4BF88", "target": "Le bestie che profanano la caverna di Lutto devono sparire. Non importa quali: abbattine cinque." },
-    { "gameKey": "quest/018/HeaVnz321_01813#TEXT_HEAVNZ321_01813_ESSKHAS_000_020", "hash": "B475FEEB57473741", "target": "Ti ringrazio. I parassiti hanno cominciato a radunarsi. Vogliono rispondere alla chiamata alla guerra." },
-    { "gameKey": "quest/018/HeaVnz321_01813#TEXT_HEAVNZ321_01813_ESSKHAS_000_021", "hash": "EA133ABAEC47F618", "target": "Ma a Lutto riposano i nostri morti. Non possiamo permettere che profanino quelle sale sacre." }
+    { "gameKey": "quest/018/HeaVnz321_01813#TEXT_HEAVNZ321_01813_SEQ_01", "hash": "547E9EF799402CC9", "target": "Lutto, il luogo scelto dai draghi per la sepoltura, è infestato da belve indegne di calcarne le sale sacre. Ess Khas ti chiede di abbattere cinque animali qualunque tra tirannosauri, uropigi e syrictae che vi imperversano per ridurne il numero." },
+    { "gameKey": "quest/018/HeaVnz321_01813#TEXT_HEAVNZ321_01813_SEQ_02", "hash": "A99352427B4FECF8", "target": "Abbatti le belve che scorrazzano nella caverna. Torna ad Anyx Trino e parla con Ess Khas." },
+    { "gameKey": "quest/018/HeaVnz321_01813#TEXT_HEAVNZ321_01813_SEQ_03", "hash": "DC3FF87CA7DE26B9", "target": "Parli con Ess Khas, il cui cuore si gonfia di gioia al pensiero che le sale di Lutto conoscano un po' di pace, anche se breve. I draghi minori si stanno radunando per la guerra, racconta, attirando ogni sorta di creatura nella caverna. Solo bestie davvero spregevoli profanerebbero un simile luogo, e ti ringrazia per aver ripulito l'antro dagli intrusi." },
+    { "gameKey": "quest/018/HeaVnz321_01813#TEXT_HEAVNZ321_01813_TODO_00", "hash": "4D08AA140A43A8FF", "target": "Sconfiggi i nemici a Lutto" },
+    { "gameKey": "quest/018/HeaVnz321_01813#TEXT_HEAVNZ321_01813_TODO_01", "hash": "E4F54B280EC86353", "target": "Riferisci a Ess Khas" },
+    { "gameKey": "quest/018/HeaVnz321_01813#TEXT_HEAVNZ321_01813_ESSKHAS_000_000", "hash": "988CB90B720BA74B", "target": "Lutto, l'ultima dimora dei draghi, è insudiciata da bestie immonde. Vanno spazzate via." },
+    { "gameKey": "quest/018/HeaVnz321_01813#TEXT_HEAVNZ321_01813_ESSKHAS_000_001", "hash": "C2982ADD4B03A276", "target": "Tirannosauri, uropigi, syrictae, non importa quali. Abbattine cinque e sfoltisci quelle orde." },
+    { "gameKey": "quest/018/HeaVnz321_01813#TEXT_HEAVNZ321_01813_ESSKHAS_000_010", "hash": "3699319662C4BF88", "target": "Bisogna cacciare i parassiti che profanano Lutto. Abbatti cinque di quelle bestie, non importa quali." },
+    { "gameKey": "quest/018/HeaVnz321_01813#TEXT_HEAVNZ321_01813_ESSKHAS_000_020", "hash": "B475FEEB57473741", "target": "Ti ringrazio per il tuo operato. Quelle creature hanno iniziato a radunarsi, attratte dai richiami alla guerra." },
+    { "gameKey": "quest/018/HeaVnz321_01813#TEXT_HEAVNZ321_01813_ESSKHAS_000_021", "hash": "EA133ABAEC47F618", "target": "Ma Lutto è un luogo di riposo. Non possiamo permettere che insudicino quelle sale sacre." }
   ]
 }

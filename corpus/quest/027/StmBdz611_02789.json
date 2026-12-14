@@ -2,17 +2,17 @@
   "conversation": "quest/027/StmBdz611_02789",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_SEQ_00", "hash": "E200EC77ACFAC3E1", "target": "Agujam teme ciò che si annida sotto la sabbia." },
-    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_TODO_00", "hash": "61DF693677CBF920", "target": "Sconfiggi tutti gli acari feroci che compaiono nella zona rocciosa a ovest" },
+    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_SEQ_00", "hash": "E200EC77ACFAC3E1", "target": "Agujam è inquieto per ciò che s'annida sotto le sabbie." },
+    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_TODO_00", "hash": "61DF693677CBF920", "target": "Abbatti gli acari feroci che sbucano nell'area rocciosa a ovest" },
     { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_TODO_01", "hash": "42BCB9AE9D3E710F", "target": "Fai rapporto ad Agujam" },
-    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_000", "hash": "1FEDCAF463206A4A", "target": "Queste luride creature non riposano mai!?" },
-    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_001", "hash": "F6628F834DAE0BD8", "target": "Ah, tu, <if(gnum4,avventuriera,avventuriero)>. Se accetti, vorrei il tuo aiuto per una faccenda." },
-    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_002", "hash": "4B82BC80F39522F8", "target": "Ultimamente ho visto in zona più acari feroci del solito. Spuntano sempre dopo le tempeste di sabbia. Sarebbe un conto se combattessero lealmente. Invece se ne stanno nascosti sotto la sabbia e aspettano che tu abbassi la guardia." },
-    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_003", "hash": "DCA628A146C00E7F", "target": "Abbatti tutti quelli che trovi nella zona rocciosa a ovest e farò in modo che tu riceva una ricompensa adeguata. Hai la mia parola." },
-    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_004", "hash": "3C278A0E2DBAE391", "target": "Abbatti tutti quelli che trovi nella zona rocciosa a ovest e farò in modo che tu riceva una ricompensa adeguata. Hai la mia parola." },
-    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_010", "hash": "64D6D777A8173D48", "target": "Le bestie sono state abbattute? Ti ringrazio." },
-    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_011", "hash": "EB2C0CE63F4A305F", "target": "Se gli acari feroci se la prendessero solo con noi guerrieri, sarebbe un altro discorso. Ma assalgono chiunque, donne o bambini che siano." },
-    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_012", "hash": "44DDB1361B2B3275", "target": "Non lo tollererò. Non dobbiamo fermarci finché non saranno stati eliminati dalla zona." },
-    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_013", "hash": "00FD1C0CD15F87E0", "target": "Grazie per avermi aiutato a eliminare i primi. Al resto penseremo noi." }
+    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_000", "hash": "1FEDCAF463206A4A", "target": "Queste bestiacce schifose non si danno mai pace?!" },
+    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_001", "hash": "F6628F834DAE0BD8", "target": "Ah, ehi tu, <if(gnum4,avventuriera,avventuriero)>. Se ti va, avrei bisogno d'una mano per una faccenda." },
+    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_002", "hash": "4B82BC80F39522F8", "target": "Ultimamente bazzicano da queste parti moltissimi acari feroci, molti più del solito: spuntano sempre dopo le tempeste di sabbia. Poco male se affrontassero uno scontro leale, invece si rintanano sotto la sabbia in attesa che tu abbassi la guardia!" },
+    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_003", "hash": "DCA628A146C00E7F", "target": "Sbarazzati di tutti quelli che spuntano nella zona rocciosa a ovest e ti farò avere una ricompensa adeguata, hai la mia parola." },
+    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_004", "hash": "3C278A0E2DBAE391", "target": "Abbatti tutti gli acari nella zona rocciosa a ovest e ti ricompenserò come meriti, parola mia." },
+    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_010", "hash": "64D6D777A8173D48", "target": "Le bestie sono andate? Hai tutta la mia gratitudine." },
+    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_011", "hash": "EB2C0CE63F4A305F", "target": "Se gli acari feroci aggredissero soltanto noi guerrieri sarebbe sopportabile, ma non guardano in faccia a nessuno: donne, bambini, per loro non fa alcuna differenza." },
+    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_012", "hash": "44DDB1361B2B3275", "target": "Non posso tollerarlo: non avremo posa finché non li avremo estirpati dalla zona." },
+    { "gameKey": "quest/027/StmBdz611_02789#TEXT_STMBDZ611_02789_AGUJAM_000_013", "hash": "00FD1C0CD15F87E0", "target": "Grazie per avermi aiutato a togliere di mezzo i primi esemplari: al resto penseremo noi." }
   ]
 }

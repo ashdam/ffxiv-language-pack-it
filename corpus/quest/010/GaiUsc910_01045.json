@@ -3,17 +3,17 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_SEQ_00", "hash": "09DBDF3EFA4183C4", "target": "Memezofu ha di nuovo un disperato bisogno di reagenti." },
-    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_SEQ_01", "hash": "DC6AFFA866D7039F", "target": "Memezofu ha bisogno di due cornee di ahriman per continuare a preparare medicinali. Sconfiggi gli ahriman per procurare il reagente." },
+    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_SEQ_01", "hash": "DC6AFFA866D7039F", "target": "Memezofu ha bisogno di due cornee di ahriman per continuare a preparare medicinali. Abbatti gli ahriman per procurargli il reagente." },
     { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_SEQ_02", "hash": "03FF8A5685A818EB", "target": "Ora hai due cornee di ahriman. Consegnale a Memezofu." },
-    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_SEQ_03", "hash": "04E510FBB5F3B143", "target": "Memezofu osserva che basta poco reagente per curare tante ferite, ma l'alchimista sa bene che un'onza di prevenzione vale una ponza di cura." },
+    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_SEQ_03", "hash": "04E510FBB5F3B143", "target": "Memezofu nota che basta una piccola dose di reagente per curare moltissime ferite, ma l'alchimista sa bene che un'onza di prevenzione vale una ponza di cura." },
     { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_TODO_00", "hash": "558EBD72050E765A", "target": "Sconfiggi ahriman e ottieni le loro cornee" },
     { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_TODO_01", "hash": "5BB987C2600F7CAB", "target": "Consegna le cornee di ahriman a Memezofu" },
-    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_MEMEZOFU_000_000", "hash": "7B4D115383E83067", "target": "Mi dispiace chiedere altro a chi ha già fatto tanto, ma raramente incontro <if(gnum4,un'avventuriera tanto affidabile,un avventuriero tanto affidabile)>." },
-    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_MEMEZOFU_000_001", "hash": "AA9B81AC558EC01A", "target": "Qui al fronte i venti del cambiamento soffiano senza sosta, alimentando le fiamme della guerra che consumano sempre più in fretta le mie scorte di reagenti." },
-    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_MEMEZOFU_000_002", "hash": "83741E54156434C3", "target": "In particolare, al momento ho un bisogno urgente di cornee di ahriman e temo di non avere nessun altro a cui chiederle. Potrei disturbarvi per procurarmele?" },
+    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_MEMEZOFU_000_000", "hash": "7B4D115383E83067", "target": "Mi pesa chiedere ancora a chi si è già speso tanto, ma di rado capita di incontrare <if(gnum4,un'avventuriera,un avventuriero)> tanto affidabile." },
+    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_MEMEZOFU_000_001", "hash": "AA9B81AC558EC01A", "target": "Qui al fronte i venti del mutamento soffiano senza tregua e attizzano le fiamme della guerra, divorando sempre più in fretta le mie scorte di reagenti." },
+    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_MEMEZOFU_000_002", "hash": "83741E54156434C3", "target": "In particolare ora mi servono d'urgenza delle cornee di ahriman, e non ho nessun altro cui rivolgermi. Potrei chiedervi il disturbo di procurarmele?" },
     { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_DUMMY_000_000", "hash": "3605E201301ECBF2", "target": "Sconfiggi due ahriman e ottieni due cornee di ahriman." },
-    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_MEMEZOFU_000_010", "hash": "FE637368E7873155", "target": "Magnifico! Proprio il reagente che avevo chiesto. L'aspetto è tutt'altro che appetitoso, lo ammetto, ma fidatevi: l'efficacia medicinale lo compensa ampiamente." },
-    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_MEMEZOFU_000_020", "hash": "5634FF16937018C4", "target": "Questo piccolo campione basterà a sintetizzare una buona quantità di coagulante, che serve a fermare le emorragie." },
-    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_MEMEZOFU_000_021", "hash": "6BEF4324D35309A6", "target": "Non posso che sperare che il sangue smetta di scorrere prima che l'unguento finisca." }
+    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_MEMEZOFU_000_010", "hash": "FE637368E7873155", "target": "Magnifico! Esattamente il reagente che cercavo. L'aspetto è tutt'altro che invitante, lo riconosco, ma fidatevi: l'efficacia terapeutica ripaga ampiamente." },
+    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_MEMEZOFU_000_020", "hash": "5634FF16937018C4", "target": "Questo modesto campione basterà a sintetizzare un'ottima scorta di coagulante, indispensabile per frenare le emorragie." },
+    { "gameKey": "quest/010/GaiUsc910_01045#TEXT_GAIUSC910_01045_MEMEZOFU_000_021", "hash": "6BEF4324D35309A6", "target": "Non resta che sperare che finisca prima lo spargimento di sangue delle nostre riserve di unguento." }
   ]
 }

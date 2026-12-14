@@ -6,12 +6,12 @@
     { "gameKey": "quest/034/LucKzg001_03486#TEXT_LUCKZG001_03486_TODO_00", "hash": "301DA67987F71DD5", "target": "Parla con Ghil Gil" },
     { "gameKey": "quest/034/LucKzg001_03486#TEXT_LUCKZG001_03486_TODO_01", "hash": "EB64E22A8F8302A0", "target": "Abbatti le iguane ambrate e raccogline la carne" },
     { "gameKey": "quest/034/LucKzg001_03486#TEXT_LUCKZG001_03486_TODO_02", "hash": "0E33F3A1CF7C40AD", "target": "Consegna i pezzi di carne di iguana ambrata a Ghil Gil" },
-    { "gameKey": "quest/034/LucKzg001_03486#TEXT_LUCKZG001_03486_TODO_03", "hash": "05D7DCFEDB095B14", "target": "Porta un sacchetto di repellente per iguane al mercante impolverato" },
+    { "gameKey": "quest/034/LucKzg001_03486#TEXT_LUCKZG001_03486_TODO_03", "hash": "05D7DCFEDB095B14", "target": "Consegna il sacchetto di repellente per iguane al mercante impolverato" },
     { "gameKey": "quest/034/LucKzg001_03486#TEXT_LUCKZG001_03486_MERCHANT03486_000_000", "hash": "86E7177FD10466D3", "target": "Ehi, potresti darmi una mano?" },
     { "gameKey": "quest/034/LucKzg001_03486#TEXT_LUCKZG001_03486_MERCHANT03486_000_001", "hash": "CDA2AE608C3A0DED", "target": "Il mio chocobo e io trasportiamo merci dal Crystarium. Lungo il tragitto ci siamo fermati ad attingere acqua a un pozzo." },
     { "gameKey": "quest/034/LucKzg001_03486#TEXT_LUCKZG001_03486_MERCHANT03486_000_002", "hash": "EB1C0344078FDCD1", "target": "Purtroppo ad alcuni abitanti non è piaciuto vederci lì. Ci hanno tirato addosso manciate di polvere dall'odore strano e siamo dovuti scappare! Una cosa tremenda, ti dico." },
     { "gameKey": "quest/034/LucKzg001_03486#TEXT_LUCKZG001_03486_MERCHANT03486_000_003", "hash": "19779D7F697F4481", "target": "E il peggio è che non ho neppure fatto in tempo a prendere l'acqua! Se non riempio questi otri, mi sa che dovremo tornare indietro." },
-    { "gameKey": "quest/034/LucKzg001_03486#TEXT_LUCKZG001_03486_MERCHANT03486_000_004", "hash": "F4BB416DD0CF3F56", "target": "Ho fatto in tempo a sentire il nome di uno dei Mord che ci correvano dietro. Lo chiamavano Ghil Gil. Potresti parlargli e scoprire cos'ha fatto infuriare lui e gli altri?" },
+    { "gameKey": "quest/034/LucKzg001_03486#TEXT_LUCKZG001_03486_MERCHANT03486_000_004", "hash": "F4BB416DD0CF3F56", "target": "Ho fatto in tempo a sentire il nome di uno dei Mord che ci inseguivano: lo chiamavano Ghil Gil. Potresti scambiare due parole con lui e scoprire perché se la sono presa tanto?" },
     { "gameKey": "quest/034/LucKzg001_03486#TEXT_LUCKZG001_03486_MERCHANT03486_000_010", "hash": "886EF5A1B6CA4BFA", "target": "Si chiamava proprio Ghil Gil, sì. Ho sentito gli altri chiamarlo mentre ci mandavano via." },
     { "gameKey": "quest/034/LucKzg001_03486#TEXT_LUCKZG001_03486_GHILGIL_000_020", "hash": "D6DA14E4470EAD9C", "target": "Sì, li abbiamo cacciati! Avevano due iguane ambrate alle calcagna!" },
     { "gameKey": "quest/034/LucKzg001_03486#TEXT_LUCKZG001_03486_GHILGIL_000_021", "hash": "17BD8A8CC8A7C0DA", "target": "Pericolosissime, quelle! Non possiamo lasciare che la gente se le porti dietro fin dentro il villaggio." },
@@ -26,7 +26,7 @@
     { "gameKey": "quest/034/LucKzg001_03486#TEXT_LUCKZG001_03486_GHILGIL_000_050", "hash": "3EEE1F45AD40009B", "target": "Niente dice «state alla larga dal villaggio, brutte iguane» meglio della puzza dei loro parenti morti! Eh eh!" },
     { "gameKey": "quest/034/LucKzg001_03486#TEXT_LUCKZG001_03486_MERCHANT03486_000_060", "hash": "29A4AEC11349237D", "target": "Mh? Cos'è?" },
     { "gameKey": "quest/034/LucKzg001_03486#TEXT_LUCKZG001_03486_MERCHANT03486_000_061", "hash": "609FF143A69210B0", "target": "Capisco... Quindi ci lasciano entrare, a patto che ci cospargiamo di questa polvere?" },
-    { "gameKey": "quest/034/LucKzg001_03486#TEXT_LUCKZG001_03486_MERCHANT03486_000_062", "hash": "18E8AC600063DAC0", "target": "Ha senso, sì. Anzi, direi che dobbiamo delle scuse a Ghil Gil e agli altri. Userò il loro pozzo più volentieri dopo che avremo chiarito l'equivoco." },
+    { "gameKey": "quest/034/LucKzg001_03486#TEXT_LUCKZG001_03486_MERCHANT03486_000_062", "hash": "18E8AC600063DAC0", "target": "Ha senso, sì. Anzi, temo che dobbiamo delle scuse a Ghil Gil e agli altri. Mi sentirò molto più tranquillo ad attingere al loro pozzo una volta che avremo chiarito l'equivoco." },
     { "gameKey": "quest/034/LucKzg001_03486#TEXT_LUCKZG001_03486_MERCHANT03486_000_063", "hash": "6174D2D6BF87B21A", "target": "Senza di te, saremmo tornati a mani vuote o saremmo morti di sete nel deserto, sempre che quelle orribili iguane non ci avessero prima divorati. Mille grazie!" }
   ]
 }

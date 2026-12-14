@@ -2,18 +2,18 @@
   "conversation": "quest/017/HeaVnz215_01784",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_SEQ_00", "hash": "CF7A8E1D68E35081", "target": "Con le lacrime agli occhi, la cacciatrice fissa il bacino." },
-    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_SEQ_01", "hash": "0ECD19BBB2AFBE0A", "target": "Una cacciatrice agitata ti chiede di ripescare il suo arco preferito, che le è caduto nei Cento Travagli. La corrente non dovrebbe averlo portato lontano. Bagnati i piedi e comincia a cercare." },
-    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_SEQ_02", "hash": "8078619CB13BA58C", "target": "Trovi l'arco smarrito più a valle. Riportalo alla cacciatrice perché possa difendersi." },
-    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_SEQ_03", "hash": "893D505A0AA4B3C6", "target": "La cacciatrice salta di gioia quando le restituisci l'arco. Purtroppo la corda è rovinata e non può più usarlo. Se lo farà riparare a Codapiuma." },
-    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_TODO_00", "hash": "893A8EE9947A9BEB", "target": "Recupera l'arco smarrito." },
-    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_TODO_01", "hash": "9D1C9F09C38EB606", "target": "Consegna l'arco alla cacciatrice." },
-    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_BAREHANDSHUNTER01784_000_000", "hash": "C9AC21C9F123303B", "target": "...Ah! Non spuntarmi alle spalle così! Scusa... Da quando un bandersnatch si è messo a ululare e mi ha fatto cadere il mio arco preferito nel fiume, salto al minimo rumore." },
-    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_BAREHANDSHUNTER01784_000_001", "hash": "B2EC3D3870432436", "target": "Vorrei andare a recuperare l'arco, ma non oso avventurarmi nella foresta disarmata. Ci sono così tante creature pericolose... Tu sembri in gamba. Potresti cercare l'arma al mio posto?" },
-    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_BAREHANDSHUNTER01784_000_002", "hash": "99C9CA503ADE9531", "target": "Con un po' di fortuna la corrente l'avrà portato solo un po' più a valle. Magari ti bagnerai, ma te ne sarei davvero grata se riuscissi a recuperarlo." },
-    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_BAREHANDSHUNTER01784_000_010", "hash": "36BF98AF438514C4", "target": "Dev'essere qui da qualche parte... Gli archi non spariscono nel nulla! La corrente non può averlo portato tanto lontano. Conto su di te!" },
-    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_BAREHANDSHUNTER01784_000_020", "hash": "E6F900C1F6877871", "target": "Dev'essere qui in giro, da qualche parte... Io ti aspetto qui!" },
+    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_SEQ_00", "hash": "CF7A8E1D68E35081", "target": "Con le lacrime agli occhi, la cacciatrice fissa le acque del bacino." },
+    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_SEQ_01", "hash": "0ECD19BBB2AFBE0A", "target": "Una cacciatrice spaventata ti prega di recuperare il suo arco preferito, caduto nei Cento Travagli. Non può essere andato lontano: bagnati i piedi e cerca lungo il fiume." },
+    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_SEQ_02", "hash": "8078619CB13BA58C", "target": "Trovi l'arco smarrito più a valle. Riportalo alla cacciatrice in ansia perché possa tornare a difendersi." },
+    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_SEQ_03", "hash": "893D505A0AA4B3C6", "target": "Restituisci l'arco alla cacciatrice, che esulta felice. Purtroppo però la corda è danneggiata e le toccherà rientrare a Codapiuma per farla riparare." },
+    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_TODO_00", "hash": "893A8EE9947A9BEB", "target": "Recupera l'arco smarrito" },
+    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_TODO_01", "hash": "9D1C9F09C38EB606", "target": "Consegna l'arco alla cacciatrice" },
+    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_BAREHANDSHUNTER01784_000_000", "hash": "C9AC21C9F123303B", "target": "...Gah! Non spuntarmi così alle spalle! Scusa... Da quando l'ululato di un bandersnatch mi ha fatto prendere un colpo e mi è caduto nel fiume il mio arco preferito, sobbalzo a ogni rumore." },
+    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_BAREHANDSHUNTER01784_000_001", "hash": "B2EC3D3870432436", "target": "Vorrei andarmelo a ripescare da me, ma non me la sento di girare disarmata là fuori con tutte quelle bestie feroci... Tu però sembri capace: ti andrebbe di cercarlo al posto mio?" },
+    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_BAREHANDSHUNTER01784_000_002", "hash": "99C9CA503ADE9531", "target": "Con un po' di fortuna la corrente l'avrà trascinato appena più a valle. Magari ti bagnerai i piedi, ma te ne sarei davvero grata se lo riportassi." },
+    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_BAREHANDSHUNTER01784_000_010", "hash": "36BF98AF438514C4", "target": "Dev'essere qui intorno, gli archi mica svaniscono nel nulla! Non può essere finito troppo a valle: conto su di te!" },
+    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_BAREHANDSHUNTER01784_000_020", "hash": "E6F900C1F6877871", "target": "L'arco dev'essere qui da qualche parte... Ti aspetto qui!" },
     { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_BAREHANDSHUNTER01784_000_021", "hash": "8DF21BCE01CC2866", "target": "\\<gasp> Hai trovato il mio arco! Oh, grazie infinite! Ora posso finalmente tornare a caccia!" },
-    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_BAREHANDSHUNTER01784_000_022", "hash": "2DA44D5B1690788A", "target": "Oh no, la corda è rovinata... Dovrò portarlo da chi fa gli archi a Codapiuma." }
+    { "gameKey": "quest/017/HeaVnz215_01784#TEXT_HEAVNZ215_01784_BAREHANDSHUNTER01784_000_022", "hash": "2DA44D5B1690788A", "target": "Oh no, la corda è rovinata... Toccherà portarlo dal fabbricante d'archi a Codapiuma." }
   ]
 }
