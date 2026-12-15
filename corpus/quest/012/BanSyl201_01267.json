@@ -3,16 +3,16 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/012/BanSyl201_01267#TEXT_BANSYL201_01267_SEQ_00", "hash": "3BC45910258E6F8D", "target": "Una nuova minaccia al suo popolo preoccupa Ponnixia." },
-    { "gameKey": "quest/012/BanSyl201_01267#TEXT_BANSYL201_01267_SEQ_01", "hash": "BC1B98A4E07314F5", "target": "Le silfidi asservite sono tornate a combinare guai. Addestrano gli animali del bosco ad assalire le loro pacifiche simili. Va' nelle Terre delle Silfidi, abbatti i due condor e sconfiggi le silfidi che li hanno addestrati a uccidere." },
+    { "gameKey": "quest/012/BanSyl201_01267#TEXT_BANSYL201_01267_SEQ_01", "hash": "BC1B98A4E07314F5", "target": "Le silfidi toccate sono tornate a combinare guai. Addestrano gli animali del bosco ad assalire le loro pacifiche simili. Va' nelle Terre delle Silfidi, abbatti i due condor e sconfiggi le silfidi che li hanno addestrati a uccidere." },
     { "gameKey": "quest/012/BanSyl201_01267#TEXT_BANSYL201_01267_SEQ_02", "hash": "6E682ADC7BC0A70A", "target": "I condor non sono più una minaccia. Va' a dirlo a Ponnixia." },
     { "gameKey": "quest/012/BanSyl201_01267#TEXT_BANSYL201_01267_SEQ_03", "hash": "18F9CDB199C1DA05", "target": "Ponnixia ti ringrazia di aver sventato un altro pericolo per la foresta. Spera che un giorno si possa insegnare a quegli uccelli a convivere in pace con le silfidi." },
     { "gameKey": "quest/012/BanSyl201_01267#TEXT_BANSYL201_01267_TODO_00", "hash": "9797D138CC8AA8D0", "target": "Sconfiggi i condor delle Terre delle Silfidi" },
     { "gameKey": "quest/012/BanSyl201_01267#TEXT_BANSYL201_01267_TODO_01", "hash": "92A4FEDBDC97FFF2", "target": "Sconfiggi le silfidi ringhianti" },
     { "gameKey": "quest/012/BanSyl201_01267#TEXT_BANSYL201_01267_TODO_02", "hash": "1D3752DD3476ACF5", "target": "Fai rapporto a Ponnixia" },
-    { "gameKey": "quest/012/BanSyl201_01267#TEXT_BANSYL201_01267_PONNIXIA_000_000", "hash": "50FC662E8777F09B", "target": "Quelle asservite ne stanno combinando un'altra. Portano via quelli col becco dai nidi e insegnano loro a prendersela con queste qui." },
+    { "gameKey": "quest/012/BanSyl201_01267#TEXT_BANSYL201_01267_PONNIXIA_000_000", "hash": "50FC662E8777F09B", "target": "Quelle toccate ne stanno combinando un'altra. Portano via quelli col becco dai nidi e insegnano loro a prendersela con queste qui." },
     { "gameKey": "quest/012/BanSyl201_01267#TEXT_BANSYL201_01267_PONNIXIA_000_001", "hash": "4B475258FD730FF0", "target": "Questa qui è andata a raccogliere fiori vicino alle Terre delle Silfidi. Uno di quei cattivi col becco per poco non le staccava la testa a beccate!" },
-    { "gameKey": "quest/012/BanSyl201_01267#TEXT_BANSYL201_01267_PONNIXIA_000_002", "hash": "CA19FF40FB80D217", "target": "Questa qui non è mai stata così arrabbiata! La foresta è di tutti! <if(gnum4,Amica,Amico)>, per favore, ferma quelle asservite e quei cattivoni col becco." },
-    { "gameKey": "quest/012/BanSyl201_01267#TEXT_BANSYL201_01267_PONNIXIA_000_010", "hash": "6FBD454DD64D1606", "target": "<if(gnum4,Amica,Amico)>, per favore! Va' nelle Terre delle Silfidi e ferma quelle asservite e quei cattivoni col becco." },
+    { "gameKey": "quest/012/BanSyl201_01267#TEXT_BANSYL201_01267_PONNIXIA_000_002", "hash": "CA19FF40FB80D217", "target": "Questa qui non è mai stata così arrabbiata! La foresta è di tutti! <if(gnum4,Amica,Amico)>, per favore, ferma quelle toccate e quei cattivoni col becco." },
+    { "gameKey": "quest/012/BanSyl201_01267#TEXT_BANSYL201_01267_PONNIXIA_000_010", "hash": "6FBD454DD64D1606", "target": "<if(gnum4,Amica,Amico)>, per favore! Va' nelle Terre delle Silfidi e ferma quelle toccate e quei cattivoni col becco." },
     { "gameKey": "quest/012/BanSyl201_01267#TEXT_BANSYL201_01267_PONNIXIA_000_020", "hash": "6680CAB9395187C3", "target": "Questa qui ti ringrazia, <if(gnum4,amica,amico)>. Magari un giorno questa qui insegnerà anche a quelli col becco a fare amicizia..." }
   ]
 }

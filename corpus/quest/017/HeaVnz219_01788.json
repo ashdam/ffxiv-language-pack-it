@@ -5,7 +5,7 @@
     { "gameKey": "quest/017/HeaVnz219_01788#TEXT_HEAVNZ219_01788_SEQ_00", "hash": "78E3D4B0D239FD4B", "target": "Cibleroit fissa l'orizzonte con aria sognante." },
     { "gameKey": "quest/017/HeaVnz219_01788#TEXT_HEAVNZ219_01788_SEQ_01", "hash": "7465D3F9F82331AE", "target": "Cibleroit non pensa ad altro che alla carne dei loaghtan della zona. Ti chiede di attraversare il fiume, dar loro la caccia e ricavarne tre fette di quella carne succulenta." },
     { "gameKey": "quest/017/HeaVnz219_01788#TEXT_HEAVNZ219_01788_SEQ_02", "hash": "274570B3878681CE", "target": "Abbatti i loaghtan come bestiame. Torna a Loth ast Vath con il tuo bottino." },
-    { "gameKey": "quest/017/HeaVnz219_01788#TEXT_HEAVNZ219_01788_SEQ_03", "hash": "3CD56891EE9A458F", "target": "Cibleroit e l'Affamata concordano: quella carne è squisita. Uno dei vantaggi dei Senzamente è che ciascuno decide da sé cosa mangiare. Nella Mente Unica, invece, quel privilegio spetta soltanto alla casta dei guerrieri." },
+    { "gameKey": "quest/017/HeaVnz219_01788#TEXT_HEAVNZ219_01788_SEQ_03", "hash": "3CD56891EE9A458F", "target": "Cibleroit e l'Affamata concordano: quella carne è squisita. Uno dei vantaggi dei Senzamente è che ciascuno decide da sé cosa mangiare. Nell'Unamente, invece, quel privilegio spetta soltanto alla casta dei guerrieri." },
     { "gameKey": "quest/017/HeaVnz219_01788#TEXT_HEAVNZ219_01788_TODO_00", "hash": "8E47F28041E8862F", "target": "Uccidi i loaghtan e raccogli la loro carne" },
     { "gameKey": "quest/017/HeaVnz219_01788#TEXT_HEAVNZ219_01788_TODO_01", "hash": "38A746E08ACEBE98", "target": "Consegna la carne a Cibleroit" },
     { "gameKey": "quest/017/HeaVnz219_01788#TEXT_HEAVNZ219_01788_CIBLEROIT_000_000", "hash": "A41E6D804FEB634B", "target": "<if(gnum4,Cacciatrice,Cacciatore)>, abbiamo un altro favore da chiederti. Oltre il fiume ci sono i loaghtan, dalla carne prelibata. Ti preghiamo di portarcene un po'. \\<clic> \\<clic>" },
@@ -15,6 +15,6 @@
     { "gameKey": "quest/017/HeaVnz219_01788#TEXT_HEAVNZ219_01788_CIBLEROIT_000_020", "hash": "7D3E3639B0FFE9F7", "target": "Hai portato quella carne squisita? \\<clic> \\<clic>" },
     { "gameKey": "quest/017/HeaVnz219_01788#TEXT_HEAVNZ219_01788_CIBLEROIT_000_021", "hash": "FC343279A43357F7", "target": "Sì. È proprio questa. È ottima. Ci hai portato davvero un'ottima carne. \\<clic> \\<clic> Non vedo l'ora di mangiarla." },
     { "gameKey": "quest/017/HeaVnz219_01788#TEXT_HEAVNZ219_01788_UMASOU_000_022", "hash": "25088D5F9A08A300", "target": "Sì, ha un profumo meraviglioso. Non ricordiamo di aver mai visto carne così fresca e succosa." },
-    { "gameKey": "quest/017/HeaVnz219_01788#TEXT_HEAVNZ219_01788_CIBLEROIT_000_022", "hash": "1901FB5E5CDAB363", "target": "Nella Mente Unica danno carne solo ai guerrieri. Noi invece possiamo mangiarla... e ogni volta che ci va! \\<clic> \\<clic> \\<clic> Essere Senzamente ha davvero i suoi vantaggi!" }
+    { "gameKey": "quest/017/HeaVnz219_01788#TEXT_HEAVNZ219_01788_CIBLEROIT_000_022", "hash": "1901FB5E5CDAB363", "target": "Nell'Unamente danno carne solo ai guerrieri. Noi invece possiamo mangiarla... e ogni volta che ci va! \\<clic> \\<clic> \\<clic> Essere Senzamente ha davvero i suoi vantaggi!" }
   ]
 }
