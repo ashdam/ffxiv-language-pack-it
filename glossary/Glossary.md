@@ -1133,6 +1133,7 @@ Le voci identificano strutture, aree, visioni, missioni e mammets del Rifugio In
 
 | Inglese | Italiano | Fonte | Uso |
 | --- | --- | --- | --- |
+| the hunt (Lindblum) | Sagra della caccia | [Final Fantasy IX, trofei italiani](https://steamcommunity.com/stats/377840/achievements?l=italian); [avvisi di Lindblum](https://www.tozanarkand.it/Final-Fantasy-IX/avvisi.html) | Festa di Lindblum rievocata in `KinGzh007_05180`, `OLDERELDITE05180_000_017` e `A3_000_002`. Per il brano musicale usare il titolo del catalogo. |
 | Cryptlurker | Predatore delle Cripte | Decisione dell'utente | Set di equipaggiamento di Shadowbringers (patch 5.4, liv. 80). Nei nomi di armi, armature, accessori e forzieri usare «del Predatore delle Cripte» (es. «Spada del Predatore delle Cripte», «Corazza del Predatore delle Cripte della Difesa», «Spada del Predatore delle Cripte Potenziata»). Calco su FR «Rôdeur des cryptes» e DE «Krypta-Schleicher». Riferimenti: `corpus/flat/Item.json#32418.9` e segg. |
 | Crypt [materiali] | [della] Cripta | Decisione dell'utente | Materiali di potenziamento per equipaggiamento Cryptlurker: Crypt Ester -> Estere della Cripta, Crypt Twine -> Spago della Cripta, Crypt Dusting -> Polvere della Cripta. Riferimenti: `corpus/flat/Item.json#32156.9`, `#32157.9`, `#32158.9`. |
 | Rejoining(s) | Congiunzione / Congiunzioni | Decisione dell'utente | Nome dell'evento cosmologico; usare singolare e plurale con la maiuscola. Great Rejoining: «Grande Congiunzione». Non applicare ai verbi ordinari «rejoin/rejoining». Riferimenti: `corpus/cut_scene/050/VoiceMan_05001.json#TEXT_VOICEMAN_05001_002570_URIANGER:target`; `corpus/cut_scene/050/VoiceMan_05002.json#TEXT_VOICEMAN_05002_003940_EMETSELCH:target`. |
@@ -1614,6 +1615,8 @@ Decisione dell'utente: tradurre il toponimo *Doxy's Pull* con «Canale del Diavo
 ### Termini di AkatsukiNoteString
 
 Decisione dell'utente dell'11 novembre 2026: mantenere le forme del corpus per Spirit Vessel («Ricettacolo dell'Anima», #113–#114), Tural Vidraal (invariato, #147–#148), The Storm Surge («La Guerra dei Fulmini», #150–#151), Oblivion (nome dell'organizzazione invariato, #156–#157), Vow of Resolve of Tuliyollal («Voto della Risolutezza di Tuliyollal», #168) e King of Resolve of Alexandria («Re della Risolutezza di Alexandria», #176). I numeri rimandano a `corpus/flat/AkatsukiNoteString.json`; applicare le stesse scelte ai richiami agli stessi referenti, senza estenderle agli usi comuni di oblio, determinazione o ai ricettacoli di altro tipo.
+
+Per «Vow» seguito dal nome usare il titolo breve: «il Voto Wuk Lamat», «il Voto Koana». Per «Vow of Resolve» e «Vow of Reason» usare «Voto della Risolutezza» e «Voto della Ragione».
 **Riconciliazione terminologica:** `Shades' Triangle` → **Triangolo delle Ombre**. Usare il toponimo per i riferimenti allo stesso tratto di mare, con articoli e preposizioni accordati alla frase; non estenderlo a usi figurati o omonimi. Fonti EN/hash verificati: `corpus/flat/ContentFinderConditionTransient.json#ContentFinderConditionTransient#1018/#1093/#1114`; `corpus/flat/ContentsTutorialPage.json#ContentsTutorialPage#25`; `corpus/quest/053/KinGkd001_05309.json#TEXT_KINGKD001_05309_SEQ_01`.
 
 ## Cuorlegno (Heartwood, Auxesia)

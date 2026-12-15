@@ -2,15 +2,15 @@
   "conversation": "quest/045/BanArk117_04567",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/045/BanArk117_04567#TEXT_BANARK117_04567_SEQ_00", "hash": "E76F31B8BD07629E", "target": "Maru vuole distribuire prelibatezze.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
-    { "gameKey": "quest/045/BanArk117_04567#TEXT_BANARK117_04567_TODO_00", "hash": "FB1B44E49535C936", "target": "Raccogli le erbacce d'acqua dolce" },
-    { "gameKey": "quest/045/BanArk117_04567#TEXT_BANARK117_04567_TODO_01", "hash": "51F050D30291BA14", "target": "Consegna le erbacce d'acqua dolce a Maru" },
-    { "gameKey": "quest/045/BanArk117_04567#TEXT_BANARK117_04567_MARU_000_001", "hash": "378CE9654A2C31DE", "target": "<split(<string(gstr1)>, ,1)>... Ti è mai capitato di guardare un ippopotamo in quegli occhioni neri e sentire che al mondo non c'è niente di più tenero? A me sì..." },
-    { "gameKey": "quest/045/BanArk117_04567#TEXT_BANARK117_04567_MARU_000_002", "hash": "9AD315CB703BDAAD", "target": "Mi viene voglia di dare loro tutti i bocconcini preferiti: frutta, verdure, erba medica..." },
-    { "gameKey": "quest/045/BanArk117_04567#TEXT_BANARK117_04567_MARU_000_003", "hash": "5ECBF417FD950AE8", "target": "E poi le erbacce d'acqua dolce! Ai nostri ippopotami piacciono così tanto che non riesco mai a raccoglierne abbastanza..." },
-    { "gameKey": "quest/045/BanArk117_04567#TEXT_BANARK117_04567_MARU_000_004", "hash": "AF867D058C9A6350", "target": "Mi sa che oggi ci facciamo un banchetto d'acqua dolce. Ci raccogli un po' di quelle erbacce? Crescono sulle rive dello Ksiroda, appena a est di Yedlihmad. Portacene tre fasci e io e i nostri ippopotami te ne saremo grati per sempre!" },
+    { "gameKey": "quest/045/BanArk117_04567#TEXT_BANARK117_04567_SEQ_00", "hash": "E76F31B8BD07629E", "target": "Maru vuole far assaggiare qualche prelibatezza agli ippopotami.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
+    { "gameKey": "quest/045/BanArk117_04567#TEXT_BANARK117_04567_TODO_00", "hash": "FB1B44E49535C936", "target": "Raccogli fasci di erbacce d'acqua dolce" },
+    { "gameKey": "quest/045/BanArk117_04567#TEXT_BANARK117_04567_TODO_01", "hash": "51F050D30291BA14", "target": "Consegna i fasci di erbacce d'acqua dolce a Maru" },
+    { "gameKey": "quest/045/BanArk117_04567#TEXT_BANARK117_04567_MARU_000_001", "hash": "378CE9654A2C31DE", "target": "<split(<string(gstr1)>, ,1)>... Hai mai guardato un ippopotamo in quegli occhioni neri e capito che in tutto il mondo non c'è niente di più tenero? A me è successo eccome..." },
+    { "gameKey": "quest/045/BanArk117_04567#TEXT_BANARK117_04567_MARU_000_002", "hash": "9AD315CB703BDAAD", "target": "Mi vien voglia di viziarli con tutto quel che gli piace. Frutta, verdure, erba medica..." },
+    { "gameKey": "quest/045/BanArk117_04567#TEXT_BANARK117_04567_MARU_000_003", "hash": "5ECBF417FD950AE8", "target": "E poi le erbacce d'acqua dolce! I nostri ippopotamini ne vanno così matti che non bastano mai, per quante ne raccolga..." },
+    { "gameKey": "quest/045/BanArk117_04567#TEXT_BANARK117_04567_MARU_000_004", "hash": "AF867D058C9A6350", "target": "Oggi, secondo me, ci vuole un bel banchetto d'acqua dolce. Mi raccoglieresti un po' di erbacce? Spuntano sulle rive dello Ksiroda, appena a est di Yedlihmad. Tre fasci, e ti saremo riconoscenti per sempre, io e i nostri tesori!" },
     { "gameKey": "quest/045/BanArk117_04567#TEXT_BANARK117_04567_MARU_000_020", "hash": "D893BD7E2A9B56D6", "target": "Hai trovato le erbacce d'acqua dolce?" },
-    { "gameKey": "quest/045/BanArk117_04567#TEXT_BANARK117_04567_MARU_000_021", "hash": "1E1CF7FD6C6C6F1C", "target": "Stasera si banchetta! Prima le tenevamo per le occasioni speciali, perché crescono solo nel sud di Thavnair, ma trasferirci qui ha i suoi vantaggi." },
-    { "gameKey": "quest/045/BanArk117_04567#TEXT_BANARK117_04567_MARU_000_022", "hash": "5C7083062C8FDF88", "target": "Sai, però, le acque dello Ksiroda scendono da Vanaspati. È come se il posto da cui veniamo continuasse a prendersi cura di noi. ...Almeno, a me piace pensarla così." }
+    { "gameKey": "quest/045/BanArk117_04567#TEXT_BANARK117_04567_MARU_000_021", "hash": "1E1CF7FD6C6C6F1C", "target": "Stasera si fa festa! Una volta le tenevamo per le grandi occasioni. Crescono solo nel sud di Thavnair, sai? A venire ad abitare qui, qualcosa ci abbiamo guadagnato." },
+    { "gameKey": "quest/045/BanArk117_04567#TEXT_BANARK117_04567_MARU_000_022", "hash": "5C7083062C8FDF88", "target": "E poi l'acqua dello Ksiroda scende da Vanaspati. È un po' come se il posto dove vivevamo prima continuasse a prendersi cura di noi... Almeno, a me piace pensarlo." }
   ]
 }

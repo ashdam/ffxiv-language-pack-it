@@ -2,14 +2,14 @@
   "conversation": "quest/029/BanKjn402_02986",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/029/BanKjn402_02986#TEXT_BANKJN402_02986_SEQ_00", "hash": "CBD9BDF4E27DA93F", "target": "Zukin sta esplorando una nuova opportunità commerciale con i Namazu.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, per proseguire dovrai usare la stessa classe o lo stesso job con cui hai accettato la missione." },
-    { "gameKey": "quest/029/BanKjn402_02986#TEXT_BANKJN402_02986_TODO_00", "hash": "C56E4B35DD3A1CC5", "target": "Sconfiggi un gyuki agile e raccogli un taglio di carne di gyuki" },
+    { "gameKey": "quest/029/BanKjn402_02986#TEXT_BANKJN402_02986_SEQ_00", "hash": "CBD9BDF4E27DA93F", "target": "Zukin intravede un nuovo affare con i Namazu.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Per proseguire, usa la stessa classe o lo stesso job con cui l'hai accettata." },
+    { "gameKey": "quest/029/BanKjn402_02986#TEXT_BANKJN402_02986_TODO_00", "hash": "C56E4B35DD3A1CC5", "target": "Sconfiggi un gyuki agile e ricavane un taglio di carne di gyuki" },
     { "gameKey": "quest/029/BanKjn402_02986#TEXT_BANKJN402_02986_TODO_01", "hash": "323EB50778AC90E7", "target": "Riferisci a Zukin" },
-    { "gameKey": "quest/029/BanKjn402_02986#TEXT_BANKJN402_02986_ZUKIN_000_000", "hash": "FC26508EECB2189F", "target": "Commerciando con i Namazu abbiamo scoperto che uno dei loro cibi preferiti è la carne del temibile gyuki." },
-    { "gameKey": "quest/029/BanKjn402_02986#TEXT_BANKJN402_02986_ZUKIN_000_001", "hash": "A2846C97A4EADC78", "target": "Faticano però a procurarsela da soli. Negli affari sono scaltri, ma la caccia è un'altra storia. Posso contare di nuovo sul tuo aiuto?" },
+    { "gameKey": "quest/029/BanKjn402_02986#TEXT_BANKJN402_02986_ZUKIN_000_000", "hash": "FC26508EECB2189F", "target": "Da quando facciamo affari con i Namazu, abbiamo scoperto che vanno matti per la carne di gyuki. Proprio quella di quelle bestiacce, sì." },
+    { "gameKey": "quest/029/BanKjn402_02986#TEXT_BANKJN402_02986_ZUKIN_000_001", "hash": "A2846C97A4EADC78", "target": "Solo che non è facile per loro procurarsela. Negli affari sono scaltri, a caccia un po' meno. Posso chiederti un'altra mano?" },
     { "gameKey": "quest/029/BanKjn402_02986#TEXT_BANKJN402_02986_ZUKIN_000_020", "hash": "DB446C4D5436F01D", "target": "Allora, la caccia è andata bene?" },
-    { "gameKey": "quest/029/BanKjn402_02986#TEXT_BANKJN402_02986_ZUKIN_000_021", "hash": "E12627F7B9C281AB", "target": "Kami, abbiate pietà! Se ai Namazu piacciono i pezzi grossi e puzzolenti, con questo saranno più che soddisfatti." },
-    { "gameKey": "quest/029/BanKjn402_02986#TEXT_BANKJN402_02986_ZUKIN_000_022", "hash": "4FF2BE60E96B2A24", "target": "Una carne tanto puzzolente e piena di nervi farebbe storcere il naso a qualunque uomo o Kojin. Ai Namazu, invece, non dà fastidio." },
-    { "gameKey": "quest/029/BanKjn402_02986#TEXT_BANKJN402_02986_ZUKIN_000_023", "hash": "4401E9C6501F05D9", "target": "Vendere questa carne, che altrimenti butteremmo, ci aiuterà a stringere i rapporti con i Namazu e a mettere insieme il denaro che ci serve. Potremo contare ancora sulla tua abilità nella caccia ai gyuki?" }
+    { "gameKey": "quest/029/BanKjn402_02986#TEXT_BANKJN402_02986_ZUKIN_000_021", "hash": "E12627F7B9C281AB", "target": "Kami, abbiate pietà! Se i Namazu giudicano la carne da quanto è grossa e da quanto puzza, qui andiamo sul sicuro." },
+    { "gameKey": "quest/029/BanKjn402_02986#TEXT_BANKJN402_02986_ZUKIN_000_022", "hash": "4FF2BE60E96B2A24", "target": "A chiunque, umano o Kojin, una carne così puzzolente e piena di nervi farebbe storcere il naso. I Namazu invece se la mangiano di gusto." },
+    { "gameKey": "quest/029/BanKjn402_02986#TEXT_BANKJN402_02986_ZUKIN_000_023", "hash": "4401E9C6501F05D9", "target": "Ai Namazu possiamo vendere una carne che altrimenti butteremmo. Ci aiuterà a rinsaldare i rapporti con loro e a mettere insieme il denaro che ci serve. Possiamo contare ancora su di te quando servirà dare la caccia ai gyuki?" }
   ]
 }

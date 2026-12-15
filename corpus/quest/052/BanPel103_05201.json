@@ -2,14 +2,14 @@
   "conversation": "quest/052/BanPel103_05201",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/052/BanPel103_05201#TEXT_BANPEL103_05201_SEQ_00", "hash": "03AE263C16CD3968", "target": "Yubli è preoccupato per le incursioni dei mostri affamati.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
+    { "gameKey": "quest/052/BanPel103_05201#TEXT_BANPEL103_05201_SEQ_00", "hash": "03AE263C16CD3968", "target": "Yubli teme le scorrerie di certi mostri affamati.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
     { "gameKey": "quest/052/BanPel103_05201#TEXT_BANPEL103_05201_TODO_00", "hash": "5F9CAC6F07CA5489", "target": "Esamina il luogo indicato e sconfiggi gli u'out che compaiono" },
     { "gameKey": "quest/052/BanPel103_05201#TEXT_BANPEL103_05201_TODO_01", "hash": "3EA8A9922C3BD9CB", "target": "Parla con Yubli" },
-    { "gameKey": "quest/052/BanPel103_05201#TEXT_BANPEL103_05201_YUBLI_000_000", "hash": "91302F8F5E9B350D", "target": "È confortante vedere il Molo Poga così vivace e affollato, ma il maggiore viavai ha attirato alcuni... visitatori indesiderati." },
-    { "gameKey": "quest/052/BanPel103_05201#TEXT_BANPEL103_05201_YUBLI_000_001", "hash": "EF93155022674E3D", "target": "Siamo alle prese con un'infestazione di u'out. Per proteggere i clienti da quei fitomorfi erranti, dovremo ridurne regolarmente il numero..." },
-    { "gameKey": "quest/052/BanPel103_05201#TEXT_BANPEL103_05201_YUBLI_000_002", "hash": "11571939EBB0B2AA", "target": "Qui ci serve proprio l'aiuto <if(gnum4,della nostra consulente speciale,del nostro consulente speciale)>! Sono stati segnalati avvistamenti nel Passo del Sole. Esaminate la zona e affrontate tutti gli u'out che compariranno!" },
-    { "gameKey": "quest/052/BanPel103_05201#TEXT_BANPEL103_05201_YUBLI_000_004", "hash": "8299F7F6E1A4E2CD", "target": "Grazie per aver affrontato i fitomorfi. Per il momento i clienti non devono temere i loro attacchi." },
-    { "gameKey": "quest/052/BanPel103_05201#TEXT_BANPEL103_05201_YUBLI_000_005", "hash": "FB76C203D5671D0C", "target": "Infatti abbiamo appena ricevuto un estratto noto per tenere lontani gli u'out e i loro simili. Intendo spargere il repellente nella zona come ulteriore precauzione." },
-    { "gameKey": "quest/052/BanPel103_05201#TEXT_BANPEL103_05201_YUBLI_000_006", "hash": "4430447E0F2B70C0", "target": "Queste misure però non sono permanenti. Quando le creature torneranno, spero di poter contare ancora sul vostro aiuto!" }
+    { "gameKey": "quest/052/BanPel103_05201#TEXT_BANPEL103_05201_YUBLI_000_000", "hash": "91302F8F5E9B350D", "target": "Mi fa piacere vedere il Molo Poga così animato. Con tutto questo viavai, però, sono arrivati anche certi... ospiti indesiderati." },
+    { "gameKey": "quest/052/BanPel103_05201#TEXT_BANPEL103_05201_YUBLI_000_001", "hash": "EF93155022674E3D", "target": "Gli u'out si stanno moltiplicando. Per tenere al sicuro i clienti, dovremo sfoltire di tanto in tanto quei fitomorfi che si aggirano nei dintorni..." },
+    { "gameKey": "quest/052/BanPel103_05201#TEXT_BANPEL103_05201_YUBLI_000_002", "hash": "11571939EBB0B2AA", "target": "Ci vorrebbe proprio l'aiuto <if(gnum4,della nostra consulente speciale,del nostro consulente speciale)>! Hanno avvistato degli u'out al Passo del Sole. Date un'occhiata e abbattete quelli che spuntano!" },
+    { "gameKey": "quest/052/BanPel103_05201#TEXT_BANPEL103_05201_YUBLI_000_004", "hash": "8299F7F6E1A4E2CD", "target": "Grazie per aver pensato voi ai fitomorfi. Almeno per ora i nostri clienti potranno passare senza temere un attacco." },
+    { "gameKey": "quest/052/BanPel103_05201#TEXT_BANPEL103_05201_YUBLI_000_005", "hash": "FB76C203D5671D0C", "target": "Ci è appena arrivato un estratto che dovrebbe tenere lontani gli u'out e i loro simili. Lo spargerò in zona per precauzione." },
+    { "gameKey": "quest/052/BanPel103_05201#TEXT_BANPEL103_05201_YUBLI_000_006", "hash": "4430447E0F2B70C0", "target": "Non li terrà lontani per sempre, però. Quando torneranno, spero di poter contare ancora sul vostro aiuto!" }
   ]
 }
