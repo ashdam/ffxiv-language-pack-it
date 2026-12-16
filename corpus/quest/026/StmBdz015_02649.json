@@ -6,14 +6,14 @@
     { "gameKey": "quest/026/StmBdz015_02649#TEXT_STMBDZ015_02649_TODO_00", "hash": "1A4AF6F7904BE7CE", "target": "Salva l'uomo prigioniero" },
     { "gameKey": "quest/026/StmBdz015_02649#TEXT_STMBDZ015_02649_TODO_01", "hash": "E67864E86A7B7CB6", "target": "Torna da Ent Inclinato" },
     { "gameKey": "quest/026/StmBdz015_02649#TEXT_STMBDZ015_02649_LEANINGENT_000_000", "hash": "1920553FC08D790C", "target": "Ti prego, devi aiutare il mio amico!" },
-    { "gameKey": "quest/026/StmBdz015_02649#TEXT_STMBDZ015_02649_LEANINGENT_000_001", "hash": "C9B096A6E5EBEAA4", "target": "Stavamo portando del concime, senza dare fastidio a nessuno, quando ci sono piombati addosso dei Qiqirn. Io sono riuscito a scappare. Il mio amico ha avuto meno fortuna." },
-    { "gameKey": "quest/026/StmBdz015_02649#TEXT_STMBDZ015_02649_LEANINGENT_000_002", "hash": "1B7851075417B2CE", "target": "Quei bastardi di topi lo tengono legato di sicuro alla Cucina Carminio. Ti scongiuro, salvalo!" },
-    { "gameKey": "quest/026/StmBdz015_02649#TEXT_STMBDZ015_02649_LEANINGENT_000_010", "hash": "BA51AAE5A8AF3371", "target": "Quei bastardi di topi tengono il mio amico legato alla Cucina Carminio, ci scommetto. Ti scongiuro, salvalo!" },
+    { "gameKey": "quest/026/StmBdz015_02649#TEXT_STMBDZ015_02649_LEANINGENT_000_001", "hash": "C9B096A6E5EBEAA4", "target": "Ce ne stavamo per i fatti nostri a trasportare del concime, quando ci è piombato addosso un branco di Qiqirn. Io sono riuscito a fuggire, ma al mio amico non è andata altrettanto bene." },
+    { "gameKey": "quest/026/StmBdz015_02649#TEXT_STMBDZ015_02649_LEANINGENT_000_002", "hash": "1B7851075417B2CE", "target": "Quei bastardi di topi lo terranno sicuramente legato alla Cucina Carminio. Ti scongiuro, salvalo!" },
+    { "gameKey": "quest/026/StmBdz015_02649#TEXT_STMBDZ015_02649_LEANINGENT_000_010", "hash": "BA51AAE5A8AF3371", "target": "Quei bastardi di topi tengono il mio amico legato alla Cucina Carminio, ci giurerei. Ti scongiuro, salvalo!" },
     { "gameKey": "quest/026/StmBdz015_02649#TEXT_STMBDZ015_02649_FEARVILLAGER02649_000_020", "hash": "CBA999BACC6BC021", "target": "Oh, grazie infinite!" },
     { "gameKey": "quest/026/StmBdz015_02649#TEXT_STMBDZ015_02649_FEARVILLAGER02649_000_021", "hash": "7D2B0F0494D946A4", "target": "Non voglio nemmeno immaginare cosa sarebbe successo se non fossi <if(gnum4,arrivata,arrivato)>." },
-    { "gameKey": "quest/026/StmBdz015_02649#TEXT_STMBDZ015_02649_FEARVILLAGER02649_000_022", "hash": "2D59760B5335F29D", "target": "Non ce la faccio a restare qui un attimo di più. Torno al villaggio. Grazie ancora!" },
-    { "gameKey": "quest/026/StmBdz015_02649#TEXT_STMBDZ015_02649_LEANINGENT_000_030", "hash": "2BCE410BA5F5111F", "target": "Ho visto il mio amico poco fa. Non aveva nemmeno un graffio!" },
-    { "gameKey": "quest/026/StmBdz015_02649#TEXT_STMBDZ015_02649_LEANINGENT_000_031", "hash": "AD59E43B3776C86C", "target": "Per l'Impero, i Qiqirn sono bestie come tutte le altre. Quando chiediamo una mano contro i ladri, ci rispondono che alla disinfestazione dobbiamo pensarci da soli." },
-    { "gameKey": "quest/026/StmBdz015_02649#TEXT_STMBDZ015_02649_LEANINGENT_000_032", "hash": "4F1269EFE535038F", "target": "Ma basta lamentele. Grazie di aver salvato il mio amico dalle fauci di quei topi." }
+    { "gameKey": "quest/026/StmBdz015_02649#TEXT_STMBDZ015_02649_FEARVILLAGER02649_000_022", "hash": "2D59760B5335F29D", "target": "Anzi, non reggo più di restare qui nemmeno un istante. Me ne torno al villaggio. Grazie ancora!" },
+    { "gameKey": "quest/026/StmBdz015_02649#TEXT_STMBDZ015_02649_LEANINGENT_000_030", "hash": "2BCE410BA5F5111F", "target": "Ho appena incrociato il mio amico poco fa. Non ha nemmeno un graffio!" },
+    { "gameKey": "quest/026/StmBdz015_02649#TEXT_STMBDZ015_02649_LEANINGENT_000_031", "hash": "AD59E43B3776C86C", "target": "Per l'Impero i Qiqirn non sono briganti, ma bestie qualunque. Così, quando chiediamo aiuto per ripulire la zona dai ladri, ci rispondono che a scacciare i parassiti dobbiamo pensarci da soli." },
+    { "gameKey": "quest/026/StmBdz015_02649#TEXT_STMBDZ015_02649_LEANINGENT_000_032", "hash": "4F1269EFE535038F", "target": "Ma basta lamentele. Grazie di aver impedito che quei topi divorassero il mio amico." }
   ]
 }

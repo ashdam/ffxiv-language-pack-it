@@ -7,12 +7,12 @@
     { "gameKey": "quest/034/LucKzg012_03497#TEXT_LUCKZG012_03497_TODO_01", "hash": "507FD2CC0E9E8F0C", "target": "Recupera la Gemma Scintillante" },
     { "gameKey": "quest/034/LucKzg012_03497#TEXT_LUCKZG012_03497_TODO_02", "hash": "B148EF34DC59D80A", "target": "Porta la Lampada di Sicurezza e la Gemma Scintillante al minatore sfortunato" },
     { "gameKey": "quest/034/LucKzg012_03497#TEXT_LUCKZG012_03497_COLLECTION03497_000_000", "hash": "F5B7E7CBBB39B84D", "target": "Basta scuse! Finché non saldi il conto, non vedrai un'altra goccia!" },
-    { "gameKey": "quest/034/LucKzg012_03497#TEXT_LUCKZG012_03497_MINER03497_000_010", "hash": "B4F461B63D569601", "target": "Ma la gemma che volevo darti l'ho persa tornando dalla miniera! Ce l'avevo in mano, lo giuro!" },
-    { "gameKey": "quest/034/LucKzg012_03497#TEXT_LUCKZG012_03497_COLLECTION03497_000_011", "hash": "D3F9712E0D8E671D", "target": "E allora come diavolo hai fatto a perderla? Non m'importa cosa hai tirato fuori. Finché è in fondo a un fosso, il conto resta da pagare." },
+    { "gameKey": "quest/034/LucKzg012_03497#TEXT_LUCKZG012_03497_MINER03497_000_010", "hash": "B4F461B63D569601", "target": "Ma la gemma che stavo per darti l'ho persa sulla via del ritorno dalla miniera! La tenevo stretta in mano, lo giuro!" },
+    { "gameKey": "quest/034/LucKzg012_03497#TEXT_LUCKZG012_03497_COLLECTION03497_000_011", "hash": "D3F9712E0D8E671D", "target": "E come diavolo hai fatto a perderla, allora? Non m'importa cosa hai estratto: finché marcisce in qualche fosso, il tuo conto non si paga da solo." },
     { "gameKey": "quest/034/LucKzg012_03497#TEXT_LUCKZG012_03497_MINER03497_000_012", "hash": "79BFD92186DDE78F", "target": "Non me la sto inventando, giuro!" },
-    { "gameKey": "quest/034/LucKzg012_03497#TEXT_LUCKZG012_03497_MINER03497_000_013", "hash": "8D552400E429F4E1", "target": "Ah, ehi, tu! Non sembri il tipo da voltare le spalle a uno a cui è andata male. Mi aiuteresti a trovarla?" },
-    { "gameKey": "quest/034/LucKzg012_03497#TEXT_LUCKZG012_03497_MINER03497_000_014", "hash": "F04ED812EFF20AEE", "target": "Tieni, prendi questa lanterna. Quando la illumini, la gemma brilla. Portamela e io... ehm, troverò un modo per sdebitarmi!" },
-    { "gameKey": "quest/034/LucKzg012_03497#TEXT_LUCKZG012_03497_MINER03497_000_020", "hash": "2BD470DDC084F9F9", "target": "Ho provato a cercarla da solo, ma niente. Perché non me ne va mai dritta una!?" },
+    { "gameKey": "quest/034/LucKzg012_03497#TEXT_LUCKZG012_03497_MINER03497_000_013", "hash": "8D552400E429F4E1", "target": "Ah, tu laggiù! Non hai l'aria di chi volta le spalle a un poveraccio sfortunato. Mi aiuti a cercarla?" },
+    { "gameKey": "quest/034/LucKzg012_03497#TEXT_LUCKZG012_03497_MINER03497_000_014", "hash": "F04ED812EFF20AEE", "target": "Tieni, prendi questa lanterna: appena la luce la sfiora, la gemma luccica. Portamela e io... ehm, troverò un modo per ripagarti!" },
+    { "gameKey": "quest/034/LucKzg012_03497#TEXT_LUCKZG012_03497_MINER03497_000_020", "hash": "2BD470DDC084F9F9", "target": "Ho provato a cercarla da solo, ma niente da fare. Perché non me ne va mai dritta una!?" },
     { "gameKey": "quest/034/LucKzg012_03497#TEXT_LUCKZG012_03497_COLLECTION03497_000_021", "hash": "6FB50D864F02C3C9", "target": "Solo <if(gnum4,una sciocca,uno sciocco)> si lascerebbe invischiare nei suoi affari. Non credo che abbia mai detto una parola di vero." },
     { "gameKey": "quest/034/LucKzg012_03497#TEXT_LUCKZG012_03497_SYSTEM_000_030", "hash": "C62AFF8EAEE990A2", "target": "Qualcosa luccica alla luce della lanterna!" },
     { "gameKey": "quest/034/LucKzg012_03497#TEXT_LUCKZG012_03497_SYSTEM_100_030", "hash": "B069B73FAF307AD0", "target": "La gemma che cerchi dev'essere da un'altra parte." },
@@ -20,7 +20,7 @@
     { "gameKey": "quest/034/LucKzg012_03497#TEXT_LUCKZG012_03497_MINER03497_000_041", "hash": "B91B4ED5B2DFC57F", "target": "È un miracolo!" },
     { "gameKey": "quest/034/LucKzg012_03497#TEXT_LUCKZG012_03497_MINER03497_000_042", "hash": "424ABE6CF5E8316F", "target": "Ehm! Direi che con questa il conto è saldato." },
     { "gameKey": "quest/034/LucKzg012_03497#TEXT_LUCKZG012_03497_COLLECTION03497_000_043", "hash": "BD5D78033A3CD058", "target": "Senz'altro. Ma da qui in avanti paghi ogni bevuta in anticipo. Niente più credito!" },
-    { "gameKey": "quest/034/LucKzg012_03497#TEXT_LUCKZG012_03497_MINER03497_000_044", "hash": "E1A9421FEDB12DF8", "target": "Chissà se ne troverò altre di pietre così. Al Crystarium le usano come lenti per una specie di cannoni magici, quindi le pagano a peso d'oro." },
-    { "gameKey": "quest/034/LucKzg012_03497#TEXT_LUCKZG012_03497_MINER03497_000_045", "hash": "D3AD4A6D4B791D43", "target": "E se ne tiro su altre, vedrò di non farle cadere! La prossima volta magari non avrò qualcuno come te a darmi una mano. Mille grazie!" }
+    { "gameKey": "quest/034/LucKzg012_03497#TEXT_LUCKZG012_03497_MINER03497_000_044", "hash": "E1A9421FEDB12DF8", "target": "Chissà se riuscirò a trovare altre pietre così... Al Crystarium le usano come lenti per una specie di cannoni magici, perciò le pagano profumatamente." },
+    { "gameKey": "quest/034/LucKzg012_03497#TEXT_LUCKZG012_03497_MINER03497_000_045", "hash": "D3AD4A6D4B791D43", "target": "Se dovessi scavare altre gemme, starò bene attento a non farle cadere! Magari la prossima volta non avrò la fortuna di trovare qualcuno come te. Mille grazie, <if(gnum4,amica mia,amico mio)>!" }
   ]
 }

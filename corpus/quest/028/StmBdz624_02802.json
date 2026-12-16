@@ -2,17 +2,17 @@
   "conversation": "quest/028/StmBdz624_02802",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/028/StmBdz624_02802#TEXT_STMBDZ624_02802_SEQ_00", "hash": "C6BF070655C990E8", "target": "Jenkshi guarda preoccupato il suo gregge." },
-    { "gameKey": "quest/028/StmBdz624_02802#TEXT_STMBDZ624_02802_TODO_00", "hash": "0238D1424064A936", "target": "Ottieni tre uova di muu shuwuu" },
+    { "gameKey": "quest/028/StmBdz624_02802#TEXT_STMBDZ624_02802_SEQ_00", "hash": "C6BF070655C990E8", "target": "Jenkshi osserva il suo gregge con aria inquieta." },
+    { "gameKey": "quest/028/StmBdz624_02802#TEXT_STMBDZ624_02802_TODO_00", "hash": "0238D1424064A936", "target": "Procurati tre uova di muu shuwuu" },
     { "gameKey": "quest/028/StmBdz624_02802#TEXT_STMBDZ624_02802_TODO_01", "hash": "8667328166163300", "target": "Consegna le uova di muu shuwuu a Jenkshi" },
-    { "gameKey": "quest/028/StmBdz624_02802#TEXT_STMBDZ624_02802_JENKSHI_000_000", "hash": "CDAE67533060F445", "target": "Ho sentito che hai seguito le orme di Bardam. Allora sai volare, vero? È proprio l'aiuto che mi serve." },
-    { "gameKey": "quest/028/StmBdz624_02802#TEXT_STMBDZ624_02802_JENKSHI_000_001", "hash": "48FA30249BA820FD", "target": "La mia pecora si è ammalata e mi servono le uova di un muu shuwuu per curarla." },
-    { "gameKey": "quest/028/StmBdz624_02802#TEXT_STMBDZ624_02802_JENKSHI_000_002", "hash": "5CC0122BADE1738B", "target": "Da solo non riesco a procurarmele. I muu shuwuu fanno il nido in alto, e io devo ancora superare le Prove di Bardam." },
-    { "gameKey": "quest/028/StmBdz624_02802#TEXT_STMBDZ624_02802_JENKSHI_100_002", "hash": "9AEEF87CB1C5BD59", "target": "Ti prego, portami tre uova. Ne va della vita del mio gregge!" },
-    { "gameKey": "quest/028/StmBdz624_02802#TEXT_STMBDZ624_02802_JENKSHI_000_003", "hash": "826FC097C9045C25", "target": "Ti prego, portami tre uova di muu shuwuu. Ne va della vita del mio gregge!" },
-    { "gameKey": "quest/028/StmBdz624_02802#TEXT_STMBDZ624_02802_JENKSHI_000_010", "hash": "25B6B14C8F65670D", "target": "Sei <if(gnum4,riuscita,riuscito)> a procurarmi tre uova? Alla mia pecora resta poco tempo!" },
-    { "gameKey": "quest/028/StmBdz624_02802#TEXT_STMBDZ624_02802_JENKSHI_000_011", "hash": "23BDF386A742474A", "target": "Oh, grazie di cuore." },
-    { "gameKey": "quest/028/StmBdz624_02802#TEXT_STMBDZ624_02802_JENKSHI_000_012", "hash": "94E2419377015CBD", "target": "Questa malattia si diffonde rapidamente se non si interviene subito. Non potrei sopportare l'idea di perdere nemmeno una pecora, figuriamoci l'intero gregge." },
-    { "gameKey": "quest/028/StmBdz624_02802#TEXT_STMBDZ624_02802_JENKSHI_000_013", "hash": "89E6D6DBD1CF93D0", "target": "Non sarà facile, ma se voglio badare al gregge da solo dovrò anch'io superare le Prove di Bardam. Grazie per avermi aiutato. Senza di te, la mia pecora sarebbe spacciata." }
+    { "gameKey": "quest/028/StmBdz624_02802#TEXT_STMBDZ624_02802_JENKSHI_000_000", "hash": "CDAE67533060F445", "target": "Ho saputo che hai ripercorso con successo le orme di Bardam: questo vuol dire che sai volare, dico bene? È proprio d'una persona simile che ho bisogno." },
+    { "gameKey": "quest/028/StmBdz624_02802#TEXT_STMBDZ624_02802_JENKSHI_000_001", "hash": "48FA30249BA820FD", "target": "Una delle mie pecore s'è ammalata e mi occorrono uova di muu shuwuu per prepararle un rimedio." },
+    { "gameKey": "quest/028/StmBdz624_02802#TEXT_STMBDZ624_02802_JENKSHI_000_002", "hash": "5CC0122BADE1738B", "target": "Purtroppo da solo non posso arrivarci: i muu shuwuu nidificano sulle alture, e io non ho ancora superato Le Prove di Bardam." },
+    { "gameKey": "quest/028/StmBdz624_02802#TEXT_STMBDZ624_02802_JENKSHI_100_002", "hash": "9AEEF87CB1C5BD59", "target": "Ti supplico, portami tre uova: ne va della sorte dell'intero gregge!" },
+    { "gameKey": "quest/028/StmBdz624_02802#TEXT_STMBDZ624_02802_JENKSHI_000_003", "hash": "826FC097C9045C25", "target": "Ti prego, portami tre uova di muu shuwuu: è in gioco la vita del mio gregge!" },
+    { "gameKey": "quest/028/StmBdz624_02802#TEXT_STMBDZ624_02802_JENKSHI_000_010", "hash": "25B6B14C8F65670D", "target": "Sei <if(gnum4,riuscita,riuscito)> a prendere tre uova? La mia pecora ha i minuti contati!" },
+    { "gameKey": "quest/028/StmBdz624_02802#TEXT_STMBDZ624_02802_JENKSHI_000_011", "hash": "23BDF386A742474A", "target": "Oh, grazie infinite!" },
+    { "gameKey": "quest/028/StmBdz624_02802#TEXT_STMBDZ624_02802_JENKSHI_000_012", "hash": "94E2419377015CBD", "target": "Questo morbo dilaga in un lampo se non lo si stronca sul nascere: non sopporterei di perdere neppure un capo, figurarsi l'intero gregge." },
+    { "gameKey": "quest/028/StmBdz624_02802#TEXT_STMBDZ624_02802_JENKSHI_000_013", "hash": "89E6D6DBD1CF93D0", "target": "Non sarà una passeggiata, ma dovrò superare anch'io Le Prove di Bardam se voglio badare da solo alle mie bestie. Grazie dell'aiuto: senza di te, quella povera pecora sarebbe spacciata." }
   ]
 }

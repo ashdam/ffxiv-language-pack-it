@@ -2,20 +2,20 @@
   "conversation": "quest/045/BanArk105_04555",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/045/BanArk105_04555#TEXT_BANARK105_04555_SEQ_00", "hash": "5A3C0CA4EDC2627B", "target": "Maru guarda il cielo con aria sognante.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
+    { "gameKey": "quest/045/BanArk105_04555#TEXT_BANARK105_04555_SEQ_00", "hash": "5A3C0CA4EDC2627B", "target": "Maru guarda il cielo con aria assorta.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
     { "gameKey": "quest/045/BanArk105_04555#TEXT_BANARK105_04555_TODO_00", "hash": "FBD507F719F8829C", "target": "Raccogli l'astamudgara verde" },
     { "gameKey": "quest/045/BanArk105_04555#TEXT_BANARK105_04555_TODO_01", "hash": "1671D30F6D130F85", "target": "Consegna l'astamudgara verde a Maru" },
-    { "gameKey": "quest/045/BanArk105_04555#TEXT_BANARK105_04555_MARU_000_001", "hash": "599E47BA17E5FE5F", "target": "Hai un momento? Vorrei dei fiori da deporre come offerta a Sanduruva..." },
-    { "gameKey": "quest/045/BanArk105_04555#TEXT_BANARK105_04555_MARU_000_002", "hash": "AEA748C91E613509", "target": "Però me ne serve un tipo preciso: gli astamudgara di un verde scuro. Crescono solo alla Vedetta Notturna, a est di Yedlihmad." },
-    { "gameKey": "quest/045/BanArk105_04555#TEXT_BANARK105_04555_MARU_000_003", "hash": "6A9F07B455BEF645", "target": "Se non li cogli come si deve, vanno in pezzi. Ma secondo me tu hai la mano delicata. Di sicuro più di <italic(1)>noi<italic(0)> goffi bestioni..." },
-    { "gameKey": "quest/045/BanArk105_04555#TEXT_BANARK105_04555_MARU_000_004", "hash": "0DCF6CD5C8EC357D", "target": "Comunque, sul posto ci saranno due dei nostri Cavalcatori di Ippopotami, se hai bisogno di una mano a salire o a scendere. Non sono nati per cogliere fiori, ma non ho mai visto nessuno guidare quei carretti con tanto coraggio..." },
-    { "gameKey": "quest/045/BanArk105_04555#TEXT_BANARK105_04555_ARKGUIDE04555_000_005", "hash": "3A059AFDB486CCB1", "target": "Ti va di affrontare le scogliere?" },
+    { "gameKey": "quest/045/BanArk105_04555#TEXT_BANARK105_04555_MARU_000_001", "hash": "599E47BA17E5FE5F", "target": "Hai un attimo? Mi piacerebbe portare dei fiori in offerta a Sanduruva..." },
+    { "gameKey": "quest/045/BanArk105_04555#TEXT_BANARK105_04555_MARU_000_002", "hash": "AEA748C91E613509", "target": "Ma voglio proprio gli astamudgara di un verde scuro. Non crescono che alla Vedetta Notturna, a est di Yedlihmad." },
+    { "gameKey": "quest/045/BanArk105_04555#TEXT_BANARK105_04555_MARU_000_003", "hash": "6A9F07B455BEF645", "target": "Basta coglierli male e ti si sfaldano tra le dita. Ma tu hai la mano delicata, si vede. Di sicuro più di <italic(1)>noi<italic(0)>, che siamo dei bestioni..." },
+    { "gameKey": "quest/045/BanArk105_04555#TEXT_BANARK105_04555_MARU_000_004", "hash": "0DCF6CD5C8EC357D", "target": "Comunque, là troverai due dei nostri Cavalcatori di Ippopotami, nel caso ti servisse una mano a salire o a scendere. A cogliere fiori non sono un granché, ma alla guida di un carretto fanno cose da matti..." },
+    { "gameKey": "quest/045/BanArk105_04555#TEXT_BANARK105_04555_ARKGUIDE04555_000_005", "hash": "3A059AFDB486CCB1", "target": "Ti va di provare la salita?" },
     { "gameKey": "quest/045/BanArk105_04555#TEXT_BANARK105_04555_Q1_000_000", "hash": "6C40BBA9FF4A2E49", "target": "Salire alla Vedetta Notturna?" },
     { "gameKey": "quest/045/BanArk105_04555#TEXT_BANARK105_04555_ARKGUIDE04555_000_006", "hash": "590BA8240CA62EED", "target": "Ci buttiamo?" },
     { "gameKey": "quest/045/BanArk105_04555#TEXT_BANARK105_04555_Q2_000_000", "hash": "08C694ED44DA1064", "target": "Scendere dalla Vedetta Notturna?" },
     { "gameKey": "quest/045/BanArk105_04555#TEXT_BANARK105_04555_MARU_000_010", "hash": "3202E48E8DF0E79B", "target": "Hai trovato i fiori?" },
-    { "gameKey": "quest/045/BanArk105_04555#TEXT_BANARK105_04555_MARU_000_011", "hash": "1E971D78AB2C4086", "target": "Sì, sono questi! E sono anche in ottime condizioni." },
-    { "gameKey": "quest/045/BanArk105_04555#TEXT_BANARK105_04555_MARU_000_012", "hash": "7BD141FF1280ED1F", "target": "Di tutti gli otto colori degli astamudgara, dicono che Sanduruva preferisca questo verde scuro." },
-    { "gameKey": "quest/045/BanArk105_04555#TEXT_BANARK105_04555_MARU_000_013", "hash": "2520BB37FD243DA7", "target": "Quando si prega per gli affari, o questi fiori o niente. Dobbiamo assicurarci di fare tutto il possibile, dopotutto..." }
+    { "gameKey": "quest/045/BanArk105_04555#TEXT_BANARK105_04555_MARU_000_011", "hash": "1E971D78AB2C4086", "target": "Sì, sono proprio loro! E guarda come li hai colti bene!" },
+    { "gameKey": "quest/045/BanArk105_04555#TEXT_BANARK105_04555_MARU_000_012", "hash": "7BD141FF1280ED1F", "target": "Gli astamudgara hanno otto colori e dicono che Sanduruva preferisca proprio questo verde scuro." },
+    { "gameKey": "quest/045/BanArk105_04555#TEXT_BANARK105_04555_MARU_000_013", "hash": "2520BB37FD243DA7", "target": "Se preghi perché gli affari vadano bene, o questi fiori o niente. Dopotutto, bisogna giocarsele tutte..." }
   ]
 }

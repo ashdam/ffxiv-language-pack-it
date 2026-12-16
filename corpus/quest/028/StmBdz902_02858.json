@@ -2,17 +2,17 @@
   "conversation": "quest/028/StmBdz902_02858",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/028/StmBdz902_02858#TEXT_STMBDZ902_02858_SEQ_00", "hash": "92FB2AE10BB0BEE2", "target": "Papin ha in mente una sorpresa per la sua famiglia." },
+    { "gameKey": "quest/028/StmBdz902_02858#TEXT_STMBDZ902_02858_SEQ_00", "hash": "92FB2AE10BB0BEE2", "target": "Papin vuole fare una bella sorpresa alla sua famiglia." },
     { "gameKey": "quest/028/StmBdz902_02858#TEXT_STMBDZ902_02858_TODO_00", "hash": "36245E23EB9FB3E7", "target": "Abbatti dei grifoni puri per ottenerne la carne" },
     { "gameKey": "quest/028/StmBdz902_02858#TEXT_STMBDZ902_02858_TODO_01", "hash": "BFEF7B85BCA5835A", "target": "Consegna la carne di grifone a Papin" },
-    { "gameKey": "quest/028/StmBdz902_02858#TEXT_STMBDZ902_02858_PAPIN_000_000", "hash": "E65BA6D0D964A95B", "target": "Scusa, <if(gnum4,signorina,signore)>? Ho sentito che chi va all'avventura è forte e coraggioso. Mi aiuteresti? Voglio portare qualcosa di davvero speciale alla mamma, ma da solo non ci riesco." },
-    { "gameKey": "quest/028/StmBdz902_02858#TEXT_STMBDZ902_02858_PAPIN_000_001", "hash": "95469047910B3E9B", "target": "A nord del paese ci sono degli uccelli grossi così, i grifoni. Dicono che la loro carne sia una delle più buone che ci siano." },
+    { "gameKey": "quest/028/StmBdz902_02858#TEXT_STMBDZ902_02858_PAPIN_000_000", "hash": "E65BA6D0D964A95B", "target": "Scusa, <if(gnum4,signorina,signore)>? Ho sentito che <if(gnum4,le avventuriere sono forti e coraggiose,gli avventurieri sono forti e coraggiosi)>. Mi aiuteresti? Voglio prendere qualcosa di davvero speciale per la mamma, ma da solo non ci riesco." },
+    { "gameKey": "quest/028/StmBdz902_02858#TEXT_STMBDZ902_02858_PAPIN_000_001", "hash": "95469047910B3E9B", "target": "A nord del paese ci sono degli uccelloni enormi chiamati grifoni, e dicono che la loro carne sia fra le più buone che ci siano." },
     { "gameKey": "quest/028/StmBdz902_02858#TEXT_STMBDZ902_02858_PAPIN_000_002", "hash": "E0E13BFD96AB474A", "target": "Se ne portassi anche solo un po', sono sicuro che la mamma sarebbe felicissima." },
-    { "gameKey": "quest/028/StmBdz902_02858#TEXT_STMBDZ902_02858_PAPIN_000_003", "hash": "5B95CE35B22211C2", "target": "Se vai a nord, dove prima c'erano tutti i soldati, dovrebbero esserci dei grifoni. Almeno, così dice la mamma." },
-    { "gameKey": "quest/028/StmBdz902_02858#TEXT_STMBDZ902_02858_PAPIN_000_010", "hash": "4849164FB2650EBE", "target": "Caspita, che velocità. Hai visto qualche grifone?" },
-    { "gameKey": "quest/028/StmBdz902_02858#TEXT_STMBDZ902_02858_PAPIN_000_011", "hash": "593DA0194A03B97C", "target": "Accidenti, non pensavo che me ne avresti portata così tanta! Chi va all'avventura è davvero forte!" },
-    { "gameKey": "quest/028/StmBdz902_02858#TEXT_STMBDZ902_02858_PAPIN_000_012", "hash": "C953DE182460CA6B", "target": "Tu l'hai mai mangiata? La mamma dice che è piena di roba che fa bene. Ma i grifoni sono troppo pericolosi da cacciare, perciò non la mangiamo mai. Come saranno contente mamma e mia sorella!" },
-    { "gameKey": "quest/028/StmBdz902_02858#TEXT_STMBDZ902_02858_PAPIN_000_013", "hash": "4F9EFFC7A9F234C3", "target": "Peccato che non ci sia anche papà per assaggiarla. È partito per lavoro. Prima mi scriveva tutti i giorni. Adesso però non mi arriva più niente." },
-    { "gameKey": "quest/028/StmBdz902_02858#TEXT_STMBDZ902_02858_PAPIN_000_014", "hash": "DACA75618A44A5FA", "target": "Ma sono sicuro che sta bene. È forte come te, sai. E quando torna andremo a caccia insieme e mangeremo carne di grifone tutte le volte che vogliamo!" }
+    { "gameKey": "quest/028/StmBdz902_02858#TEXT_STMBDZ902_02858_PAPIN_000_003", "hash": "5B95CE35B22211C2", "target": "Se vai a nord, dove prima c'erano tutti quei soldati, dovresti trovare dei grifoni. Almeno così dice la mamma." },
+    { "gameKey": "quest/028/StmBdz902_02858#TEXT_STMBDZ902_02858_PAPIN_000_010", "hash": "4849164FB2650EBE", "target": "Caspita, hai fatto proprio in un lampo! Hai visto qualche grifone?" },
+    { "gameKey": "quest/028/StmBdz902_02858#TEXT_STMBDZ902_02858_PAPIN_000_011", "hash": "593DA0194A03B97C", "target": "Accipicchia, non pensavo che me ne avresti portata così tanta! Voi <if(gnum4,avventuriere siete davvero straordinarie,avventurieri siete davvero straordinari)>!" },
+    { "gameKey": "quest/028/StmBdz902_02858#TEXT_STMBDZ902_02858_PAPIN_000_012", "hash": "C953DE182460CA6B", "target": "Tu l'hai mai assaggiata? La mamma dice che è piena di cose che fanno bene, ma i grifoni sono troppo pericolosi da cacciare e non la mangiamo mai. La mamma e mia sorella faranno i salti di gioia!" },
+    { "gameKey": "quest/028/StmBdz902_02858#TEXT_STMBDZ902_02858_PAPIN_000_013", "hash": "4F9EFFC7A9F234C3", "target": "Peccato che non ci sia anche papà per assaggiarla. È dovuto partire per lavoro: prima mi scriveva una lettera ogni giorno, ma ultimamente non arriva più niente." },
+    { "gameKey": "quest/028/StmBdz902_02858#TEXT_STMBDZ902_02858_PAPIN_000_014", "hash": "DACA75618A44A5FA", "target": "Ma sono sicuro che sta bene. È forte come te, sai. E quando torna andremo a caccia insieme e mangeremo carne di grifone a volontà!" }
   ]
 }

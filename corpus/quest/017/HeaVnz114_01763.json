@@ -2,17 +2,17 @@
   "conversation": "quest/017/HeaVnz114_01763",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/017/HeaVnz114_01763#TEXT_HEAVNZ114_01763_SEQ_00", "hash": "EB0B48BCFD9090D6", "target": "Luciae cerca qualcuno che l'aiuti a scaldarsi durante le fredde notti di Coerthas." },
-    { "gameKey": "quest/017/HeaVnz114_01763#TEXT_HEAVNZ114_01763_SEQ_01", "hash": "18BEECBBCCCBE116", "target": "Il freddo pungente del Coerthas sta mettendo a dura prova il morale della guarnigione. Per rifornire il Rifugio dei Redenti di coperte, Luciae ti chiede della lana di yak. Abbatti tre yak lanosi e raccogline la lana." },
-    { "gameKey": "quest/017/HeaVnz114_01763#TEXT_HEAVNZ114_01763_SEQ_02", "hash": "6A60D939CB4CBBCF", "target": "Abbatti gli yak e ne raccogli la lana. Consegnala a Luciae e ritira la ricompensa." },
-    { "gameKey": "quest/017/HeaVnz114_01763#TEXT_HEAVNZ114_01763_SEQ_03", "hash": "C94937C434BFD96B", "target": "Luciae dice di non aver mai visto lana di tale qualità. Le coperte spesse e calde che ne ricaverà proteggeranno la guarnigione dalle intemperie." },
-    { "gameKey": "quest/017/HeaVnz114_01763#TEXT_HEAVNZ114_01763_TODO_00", "hash": "035FDB212E18CE1F", "target": "Sconfiggi gli yak lanosi e raccogline la lana." },
-    { "gameKey": "quest/017/HeaVnz114_01763#TEXT_HEAVNZ114_01763_TODO_01", "hash": "8067B5EA1053D188", "target": "Consegna la Lana di Yak a Luciae." },
-    { "gameKey": "quest/017/HeaVnz114_01763#TEXT_HEAVNZ114_01763_LUCIAE_000_000", "hash": "F863B9E93E5B8F2F", "target": "\\<sigh> ...Mh? Ho l'aria preoccupata, dici? Be', qui tutti abbiamo la nostra dose di problemi. Vuoi dare una mano?" },
-    { "gameKey": "quest/017/HeaVnz114_01763#TEXT_HEAVNZ114_01763_LUCIAE_000_001", "hash": "DA86EAF75A0FD74C", "target": "Qui il freddo è un nemico costante. Di lana di yak per fare le coperte non ce n'è mai abbastanza. Portamene tre cesti e avrai il tuo compenso." },
-    { "gameKey": "quest/017/HeaVnz114_01763#TEXT_HEAVNZ114_01763_LUCIAE_000_010", "hash": "882DC2440B8A5F1B", "target": "Portami tre cesti di lana di yak e ti ricompenserò come si deve." },
-    { "gameKey": "quest/017/HeaVnz114_01763#TEXT_HEAVNZ114_01763_LUCIAE_100_030", "hash": "880DAEF5ABC45BE8", "target": "Ci serve ancora quella lana, se vuoi procurarcela." },
-    { "gameKey": "quest/017/HeaVnz114_01763#TEXT_HEAVNZ114_01763_LUCIAE_000_030", "hash": "DFE022F50327BE79", "target": "È una delle lane migliori che abbia mai visto! Hai fatto molto più di quanto ti avessi chiesto." },
-    { "gameKey": "quest/017/HeaVnz114_01763#TEXT_HEAVNZ114_01763_LUCIAE_000_031", "hash": "8427475CB110E0BB", "target": "Ti ringrazio di cuore. Ultimamente le notti sono gelide, ma con le coperte che faremo con questa lana la nostra gente starà al caldo." }
+    { "gameKey": "quest/017/HeaVnz114_01763#TEXT_HEAVNZ114_01763_SEQ_00", "hash": "EB0B48BCFD9090D6", "target": "Luciae cerca una mano per tenersi al caldo nelle gelide notti del Coerthas." },
+    { "gameKey": "quest/017/HeaVnz114_01763#TEXT_HEAVNZ114_01763_SEQ_01", "hash": "18BEECBBCCCBE116", "target": "Il gelo implacabile del Coerthas fiacca il morale della guarnigione, così Luciae ti chiede di raccogliere lana di yak per rimpinguare le coperte del Rifugio dei Redenti. Abbatti tre yak lanosi e ricavane la lana." },
+    { "gameKey": "quest/017/HeaVnz114_01763#TEXT_HEAVNZ114_01763_SEQ_02", "hash": "6A60D939CB4CBBCF", "target": "Abbatti gli yak e ne tosi le carcasse. Consegna la lana a Luciae e riscuoti la ricompensa." },
+    { "gameKey": "quest/017/HeaVnz114_01763#TEXT_HEAVNZ114_01763_SEQ_03", "hash": "C94937C434BFD96B", "target": "Luciae giudica quella lana la migliore che abbia mai toccato con mano: le coperte spesse e calde che ne trarrà aiuteranno molto la guarnigione a reggere le intemperie." },
+    { "gameKey": "quest/017/HeaVnz114_01763#TEXT_HEAVNZ114_01763_TODO_00", "hash": "035FDB212E18CE1F", "target": "Abbatti gli yak lanosi e raccogline la lana" },
+    { "gameKey": "quest/017/HeaVnz114_01763#TEXT_HEAVNZ114_01763_TODO_01", "hash": "8067B5EA1053D188", "target": "Consegna la Lana di Yak a Luciae" },
+    { "gameKey": "quest/017/HeaVnz114_01763#TEXT_HEAVNZ114_01763_LUCIAE_000_000", "hash": "F863B9E93E5B8F2F", "target": "\\<sigh> ...Mh? Ho la faccia scura, dici? Già, quassù nessuno se la passa liscia. Vuoi darci una mano?" },
+    { "gameKey": "quest/017/HeaVnz114_01763#TEXT_HEAVNZ114_01763_LUCIAE_000_001", "hash": "DA86EAF75A0FD74C", "target": "Qui il nemico peggiore non si ferma mai: è il freddo. Non abbiamo mai abbastanza lana di yak per fare coperte. Portamene tre cesti e ti farò vedere che non te ne penti." },
+    { "gameKey": "quest/017/HeaVnz114_01763#TEXT_HEAVNZ114_01763_LUCIAE_000_010", "hash": "882DC2440B8A5F1B", "target": "Portami tre cesti di lana di yak e la tua fatica verrà ben ripagata." },
+    { "gameKey": "quest/017/HeaVnz114_01763#TEXT_HEAVNZ114_01763_LUCIAE_100_030", "hash": "880DAEF5ABC45BE8", "target": "Quella lana ci fa ancora comodo, se te la senti di procurarla." },
+    { "gameKey": "quest/017/HeaVnz114_01763#TEXT_HEAVNZ114_01763_LUCIAE_000_030", "hash": "DFE022F50327BE79", "target": "Questa sì che è la lana migliore che abbia mai visto! Ti sei <if(gnum4,superata,superato)> alla grande." },
+    { "gameKey": "quest/017/HeaVnz114_01763#TEXT_HEAVNZ114_01763_LUCIAE_000_031", "hash": "8427475CB110E0BB", "target": "Grazie infinite. Le notti si fanno sempre più rigide, ma con coperte filate da questa lana i nostri uomini dormiranno al caldo." }
   ]
 }

@@ -152,7 +152,7 @@
     { "gameKey": "quest/036/BanPix005_03687#TEXT_BANPIX005_03687_TYRBEQ_000_195", "hash": "BEB1486C16717BA2", "target": "Da oggi, <split(<string(gstr1)>, ,1)>, a Lyhe Mheg ci badiamo io e i miei amici. Tra giochi e feste, vedrai che qui non ci si annoierà mai!" },
     { "gameKey": "quest/036/BanPix005_03687#TEXT_BANPIX005_03687_TYRBEQ_000_196", "hash": "4A414CE77F34E5C8", "target": "E per quanto diversi siamo, ti voglio bene come agli amici più cari." },
     { "gameKey": "quest/036/BanPix005_03687#TEXT_BANPIX005_03687_TYRBEQ_000_197", "hash": "D9FE52C4D981A726", "target": "Perciò vieni a trovarci spesso. Giocheremo insieme!" },
-    { "gameKey": "quest/036/BanPix005_03687#TEXT_BANPIX005_03687_ANLAD_000_198", "hash": "656337C15284734E", "target": "E se <if(gnum4,la trasformassimo,lo trasformassimo)> in un uomo-foglia? Così potrà restare con noi per sempre." },
+    { "gameKey": "quest/036/BanPix005_03687#TEXT_BANPIX005_03687_ANLAD_000_198", "hash": "656337C15284734E", "target": "E se <if(gnum4,la trasformassimo,lo trasformassimo)> in un uomofoglia? Così potrà restare con noi per sempre." },
     { "gameKey": "quest/036/BanPix005_03687#TEXT_BANPIX005_03687_TYRBEQ_000_199", "hash": "54342BB13DDB07E0", "target": "...An Lad. Se c'è una cosa che non devi fare <italic(1)>mai<italic(0)>, è torcere un capello a <split(<string(gstr1)>, ,1)>." },
     { "gameKey": "quest/036/BanPix005_03687#TEXT_BANPIX005_03687_ANLAD_000_200", "hash": "A7C3DFA29B26D814", "target": "D'accordo, se lo dici tu..." },
     { "gameKey": "quest/036/BanPix005_03687#TEXT_BANPIX005_03687_TYRBEQ_000_201", "hash": "0ACD759A483BE473", "target": "Bene, meglio dire agli altri che è tornata la calma. Per ora torniamo a Lydha Lran." },

@@ -5,13 +5,13 @@
     { "gameKey": "quest/035/LucKzh002_03512#TEXT_LUCKZH002_03512_SEQ_00", "hash": "70D4B0E887789387", "target": "<colortype(508)><edgecolortype(509)> Sincromissione<edgecolortype(0)><colortype(0)><br>Hilmar paga bene per un lavoro che sembra semplice." },
     { "gameKey": "quest/035/LucKzh002_03512#TEXT_LUCKZH002_03512_TODO_00", "hash": "AB89153640C9736B", "target": "Rifornisci le lampade della miniera con l'Olio Pungente per Lampade" },
     { "gameKey": "quest/035/LucKzh002_03512#TEXT_LUCKZH002_03512_TODO_01", "hash": "EF7A084E47E61A43", "target": "Fai rapporto a Hilmar" },
-    { "gameKey": "quest/035/LucKzh002_03512#TEXT_LUCKZH002_03512_HILMAR_000_000", "hash": "0059E4C4297FEA0E", "target": "Hai da fare? Come pensavo." },
+    { "gameKey": "quest/035/LucKzh002_03512#TEXT_LUCKZH002_03512_HILMAR_000_000", "hash": "0059E4C4297FEA0E", "target": "Hai da fare? Immaginavo di no." },
     { "gameKey": "quest/035/LucKzh002_03512#TEXT_LUCKZH002_03512_HILMAR_000_001", "hash": "E9BF9E19BB688D15", "target": "Offro qualche gil a chi mi riempie le lampade. Ti interessa?" },
     { "gameKey": "quest/035/LucKzh002_03512#TEXT_LUCKZH002_03512_HILMAR_000_002", "hash": "F4075D7EABAE8840", "target": "Sono quattro. Tieni l'olio. Torna da me quando hai finito." },
     { "gameKey": "quest/035/LucKzh002_03512#TEXT_LUCKZH002_03512_HILMAR_000_010", "hash": "1EFB14B3C54F5A09", "target": "Mi serve che sia fatto subito, se non ti dispiace." },
-    { "gameKey": "quest/035/LucKzh002_03512#TEXT_LUCKZH002_03512_HILMAR_000_020", "hash": "675E0A9C50F7C2FC", "target": "Ci voleva tanto? Gli gnomi non ti avranno messo i bastoni fra le ruote, spero." },
-    { "gameKey": "quest/035/LucKzh002_03512#TEXT_LUCKZH002_03512_HILMAR_000_021", "hash": "395ADCCD69256F5D", "target": "Ce ne sono sempre di più, a quanto pare. Con loro fra i piedi, riempire anche solo le lampade diventa una rottura di palle." },
-    { "gameKey": "quest/035/LucKzh002_03512#TEXT_LUCKZH002_03512_HILMAR_000_022", "hash": "3BEC3881F47683CB", "target": "Ma non possiamo lasciare che ci impediscano di lavorare. È un rischio del mestiere, tutto qui." },
+    { "gameKey": "quest/035/LucKzh002_03512#TEXT_LUCKZH002_03512_HILMAR_000_020", "hash": "675E0A9C50F7C2FC", "target": "Finalmente hai finito, eh? Gli gnomi non ti hanno dato noie, spero." },
+    { "gameKey": "quest/035/LucKzh002_03512#TEXT_LUCKZH002_03512_HILMAR_000_021", "hash": "395ADCCD69256F5D", "target": "Di questi tempi sembra ce ne siano sempre di più: con loro fra i piedi, perfino riempire le lampade è una gran rottura di palle." },
+    { "gameKey": "quest/035/LucKzh002_03512#TEXT_LUCKZH002_03512_HILMAR_000_022", "hash": "3BEC3881F47683CB", "target": "Ma non possiamo lasciare che ci impediscano di fare il nostro lavoro. È solo un altro rischio del mestiere." },
     { "gameKey": "quest/035/LucKzh002_03512#TEXT_LUCKZH002_03512_HILMAR_000_023", "hash": "42CC7B7B80DE1E6D", "target": "Comunque, ecco la paga. Bel lavoro, <if(gnum4,peccatrice,peccatore)>." }
   ]
 }

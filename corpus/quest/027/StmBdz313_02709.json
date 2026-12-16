@@ -2,7 +2,7 @@
   "conversation": "quest/027/StmBdz313_02709",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/027/StmBdz313_02709#TEXT_STMBDZ313_02709_SEQ_00", "hash": "FFE750601F79D7A1", "target": "Takotsubo cerca qualcuno che faccia fare un giro alla sua razza striata." },
+    { "gameKey": "quest/027/StmBdz313_02709#TEXT_STMBDZ313_02709_SEQ_00", "hash": "FFE750601F79D7A1", "target": "Takotsubo cerca qualcuno che porti a fare una nuotata la sua razza striata." },
     { "gameKey": "quest/027/StmBdz313_02709#TEXT_STMBDZ313_02709_TODO_00", "hash": "FEBB664FDD6C0C30", "target": "Attraversa il primo indicatore in groppa alla razza striata" },
     { "gameKey": "quest/027/StmBdz313_02709#TEXT_STMBDZ313_02709_TODO_01", "hash": "A3CBFED036E3FCBA", "target": "Attraversa il secondo indicatore in groppa alla razza striata" },
     { "gameKey": "quest/027/StmBdz313_02709#TEXT_STMBDZ313_02709_TODO_02", "hash": "EFC1EEE1177B12C5", "target": "Attraversa il terzo indicatore in groppa alla razza striata" },
@@ -12,12 +12,12 @@
     { "gameKey": "quest/027/StmBdz313_02709#TEXT_STMBDZ313_02709_TODO_06", "hash": "D015907CAB73C5C8", "target": "Attraversa il settimo indicatore in groppa alla razza striata" },
     { "gameKey": "quest/027/StmBdz313_02709#TEXT_STMBDZ313_02709_TODO_07", "hash": "2C1B7AC8D0B2F025", "target": "Attraversa l'ultimo indicatore in groppa alla razza striata" },
     { "gameKey": "quest/027/StmBdz313_02709#TEXT_STMBDZ313_02709_TODO_08", "hash": "D64DDDC6AC08313B", "target": "Fai rapporto a Takotsubo" },
-    { "gameKey": "quest/027/StmBdz313_02709#TEXT_STMBDZ313_02709_TAKOTSUBO_000_000", "hash": "DAA852A39DE0F5CF", "target": "Salve, salve! <if(gnum4,Benvenuta,Benvenuto)> a Tamamizu, <if(gnum4,amica mia,amico mio)>! Vieni dalla superficie, ma scommetto che ti piace nuotare. Andresti d'accordo con questa mia razza striata." },
-    { "gameKey": "quest/027/StmBdz313_02709#TEXT_STMBDZ313_02709_TAKOTSUBO_000_001", "hash": "8B1B9065B5A9A03E", "target": "Non c'è niente che le piaccia più di guizzare nell'acqua e papparsi i pesciolini che trova lungo la strada." },
-    { "gameKey": "quest/027/StmBdz313_02709#TEXT_STMBDZ313_02709_TAKOTSUBO_000_002", "hash": "27E93DA1172F81CD", "target": "Se la portassi a fare un giretto intorno al villaggio, la faresti felice." },
-    { "gameKey": "quest/027/StmBdz313_02709#TEXT_STMBDZ313_02709_TAKOTSUBO_000_003", "hash": "009B7267C2D23FA5", "target": "Ti ha disarcionato o hai perso la presa, <if(gnum4,amica mia,amico mio)>? Ahahah! Se vuoi fare un'altra prova, sono sicuro che a lei farà piacere!" },
-    { "gameKey": "quest/027/StmBdz313_02709#TEXT_STMBDZ313_02709_TAKOTSUBO_000_010", "hash": "46F94A6755209116", "target": "<if(gnum4,Bentornata,Bentornato)>! Ti è piaciuto il giro? A giudicare da come agita la coda, a lei di sicuro! O forse ha mangiato qualcosa che le è rimasto sullo stomaco." },
-    { "gameKey": "quest/027/StmBdz313_02709#TEXT_STMBDZ313_02709_TAKOTSUBO_000_011", "hash": "967D6E76A76ACE80", "target": "Ahahah! Si mangia tutto quel che le capita a tiro, soprattutto se luccica. Una volta ha ingoiato tutte le monete d'oro di un forziere che avevamo trovato in un relitto!" },
-    { "gameKey": "quest/027/StmBdz313_02709#TEXT_STMBDZ313_02709_TAKOTSUBO_000_012", "hash": "8A8245F0CDCD681E", "target": "Grazie di averla portata a nuotare. Torna a trovarci, qualche volta. Le stai proprio a cuore!" }
+    { "gameKey": "quest/027/StmBdz313_02709#TEXT_STMBDZ313_02709_TAKOTSUBO_000_000", "hash": "DAA852A39DE0F5CF", "target": "Salve, salve! <if(gnum4,Benvenuta,Benvenuto)> a Tamamizu, <if(gnum4,amica mia,amico mio)>! Pur venendo dalla superficie, si vede che ami nuotare: andresti d'amore e d'accordo con la mia razza striata." },
+    { "gameKey": "quest/027/StmBdz313_02709#TEXT_STMBDZ313_02709_TAKOTSUBO_000_001", "hash": "8B1B9065B5A9A03E", "target": "Non adora niente più che fendere le correnti e divorare pesciolini lungo il cammino." },
+    { "gameKey": "quest/027/StmBdz313_02709#TEXT_STMBDZ313_02709_TAKOTSUBO_000_002", "hash": "27E93DA1172F81CD", "target": "La manderesti al settimo cielo se la portassi a fare un breve giro intorno al villaggio." },
+    { "gameKey": "quest/027/StmBdz313_02709#TEXT_STMBDZ313_02709_TAKOTSUBO_000_003", "hash": "009B7267C2D23FA5", "target": "Ti ha sbalzato o ti sei <if(gnum4,lasciata,lasciato)> sfuggire la presa, <if(gnum4,amica mia,amico mio)>? Ahah! Comunque sia, se vuoi riprovarci, vedrai che ci sta pure lei!" },
+    { "gameKey": "quest/027/StmBdz313_02709#TEXT_STMBDZ313_02709_TAKOTSUBO_000_010", "hash": "46F94A6755209116", "target": "<if(gnum4,Bentornata,Bentornato)>! Ti sei <if(gnum4,divertita,divertito)>? A giudicare da come scodinzola, la mia razza striata di sicuro... oppure ha ingoiato qualcosa che le è rimasto sullo stomaco!" },
+    { "gameKey": "quest/027/StmBdz313_02709#TEXT_STMBDZ313_02709_TAKOTSUBO_000_011", "hash": "967D6E76A76ACE80", "target": "Ahah! Divora qualunque cosa incontri, specialmente se brilla: una volta ha inghiottito un intero forziere pieno di monete d'oro trovato in un relitto!" },
+    { "gameKey": "quest/027/StmBdz313_02709#TEXT_STMBDZ313_02709_TAKOTSUBO_000_012", "hash": "8A8245F0CDCD681E", "target": "In ogni caso, grazie per averla portata fuori. Torna a trovarci ogni tanto: ti ha preso davvero in simpatia!" }
   ]
 }

@@ -3,16 +3,16 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_SEQ_00", "hash": "BD154F109031A57F", "target": "Il Narratore Vath teme un attacco dei draghi." },
-    { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_SEQ_01", "hash": "EE05AA4C04BCE0D9", "target": "Il Narratore Vath ti chiede di raccogliere della rugiada d'argento. La pianta cresce su un'altura a ovest di Codapiuma. Vai sul posto, raccogli tre rametti e consegnaglieli." },
-    { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_SEQ_02", "hash": "7A1160BF657C88D6", "target": "Hai raccolto i rametti di rugiada d'argento. Torna a Loth ast Vath e consegnali al Narratore Vath." },
-    { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_SEQ_03", "hash": "3F0C93BEDC419E48", "target": "Il Narratore Vath ti spiega come hanno fatto i Vath a evitare gli attacchi dei draghi per tanto tempo. Bruciando la rugiada d'argento si ottiene un fumo acre. I draghi non sopportano quell'odore e si tengono alla larga da Loth ast Vath." },
-    { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_TODO_00", "hash": "E1E186E76CDFF25B", "target": "Raccogli tre rametti di rugiada d'argento." },
-    { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_TODO_01", "hash": "AD8236D00E572972", "target": "Consegna la rugiada d'argento al Narratore Vath." },
-    { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_STORYTELLER_000_000", "hash": "6E197AC1CDAA06D9", "target": "Salve, <if(gnum4,generosa cacciatrice,generoso cacciatore)>. Vorrei chiederti un altro favore. \\<clic> \\<clic> Per favore, raccogli tre rametti di rugiada d'argento e portaceli." },
-    { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_STORYTELLER_000_001", "hash": "CF6A5D20EE762A0E", "target": "La rugiada d'argento cresce nei pressi di Codapiuma. C'è un'altura a ovest di Codapiuma. La pianta cresce lì. Raccoglila e poi portacela qui." },
+    { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_SEQ_01", "hash": "EE05AA4C04BCE0D9", "target": "Il Narratore Vath ti chiede di raccogliere della rugiada d'argento su un'altura a ovest di Codapiuma. Raggiungi il posto, prendine tre rametti e consegnaglieli." },
+    { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_SEQ_02", "hash": "7A1160BF657C88D6", "target": "Hai trovato e raccolto la rugiada d'argento. Torna a Loth ast Vath e consegnala al Narratore Vath." },
+    { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_SEQ_03", "hash": "3F0C93BEDC419E48", "target": "Il Narratore Vath ti rivela come i Vath riescano a evitare gli attacchi dei draghi da così tanto tempo: bruciando la rugiada d'argento si leva un fumo dall'odore pungente, che i draghi non sopportano al punto da tenersi alla larga da Loth ast Vath." },
+    { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_TODO_00", "hash": "E1E186E76CDFF25B", "target": "Raccogli tre rametti di rugiada d'argento" },
+    { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_TODO_01", "hash": "AD8236D00E572972", "target": "Consegna la rugiada d'argento al Narratore Vath" },
+    { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_STORYTELLER_000_000", "hash": "6E197AC1CDAA06D9", "target": "Salve, <if(gnum4,generosa cacciatrice,generoso cacciatore)>. Vorrei chiederti un altro favore. \\<clic> \\<clic> Raccogli tre rametti di rugiada d'argento e portaceli, per favore." },
+    { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_STORYTELLER_000_001", "hash": "CF6A5D20EE762A0E", "target": "La rugiada d'argento cresce nei pressi di Codapiuma. Su un'altura a ovest del villaggio si trova proprio questa pianta. Raccogline un po' e portacela qui." },
     { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_STORYTELLER_000_010", "hash": "AEA045A4F2AE708E", "target": "Hai trovato la rugiada d'argento? Cresce a ovest di Codapiuma." },
     { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_STORYTELLER_100_020", "hash": "EB9895178AAE73EF", "target": "\\<clic> \\<clic> Hai la rugiada d'argento?" },
     { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_STORYTELLER_000_020", "hash": "AAFF9FCABDC26184", "target": "Grazie, <if(gnum4,cacciatrice,cacciatore)>. Ora possiamo sentirci al sicuro." },
-    { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_STORYTELLER_000_031", "hash": "FBE161FAAD189025", "target": "I draghi non sopportano l'odore del fumo che si alza quando brucia la rugiada d'argento. Li terrà lontani da Loth ast Vath. Saremo al sicuro... per un po'." }
+    { "gameKey": "quest/017/HeaVnz223_01792#TEXT_HEAVNZ223_01792_STORYTELLER_000_031", "hash": "FBE161FAAD189025", "target": "L'odore che sprigiona la rugiada d'argento bruciata... quel fumo è insopportabile per i draghi. Li terrà lontani e Loth ast Vath sarà al sicuro... almeno per un po'." }
   ]
 }

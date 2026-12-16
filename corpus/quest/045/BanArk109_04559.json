@@ -2,19 +2,19 @@
   "conversation": "quest/045/BanArk109_04559",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/045/BanArk109_04559#TEXT_BANARK109_04559_SEQ_00", "hash": "AB3FC49EC03BDD51", "target": "Maru aspetta con ansia il ritorno di qualcuno.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, non potrai proseguire con una classe o un job diversi da quelli con cui l'hai accettata." },
-    { "gameKey": "quest/045/BanArk109_04559#TEXT_BANARK109_04559_TODO_00", "hash": "FFDB812F7F6BBA57", "target": "Cerca il Cavalcatore di Ippopotami taciturno" },
-    { "gameKey": "quest/045/BanArk109_04559#TEXT_BANARK109_04559_TODO_01", "hash": "EEEBFB2E4D4C496B", "target": "Parla con il Cavalcatore di Ippopotami taciturno" },
+    { "gameKey": "quest/045/BanArk109_04559#TEXT_BANARK109_04559_SEQ_00", "hash": "AB3FC49EC03BDD51", "target": "Maru aspetta con ansia che qualcuno torni.<br><br>※La difficoltà di questa missione si adatta al tuo livello attuale. Per proseguire, usa la stessa classe o lo stesso job con cui l'hai accettata." },
+    { "gameKey": "quest/045/BanArk109_04559#TEXT_BANARK109_04559_TODO_00", "hash": "FFDB812F7F6BBA57", "target": "Cerca il Cavaliere taciturno" },
+    { "gameKey": "quest/045/BanArk109_04559#TEXT_BANARK109_04559_TODO_01", "hash": "EEEBFB2E4D4C496B", "target": "Parla con il Cavaliere taciturno" },
     { "gameKey": "quest/045/BanArk109_04559#TEXT_BANARK109_04559_TODO_02", "hash": "FE15F9FAD81E2393", "target": "Fai rapporto a Maru" },
-    { "gameKey": "quest/045/BanArk109_04559#TEXT_BANARK109_04559_MARU_000_000", "hash": "0741C4E66A96AEC0", "target": "<split(<string(gstr1)>, ,1)>, non hai visto un Cavalcatore di Ippopotami taciturno che portava un paio di brocche d'olio di valras, vero?" },
-    { "gameKey": "quest/045/BanArk109_04559#TEXT_BANARK109_04559_MARU_000_001", "hash": "D48B5E769749FB08", "target": "È un tipo tosto, quindi non ci ho pensato due volte a mandarlo a pestare valras, ma ora temo gli sia successo qualcosa." },
-    { "gameKey": "quest/045/BanArk109_04559#TEXT_BANARK109_04559_MARU_000_002", "hash": "9C0917433F2C6A1C", "target": "Secondo me tu sei ancora più <if(gnum4,tosta,tosto)> di lui. Ti dispiace andare a cercarlo? Dovrebbe essere da qualche parte sull'Ascesa Profumata, possibilmente ancora tutto intero." },
-    { "gameKey": "quest/045/BanArk109_04559#TEXT_BANARK109_04559_ROUGHDELIVERER04559_000_010", "hash": "9B5D8FD6A6943533", "target": "...Ti devo un ringraziamento. Non avevo modo di ritirarmi." },
-    { "gameKey": "quest/045/BanArk109_04559#TEXT_BANARK109_04559_ROUGHDELIVERER04559_000_011", "hash": "88A6F904E8ABC727", "target": "Recupererò l'olio e tornerò senza indugio. Riferiscilo a Maru, se vuoi." },
-    { "gameKey": "quest/045/BanArk109_04559#TEXT_BANARK109_04559_ROUGHDELIVERER04559_000_012", "hash": "D5BEF9EFEF1AB342", "target": "Quando ho visto quella bestiola in pericolo di vita, ho perso la testa, mi vergogno ad ammetterlo... Di' a Maru che tornerò presto con l'olio." },
+    { "gameKey": "quest/045/BanArk109_04559#TEXT_BANARK109_04559_MARU_000_000", "hash": "0741C4E66A96AEC0", "target": "<split(<string(gstr1)>, ,1)>, mica hai visto uno dei nostri, uno con l'aria cupa e due brocche d'olio di valras?" },
+    { "gameKey": "quest/045/BanArk109_04559#TEXT_BANARK109_04559_MARU_000_001", "hash": "D48B5E769749FB08", "target": "È un tipo tosto, quindi l'ho mandato a pestare valras senza pensarci due volte. Adesso però comincio a preoccuparmi." },
+    { "gameKey": "quest/045/BanArk109_04559#TEXT_BANARK109_04559_MARU_000_002", "hash": "9C0917433F2C6A1C", "target": "Secondo me sei anche più <if(gnum4,tosta,tosto)> di lui. Ti andrebbe di cercarlo? Dovrebbe essere sull'Ascesa Profumata da qualche parte. Speriamo ancora tutto intero." },
+    { "gameKey": "quest/045/BanArk109_04559#TEXT_BANARK109_04559_ROUGHDELIVERER04559_000_010", "hash": "9B5D8FD6A6943533", "target": "...Ti sono grato. Le circostanze non mi permettevano di battere in ritirata." },
+    { "gameKey": "quest/045/BanArk109_04559#TEXT_BANARK109_04559_ROUGHDELIVERER04559_000_011", "hash": "88A6F904E8ABC727", "target": "Recupererò l'olio e farò immediatamente ritorno. Riferiscilo a Maru, te ne prego." },
+    { "gameKey": "quest/045/BanArk109_04559#TEXT_BANARK109_04559_ROUGHDELIVERER04559_000_012", "hash": "D5BEF9EFEF1AB342", "target": "A vedere quella fragile creatura in pericolo di vita ho dimenticato ogni prudenza. Mi vergogno ad ammetterlo... Di' a Maru che tornerò a breve con l'olio." },
     { "gameKey": "quest/045/BanArk109_04559#TEXT_BANARK109_04559_MARU_000_020", "hash": "499A99FEA190FDA4", "target": "L'hai trovato tutto intero?" },
-    { "gameKey": "quest/045/BanArk109_04559#TEXT_BANARK109_04559_MARU_000_021", "hash": "334B5B304F5BD602", "target": "C'era da aspettarselo... Di solito ragiona con la testa, ma basta una bestiolina nei guai e non ragiona più." },
-    { "gameKey": "quest/045/BanArk109_04559#TEXT_BANARK109_04559_MARU_000_022", "hash": "4E57B302695FFBE7", "target": "Comunque, sono sollevato di sapere che sta bene. Non sapevo cosa avrei fatto, altrimenti..." },
-    { "gameKey": "quest/045/BanArk109_04559#TEXT_BANARK109_04559_MARU_000_023", "hash": "CE9696A9AAE6EA39", "target": "Lo terrò a mente la prossima volta che lo mando a fare un lavoro. Grazie di aiutarci come sempre, <split(<string(gstr1)>, ,1)>!" }
+    { "gameKey": "quest/045/BanArk109_04559#TEXT_BANARK109_04559_MARU_000_021", "hash": "334B5B304F5BD602", "target": "E ti pareva... Di solito tiene la testa sulle spalle. Ma appena c'è di mezzo una bestiolina, non ci vede più." },
+    { "gameKey": "quest/045/BanArk109_04559#TEXT_BANARK109_04559_MARU_000_022", "hash": "4E57B302695FFBE7", "target": "Comunque, meno male che sta bene. Non saprei proprio che cosa avrei fatto, se..." },
+    { "gameKey": "quest/045/BanArk109_04559#TEXT_BANARK109_04559_MARU_000_023", "hash": "CE9696A9AAE6EA39", "target": "La prossima volta che lo mando in giro a lavorare, me ne ricorderò. Come sempre, grazie della mano, <split(<string(gstr1)>, ,1)>!" }
   ]
 }

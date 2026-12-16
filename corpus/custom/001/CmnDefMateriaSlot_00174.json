@@ -2,12 +2,12 @@
   "conversation": "custom/001/CmnDefMateriaSlot_00174",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "custom/001/CmnDefMateriaSlot_00174#TEXT_CMNDEFMATERIASLOT_00174_MUTAMIX_000_000", "hash": "AB76B2073D465146", "target": "Pshhh... Shkohhh...<br><if(gnum4,La Nongobba,Il Nongobbo)> vuole cambiafare? Allora dia a Mutamix cinque materia nonservono." },
+    { "gameKey": "custom/001/CmnDefMateriaSlot_00174#TEXT_CMNDEFMATERIASLOT_00174_MUTAMIX_000_000", "hash": "AB76B2073D465146", "target": "Pshhh... Shkohhh...<br><if(gnum4,La nogobba,Il nogobbo)> vuole cambiafare? Allora dia a Mutamix cinque materia nonservono." },
     { "gameKey": "custom/001/CmnDefMateriaSlot_00174#TEXT_CMNDEFMATERIASLOT_00174_MUTAMIX_000_020", "hash": "65CAE6EDB09BAC13", "target": "Mescolafondi, fondimescola, schiaccia e strizza, strizza e schiaccia..." },
     { "gameKey": "custom/001/CmnDefMateriaSlot_00174#TEXT_CMNDEFMATERIASLOT_00174_MUTAMIX_000_030", "hash": "C371517367D0DEE2", "target": "Occhioni! Cinque nonservono rinascono come una!" },
     { "gameKey": "custom/001/CmnDefMateriaSlot_00174#TEXT_CMNDEFMATERIASLOT_00174_MUTAMIX_000_035", "hash": "D0FC1DF82D93A000", "target": "Occhionissimi! Shkohhh... Mutamix vedevero!?" },
-    { "gameKey": "custom/001/CmnDefMateriaSlot_00174#TEXT_CMNDEFMATERIASLOT_00174_MUTAMIX_000_040", "hash": "C20F70EE2B1A46B8", "target": "Materia rinata brilla di tanto chiaroluccichio. Giornofelice per <if(gnum4,la Nongobba,il Nongobbo)>!" },
-    { "gameKey": "custom/001/CmnDefMateriaSlot_00174#TEXT_CMNDEFMATERIASLOT_00174_MUTAMIX_000_050", "hash": "81502C38DBC769C4", "target": "Cambiafare è un giocoazzardo da batticuore, sì? Nemmeno Mutamix sa che materia rinasce! Il cuore <if(gnum4,della Nongobba,del Nongobbo)> non fa sfarfalladanza?" },
-    { "gameKey": "custom/001/CmnDefMateriaSlot_00174#TEXT_CMNDEFMATERIASLOT_00174_MUTAMIX_000_070", "hash": "3A908F704693309F", "target": "Shkohhh? Borsa <if(gnum4,della Nongobba,del Nongobbo)> è strapiena! Mutamix non può cambiafare se <if(gnum4,la Nongobba,il Nongobbo)> non ha posto per la materia rinata!" }
+    { "gameKey": "custom/001/CmnDefMateriaSlot_00174#TEXT_CMNDEFMATERIASLOT_00174_MUTAMIX_000_040", "hash": "C20F70EE2B1A46B8", "target": "Materia rinata brilla di tanto chiaroluccichio. Giornofelice per <if(gnum4,la nogobba,il nogobbo)>!" },
+    { "gameKey": "custom/001/CmnDefMateriaSlot_00174#TEXT_CMNDEFMATERIASLOT_00174_MUTAMIX_000_050", "hash": "81502C38DBC769C4", "target": "Cambiafare è un giocoazzardo da batticuore, sì? Nemmeno Mutamix sa che materia rinasce! Il cuore <if(gnum4,della nogobba,del nogobbo)> non fa sfarfalladanza?" },
+    { "gameKey": "custom/001/CmnDefMateriaSlot_00174#TEXT_CMNDEFMATERIASLOT_00174_MUTAMIX_000_070", "hash": "3A908F704693309F", "target": "Shkohhh? Borsa <if(gnum4,della nogobba,del nogobbo)> è strapiena! Mutamix non può cambiafare se <if(gnum4,la nogobba,il nogobbo)> non ha posto per la materia rinata!" }
   ]
 }

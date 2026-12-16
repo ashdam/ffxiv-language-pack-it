@@ -3,16 +3,16 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/018/HeaVnz527_01862#TEXT_HEAVNZ527_01862_SEQ_00", "hash": "83B211224C3D3A3B", "target": "Questo moguri ha perso qualcosa che gli è caro." },
-    { "gameKey": "quest/018/HeaVnz527_01862#TEXT_HEAVNZ527_01862_SEQ_01", "hash": "0B717F0655A10CDE", "target": "Mentre passeggiava tranquillo per la Casa delle Lettere, il povero moguri ha perso l'anello e una syricta l'ha raccolto. Recupera il prezioso anello da una delle feroci syrictae della zona." },
-    { "gameKey": "quest/018/HeaVnz527_01862#TEXT_HEAVNZ527_01862_SEQ_02", "hash": "90A21505AC22B26F", "target": "Hai abbattuto quattro syrictae anziane, ma nessuna aveva rubato l'anello del moguri. Continua finché non trovi la bestia che l'ha preso." },
-    { "gameKey": "quest/018/HeaVnz527_01862#TEXT_HEAVNZ527_01862_SEQ_03", "hash": "0A31511318108D65", "target": "Dopo un duro scontro, la syricta cede l'anello perduto. Riportalo al moguri abbattuto." },
-    { "gameKey": "quest/018/HeaVnz527_01862#TEXT_HEAVNZ527_01862_SEQ_04", "hash": "CEEEA9479CAC54E9", "target": "Il moguri si illumina quando gli presenti l'anello: a quanto pare, gli era costato tutte le noci kupo che possedeva." },
-    { "gameKey": "quest/018/HeaVnz527_01862#TEXT_HEAVNZ527_01862_TODO_00", "hash": "FEF8ED57A7E26228", "target": "Recupera l'anello da una syricta anziana." },
-    { "gameKey": "quest/018/HeaVnz527_01862#TEXT_HEAVNZ527_01862_TODO_01", "hash": "62C103750ECD63C3", "target": "Recupera l'anello da una syricta anziana." },
-    { "gameKey": "quest/018/HeaVnz527_01862#TEXT_HEAVNZ527_01862_TODO_02", "hash": "76498BCFE1E8191A", "target": "Consegna l'anello al moguri." },
-    { "gameKey": "quest/018/HeaVnz527_01862#TEXT_HEAVNZ527_01862_REMAINSMOG01862_000_000", "hash": "009672D52DB8B469", "target": "Oh no... Mi godevo una tranquilla passeggiata e mi è caduto il mio anello preferito. Ho visto una di quelle syrictae dall'aspetto brutale raccoglierlo. Per favore, potreste recuperarlo per me, kupò?" },
-    { "gameKey": "quest/018/HeaVnz527_01862#TEXT_HEAVNZ527_01862_REMAINSMOG01862_000_010", "hash": "3149264F50125857", "target": "Non posso sperare di strappare il mio anello a una di quelle syrictae senza aiuto. Voi, però, sembrate in grado di farlo!" },
-    { "gameKey": "quest/018/HeaVnz527_01862#TEXT_HEAVNZ527_01862_REMAINSMOG01862_000_020", "hash": "85F8C6A5DCDA7DEA", "target": "Ma che faccia tosta, quelle syrictae: si prendono tutto quello che trovano per terra! Siete riusciti a recuperare il mio anello, kupò?" },
-    { "gameKey": "quest/018/HeaVnz527_01862#TEXT_HEAVNZ527_01862_REMAINSMOG01862_000_021", "hash": "60B4968D8995BAA0", "target": "È il mio anello! Sapevo che sareste riusciti a riprenderlo a quelle vecchie syrictae. Non mi sarei mai perdonato di averlo perso: mi è costato i risparmi di una vita, quarantadue noci kupo!" }
+    { "gameKey": "quest/018/HeaVnz527_01862#TEXT_HEAVNZ527_01862_SEQ_01", "hash": "0B717F0655A10CDE", "target": "Durante una passeggiata alla Casa delle Lettere, il povero moguri ha smarrito il suo anello e una syricta l'ha raccolto. Strappa il prezioso oggetto a una delle feroci syrictae nei paraggi." },
+    { "gameKey": "quest/018/HeaVnz527_01862#TEXT_HEAVNZ527_01862_SEQ_02", "hash": "90A21505AC22B26F", "target": "Hai abbattuto quattro syrictae anziane, ma nessuna aveva preso l'anello. Continua a dare la caccia alle syrictae finché non trovi la sfrontata ladra." },
+    { "gameKey": "quest/018/HeaVnz527_01862#TEXT_HEAVNZ527_01862_SEQ_03", "hash": "0A31511318108D65", "target": "Dopo una dura lotta, la syricta molla l'anello perduto. Riportalo al moguri sconsolato." },
+    { "gameKey": "quest/018/HeaVnz527_01862#TEXT_HEAVNZ527_01862_SEQ_04", "hash": "CEEEA9479CAC54E9", "target": "Alla vista dell'anello il moguri si illumina: a quanto pare gli era costato ogni singola noce kupo che possedeva." },
+    { "gameKey": "quest/018/HeaVnz527_01862#TEXT_HEAVNZ527_01862_TODO_00", "hash": "FEF8ED57A7E26228", "target": "Recupera l'anello da una syricta anziana" },
+    { "gameKey": "quest/018/HeaVnz527_01862#TEXT_HEAVNZ527_01862_TODO_01", "hash": "62C103750ECD63C3", "target": "Recupera l'anello da una syricta anziana" },
+    { "gameKey": "quest/018/HeaVnz527_01862#TEXT_HEAVNZ527_01862_TODO_02", "hash": "76498BCFE1E8191A", "target": "Consegna l'anello al moguri" },
+    { "gameKey": "quest/018/HeaVnz527_01862#TEXT_HEAVNZ527_01862_REMAINSMOG01862_000_000", "hash": "009672D52DB8B469", "target": "Oh no... Stavo facendo una tranquilla passeggiata quando mi è scivolato il mio anello preferito, e l'ho visto raccogliere da una di quelle rozze syrictae! Vi scongiuro, potreste recuperarmelo, kupò?" },
+    { "gameKey": "quest/018/HeaVnz527_01862#TEXT_HEAVNZ527_01862_REMAINSMOG01862_000_010", "hash": "3149264F50125857", "target": "Non potrei mai strapparlo dalle zampe di una syricta da solo. Voi invece avete tutta l'aria di farcela!" },
+    { "gameKey": "quest/018/HeaVnz527_01862#TEXT_HEAVNZ527_01862_REMAINSMOG01862_000_020", "hash": "85F8C6A5DCDA7DEA", "target": "Ma come osano quelle syrictae impossessarsi di tutto ciò che trovano per terra?! Siete <if(gnum4,riuscita,riuscito)> a riprendermi l'anello, kupò?" },
+    { "gameKey": "quest/018/HeaVnz527_01862#TEXT_HEAVNZ527_01862_REMAINSMOG01862_000_021", "hash": "60B4968D8995BAA0", "target": "È lui! Sapevo che l'avreste strappato a quelle vecchie syrictae. Non me lo sarei mai perdonato se l'avessi perso: mi è costato i risparmi di una vita, quarantadue noci kupo!" }
   ]
 }

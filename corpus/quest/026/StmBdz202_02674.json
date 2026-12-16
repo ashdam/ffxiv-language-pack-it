@@ -2,15 +2,15 @@
   "conversation": "quest/026/StmBdz202_02674",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/026/StmBdz202_02674#TEXT_STMBDZ202_02674_SEQ_00", "hash": "A176CFA43BA366D2", "target": "Shihoji attira la tua attenzione." },
-    { "gameKey": "quest/026/StmBdz202_02674#TEXT_STMBDZ202_02674_TODO_00", "hash": "10CEB83852F74C9A", "target": "Raccogli i fegati degli squali volanti" },
+    { "gameKey": "quest/026/StmBdz202_02674#TEXT_STMBDZ202_02674_SEQ_00", "hash": "A176CFA43BA366D2", "target": "Shihoji incrocia il tuo sguardo." },
+    { "gameKey": "quest/026/StmBdz202_02674#TEXT_STMBDZ202_02674_TODO_00", "hash": "10CEB83852F74C9A", "target": "Procurati i fegati di squali volanti dagli squali volanti" },
     { "gameKey": "quest/026/StmBdz202_02674#TEXT_STMBDZ202_02674_TODO_01", "hash": "DC80D05C9483B591", "target": "Consegna i fegati di squalo volante a Shihoji" },
-    { "gameKey": "quest/026/StmBdz202_02674#TEXT_STMBDZ202_02674_SHIHOJI_000_000", "hash": "17E52EFD6A4E6E4E", "target": "<if(gnum4,Signora,Signore)>? <italic(1)><if(gnum4,Signora,Signore)><italic(0)>! Mi porteresti tre fegati di squalo volante? Gli squali si trovano sulla punta settentrionale di quest'isola." },
-    { "gameKey": "quest/026/StmBdz202_02674#TEXT_STMBDZ202_02674_SHIHOJI_000_001", "hash": "2E6799D17ED654A8", "target": "Ci andrei io, ma alla mia età non ho più la forza per cacciare bestie così feroci. Naturalmente ti ricompenserò per l'aiuto." },
-    { "gameKey": "quest/026/StmBdz202_02674#TEXT_STMBDZ202_02674_SHIHOJI_000_002", "hash": "652D865B6C7C4039", "target": "Ti prego, portami i fegati di tre squali volanti. Li dovresti trovare a nord di qui." },
-    { "gameKey": "quest/026/StmBdz202_02674#TEXT_STMBDZ202_02674_SHIHOJI_000_010", "hash": "19665566D1B2DF7B", "target": "Mi hai portato i fegati?" },
-    { "gameKey": "quest/026/StmBdz202_02674#TEXT_STMBDZ202_02674_SHIHOJI_000_011", "hash": "238D5ADD33DC6218", "target": "Ottimo! Grazie, <if(gnum4,signora,signore)>. Finalmente posso farmi un po' di olio di fegato!" },
-    { "gameKey": "quest/026/StmBdz202_02674#TEXT_STMBDZ202_02674_SHIHOJI_000_012", "hash": "7B11D55DAB100216", "target": "Mi aiuterà a conservare la vista acuta. Gli occhi sono il mio bene più prezioso, dopotutto. Con la mia vista da falco vedo tutto, persino le facce in lacrime di quei vigliacchi del bakufu al Prezzo del Rubino! Ah ah ah!" },
-    { "gameKey": "quest/026/StmBdz202_02674#TEXT_STMBDZ202_02674_SHIHOJI_000_013", "hash": "9FC697D4C9B469D9", "target": "A combattere non ce la faccio più, ma per i prossimi vent'anni conto di guadagnarmi il pane facendo la vedetta per la Confederazione!" }
+    { "gameKey": "quest/026/StmBdz202_02674#TEXT_STMBDZ202_02674_SHIHOJI_000_000", "hash": "17E52EFD6A4E6E4E", "target": "<if(gnum4,Signora,Signore)>? <italic(1)><if(gnum4,Signora,Signore)><italic(0)>! Potresti portarmi tre fegati di squalo volante? Li trovi proprio all'estremità settentrionale di quest'isola." },
+    { "gameKey": "quest/026/StmBdz202_02674#TEXT_STMBDZ202_02674_SHIHOJI_000_001", "hash": "2E6799D17ED654A8", "target": "Ci andrei di persona, ma alla mia veneranda età le forze non bastano più per cacciare belve tanto feroci... Naturalmente verrai <if(gnum4,ricompensata,ricompensato)> a dovere per il disturbo." },
+    { "gameKey": "quest/026/StmBdz202_02674#TEXT_STMBDZ202_02674_SHIHOJI_000_002", "hash": "652D865B6C7C4039", "target": "Ti prego, portami i fegati di tre squali volanti: dovresti trovarli poco a nord di qui." },
+    { "gameKey": "quest/026/StmBdz202_02674#TEXT_STMBDZ202_02674_SHIHOJI_000_010", "hash": "19665566D1B2DF7B", "target": "Sei <if(gnum4,riuscita,riuscito)> a portarmi i fegati?" },
+    { "gameKey": "quest/026/StmBdz202_02674#TEXT_STMBDZ202_02674_SHIHOJI_000_011", "hash": "238D5ADD33DC6218", "target": "Splendido! Grazie, <if(gnum4,signora,signore)>! Finalmente potrò distillarmi un bel po' d'olio di fegato!" },
+    { "gameKey": "quest/026/StmBdz202_02674#TEXT_STMBDZ202_02674_SHIHOJI_000_012", "hash": "7B11D55DAB100216", "target": "Mi manterrà lo sguardo acuto: gli occhi sono il mio tesoro più grande, dopotutto! Con questa vista da falco non mi sfugge nulla, neppure i musi piagnucolosi di quei vigliacchi del bakufu al Prezzo del Rubino! Ahahah!" },
+    { "gameKey": "quest/026/StmBdz202_02674#TEXT_STMBDZ202_02674_SHIHOJI_000_013", "hash": "9FC697D4C9B469D9", "target": "Non reggerò più la spada in mischia, ma per i prossimi vent'anni conto di guadagnarmi la pagnotta come vedetta della Confederazione!" }
   ]
 }

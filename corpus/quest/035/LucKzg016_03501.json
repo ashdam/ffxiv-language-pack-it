@@ -2,19 +2,19 @@
   "conversation": "quest/035/LucKzg016_03501",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/035/LucKzg016_03501#TEXT_LUCKZG016_03501_SEQ_00", "hash": "54C962515F04B3D1", "target": "<colortype(508)><edgecolortype(509)> Sincromissione<edgecolortype(0)><colortype(0)><br>Il minatore taciturno si prepara a un viaggio che per lui conta molto." },
+    { "gameKey": "quest/035/LucKzg016_03501#TEXT_LUCKZG016_03501_SEQ_00", "hash": "54C962515F04B3D1", "target": "<colortype(508)><edgecolortype(509)> Sincromissione<edgecolortype(0)><colortype(0)><br>Il minatore taciturno si prepara a un viaggio per lui molto importante." },
     { "gameKey": "quest/035/LucKzg016_03501#TEXT_LUCKZG016_03501_TODO_00", "hash": "5467AAB791F3AC5E", "target": "Parla con il minatore taciturno" },
     { "gameKey": "quest/035/LucKzg016_03501#TEXT_LUCKZG016_03501_TODO_01", "hash": "A3B62D964210D5BC", "target": "Getta il Fiore Commemorativo nel burrone" },
     { "gameKey": "quest/035/LucKzg016_03501#TEXT_LUCKZG016_03501_TODO_02", "hash": "75AE55D3DA58BF4C", "target": "Parla con il minatore taciturno" },
     { "gameKey": "quest/035/LucKzg016_03501#TEXT_LUCKZG016_03501_RONSO03501_000_000", "hash": "83BDD85F56DA12C4", "target": "Scusami, <if(gnum4,peccatrice,peccatore)>. Devo andare in un posto pericoloso e mi serve una guardia del corpo. Puoi aiutarmi?" },
     { "gameKey": "quest/035/LucKzg016_03501#TEXT_LUCKZG016_03501_RONSO03501_000_001", "hash": "1F1770218AD54655", "target": "Devo raggiungere il ponte sulla voragine a nord. Fin lì dovrei cavarmela, ma quando arrivo ho bisogno che tu mi copra le spalle. C'è una cosa che devo fare..." },
     { "gameKey": "quest/035/LucKzg016_03501#TEXT_LUCKZG016_03501_RONSO03501_000_010", "hash": "7070C7E71DCCEA31", "target": "Qui è morto un mio caro amico. Era un minatore, uno dei migliori. Finché un giorno non l'ha aggredito un divorapeccati." },
-    { "gameKey": "quest/035/LucKzg016_03501#TEXT_LUCKZG016_03501_RONSO03501_000_011", "hash": "1689CC65BC654A2D", "target": "Quando le Officine Daedalus hanno chiuso e i Talos hanno smesso di funzionare, cercò altri modi per far andare i carrelli. Provò anche a farli trainare da lucertole. È morto durante una di quelle prove." },
-    { "gameKey": "quest/035/LucKzg016_03501#TEXT_LUCKZG016_03501_RONSO03501_000_012", "hash": "1CC458F6A0AE5D6A", "target": "Vieni da fuori e non l'hai mai conosciuto, ma per me sarebbe importante se gli rendessi omaggio insieme a me. Tieni, getta questo fiore nel burrone." },
+    { "gameKey": "quest/035/LucKzg016_03501#TEXT_LUCKZG016_03501_RONSO03501_000_011", "hash": "1689CC65BC654A2D", "target": "Quando le Officine Daedalus chiusero e i Talos andarono in rovina, cercò altri modi per far muovere i carrelli, provando perfino a farli trainare dalle lucertole. Fu durante una di quelle prove che trovò la morte." },
+    { "gameKey": "quest/035/LucKzg016_03501#TEXT_LUCKZG016_03501_RONSO03501_000_012", "hash": "1CC458F6A0AE5D6A", "target": "Anche se vieni da fuori e non l'hai mai conosciuto, significherebbe molto per me se gli rendessi omaggio al mio fianco. Tieni, getta questo fiore nel burrone." },
     { "gameKey": "quest/035/LucKzg016_03501#TEXT_LUCKZG016_03501_RONSO03501_000_020", "hash": "4214227DC7AD4DFA", "target": "Anche dalle tue parti si fa così?" },
     { "gameKey": "quest/035/LucKzg016_03501#TEXT_LUCKZG016_03501_SYSTEM_000_030", "hash": "9D6A5A7D75DE1D86", "target": "Offri un fiore in memoria del minatore scomparso." },
-    { "gameKey": "quest/035/LucKzg016_03501#TEXT_LUCKZG016_03501_RONSO03501_000_031", "hash": "CB08C62806CE43C2", "target": "Chissà se ci guarda da lassù, insieme agli altri grandi Ronso di un tempo. Molti villaggi e molte montagne di Amh Araeng portano i loro nomi." },
-    { "gameKey": "quest/035/LucKzg016_03501#TEXT_LUCKZG016_03501_RONSO03501_000_032", "hash": "F70FE46F2080B3AB", "target": "Io e il mio amico sognavamo di aprire delle miniere e dar loro i nostri nomi. Lui non c'è più, ma a quel sogno ci tengo ancora." },
+    { "gameKey": "quest/035/LucKzg016_03501#TEXT_LUCKZG016_03501_RONSO03501_000_031", "hash": "CB08C62806CE43C2", "target": "Chissà se ci sta guardando ora, insieme a tutti gli altri grandi Ronso del passato. Molti dei villaggi e dei monti di Amh Araeng portano i loro nomi." },
+    { "gameKey": "quest/035/LucKzg016_03501#TEXT_LUCKZG016_03501_RONSO03501_000_032", "hash": "F70FE46F2080B3AB", "target": "Un tempo io e il mio amico sognavamo di aprire delle miniere e dar loro i nostri nomi. Mi aggrappo ancora a quel sogno, anche ora che lui non c'è più." },
     { "gameKey": "quest/035/LucKzg016_03501#TEXT_LUCKZG016_03501_RONSO03501_000_033", "hash": "C68E4A44BFC2A87D", "target": "Si vede che anche tu hai perso delle persone care. Come fai a sopportare il dolore?" },
     { "gameKey": "quest/035/LucKzg016_03501#TEXT_LUCKZG016_03501_Q1_000_000", "hash": "97B64764FA629BDB", "target": "Cosa rispondi?" },
     { "gameKey": "quest/035/LucKzg016_03501#TEXT_LUCKZG016_03501_A1_000_001", "hash": "3AC78879403A30D0", "target": "Cerco di concentrarmi sul presente." },
@@ -25,7 +25,7 @@
     { "gameKey": "quest/035/LucKzg016_03501#TEXT_LUCKZG016_03501_RONSO03501_000_060", "hash": "E2C568FA254CD2E1", "target": "Sì, hai ragione. La vera forza si trova dentro di sé." },
     { "gameKey": "quest/035/LucKzg016_03501#TEXT_LUCKZG016_03501_RONSO03501_000_070", "hash": "7E806CFD60F5D628", "target": "Grazie per queste parole." },
     { "gameKey": "quest/035/LucKzg016_03501#TEXT_LUCKZG016_03501_RONSO03501_000_071", "hash": "E4FF0D059C0CC129", "target": "Ci penserò sulla via del ritorno a Filo." },
-    { "gameKey": "quest/035/LucKzg016_03501#TEXT_LUCKZG016_03501_RONSO03501_000_080", "hash": "45AE28C430E382AC", "target": "Mi ha fatto bene trovare qualcuno a cui parlare del mio amico. Raccontando la sua storia, mi sono tornati in mente tempi più felici. Da oggi cercherò di vivere secondo gli ideali che condividevamo. È così che voglio onorarne la memoria." },
+    { "gameKey": "quest/035/LucKzg016_03501#TEXT_LUCKZG016_03501_RONSO03501_000_080", "hash": "45AE28C430E382AC", "target": "Mi ha fatto piacere poter raccontare a qualcuno la storia del mio amico: nel narrarla, ho rivissuto giorni più felici. Da oggi in poi mi impegnerò a onorare gli ideali che un tempo condividevamo, custodendo così il suo ricordo." },
     { "gameKey": "quest/035/LucKzg016_03501#TEXT_LUCKZG016_03501_RONSO03501_000_081", "hash": "B87A08A96737208B", "target": "Accetta questo piccolo segno della mia gratitudine." }
   ]
 }

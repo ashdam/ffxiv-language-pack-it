@@ -2,15 +2,15 @@
   "conversation": "quest/055/JobXbm191_05500",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/055/JobXbm191_05500#TEXT_JOBXBM191_05500_SYSTEM_100_000", "hash": "3701BAAD45E5C635", "target": "Per intraprendere questa missione, devi prima soddisfare i seguenti requisiti:" },
-    { "gameKey": "quest/055/JobXbm191_05500#TEXT_JOBXBM191_05500_SYSTEM_110_000", "hash": "440FBF266E3F0B3C", "target": "1. FINAL FANTASY XIV: Dawntrail deve essere registrato sul tuo account di servizio.<br>2. Devi essere un Domatore.<br>3. Devi aver stretto amicizia con almeno venticinque bestie." },
-    { "gameKey": "quest/055/JobXbm191_05500#TEXT_JOBXBM191_05500_SYLMOND_000_000", "hash": "E46AD913C94CB4E2", "target": "<if(gnum4,Dama,Messere)> <split(<string(gstr1)>, ,1)>! Ho una notizia entusiasmante sul Crogiolo." },
-    { "gameKey": "quest/055/JobXbm191_05500#TEXT_JOBXBM191_05500_SYLMOND_000_001", "hash": "662C403196F5F7EF", "target": "È stata aggiunta una nuova tavola, riservata ai domatori più abili nel combattimento!" },
-    { "gameKey": "quest/055/JobXbm191_05500#TEXT_JOBXBM191_05500_SYLMOND_000_002", "hash": "35D9FCC5BD28D08E", "target": "Dama Lauda sembra più felice che mai. Dice che le anime del Crogiolo prosperano e che questa nuova tavola permetterà alle bestie più ambiziose di spiegare le ali. Letteralmente, per quelle che ne hanno!" },
-    { "gameKey": "quest/055/JobXbm191_05500#TEXT_JOBXBM191_05500_SYLMOND_000_003", "hash": "F15721599ED21FDE", "target": "Inoltre, le ho sentito dire <italic(1)>chiaramente<italic(0)> che al termine della prova ti attende un drago formidabile di nome «Borgny la Velenosa»." },
-    { "gameKey": "quest/055/JobXbm191_05500#TEXT_JOBXBM191_05500_SYLMOND_000_004", "hash": "9BD432BD62A809DD", "target": "Che ne dici della mia perspicacia? Sarò anche alle prime armi, ma devi ammettere che ho un occhio attento ai dettagli!" },
-    { "gameKey": "quest/055/JobXbm191_05500#TEXT_JOBXBM191_05500_SYLMOND_000_005", "hash": "E07B189F5C0D1564", "target": "Un giorno entrerò nel Crogiolo al tuo fianco, <if(gnum4,Dama,Messere)> <split(<string(gstr1)>, ,1)>! Oh, che giorno memorabile sarà... Fino ad allora, continua a renderci orgogliosi!" },
-    { "gameKey": "quest/055/JobXbm191_05500#TEXT_JOBXBM191_05500_SYSTEM_000_020", "hash": "E4D02DFD8CA7618D", "target": "È stata sbloccata la Prima Tavola del Maestro. Per affrontarla, parla con Lauda ai Prati di Ramostorto." },
-    { "gameKey": "quest/055/JobXbm191_05500#TEXT_JOBXBM191_05500_SYSTEM_000_021", "hash": "B43257AE25C46EFA", "target": "Inoltre, il mercante Kornago ora ha nuovi articoli in vendita." }
+    { "gameKey": "quest/055/JobXbm191_05500#TEXT_JOBXBM191_05500_SYSTEM_100_000", "hash": "3701BAAD45E5C635", "target": "Per iniziare questa missione, devi soddisfare questi requisiti:" },
+    { "gameKey": "quest/055/JobXbm191_05500#TEXT_JOBXBM191_05500_SYSTEM_110_000", "hash": "440FBF266E3F0B3C", "target": "1. Devi aver registrato FINAL FANTASY XIV: Dawntrail sul tuo account di servizio.<br>2. Devi essere un Domatore.<br>3. Devi aver stretto amicizia con almeno venticinque bestie." },
+    { "gameKey": "quest/055/JobXbm191_05500#TEXT_JOBXBM191_05500_SYLMOND_000_000", "hash": "E46AD913C94CB4E2", "target": "<if(gnum4,Dama,Messer)> <split(<string(gstr1)>, ,1)>! Sapessi che notizia ho sul Crogiolo!" },
+    { "gameKey": "quest/055/JobXbm191_05500#TEXT_JOBXBM191_05500_SYLMOND_000_001", "hash": "662C403196F5F7EF", "target": "C'è una nuova tavola, e questa è riservata ai domatori che se la cavano meglio in combattimento!" },
+    { "gameKey": "quest/055/JobXbm191_05500#TEXT_JOBXBM191_05500_SYLMOND_000_002", "hash": "35D9FCC5BD28D08E", "target": "Dama Lauda è più felice che mai. Dice che le anime del Crogiolo prosperano. Su questa tavola le bestie più ambiziose potranno finalmente spiegare le ali... quelle che le hanno, s'intende!" },
+    { "gameKey": "quest/055/JobXbm191_05500#TEXT_JOBXBM191_05500_SYLMOND_000_003", "hash": "F15721599ED21FDE", "target": "E l'ho sentita dire <italic(1)>benissimo<italic(0)> che l'ultima sfida sarà contro un drago temibile: Borgny la Velenosa." },
+    { "gameKey": "quest/055/JobXbm191_05500#TEXT_JOBXBM191_05500_SYLMOND_000_004", "hash": "9BD432BD62A809DD", "target": "Allora, hai visto che spirito d'osservazione? Sarò alle prime armi, ma ammettilo: non mi sfugge un dettaglio!" },
+    { "gameKey": "quest/055/JobXbm191_05500#TEXT_JOBXBM191_05500_SYLMOND_000_005", "hash": "E07B189F5C0D1564", "target": "Verrà il giorno in cui entrerò nel Crogiolo al tuo fianco, <if(gnum4,Dama,Messer)> <split(<string(gstr1)>, ,1)>! Oh, non vedo l'ora... Nel frattempo, facci ancora onore!" },
+    { "gameKey": "quest/055/JobXbm191_05500#TEXT_JOBXBM191_05500_SYSTEM_000_020", "hash": "E4D02DFD8CA7618D", "target": "Hai sbloccato la Prima Tavola del Maestro. Per affrontarla, parla con Lauda ai Prati di Ramostorto." },
+    { "gameKey": "quest/055/JobXbm191_05500#TEXT_JOBXBM191_05500_SYSTEM_000_021", "hash": "B43257AE25C46EFA", "target": "Il mercante Kornago ha anche nuova merce in vendita." }
   ]
 }

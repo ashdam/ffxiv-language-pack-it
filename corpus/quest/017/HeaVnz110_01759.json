@@ -2,18 +2,18 @@
   "conversation": "quest/017/HeaVnz110_01759",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/017/HeaVnz110_01759#TEXT_HEAVNZ110_01759_SEQ_00", "hash": "A181B6587C4CDA2A", "target": "Luciae fissa i cumuli di neve con un'espressione cupa." },
-    { "gameKey": "quest/017/HeaVnz110_01759#TEXT_HEAVNZ110_01759_SEQ_01", "hash": "379A5FA18AE6CB8A", "target": "Gli orsi polari si intrufolano nel Rifugio dei Redenti e fanno razzia delle provviste. Luciae ti ha chiesto di abbatterne quattro per ridurne il numero." },
-    { "gameKey": "quest/017/HeaVnz110_01759#TEXT_HEAVNZ110_01759_SEQ_02", "hash": "55589F8E3821DCFC", "target": "Abbatti quattro orsi polari e riduci così il pericolo per il Rifugio dei Redenti. Torna da Luciae a darle la notizia." },
-    { "gameKey": "quest/017/HeaVnz110_01759#TEXT_HEAVNZ110_01759_SEQ_03", "hash": "E63FAD8020514CCD", "target": "Luciae è felicissima che qualcuno si sia finalmente occupato degli orsi polari. I nobili a cui l'aveva chiesto, a quanto pare, vanno a caccia solo di draghi. E intanto gli orsi fanno man bassa delle loro scorte..." },
-    { "gameKey": "quest/017/HeaVnz110_01759#TEXT_HEAVNZ110_01759_TODO_00", "hash": "88ECFE855E2E18AB", "target": "Sconfiggi gli orsi polari." },
-    { "gameKey": "quest/017/HeaVnz110_01759#TEXT_HEAVNZ110_01759_TODO_01", "hash": "AA2C1038FD1C4AA3", "target": "Fai rapporto a Luciae." },
-    { "gameKey": "quest/017/HeaVnz110_01759#TEXT_HEAVNZ110_01759_LUCIAE_000_000", "hash": "FD03EE20AD3ADC58", "target": "Vuoi dare una mano, eh? Be', c'è parecchio da fare e anche parecchie bestie da far fuori. Avrai notato che da queste parti i draghi sono solo uno dei problemi." },
-    { "gameKey": "quest/017/HeaVnz110_01759#TEXT_HEAVNZ110_01759_LUCIAE_000_001", "hash": "98F1DECF75737DEA", "target": "Prendi gli orsi polari. Sentono l'odore delle nostre pentole sul fuoco, fiutano un pasto facile e ci saccheggiano le scorte." },
-    { "gameKey": "quest/017/HeaVnz110_01759#TEXT_HEAVNZ110_01759_LUCIAE_000_002", "hash": "610ED296B358F74E", "target": "Pensi di poterne ridurre un po' il numero? Ucciderne quattro dovrebbe bastare. Naturalmente, sarai <if(gnum4,ricompensata,ricompensato)> per il disturbo." },
-    { "gameKey": "quest/017/HeaVnz110_01759#TEXT_HEAVNZ110_01759_LUCIAE_000_010", "hash": "93BDD553F310C5BF", "target": "Hai già ucciso quegli orsi polari? Fanne fuori quattro e avrai il tuo compenso." },
-    { "gameKey": "quest/017/HeaVnz110_01759#TEXT_HEAVNZ110_01759_LUCIAE_000_030", "hash": "4B58E8B73D275821", "target": "Ma guarda! Sei decisamente più affidabile di qualunque signorotto abbia mai incontrato." },
-    { "gameKey": "quest/017/HeaVnz110_01759#TEXT_HEAVNZ110_01759_LUCIAE_000_031", "hash": "7CA56B208DB5187F", "target": "Hanno occhi solo per i draghi, anche se continuo a ripetere che, se nessuno si occupa di quegli orsi, non resterà un boccone da mangiare. Ma mi ascoltano? Tsk." },
-    { "gameKey": "quest/017/HeaVnz110_01759#TEXT_HEAVNZ110_01759_LUCIAE_000_032", "hash": "772B21A8B7030CA1", "target": "Qui farebbe bene a tutti prendere esempio da te. Ti ho promesso un compenso e mantengo la parola. Spero che ti sembri adeguato al lavoro che hai fatto." }
+    { "gameKey": "quest/017/HeaVnz110_01759#TEXT_HEAVNZ110_01759_SEQ_00", "hash": "A181B6587C4CDA2A", "target": "Luciae fissa con cipiglio scuro i cumuli di neve." },
+    { "gameKey": "quest/017/HeaVnz110_01759#TEXT_HEAVNZ110_01759_SEQ_01", "hash": "379A5FA18AE6CB8A", "target": "Degli orsi polari s'introducono nel Rifugio dei Redenti saccheggiando le dispense. Luciae ti chiede di sfoltirne il branco abbattendone quattro." },
+    { "gameKey": "quest/017/HeaVnz110_01759#TEXT_HEAVNZ110_01759_SEQ_02", "hash": "55589F8E3821DCFC", "target": "Abbatti quattro orsi polari, allontanando la minaccia dal Rifugio dei Redenti. Torna da Luciae con la notizia." },
+    { "gameKey": "quest/017/HeaVnz110_01759#TEXT_HEAVNZ110_01759_SEQ_03", "hash": "E63FAD8020514CCD", "target": "Luciae esulta nel sapere che finalmente qualcuno ha sistemato quegli orsi polari. I nobili cui s'era rivolta, a quanto pare, non hanno occhi che per la caccia ai draghi... anche mentre gli orsi gli svuotano la dispensa sotto il naso." },
+    { "gameKey": "quest/017/HeaVnz110_01759#TEXT_HEAVNZ110_01759_TODO_00", "hash": "88ECFE855E2E18AB", "target": "Sconfiggi gli orsi polari" },
+    { "gameKey": "quest/017/HeaVnz110_01759#TEXT_HEAVNZ110_01759_TODO_01", "hash": "AA2C1038FD1C4AA3", "target": "Fai rapporto a Luciae" },
+    { "gameKey": "quest/017/HeaVnz110_01759#TEXT_HEAVNZ110_01759_LUCIAE_000_000", "hash": "FD03EE20AD3ADC58", "target": "Vuoi renderti utile, eh? Be', lavoro non manca... né belve da abbattere. Te ne sarai <if(gnum4,accorta,accorto)> che quassù i draghi non sono l'unica seccatura." },
+    { "gameKey": "quest/017/HeaVnz110_01759#TEXT_HEAVNZ110_01759_LUCIAE_000_001", "hash": "98F1DECF75737DEA", "target": "Prendi gli orsi polari: fiutano l'odore delle pentole sul fuoco, puntano al pasto facile e ci saccheggiano le dispense." },
+    { "gameKey": "quest/017/HeaVnz110_01759#TEXT_HEAVNZ110_01759_LUCIAE_000_002", "hash": "610ED296B358F74E", "target": "Te la senti di sfoltirne il branco? Abbatterne quattro dovrebbe bastare. Ovviamente ci sarà una ricompensa per il disturbo." },
+    { "gameKey": "quest/017/HeaVnz110_01759#TEXT_HEAVNZ110_01759_LUCIAE_000_010", "hash": "93BDD553F310C5BF", "target": "Li hai fatti fuori quegli orsi polari? Sistemane quattro e avrai la tua paga." },
+    { "gameKey": "quest/017/HeaVnz110_01759#TEXT_HEAVNZ110_01759_LUCIAE_000_030", "hash": "4B58E8B73D275821", "target": "Toh, guarda! Sei più affidabile di qualsiasi signorino altolocato m'abbia mai incrociato la strada." },
+    { "gameKey": "quest/017/HeaVnz110_01759#TEXT_HEAVNZ110_01759_LUCIAE_000_031", "hash": "7CA56B208DB5187F", "target": "Non hanno testa che per i draghi, per quanto glielo ripeta che a lasciare campo libero a quegli orsi ci ritroveremo a masticare neve. Ma figurati se ascoltano. Bah!" },
+    { "gameKey": "quest/017/HeaVnz110_01759#TEXT_HEAVNZ110_01759_LUCIAE_000_032", "hash": "772B21A8B7030CA1", "target": "Avremmo tutti da imparare da te, qui dentro. T'avevo promesso la paga e mantengo la parola: prendi quel che ti spetta." }
   ]
 }

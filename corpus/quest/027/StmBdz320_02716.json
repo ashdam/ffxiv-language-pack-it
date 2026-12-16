@@ -2,18 +2,18 @@
   "conversation": "quest/027/StmBdz320_02716",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_SEQ_00", "hash": "5B26E3DF94953599", "target": "Misago è accigliata." },
+    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_SEQ_00", "hash": "5B26E3DF94953599", "target": "Una profonda ruga increspa il volto di Misago." },
     { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_TODO_00", "hash": "CF33071EA71C96D7", "target": "Raccogli l'erba marina cremisi" },
     { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_TODO_01", "hash": "BCD3CE0DD7C56078", "target": "Raccogli i funghivigore" },
     { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_TODO_02", "hash": "842412D27873C959", "target": "Procurati la carne fresca di gedan insulare" },
     { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_TODO_03", "hash": "CBD012006B545F83", "target": "Porta a Misago gli ingredienti che ti ha chiesto" },
-    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_000_000", "hash": "B6D1D8F6947BDCB8", "target": "Qualcuno in cerca d'avventure? Siano lodati i kami! Avrei bisogno di una mano." },
-    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_000_001", "hash": "73CC430FD8CA4D45", "target": "Mio marito si è ammalato ed è costretto a letto. Se non torna presto al lavoro, saranno guai. Pensavo di preparargli uno stufato sostanzioso per rimetterlo in forze, ma mi mancano alcuni ingredienti." },
-    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_000_002", "hash": "8CBBABFA002B443C", "target": "Portami una manciata di funghivigore, che crescono a nord di qui, tre fette di carne di gedan insulare e un po' di erba marina cremisi dall'Isola di Zekki, per favore." },
-    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_000_003", "hash": "40E4B7FDE89088D8", "target": "A nord di qui trovi sia i funghivigore sia i gedan insulari. Per l'erba marina cremisi, invece, devi andare sull'Isola di Zekki." },
-    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_100_010", "hash": "953E6C0411389259", "target": "Ah, eccoti! Hai trovato tutto?" },
-    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_000_010", "hash": "E718AC6B169CC2A9", "target": "Splendido! Ora non mi resta che buttare tutto in pentola e lasciar cuocere a fuoco lento." },
-    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_000_011", "hash": "1E1CF940391C648E", "target": "Il nostro pesce è ottimo, ma mangiarlo tutti i santi giorni non fa bene. Per mangiare come si deve servono anche carne e verdure di vario tipo." },
-    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_000_012", "hash": "068CA20F1F4C59FF", "target": "Grazie, <if(gnum4,signora,signore)>. Speriamo che con questi ingredienti mio marito torni in forze in un baleno!" }
+    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_000_000", "hash": "B6D1D8F6947BDCB8", "target": "<if(gnum4,Un'avventuriera,Un avventuriero)>? Siano lodati i kami! Avrei proprio bisogno di un favore." },
+    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_000_001", "hash": "73CC430FD8CA4D45", "target": "Vedi, mio marito si è ammalato ed è bloccato a letto: se non torna presto a lavorare finiremo nei guai fino al collo. Per farlo rimettere in sesto pensavo di preparargli un bello stufato sostanzioso, ma mi servirebbe una mano a raccogliere gli ingredienti." },
+    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_000_002", "hash": "8CBBABFA002B443C", "target": "Ti prego, portami una manciata di funghivigore che crescono a nord di qui, tre fette di carne di gedan insulare e un po' di erba marina cremisi dall'Isola di Zekki." },
+    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_000_003", "hash": "40E4B7FDE89088D8", "target": "Sia i funghivigore sia i gedan insulari si trovano a nord di qui. Per l'erba marina cremisi invece dovrai spingerti fino all'Isola di Zekki." },
+    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_100_010", "hash": "953E6C0411389259", "target": "Ah, <if(gnum4,bentornata,bentornato)>. Hai trovato tutto quello che ti avevo chiesto?" },
+    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_000_010", "hash": "E718AC6B169CC2A9", "target": "Meraviglioso! Ora non mi resta che buttare tutto in pentola e lasciarlo sobbollire per bene." },
+    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_000_011", "hash": "1E1CF940391C648E", "target": "Il pesce che peschiamo qui è squisito, ma mangiare sempre la stessa cosa giorno dopo giorno non fa certo bene. Una dieta sana ha bisogno anche di carne e di verdure varie." },
+    { "gameKey": "quest/027/StmBdz320_02716#TEXT_STMBDZ320_02716_MISAGO_000_012", "hash": "068CA20F1F4C59FF", "target": "Grazie, <if(gnum4,signora,signore)>. Spero che questo piatto rimetta mio marito in piena forma in un batter d'occhio!" }
   ]
 }

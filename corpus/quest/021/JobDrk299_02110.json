@@ -2,16 +2,16 @@
   "conversation": "quest/021/JobDrk299_02110",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/021/JobDrk299_02110#TEXT_JOBDRK299_02110_CITIZEN02053_000_000", "hash": "131918F64DD66353", "target": "Dopo uno spettacolo del genere, la vita di tutti i giorni sembra piuttosto noiosa..." },
-    { "gameKey": "quest/021/JobDrk299_02110#TEXT_JOBDRK299_02110_CITIZEN02053_000_001", "hash": "636BE9CA131A3014", "target": "Mh? Non hai visto il processo di prima? Peccato per te. Che la Furia mi fulmini, il modo in cui quell'eretico menava fendenti con quella lastra di ferro che chiamava spada era uno spettacolo!" },
-    { "gameKey": "quest/021/JobDrk299_02110#TEXT_JOBDRK299_02110_CITIZEN02053_000_002", "hash": "FBD9DE5FFB498F17", "target": "Non avrebbe potuto reggere uno scudo neanche volendo: la spada era così grande che doveva impugnarla sempre con entrambe le mani! Mi ha stupito che sia riuscito a tenere testa a quel Cavaliere del Tempio così a lungo." },
-    { "gameKey": "quest/021/JobDrk299_02110#TEXT_JOBDRK299_02110_CITIZEN02053_000_003", "hash": "B2B21BD71DDC6400", "target": "Combatteva come un demone uscito dal più profondo abisso del settimo inferno, urlando minacce e ricorrendo alle sue arti. All'inizio non sapevo cosa pensare, poi ho sentito dire che doveva essere un <italic(1)>Cavaliere Oscuro<italic(0)>!" },
-    { "gameKey": "quest/021/JobDrk299_02110#TEXT_JOBDRK299_02110_CITIZEN02053_000_004", "hash": "2AF24F1E42A299E1", "target": "M-Ma non l'hai sentito dire da me, eh!? Anzi, sono certo di non saperne proprio niente!" },
-    { "gameKey": "quest/021/JobDrk299_02110#TEXT_JOBDRK299_02110_Q1_000_005", "hash": "DC589FB7AF793132", "target": "Vuoi insistere per saperne di più?" },
+    { "gameKey": "quest/021/JobDrk299_02110#TEXT_JOBDRK299_02110_CITIZEN02053_000_000", "hash": "131918F64DD66353", "target": "Dopo uno spettacolo così, la vita di tutti i giorni perde un bel po' di colore..." },
+    { "gameKey": "quest/021/JobDrk299_02110#TEXT_JOBDRK299_02110_CITIZEN02053_000_001", "hash": "636BE9CA131A3014", "target": "Mh? Come, non hai visto il processo di prima? Peggio per te. Per la Furia, dovevi vedere come quell'eretico brandiva quella lastra di ferro che si ostinava a chiamare spada!" },
+    { "gameKey": "quest/021/JobDrk299_02110#TEXT_JOBDRK299_02110_CITIZEN02053_000_002", "hash": "FBD9DE5FFB498F17", "target": "Era così grande che, neanche a volerlo, avrebbe potuto portare anche uno scudo. Doveva tenerla sempre con due mani! Ancora mi stupisco che abbia tenuto testa così a lungo a quel Cavaliere del Tempio." },
+    { "gameKey": "quest/021/JobDrk299_02110#TEXT_JOBDRK299_02110_CITIZEN02053_000_003", "hash": "B2B21BD71DDC6400", "target": "Sembrava un demone risalito dall'abisso più profondo del settimo inferno. Combatteva, sbraitava minacce, faceva ricorso alle sue arti. Lì per lì non sapevo che pensare, poi ho sentito dire che doveva essere un <italic(1)>Cavaliere Oscuro<italic(0)>!" },
+    { "gameKey": "quest/021/JobDrk299_02110#TEXT_JOBDRK299_02110_CITIZEN02053_000_004", "hash": "2AF24F1E42A299E1", "target": "M-Ma questo non l'hai sentito dire da me, eh!? Anzi, io di questa storia non so proprio un bel niente!" },
+    { "gameKey": "quest/021/JobDrk299_02110#TEXT_JOBDRK299_02110_Q1_000_005", "hash": "DC589FB7AF793132", "target": "Vuoi insistere con l'uomo per saperne di più?" },
     { "gameKey": "quest/021/JobDrk299_02110#TEXT_JOBDRK299_02110_A1_000_006", "hash": "B7B7A21DA2392B51", "target": "Sì" },
     { "gameKey": "quest/021/JobDrk299_02110#TEXT_JOBDRK299_02110_A2_000_007", "hash": "F21C301073B2D38E", "target": "No" },
-    { "gameKey": "quest/021/JobDrk299_02110#TEXT_JOBDRK299_02110_CITIZEN02053_000_010", "hash": "A6270EAD280F073A", "target": "Per gli dèi, <if(gnum4,sei impazzita,sei impazzito)>!? Siamo proprio davanti al maledetto Tribunale!" },
-    { "gameKey": "quest/021/JobDrk299_02110#TEXT_JOBDRK299_02110_CITIZEN02053_000_011", "hash": "EEC85F6C22C526D3", "target": "Va bene, va bene! Ma fai silenzio e ascolta attentamente, perché lo dirò una volta sola!" },
-    { "gameKey": "quest/021/JobDrk299_02110#TEXT_JOBDRK299_02110_CITIZEN02053_000_015", "hash": "F755EC78B2F42231", "target": "Sì, sì. Meglio non parlare più di queste cose. Non si sa mai chi possa ascoltarci..." }
+    { "gameKey": "quest/021/JobDrk299_02110#TEXT_JOBDRK299_02110_CITIZEN02053_000_010", "hash": "A6270EAD280F073A", "target": "Per gli dèi, hai perso la testa!? Siamo proprio davanti a quel maledetto Tribunale!" },
+    { "gameKey": "quest/021/JobDrk299_02110#TEXT_JOBDRK299_02110_CITIZEN02053_000_011", "hash": "EEC85F6C22C526D3", "target": "Va bene, va bene! Ma fa' silenzio e ascolta con attenzione. Non lo ripeterò." },
+    { "gameKey": "quest/021/JobDrk299_02110#TEXT_JOBDRK299_02110_CITIZEN02053_000_015", "hash": "F755EC78B2F42231", "target": "Sì, sì. Lasciamo perdere questi discorsi. Non si sa mai chi stia ad ascoltare..." }
   ]
 }

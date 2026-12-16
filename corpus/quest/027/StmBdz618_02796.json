@@ -3,17 +3,17 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_SEQ_00", "hash": "8EB1915E0DA195DE", "target": "Bujir sapeva che saresti <if(gnum4,arrivata,arrivato)>." },
-    { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_TODO_00", "hash": "C82BC19887878783", "target": "Esamina le Grotte di Uyagir e sconfiggi tutti i nemici che compaiono" },
+    { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_TODO_00", "hash": "C82BC19887878783", "target": "Indaga nelle Grotte di Uyagir e abbatti ogni nemico che compare" },
     { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_TODO_01", "hash": "66058EADA539F95E", "target": "Fai rapporto a Bujir" },
-    { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_BUJIR_000_000", "hash": "055C7CAAF2E04933", "target": "<if(gnum4,Benvenuta,Benvenuto)>, <if(gnum4,avventuriera,avventuriero)>. Ibakha mi ha detto che sareste <if(gnum4,venuta,venuto)>." },
-    { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_BUJIR_000_001", "hash": "426321B705AB3BBC", "target": "Vede gli eventi molto prima che accadano." },
-    { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_BUJIR_000_002", "hash": "EEA18608613FBA4F", "target": "Ha visto anche una grave minaccia incombere su di noi." },
-    { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_BUJIR_000_003", "hash": "7E1E97C56D0D867D", "target": "La vera natura di questa minaccia non è ancora chiara, ma sappiamo che si nasconde nelle Grotte di Uyagir. Vi prego di indagare per noi." },
-    { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_BUJIR_000_004", "hash": "E365F095A0B7053C", "target": "La vera natura di questa minaccia non è ancora chiara, ma sappiamo che si nasconde nelle Grotte di Uyagir. Vi prego di indagare per noi." },
+    { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_BUJIR_000_000", "hash": "055C7CAAF2E04933", "target": "<if(gnum4,Benvenuta,Benvenuto)>, <if(gnum4,avventuriera,avventuriero)>: Ibakha mi aveva annunciato la vostra visita." },
+    { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_BUJIR_000_001", "hash": "426321B705AB3BBC", "target": "Ella scorge gli eventi molto prima che si compiano." },
+    { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_BUJIR_000_002", "hash": "EEA18608613FBA4F", "target": "Non ha tuttavia scorto soltanto voi, no: ha intravisto anche un grave pericolo." },
+    { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_BUJIR_000_003", "hash": "7E1E97C56D0D867D", "target": "L'esatta natura di questa minaccia resta oscura, ma sappiamo che s'annida nelle Grotte di Uyagir: vi prego d'indagare al posto nostro." },
+    { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_BUJIR_000_004", "hash": "E365F095A0B7053C", "target": "La natura della minaccia rimane incerta, eppure si cela di certo nelle Grotte di Uyagir: vi prego, andate a controllare per noi." },
     { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_POPMESSAGE_100_005", "hash": "50F00C68BEFC0FF1", "target": "Sei sotto attacco!" },
-    { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_BUJIR_000_010", "hash": "76347948FC176634", "target": "Vi prego, ditemi che cosa avete trovato." },
-    { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_BUJIR_000_011", "hash": "564366A2B9392A72", "target": "Un uccello della profezia? Devo ringraziarvi per averlo abbattuto. Quella caverna contiene i minerali che usiamo per creare pigmenti." },
-    { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_BUJIR_000_012", "hash": "F8BC92CE79B6301C", "target": "Senza quei minerali non potremmo dipingere sulle pareti della caverna le scene che ci ricordano a che cosa porta l'avidità. Lo facciamo a ogni luna piena perché chi verrà dopo di noi faccia tesoro dei nostri insegnamenti." },
-    { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_BUJIR_000_013", "hash": "66C644B99DA48813", "target": "Vi ringrazio di cuore per tutto il vostro aiuto. Vi dobbiamo molto." }
+    { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_BUJIR_000_010", "hash": "76347948FC176634", "target": "Ditemi, vi prego: che cosa avete scovato laggiù?" },
+    { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_BUJIR_000_011", "hash": "564366A2B9392A72", "target": "Un uccello del malaugurio?! Devo ringraziarvi d'averlo abbattuto: quella grotta custodisce i minerali con cui prepariamo i nostri pigmenti." },
+    { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_BUJIR_000_012", "hash": "F8BC92CE79B6301C", "target": "Senza quei minerali non potremmo tracciare sulle pareti della caverna gli affreschi che mostrano i pericoli dell'avidità: lo facciamo a ogni plenilunio, così che le generazioni future accolgano i nostri valori." },
+    { "gameKey": "quest/027/StmBdz618_02796#TEXT_STMBDZ618_02796_BUJIR_000_013", "hash": "66C644B99DA48813", "target": "Vi ringrazio dal profondo del cuore per tutto l'aiuto: abbiamo un debito immenso verso di voi." }
   ]
 }
