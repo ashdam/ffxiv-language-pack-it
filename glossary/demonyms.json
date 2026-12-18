@@ -28,7 +28,7 @@
     {"en":"Hingan","it":"hingano","plural":"hingani","feminine":"hingana","femininePlural":"hingane","note":"Usare in prosa. Conservare i nomi completi di oggetti e personaggi e le denominazioni di sistema. Riferimenti: data/translations/quests/master/leveclient.json#166:translation."},
     {"en":"Ishgardian","it":"ishgardiano","plural":"ishgardiani","feminine":"ishgardiana","femininePlural":"ishgardiane","note":"Conservare i nomi propri e le denominazioni dell'interfaccia che usano il nome inglese."},
     {"en":"Ivalician","it":"ivaliciano","note":"Riferimento: Item#22821.0."},
-    {"en":"Ixali","it":"ixal","note":"Riferimento: ENpcResident#1009603.0."},
+    {"en":"Ixali","it":"ixal","singular":"ixal","plural":"ixali","feminine":"ixal","femininePlural":"ixali","variants":["Ixal","Ixali"],"note":"Adattare il numero in italiano. Riferimenti: BNpcName#744.0/.2, ENpcResident#1009602.0/.2."},
     {"en":"Kholusian","it":"kholusiano","feminine":"kholusiana","femininePlural":"kholusiane","note":"Riferimento: EventItem#2002602.0, Item#28195.0, EventItem#2002784.0."},
     {"en":"La Noscean","it":"di La Noscea","note":"Riferimento: Item#7593.0/.2."},
     {"en":"Lominsan","it":"Lominsano","plural":"Lominsani","feminine":"Lominsana","femininePlural":"Lominsane","variants":["lominsano","lominsana","lominsani","lominsane"],"note":"Adeguare le maiuscole alla sorgente. Conservare i nomi completi di oggetti e personaggi e le denominazioni di sistema. Riferimenti: data/translations/dialogue/balloon.json#9968:translation."},
