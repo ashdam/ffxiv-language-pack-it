@@ -2,9 +2,9 @@
   "conversation": "quest/025/StmBda410_02509",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_SEQ_00", "hash": "28C0A8BF44391BFA", "target": "Baatu sta per spiegarti che cosa devi fare per gli Oronir." },
+    { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_SEQ_00", "hash": "28C0A8BF44391BFA", "target": "Baatu sta per spiegarti che cosa devi fare per gli Oroniri." },
     { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_TODO_00", "hash": "63C5F335962B9766", "target": "Parla con Baatu" },
-    { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_TODO_01", "hash": "172632E441D55483", "target": "Parla con il lanciere Oronir" },
+    { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_TODO_01", "hash": "172632E441D55483", "target": "Parla con il lanciere Oroniri" },
     { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_TODO_02", "hash": "5C85CCE83933209F", "target": "Raccogli l'erbalama" },
     { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_TODO_03", "hash": "EC9CDBE8FF1A5966", "target": "Consegna l'erbalama a Baatu" },
     { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_TODO_04", "hash": "F2A2593978197ED5", "target": "Parla con Magnai" },
@@ -14,7 +14,7 @@
     { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_BAATU_000_020", "hash": "250C1A33F390B2AF", "target": "Guerrieri della Steppa! Il nostro radiosissimo fratello vi risparmia la vita, offrendovi oggi l'occasione di rendervi utili alla nostra causa." },
     { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_BAATU_000_021", "hash": "937A187B478AD1AD", "target": "Gioite, è davvero un grande onore. Servite come si deve e avrete la vostra ricompensa." },
     { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_LYSE_000_022", "hash": "31958EB8FB6AB2EB", "target": "Una domanda! Continui a chiamare Magnai il tuo «radiosissimo fratello». Ma mica siete davvero parenti, vero?" },
-    { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_BAATU_000_023", "hash": "3387DAE92D704E8B", "target": "...Tutti gli Oronir discendono da Padre Azim. Ma se chiedi se siamo nati dalla stessa madre, allora no: per tutti noi il radiosissimo è il fratello maggiore, il più forte e il più degno di rispetto." },
+    { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_BAATU_000_023", "hash": "3387DAE92D704E8B", "target": "...Tutti gli Oroniri discendono da Padre Azim. Ma se chiedi se siamo nati dalla stessa madre, allora no: per tutti noi il radiosissimo è il fratello maggiore, il più forte e il più degno di rispetto." },
     { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_BAATU_000_024", "hash": "30858A85DAF95F0F", "target": "Basta interruzioni! I vostri compiti sono i seguenti." },
     { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_BAATU_000_025", "hash": "4DF02BA21DCA0D38", "target": "Tu, la donna in rosso. Mungerai le nostre bestie. Per diventare forti bisogna mangiare bene, e abbiamo un gran bisogno di kumis e formaggio." },
     { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_LYSE_000_026", "hash": "AA7517AB054CE737", "target": "...Tutto qui? Be', non mi piace questa storia. Ma per ora posso stare al gioco." },
@@ -29,7 +29,7 @@
     { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_BAATU_000_041", "hash": "3E82721B46591DC2", "target": "...<split(<string(gstr1)>, ,1)>, dunque. Devi immergerti nell'Azim Khaat, sotto il Trono dell'Alba, e raccogliere erbalama dal fondale del lago." },
     { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_BAATU_000_042", "hash": "167B70B61158A4BB", "target": "È un ingrediente prezioso per molte medicine. Me ne porterai otto mazzi." },
     { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_BAATU_000_043", "hash": "5C668B66C6AB3B3A", "target": "Per trovarla dovrai scendere in profondità... ma per chi sa combattere sul serio non dovrebbe essere un problema, no?" },
-    { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_BAATU_000_044", "hash": "54648C6F3101D6E6", "target": "C'è chi dice che il dominio del Padre dell'Alba e della Madre del Crepuscolo non arrivi fin sott'acqua. Il nostro sì, invece: gli Oronir non temono nulla, né in superficie né negli abissi." },
+    { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_BAATU_000_044", "hash": "54648C6F3101D6E6", "target": "C'è chi dice che il dominio del Padre dell'Alba e della Madre del Crepuscolo non arrivi fin sott'acqua. Il nostro sì, invece: gli Oroniri non temono nulla, né in superficie né negli abissi." },
     { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_BAATU_000_045", "hash": "F83136D1953D2D4D", "target": "Parla con la guardia per scendere. Ci parleremo di nuovo quando avrai finito." },
     { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_THEDAWNTHRONEUPPERKEEPER_000_050", "hash": "FB2225151B9DAC7D", "target": "Sì, sì, so chi sei. Vuoi scendere?" },
     { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_SYSTEM_000_051", "hash": "014BB2E069689641", "target": "Lasciare il Trono dell'Alba?" },
@@ -54,7 +54,7 @@
     { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_HIEN_000_090", "hash": "C6D2665C9125F019", "target": "Come Azim, Padre dell'Alba, colui che generò il sole, e Nhaama, Madre del Crepuscolo, colei che generò la luna, crearono gli Au Ra..." },
     { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_HIEN_000_091", "hash": "C2DDF685656563D7", "target": "Per un tempo quelle genti si combatterono, poi deposero le armi e impararono ad amarsi. Gli dèi affidarono allora la terra alla loro discendenza e fecero ritorno ai cieli da cui erano giunti." },
     { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_HIEN_000_092", "hash": "2FD0EE9638215814", "target": "I discendenti del Padre dell'Alba furono chiamati Raen, quelli della Madre del Crepuscolo Xaela. Così fu e così è da allora." },
-    { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_HIEN_000_093", "hash": "7AD0EABB35BB07E4", "target": "Ma dimmi, fratello Magnai, come si spiega? Come possono gli Oronir essere figli di Azim, se sono Xaela nati da Nhaama?" },
+    { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_HIEN_000_093", "hash": "7AD0EABB35BB07E4", "target": "Ma dimmi, fratello Magnai, come si spiega? Come possono gli Oroniri essere figli di Azim, se sono Xaela nati da Nhaama?" },
     { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_MAGNAI_000_094", "hash": "D9A9037C081E7206", "target": "...Mi diverti, Domano. Brandisci la tua ignoranza come un'arma." },
     { "gameKey": "quest/025/StmBda410_02509#TEXT_STMBDA410_02509_MAGNAI_000_095", "hash": "130848F222CE53A5", "target": "Molto bene. Va' a parlare con i nostri anziani e apprendi la verità su questo mondo." }
   ]

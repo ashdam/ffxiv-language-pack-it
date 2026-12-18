@@ -408,7 +408,7 @@
     {"en":"psammead","it":"psammead"},
     {"en":"pteranodon","it":"pteranodonte","plural":"pteranodonti"},
     {"en":"pudding","it":"budino","plural":"budini","note":"Use budino for Pudding names. Do not collapse the separate FFXIV source term flan into pudding. Riferimenti: dev/data/translations/minigames/tripletriadcard.json#5:translation_name.","sources":["https://www.piggyback.com/it/wp-content/uploads/sites/5/2020/04/FFXIII-2_I_SamplePages.pdf#page=13","https://www.piggyback.com/en/ffxiii-2_e_samplepages/#page=13"]},
-    {"en":"pugil","it":"pugil","plural":"pugili"},
+    {"en":"pugil","it":"pugil","plural":"pugil","note":"Nome invariabile della creatura. Decisione dell'utente del 18 dicembre 2026."},
     {"en":"puk","it":"puk"},
     {"en":"punutiy","it":"punutiy"},
     {"en":"purbol","it":"purbol"},
