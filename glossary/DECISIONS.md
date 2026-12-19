@@ -1001,3 +1001,7 @@ Decisione esplicita dell'utente del 15 dicembre 2026 per la terminologia caratte
 - 2026-12-17, decisione dell'utente: `flaming beacon(s)` = **braciere ardente** / **bracieri ardenti** (`BNpcName#1390.0/.2` e `quest/012/BanAma110_01231`), al posto di «braciere fiammeggiante / bracieri fiammeggianti».
 
 - 18 dicembre 2026, decisione dell'utente: **pugil** invariabile per la creatura; **pugil pugnace / pugil pugnaci** per `BNpcName#1562.0/.2`. Titolo **K'lyhia la Preveggente** (`BNpcName#1493.0/.2` e missioni degli arcanisti). Per il ruolo Sahagin `Tidegate grieve`, **Comandante della Porta di Marea Settentrionale / Meridionale** (`BNpcName#387.0/.2` e `#390.0/.2`).
+
+## Frixio, anziana delle silfidi
+
+Decisione dell'utente. Frixio, a capo delle silfidi di Piccolo Rifugio, richiede accordi femminili, compreso il riferimento a sé come `questa qui`. Usare `l'anziana delle silfidi` quando il titolo identifica Frixio. Riferimenti sorgente: `ENpcResident#1005163.0`, `ENpcResident#1005577.0`, `ENpcResident#1005766.0` e la missione `quest/005/ManFst306_00514`.
