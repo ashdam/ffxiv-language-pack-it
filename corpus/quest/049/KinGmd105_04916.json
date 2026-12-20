@@ -56,7 +56,7 @@
     { "gameKey": "quest/049/KinGmd105_04916#TEXT_KINGMD105_04916_ZEKOWA_000_030", "hash": "AA1AB3DAB94424DB", "target": "Wihuwte dovrebbe arrivare a momenti." },
     { "gameKey": "quest/049/KinGmd105_04916#TEXT_KINGMD105_04916_WIHUWTE_000_040", "hash": "82F782C9CBE6C876", "target": "Dev'essere stato quello Shetona a far arrivare gli yeheheceyaa. Che cosa vuole ottenere?" },
     { "gameKey": "quest/049/KinGmd105_04916#TEXT_KINGMD105_04916_WIHUWTE_100_040", "hash": "563F4055E50AAF3C", "target": "Hmpf. E poi c'è quel moccioso. Avrei dovuto sistemarlo da un pezzo." },
-    { "gameKey": "quest/049/KinGmd105_04916#TEXT_KINGMD105_04916_SYSTEM_000_041", "hash": "1A850C675E7DDF29", "target": "Wihuwte non si è accorto di te. Forse un colpetto con <colortype(500)><edgecolortype(501)>/tocca<edgecolortype(0)><colortype(0)> lo riscuoterà." },
+    { "gameKey": "quest/049/KinGmd105_04916#TEXT_KINGMD105_04916_SYSTEM_000_041", "hash": "1A850C675E7DDF29", "target": "Wihuwte non si è accorto di te. Forse un <colortype(500)><edgecolortype(501)>colpetto<edgecolortype(0)><colortype(0)> lo riscuoterà." },
     { "gameKey": "quest/049/KinGmd105_04916#TEXT_KINGMD105_04916_WIHUWTE_000_050", "hash": "75CDFD4B7A41FF44", "target": "Mh? Che succede?" },
     { "gameKey": "quest/049/KinGmd105_04916#TEXT_KINGMD105_04916_WIHUWTE_000_051", "hash": "B1373E89770518FB", "target": "Ah, una faccia nuova da queste parti. Ehm. Vi serve l'aiuto della Guardia della Polvere, <if(gnum4,signorina,signore)>?" },
     { "gameKey": "quest/049/KinGmd105_04916#TEXT_KINGMD105_04916_WIHUWTE_000_052", "hash": "560D7BFEFEBA80FA", "target": "Come sarebbe a dire? Zekowa ha provato a derubarti e tu l'hai preso!?" },

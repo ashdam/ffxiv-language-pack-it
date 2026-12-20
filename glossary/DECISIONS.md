@@ -1013,3 +1013,19 @@ Decisione dell'utente del 20 dicembre 2026. **Grifone della Raffica Tonante** (p
 ## Incantatore d'Ombra Zeless Gah
 
 Decisione dell'utente durante l'audit dei banner boss. **Incantatore d'Ombra** e' l'appellativo di Zeless Gah (`BNpcName#11393.0/.2`, `InstanceContentTextData#34272`, `Achievement#3149.2`, `TripleTriadCard#363.0`, `Item#38435.0/.2/.9`). Il banner `181082` riprende l'appellativo con l'aggiunta **Non Morto** per tradurre `Undead Shadowcaster`.
+
+## Swift, comandante delle Fiamme Immortali
+
+Decisione dell'utente del 20 dicembre 2026. **Swift** e' il nome del comandante delle Fiamme Immortali e sostituisce **Lesto**. La scelta si applica al PNG (`ENpcResident#1004576.0/.2`), al nome con grado (`BNpcName#7560.0/.2`) e alle sue menzioni nei testi.
+
+## Soothe e Rally nei richiami di gioco
+
+Nei suggerimenti che evidenziano l'azione `soothe` senza slash, usa **rassicura** e riprendi la maiuscola quando la sorgente scrive **Soothe**. Quando la sorgente indica il comando **`/soothe`**, usa **`/rassicura`** (`TextCommand#436.7/.8`). **Calmare** e' l'etichetta nel menu delle emote (`Emote#35`). Il verbo comune segue la sintassi della battuta.
+
+Il `Rally` del domatore che converte gli accumuli di Istinto Padroneggiato in TP e' **Slancio** (`Action#44905`, `GuidePageString#164`). L'emote omonima e' **Incitare** (`Emote#34`) e il suo comando e' **`/incoraggia`** (`TextCommand#435.7/.8`).
+
+## Gesti evidenziati e comandi di testo
+
+Riprendi maiuscole e minuscole dell'inglese anche nel testo evidenziato dai SeString. Mantieni lo slash quando la fonte cita un comando digitabile e usa la forma italiana di TextCommand. In una frase che allude al gesto, rendi l'azione o il nome del gesto con la sintassi italiana. La stessa enfasi puo' indicare un'azione del personaggio, un comando del famiglio o un elemento dell'interfaccia.
+
+Nelle istruzioni delle mappe, **Decifrare** e' il nome dell'azione generale (`Action#1694`). Nella descrizione di **Ringhio** (`ActionTransient#46751`), il domatore ordina al famiglio di eseguire **Minacciare** (`Action#46752`, EN `Threaten`, JA ??).
