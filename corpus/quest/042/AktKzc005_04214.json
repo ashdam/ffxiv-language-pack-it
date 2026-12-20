@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/042/AktKzc005_04214#TEXT_AKTKZC005_04214_SEQ_00", "hash": "A41EE8FD16E9AA9D", "target": "<colortype(508)><edgecolortype(509)> Sincromissione<edgecolortype(0)><colortype(0)><br>La studentessa ha l'aria di chi sta rimuginando su qualcosa." },
     { "gameKey": "quest/042/AktKzc005_04214#TEXT_AKTKZC005_04214_TODO_00", "hash": "E3BCD08C5754DFF8", "target": "Parla con la studentessa Lalafell" },
-    { "gameKey": "quest/042/AktKzc005_04214#TEXT_AKTKZC005_04214_TODO_01", "hash": "137AC79F1BA4D035", "target": "Indossa le vesti da docente e usa /battlestance nel luogo indicato" },
+    { "gameKey": "quest/042/AktKzc005_04214#TEXT_AKTKZC005_04214_TODO_01", "hash": "137AC79F1BA4D035", "target": "Indossa le vesti da docente e usa /posabattaglia nel luogo indicato" },
     { "gameKey": "quest/042/AktKzc005_04214#TEXT_AKTKZC005_04214_TODO_02", "hash": "818D8593C12B1342", "target": "Raccogli la cassa di cristalli con indosso le vesti da docente" },
     { "gameKey": "quest/042/AktKzc005_04214#TEXT_AKTKZC005_04214_TODO_03", "hash": "8F9186741431C608", "target": "Porta la cassa di cristalli a Kekemo con indosso le vesti da docente" },
     { "gameKey": "quest/042/AktKzc005_04214#TEXT_AKTKZC005_04214_TODO_04", "hash": "B2AE755BCFE85CCE", "target": "Parla con la studentessa Lalafell" },
@@ -22,7 +22,7 @@
     { "gameKey": "quest/042/AktKzc005_04214#TEXT_AKTKZC005_04214_COLLEGESTUDENT04214_000_020", "hash": "ABC23926C2FF320A", "target": "Ti piacciono così tanto? Va bene, indossale pure quanto vuoi!" },
     { "gameKey": "quest/042/AktKzc005_04214#TEXT_AKTKZC005_04214_COLLEGESTUDENT04214_000_025", "hash": "D5E781282B83B4F2", "target": "Oh, hai perso le vesti? Non temere, ne ho tenuto un completo di scorta proprio per queste occasioni! ...Ma ti piacciono <italic(1)>davvero<italic(0)>, sì?" },
     { "gameKey": "quest/042/AktKzc005_04214#TEXT_AKTKZC005_04214_SYSTEM_000_028", "hash": "1218AB2D0CF24F7D", "target": "Per proseguire, devi indossare le vesti da docente." },
-    { "gameKey": "quest/042/AktKzc005_04214#TEXT_AKTKZC005_04214_SYSTEM_000_029", "hash": "78862F8B7103EE66", "target": "Metti alla prova le vesti da docente. Usa /battlestance davanti alla studentessa Lalafell." },
+    { "gameKey": "quest/042/AktKzc005_04214#TEXT_AKTKZC005_04214_SYSTEM_000_029", "hash": "78862F8B7103EE66", "target": "Metti alla prova le vesti da docente. Usa /posabattaglia davanti alla studentessa Lalafell." },
     { "gameKey": "quest/042/AktKzc005_04214#TEXT_AKTKZC005_04214_COLLEGESTUDENT04214_000_030", "hash": "8F428F2B4E489555", "target": "Ah, sì, con quelle vesti ti ci vedo proprio a vivere una grande avventura al sole! Direi che funzionano tanto dietro la cattedra quanto in mezzo ai campi." },
     { "gameKey": "quest/042/AktKzc005_04214#TEXT_AKTKZC005_04214_COLLEGESTUDENT04214_000_031", "hash": "F71FBB66E3599F05", "target": "Ora vediamo come respira la stoffa. Ti va di sudare un po' per me?" },
     { "gameKey": "quest/042/AktKzc005_04214#TEXT_AKTKZC005_04214_COLLEGESTUDENT04214_000_032", "hash": "0D8D12A155D17B1D", "target": "Una mia amica aspetta una consegna. Chi meglio di te può occuparsene? Porta questa cassa a Kekemo, al Confluvio. C'è un bel pezzo di strada da fare, ma sembri all'altezza." },

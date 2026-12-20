@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/050/KinGzc007_05066#TEXT_KINGZC007_05066_SEQ_00", "hash": "8E0557F9EDB76283", "target": "<colortype(508)><edgecolortype(509)> Sincromissione<edgecolortype(0)><colortype(0)><br>Tunuhali ha in serbo un'esperienza da brivido per chi visita il villaggio." },
     { "gameKey": "quest/050/KinGzc007_05066#TEXT_KINGZC007_05066_TODO_00", "hash": "6795DEEB89210223", "target": "Parla con Gunuhanu" },
-    { "gameKey": "quest/050/KinGzc007_05066#TEXT_KINGZC007_05066_TODO_01", "hash": "5C5AF7A2C98C3E13", "target": "Prega in cima all'Alta Casa dei Venti con /pray" },
+    { "gameKey": "quest/050/KinGzc007_05066#TEXT_KINGZC007_05066_TODO_01", "hash": "5C5AF7A2C98C3E13", "target": "Prega in cima all'Alta Casa dei Venti con /prega" },
     { "gameKey": "quest/050/KinGzc007_05066#TEXT_KINGZC007_05066_TODO_02", "hash": "B511B8664D7942DA", "target": "Salta dalla cima dell'Alta Casa dei Venti e atterra nel luogo indicato" },
     { "gameKey": "quest/050/KinGzc007_05066#TEXT_KINGZC007_05066_TODO_03", "hash": "3C486EE732099BB3", "target": "Atterra nel luogo indicato" },
     { "gameKey": "quest/050/KinGzc007_05066#TEXT_KINGZC007_05066_TODO_04", "hash": "38B30C3EF7E17946", "target": "Parla con Tunuhali" },
@@ -19,7 +19,7 @@
     { "gameKey": "quest/050/KinGzc007_05066#TEXT_KINGZC007_05066_GUNUHANU_000_008", "hash": "B33A95E62806A050", "target": "Per chi è alle prime armi, la cosa migliore è saltare da un punto alto. Mentre cadi, fai caso al vento che ti sferza la pelle e ti ruggisce nelle orecchie." },
     { "gameKey": "quest/050/KinGzc007_05066#TEXT_KINGZC007_05066_GUNUHANU_000_009", "hash": "7CA50573C3D70CBA", "target": "Prima, però, devi pregare! Solo allora potrai spiegare le ali e affidarti alla grazia del vento!" },
     { "gameKey": "quest/050/KinGzc007_05066#TEXT_KINGZC007_05066_GUNUHANU_000_010", "hash": "120D7ADA09A4380B", "target": "Il vento sentirà la tua preghiera e ti accompagnerà a terra senza farti male!" },
-    { "gameKey": "quest/050/KinGzc007_05066#TEXT_KINGZC007_05066_SYSTEM_000_011", "hash": "244808F4926E0FAC", "target": "Per chiedere al vento di guidarti durante la discesa, usa <colortype(500)><edgecolortype(501)>Pregare (/pray)<edgecolortype(0)><colortype(0)> vicino al bordo della piattaforma." },
+    { "gameKey": "quest/050/KinGzc007_05066#TEXT_KINGZC007_05066_SYSTEM_000_011", "hash": "244808F4926E0FAC", "target": "Per chiedere al vento di guidarti durante la discesa, usa <colortype(500)><edgecolortype(501)>Pregare (/prega)<edgecolortype(0)><colortype(0)> vicino al bordo della piattaforma." },
     { "gameKey": "quest/050/KinGzc007_05066#TEXT_KINGZC007_05066_SYSTEM_100_011", "hash": "B94B16D789077AF6", "target": "Hai rivolto la tua preghiera al bosco. Ora salta dall'Alta Casa dei Venti senza cavalcatura per entrare in sintonia con l'energia del vento." },
     { "gameKey": "quest/050/KinGzc007_05066#TEXT_KINGZC007_05066_SYSTEM_100_012", "hash": "712F9717B5FACBA9", "target": "Per entrare in sintonia con l'energia del vento, salta dalla cima dell'Alta Casa dei Venti senza cavalcatura." },
     { "gameKey": "quest/050/KinGzc007_05066#TEXT_KINGZC007_05066_TUNUHALI_000_012", "hash": "ACFA3330BE2EC879", "target": "Oh, per un attimo sembravi <if(gnum4,una,uno)> di noi! Non immaginavo che si potesse planare con tanta grazia anche senza piume." },

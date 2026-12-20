@@ -3,10 +3,10 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/007/GaiUsa402_00744#TEXT_GAIUSA402_00744_SEQ_00", "hash": "3E455FA0B4216187", "target": "Komuxio ti chiede di parlare di pace con Frixio." },
-    { "gameKey": "quest/007/GaiUsa402_00744#TEXT_GAIUSA402_00744_SEQ_01", "hash": "8C93D3CD3795B042", "target": "Komuxio spera che i Gridaniani ci credano, se sarai tu a dire loro che non hanno nulla da temere dalle silfidi. Per questo ti chiede di osservare le sue simili asservite nella loro terra d'origine. Raggiungi il punto segnato sulla mappa e usa /lookout per osservarle." },
+    { "gameKey": "quest/007/GaiUsa402_00744#TEXT_GAIUSA402_00744_SEQ_01", "hash": "8C93D3CD3795B042", "target": "Komuxio spera che i Gridaniani ci credano, se sarai tu a dire loro che non hanno nulla da temere dalle silfidi. Per questo ti chiede di osservare le sue simili asservite nella loro terra d'origine. Raggiungi il punto segnato sulla mappa e usa /scruta per osservarle." },
     { "gameKey": "quest/007/GaiUsa402_00744#TEXT_GAIUSA402_00744_SEQ_02", "hash": "D86E17B8ADFF3E70", "target": "Hai osservato le silfidi asservite senza che succedesse nulla. Torna a Gridania e porta la lettera di Frixio al Comandante Heuloix, al Nido delle Vipere." },
     { "gameKey": "quest/007/GaiUsa402_00744#TEXT_GAIUSA402_00744_SEQ_03", "hash": "C42B6C3F75D17866", "target": "Il Comandante Heuloix tira un sospiro di sollievo. Le silfidi non vogliono scontrarsi con Gridania. Anche grazie a te, uomini e silfidi potranno continuare a vivere in pace." },
-    { "gameKey": "quest/007/GaiUsa402_00744#TEXT_GAIUSA402_00744_TODO_00", "hash": "512A4DF1B127EFA5", "target": "Esegui /lookout a est di Piccolo Rifugio" },
+    { "gameKey": "quest/007/GaiUsa402_00744#TEXT_GAIUSA402_00744_TODO_00", "hash": "512A4DF1B127EFA5", "target": "Esegui /scruta a est di Piccolo Rifugio" },
     { "gameKey": "quest/007/GaiUsa402_00744#TEXT_GAIUSA402_00744_TODO_01", "hash": "AE6F0737DEEF1D57", "target": "Consegna la missiva di Frixio a Vorsaile Heuloix" },
     { "gameKey": "quest/007/GaiUsa402_00744#TEXT_GAIUSA402_00744_KOMUXIO_000_050", "hash": "6E4B4DC64E252C4D", "target": "Questa qui aspettava <if(gnum4,la camminante,il camminante)>! Questa qui va a chiamare l'anziana!" },
     { "gameKey": "quest/007/GaiUsa402_00744#TEXT_GAIUSA402_00744_FRIXIO_000_051", "hash": "F4F8B4F2337B2A8F", "target": "Questa qui è lieta di rivedere <if(gnum4,la camminante,il camminante)> e <if(gnum4,le,gli)> dà il benvenuto a casa di queste qui." },
