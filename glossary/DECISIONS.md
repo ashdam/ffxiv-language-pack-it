@@ -1005,3 +1005,11 @@ Decisione esplicita dell'utente del 15 dicembre 2026 per la terminologia caratte
 ## Frixio, anziana delle silfidi
 
 Decisione dell'utente. Frixio, come tutte le silfidi a cui si riferisce la decisione del 20 dicembre 2026, è trattata al femminile. A capo delle silfidi di Piccolo Rifugio, si riferisce a sé come `questa qui`. Usare `l'anziana delle silfidi` quando il titolo identifica Frixio. Riferimenti sorgente: `ENpcResident#1005163.0`, `ENpcResident#1005577.0`, `ENpcResident#1005766.0` e la missione `quest/005/ManFst306_00514`.
+
+## Grifone della Raffica Tonante
+
+Decisione dell'utente del 20 dicembre 2026. **Grifone della Raffica Tonante** (plurale **Grifoni della Raffica Tonante**) e' il nome di `Thundergust Griffin` della Nona. Si applica al nemico (`BNpcName#14288.0/.2`), all'obiettivo dello scontro (`InstanceContentTextData#43105`), alla carta (`TripleTriadCard#455.0`, `Item#49784.0/.2/.9`) e al banner (`181153`). La specie generica resta ?grifone/grifoni?.
+
+## Incantatore d'Ombra Zeless Gah
+
+Decisione dell'utente durante l'audit dei banner boss. **Incantatore d'Ombra** e' l'appellativo di Zeless Gah (`BNpcName#11393.0/.2`, `InstanceContentTextData#34272`, `Achievement#3149.2`, `TripleTriadCard#363.0`, `Item#38435.0/.2/.9`). Il banner `181082` riprende l'appellativo con l'aggiunta **Non Morto** per tradurre `Undead Shadowcaster`.

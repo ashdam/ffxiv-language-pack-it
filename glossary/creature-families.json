@@ -218,7 +218,7 @@
     {"en":"gorgimera","it":"gorgimera","plural":"gorgimere"},
     {"en":"gremlin","it":"gremlin","note":"Use the family name, invariable in Italian, as attested by legacy BNpcName#2572. Keep complete enemy and Item labels. In Italian compounds such as sterminagremlin, preserve the compound. Riferimenti: data/translations/world/bnpcname.json#2572:name/translation_name/description/translation_description; data/translations/quests/master/completejournal.json#3685:original/translation.","sources":["https://www.piggyback.com/it/wp-content/uploads/sites/5/2020/04/FFXIII-2_I_SamplePages.pdf#page=9"]},
     {"en":"grenade","it":"granata","plural":"granate"},
-    {"en":"griffin","it":"grifone","plural":"grifoni","note":"Usare grifone/grifoni per la specie generica in prosa. Per i nomi completi seguire il campo legacy: TripleTriadCard#455.0 è «Grifone della Folgore Tonante», mentre Item#49784.0/.2/.9 conserva «Thundergust Griffin». Non tradurre il titolo Item per sottostringa. La terminologia di Saga resta non verificata. Riferimenti: data/translations/activities/instancecontenttextdata.json#40007:original/translation; data/translations/minigames/tripletriadcard.json#455:name/translation_name; data/translations/items/item.json#49784:name/translation_name/description/translation_description/col_3/translation_col_3."},
+    {"en":"griffin","it":"grifone","plural":"grifoni","note":"Usare grifone/grifoni per la specie generica. Per il nome completo Thundergust Griffin usare Grifone della Raffica Tonante, come da decisione in DECISIONS.md."},
     {"en":"grizzly","it":"grizzly"},
     {"en":"groundskeeper","it":"giardiniere","plural":"giardinieri"},
     {"en":"gryps","it":"grifone","plural":"grifoni"},
