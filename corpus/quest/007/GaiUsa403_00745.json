@@ -16,6 +16,6 @@
     { "gameKey": "quest/007/GaiUsa403_00745#TEXT_GAIUSA403_00745_KNOLEXIA_000_021", "hash": "1629839EB6F67121", "target": "Questo va qui, e quello là... Poi cucire così... Poi mettere insieme quello..." },
     { "gameKey": "quest/007/GaiUsa403_00745#TEXT_GAIUSA403_00745_KNOLEXIA_000_022", "hash": "31173B8F2FA5E3A2", "target": "Fatto! Questa qui ha creato un indumento per <if(gnum4,quella che si avventura,quello che si avventura)>." },
     { "gameKey": "quest/007/GaiUsa403_00745#TEXT_GAIUSA403_00745_KNOLEXIA_000_023", "hash": "B5C56ABAD60D9914", "target": "È un indumento incantato. Proteggerà <if(gnum4,quella che si avventura,quello che si avventura)> da quelli che fanno paura." },
-    { "gameKey": "quest/007/GaiUsa403_00745#TEXT_GAIUSA403_00745_KNOLEXIA_000_024", "hash": "3BBAC1B589910B62", "target": "Ed è segno della gratitudine di questa qui. Questi qui devono a <if(gnum4,quella che si avventura,quello che si avventura)> tanti, tanti ringraziamenti." }
+    { "gameKey": "quest/007/GaiUsa403_00745#TEXT_GAIUSA403_00745_KNOLEXIA_000_024", "hash": "3BBAC1B589910B62", "target": "Ed è segno della gratitudine di questa qui. Queste qui devono a <if(gnum4,quella che si avventura,quello che si avventura)> tanti, tanti ringraziamenti." }
   ]
 }

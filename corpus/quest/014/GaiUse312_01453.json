@@ -17,7 +17,7 @@
     { "gameKey": "quest/014/GaiUse312_01453#TEXT_GAIUSE312_01453_Q1_000_021", "hash": "4CE363A28DF2076A", "target": "Vuoi raggiungere la Tribuna del Loto?" },
     { "gameKey": "quest/014/GaiUse312_01453#TEXT_GAIUSE312_01453_A1_000_022", "hash": "41DCE4681BF51EA9", "target": "Sì" },
     { "gameKey": "quest/014/GaiUse312_01453#TEXT_GAIUSE312_01453_A1_000_023", "hash": "2090F78850D3E398", "target": "No" },
-    { "gameKey": "quest/014/GaiUse312_01453#TEXT_GAIUSE312_01453_YDA_000_030", "hash": "69452E9B48499BC1", "target": "Avresti dovuto vedere Maxio quando siamo tornati a Piccolo Rifugio. Dire che era grato è poco! Pensavo che avrebbe staccato la mano a Papalymo a furia di stringerla!" },
+    { "gameKey": "quest/014/GaiUse312_01453#TEXT_GAIUSE312_01453_YDA_000_030", "hash": "69452E9B48499BC1", "target": "Avresti dovuto vedere Maxio quando siamo tornati a Piccolo Rifugio. Dire che era grata è poco! Pensavo che avrebbe staccato la mano a Papalymo a furia di stringerla!" },
     { "gameKey": "quest/014/GaiUse312_01453#TEXT_GAIUSE312_01453_PAPALYMO_000_035", "hash": "44F04B9D2F461220", "target": "Ah, <if(gnum4,l'eroina,l'eroe)> del momento! Non facciamo attendere l'Anziana Veggente." },
     { "gameKey": "quest/014/GaiUse312_01453#TEXT_GAIUSE312_01453_THANCRED_000_040", "hash": "C08C4AFA2ED260AC", "target": "Mi piace pensare che la mia presenza sia stata più utile che d'intralcio durante i problemi con Leviatano, ma stavolta... Be', perfino io ho le mie giornate no!" },
     { "gameKey": "quest/014/GaiUse312_01453#TEXT_GAIUSE312_01453_YSHTOLA_000_045", "hash": "7DE6B823D767B587", "target": "A quanto pare, la valutazione di Yda aveva qualche fondamento, dopotutto. Forse non dovrei liquidare tanto in fretta il suo intuito..." },

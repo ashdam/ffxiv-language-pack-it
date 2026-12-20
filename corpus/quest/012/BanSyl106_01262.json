@@ -21,8 +21,8 @@
     { "gameKey": "quest/012/BanSyl106_01262#TEXT_BANSYL106_01262_ZEXIA_000_030", "hash": "20F073320A79F4E4", "target": "I fiori profumati fanno più forte la magia. <if(gnum4,La camminante,Il camminante)> se lo ricordi!" },
     { "gameKey": "quest/012/BanSyl106_01262#TEXT_BANSYL106_01262_RECOVER_000_001", "hash": "B8F1B91975B551C8", "target": "Una nebbia profumata ti avvolge!" },
     { "gameKey": "quest/012/BanSyl106_01262#TEXT_BANSYL106_01262_NOTRECOVER_000_001", "hash": "F320220A196776CE", "target": "Se sei visibile, farlo è troppo rischioso. Torna dalla silfide misteriosa e fatti lanciare di nuovo l'incantesimo." },
-    { "gameKey": "quest/012/BanSyl106_01262#TEXT_BANSYL106_01262_GUARD_000_001", "hash": "9F6FEF6D058E66E3", "target": "(-Silfide guardinga-)Qui è pieno di quelli che si intrufolano. Ma oltre questo qui non passa nessuno!" },
-    { "gameKey": "quest/012/BanSyl106_01262#TEXT_BANSYL106_01262_GUARD_000_002", "hash": "7D6F42A660FDB4F4", "target": "(-Silfide guardinga-)Le polveri profumate e le perle scintillanti... non ci sono più!? Oh-oh, questo qui è nei guai..." },
+    { "gameKey": "quest/012/BanSyl106_01262#TEXT_BANSYL106_01262_GUARD_000_001", "hash": "9F6FEF6D058E66E3", "target": "(-Silfide guardinga-)Qui è pieno di quelli che si intrufolano. Ma oltre questa qui non passa nessuno!" },
+    { "gameKey": "quest/012/BanSyl106_01262#TEXT_BANSYL106_01262_GUARD_000_002", "hash": "7D6F42A660FDB4F4", "target": "(-Silfide guardinga-)Le polveri profumate e le perle scintillanti... non ci sono più!? Oh-oh, questa qui è nei guai..." },
     { "gameKey": "quest/012/BanSyl106_01262#TEXT_BANSYL106_01262_TONAXIA_000_040", "hash": "750EAB9B7DEBE3C9", "target": "<if(gnum4,La camminante è tornata,Il camminante è tornato)>! Le ha rubate, le polveri profumate e le perle scintillanti?" },
     { "gameKey": "quest/012/BanSyl106_01262#TEXT_BANSYL106_01262_TONAXIA_000_041", "hash": "6DEF1DB3DFC58910", "target": "Niente più magie per quelle toccate, ih ih! Questa qui vorrebbe vedere che faccia fanno. <if(gnum4,La camminante,Il camminante)> si è <if(gnum4,dimostrata,dimostrato)> di nuovo <if(gnum4,amica,amico)> di queste qui." }
   ]
