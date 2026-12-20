@@ -1,7 +1,7 @@
 {
   "gameVersion": "2026.11.25.0000.0000",
-  "translated": 866757,
-  "total": 866766,
+  "translated": 866858,
+  "total": 866858,
   "percent": 100,
   "chars": 63124121,
   "unresolved": 5785,
@@ -81,8 +81,8 @@
     {
       "expansion": null,
       "content": "Chat and system messages",
-      "translated": 12966,
-      "total": 12966
+      "translated": 13058,
+      "total": 13058
     },
     {
       "expansion": "A Realm Reborn",
@@ -123,7 +123,7 @@
     {
       "expansion": null,
       "content": "Internal UI catalogs",
-      "translated": 2444,
+      "translated": 2453,
       "total": 2453
     }
   ],
@@ -132,7 +132,7 @@
       "expansion": null,
       "content": "No English to translate",
       "translated": 2616,
-      "total": 12875
+      "total": 12783
     },
     {
       "expansion": null,
@@ -51632,11 +51632,11 @@
       "value": null,
       "sheets": [],
       "counts": {
-        "total": 12966,
-        "translated": 12966,
+        "total": 13058,
+        "translated": 13058,
         "pending": 0,
         "stale": 0,
-        "excluded": 1079,
+        "excluded": 987,
         "excludedTranslated": 79,
         "chars": 943527,
         "percent": 100
@@ -51842,11 +51842,11 @@
             "textcommand"
           ],
           "counts": {
-            "total": 631,
-            "translated": 631,
+            "total": 723,
+            "translated": 723,
             "pending": 0,
             "stale": 0,
-            "excluded": 998,
+            "excluded": 906,
             "excludedTranslated": 1,
             "chars": 214859,
             "percent": 100
@@ -51859,11 +51859,11 @@
               "value": "TextCommand",
               "sheets": [],
               "counts": {
-                "total": 631,
-                "translated": 631,
+                "total": 723,
+                "translated": 723,
                 "pending": 0,
                 "stale": 0,
-                "excluded": 998,
+                "excluded": 906,
                 "excludedTranslated": 1,
                 "chars": 214859,
                 "percent": 100
@@ -53713,13 +53713,13 @@
   ],
   "internalUi": {
     "total": 2453,
-    "translated": 2444,
-    "pending": 9,
+    "translated": 2453,
+    "pending": 0,
     "stale": 0,
     "excluded": 48,
     "excludedTranslated": 0,
     "chars": 61928,
-    "percent": 99.6
+    "percent": 100
   },
   "futureLocalization": []
 }
