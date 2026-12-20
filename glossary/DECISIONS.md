@@ -424,7 +424,7 @@ I nomi dei Loporrit seguono gli adattamenti confermati dall'utente (prevalenteme
 | --- | --- | --- |
 | Esteem (Pet#17) | Ombra dell'Eroe | Decisione esplicita dell'utente del 16 novembre 2026; nome del famiglio evocato da Living Shadow, distinto dal nome dell'azione. Riferimenti EN/hash: `corpus/flat/Pet.json#Pet#17:target` (`5FEE4E51F5C2DEF1`); `corpus/flat/Action.json#Action#16472:target` (`B2EE488A2AA902A4`). |
 | Moonstone Carbuncle | Carbuncle di Pietraluna | Decisione esplicita dell'utente del 16 novembre 2026; nome del famiglio e riferimenti che lo evocano. Riferimenti EN/hash: `Pet#16` (`B5AD7E3CE8B74C7F`); `BNpcName#5978.0/.2`, `#9350.0/.2`, `#10010.0/.2`; `Action#9158` (`AA39A6AFFCDFD8A5`), `#16807` (`8A24CAEAB87A38E1`). |
-| Titan-Egi | Titano-Egi | Decisione esplicita dell'utente del 16 novembre 2026: usare «Titano-Egi» per l'Egi di Titan in label e prosa. Applicare ai riferimenti allo stesso Egi; lasciare invariato l'identificativo tecnico `/petglamour "titan-egi"` e distinguere l'azione Summon Titan («Evoca Titano»). Riferimenti EN/hash: `PetMirage#6` (`5A387BA29FD6B485`), `Pet#28` (`C556DFC65824F969`), `BNpcName#1403.0/.2` (`ED9F2E2E180431E0` / `20E71C86C1835B36`), `HowToPage#2261.4` (`8494E545C42305B3`); `ActionTransient#16509/#16512/#16795/#16796/#16801/#25806`, `TraitTransient#471`, `LogMessage#3673`, `TextCommand#33.7/#226.7` e quest del job Summoner. |
+| Titan-Egi | Titano-Egi | Decisione esplicita dell'utente del 16 novembre 2026: usare «Titano-Egi» per l'Egi di Titan in label e prosa. Applicare ai riferimenti allo stesso Egi; conservare il valore letterale `titan-egi` negli identificativi tecnici. Nei testi di gioco usare `/illusionefamiglio` per `/petglamour` (forma principale in `TextCommand#33.7`) e distinguere l'azione Summon Titan («Evoca Titano»). Riferimenti EN/hash: `PetMirage#6` (`5A387BA29FD6B485`), `Pet#28` (`C556DFC65824F969`), `BNpcName#1403.0/.2` (`ED9F2E2E180431E0` / `20E71C86C1835B36`), `HowToPage#2261.4` (`8494E545C42305B3`); `ActionTransient#16509/#16512/#16795/#16796/#16801/#25806`, `TraitTransient#471`, `LogMessage#3673`, `TextCommand#33.7/#226.7` e quest del job Summoner. |
 ## Decisioni confermate durante la revisione di TomestoneConvert e TopicSelect
 
 | Inglese | Forma canonica | Ambito e fonte |
@@ -1005,3 +1005,11 @@ Decisione esplicita dell'utente del 15 dicembre 2026 per la terminologia caratte
 ## Frixio, anziana delle silfidi
 
 Decisione dell'utente. Frixio, come tutte le silfidi a cui si riferisce la decisione del 20 dicembre 2026, è trattata al femminile. A capo delle silfidi di Piccolo Rifugio, si riferisce a sé come `questa qui`. Usare `l'anziana delle silfidi` quando il titolo identifica Frixio. Riferimenti sorgente: `ENpcResident#1005163.0`, `ENpcResident#1005577.0`, `ENpcResident#1005766.0` e la missione `quest/005/ManFst306_00514`.
+
+## Grifone della Raffica Tonante
+
+Decisione dell'utente del 20 dicembre 2026. **Grifone della Raffica Tonante** (plurale **Grifoni della Raffica Tonante**) e' il nome di `Thundergust Griffin` della Nona. Si applica al nemico (`BNpcName#14288.0/.2`), all'obiettivo dello scontro (`InstanceContentTextData#43105`), alla carta (`TripleTriadCard#455.0`, `Item#49784.0/.2/.9`) e al banner (`181153`). La specie generica resta ?grifone/grifoni?.
+
+## Incantatore d'Ombra Zeless Gah
+
+Decisione dell'utente durante l'audit dei banner boss. **Incantatore d'Ombra** e' l'appellativo di Zeless Gah (`BNpcName#11393.0/.2`, `InstanceContentTextData#34272`, `Achievement#3149.2`, `TripleTriadCard#363.0`, `Item#38435.0/.2/.9`). Il banner `181082` riprende l'appellativo con l'aggiunta **Non Morto** per tradurre `Undead Shadowcaster`.

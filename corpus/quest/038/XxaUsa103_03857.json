@@ -3,10 +3,10 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/038/XxaUsa103_03857#TEXT_XXAUSA103_03857_SEQ_00", "hash": "387009EE11116B6F", "target": "A Yda è venuta un'idea per guadagnarti la fiducia delle silfidi." },
-    { "gameKey": "quest/038/XxaUsa103_03857#TEXT_XXAUSA103_03857_SEQ_01", "hash": "D73FA5D71D30C316", "target": "Secondo Yda, per farti benvolere dalle silfidi ti basta andare a Piccolo Rifugio e usare /dance davanti a loro." },
+    { "gameKey": "quest/038/XxaUsa103_03857#TEXT_XXAUSA103_03857_SEQ_01", "hash": "D73FA5D71D30C316", "target": "Secondo Yda, per farti benvolere dalle silfidi ti basta andare a Piccolo Rifugio e usare /balla davanti a loro." },
     { "gameKey": "quest/038/XxaUsa103_03857#TEXT_XXAUSA103_03857_SEQ_02", "hash": "707149B4ED4DEC5A", "target": "Che fatica! Torna da Yda e raccontale che in vita tua non hai mai ballato tanto." },
     { "gameKey": "quest/038/XxaUsa103_03857#TEXT_XXAUSA103_03857_SEQ_03", "hash": "D4B1089163D8F685", "target": "A forza di ballare hai strappato più di un sorriso alle silfidi di Piccolo Rifugio. Ma avrai conquistato anche la loro fiducia? Lo scoprirai presto." },
-    { "gameKey": "quest/038/XxaUsa103_03857#TEXT_XXAUSA103_03857_TODO_00", "hash": "894E913040B0A988", "target": "Usa /dance davanti alle silfidi di Piccolo Rifugio" },
+    { "gameKey": "quest/038/XxaUsa103_03857#TEXT_XXAUSA103_03857_TODO_00", "hash": "894E913040B0A988", "target": "Usa /balla davanti alle silfidi di Piccolo Rifugio" },
     { "gameKey": "quest/038/XxaUsa103_03857#TEXT_XXAUSA103_03857_TODO_01", "hash": "AC9EB2A70A4F4DAC", "target": "Fai rapporto a Yda" },
     { "gameKey": "quest/038/XxaUsa103_03857#TEXT_XXAUSA103_03857_SYSTEM_100_000", "hash": "2E925039549AE57F", "target": "Per accettare questa missione, devi abbandonare quella dello scenario principale in corso. Apri la voce corrispondente nel Diario o nella Lista degli Incarichi e seleziona «Abbandona»." },
     { "gameKey": "quest/038/XxaUsa103_03857#TEXT_XXAUSA103_03857_YDA_000_000", "hash": "2ACE1DD42DE2D9FF", "target": "Ehi, <split(<string(gstr1)>, ,1)>. Hai voglia di ballare?" },

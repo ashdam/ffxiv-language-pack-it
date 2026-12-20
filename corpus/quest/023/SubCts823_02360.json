@@ -23,8 +23,8 @@
     { "gameKey": "quest/023/SubCts823_02360#TEXT_SUBCTS823_02360_THUBYRGEIM_000_017", "hash": "FAAB0BF3E8D6707F", "target": "Immagino che le sue abilità non siano mutate affatto: a tutti gli effetti resta un Ifrit-Egi. Adesso però sappiamo che non c'è limite alle sembianze che un egi può assumere." },
     { "gameKey": "quest/023/SubCts823_02360#TEXT_SUBCTS823_02360_THUBYRGEIM_000_018", "hash": "A500E27C6BF6D02E", "target": "Bene, devo tornare alla mia postazione. Riprendiamo il discorso di sopra." },
     { "gameKey": "quest/023/SubCts823_02360#TEXT_SUBCTS823_02360_THUBYRGEIM_000_020", "hash": "3A40F3D5B90D0863", "target": "<split(<string(gstr1)>, ,1)>, ti ringrazio infinitamente per avermi assecondata. Questa prova ha dischiuso un mondo di possibilità per le entità arcane, e spero che saprai farne buon uso." },
-    { "gameKey": "quest/023/SubCts823_02360#TEXT_SUBCTS823_02360_SYSTEM_000_021", "hash": "F93CC755F80867EC", "target": "Ora puoi modificare l'aspetto di un egi usando <colortype(546)>/petglamour<colortype(0)>." },
-    { "gameKey": "quest/023/SubCts823_02360#TEXT_SUBCTS823_02360_SYSTEM_000_022", "hash": "2D6FBB20EDE551BF", "target": "Per esempio, se vuoi che il tuo Garuda-Egi assuma l'aspetto di un Carbuncle di Rubino, usa il comando testuale <colortype(546)>/petglamour \"garuda-egi\" \"ruby carbuncle\"<colortype(0)>." },
-    { "gameKey": "quest/023/SubCts823_02360#TEXT_SUBCTS823_02360_SYSTEM_000_023", "hash": "E9DA51DB65317E12", "target": "Per i dettagli, digita <colortype(546)>/? /petglamour<colortype(0)>." }
+    { "gameKey": "quest/023/SubCts823_02360#TEXT_SUBCTS823_02360_SYSTEM_000_021", "hash": "F93CC755F80867EC", "target": "Ora puoi modificare l'aspetto di un egi usando <colortype(546)>/illusionefamiglio<colortype(0)>." },
+    { "gameKey": "quest/023/SubCts823_02360#TEXT_SUBCTS823_02360_SYSTEM_000_022", "hash": "2D6FBB20EDE551BF", "target": "Per esempio, se vuoi che il tuo Garuda-Egi assuma l'aspetto di un Carbuncle di Rubino, usa il comando testuale <colortype(546)>/illusionefamiglio \"garuda-egi\" \"ruby carbuncle\"<colortype(0)>." },
+    { "gameKey": "quest/023/SubCts823_02360#TEXT_SUBCTS823_02360_SYSTEM_000_023", "hash": "E9DA51DB65317E12", "target": "Per i dettagli, digita <colortype(546)>/? /illusionefamiglio<colortype(0)>." }
   ]
 }

@@ -3,11 +3,11 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/010/GaiUsc611_01011#TEXT_GAIUSC611_01011_SEQ_00", "hash": "66BBDC60E97FBFE3", "target": "Kerrich vuole solo divertirsi." },
-    { "gameKey": "quest/010/GaiUsc611_01011#TEXT_GAIUSC611_01011_SEQ_01", "hash": "495201F471FCBF1E", "target": "Il temibile Ser Kerrich, Cavaliere Oscuro del Velo Nero, si erge davanti a te. Trema e rendigli omaggio con /kneel." },
+    { "gameKey": "quest/010/GaiUsc611_01011#TEXT_GAIUSC611_01011_SEQ_01", "hash": "495201F471FCBF1E", "target": "Il temibile Ser Kerrich, Cavaliere Oscuro del Velo Nero, si erge davanti a te. Trema e rendigli omaggio con /inginocchiati." },
     { "gameKey": "quest/010/GaiUsc611_01011#TEXT_GAIUSC611_01011_SEQ_02", "hash": "61D02AEE1DA2AD3E", "target": "Il temibile Ser Kerrich, Cavaliere Oscuro del Velo Nero, è disposto ad accoglierti come <if(gnum4,vassalla,vassallo)>, ma prima pretende che tu dimostri la tua lealtà eseguendo i suoi ordini: prendi le ali di tre ked, come comanda il tuo padrone." },
     { "gameKey": "quest/010/GaiUsc611_01011#TEXT_GAIUSC611_01011_SEQ_03", "hash": "E5080EED85CBD958", "target": "Hai raccolto tre ali di ked. Consegnale subito a Ser Kerrich." },
     { "gameKey": "quest/010/GaiUsc611_01011#TEXT_GAIUSC611_01011_SEQ_04", "hash": "B8FBCCF227AA538F", "target": "Pienamente soddisfatto, il temibile Ser Kerrich, Cavaliere Oscuro del Velo Nero, ti invita a tornare a giocare con lui... ehm, a <italic(1)>servirlo<italic(0)> ogni volta che vorrai." },
-    { "gameKey": "quest/010/GaiUsc611_01011#TEXT_GAIUSC611_01011_TODO_00", "hash": "6328122A98CD63B8", "target": "Mostra rispetto a Kerrich con /kneel" },
+    { "gameKey": "quest/010/GaiUsc611_01011#TEXT_GAIUSC611_01011_TODO_00", "hash": "6328122A98CD63B8", "target": "Mostra rispetto a Kerrich con /inginocchiati" },
     { "gameKey": "quest/010/GaiUsc611_01011#TEXT_GAIUSC611_01011_TODO_01", "hash": "972CE74A79DD6E61", "target": "Sconfiggi i ked e ottieni le loro ali" },
     { "gameKey": "quest/010/GaiUsc611_01011#TEXT_GAIUSC611_01011_TODO_02", "hash": "4049A5297D70A0A4", "target": "Consegna le ali di ked a Kerrich" },
     { "gameKey": "quest/010/GaiUsc611_01011#TEXT_GAIUSC611_01011_KERRICH_000_000", "hash": "69EA6D5F17D47259", "target": "Buuuuuu～uuuuu! Io sono il Cavaliere Oscuro del Velo Nero! Uuuuuuuuu! Tu mi temi, nevvero!? Se non mi temi, sei <if(gnum4,una stolta,uno stolto)>! <colortype(500)><edgecolortype(501)>Inginocchiati<edgecolortype(0)><colortype(0)> al mio cospetto! Immantinente!" },

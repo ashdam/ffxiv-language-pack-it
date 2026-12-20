@@ -3,8 +3,8 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/030/BanAna403_03052#TEXT_BANANA403_03052_SEQ_00", "hash": "4993B7E74082F004", "target": "Due grifoni stanno dando del filo da torcere a Eshana e le serve una mano.<br><br>※La difficoltà di questa missione è stata adattata al tuo livello attuale. Inoltre, per proseguire dovrai usare la stessa classe o lo stesso job con cui hai accettato la missione." },
-    { "gameKey": "quest/030/BanAna403_03052#TEXT_BANANA403_03052_TODO_00", "hash": "A20DE39600ED192F", "target": "Usa /soothe sul grifone giovane più grosso" },
-    { "gameKey": "quest/030/BanAna403_03052#TEXT_BANANA403_03052_TODO_01", "hash": "1DE1C7773AC33193", "target": "Usa /rally sul grifone giovane più piccolo" },
+    { "gameKey": "quest/030/BanAna403_03052#TEXT_BANANA403_03052_TODO_00", "hash": "A20DE39600ED192F", "target": "Usa /rassicura sul grifone giovane più grosso" },
+    { "gameKey": "quest/030/BanAna403_03052#TEXT_BANANA403_03052_TODO_01", "hash": "1DE1C7773AC33193", "target": "Usa /incoraggia sul grifone giovane più piccolo" },
     { "gameKey": "quest/030/BanAna403_03052#TEXT_BANANA403_03052_TODO_02", "hash": "445039A869EFB410", "target": "Fai rapporto a Eshana" },
     { "gameKey": "quest/030/BanAna403_03052#TEXT_BANANA403_03052_ESHANA_000_000", "hash": "163B7341853090ED", "target": "Gli addestratori di grifoni ci hanno chiesssto una mano. A quanto dice Giff, due fratelli ancora giovani si sono azzuffati durante l'addestramento. Poi sono volati via tra artigli e piume." },
     { "gameKey": "quest/030/BanAna403_03052#TEXT_BANANA403_03052_ESHANA_000_001", "hash": "004106BE4B548376", "target": "Sono creature alate orgogliose. S'irritano per poco e addomesticarle è un'impresa. Ma voi sssembrate sapere come prenderle." },

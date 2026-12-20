@@ -27,7 +27,7 @@
     { "gameKey": "MainCommand#12.5", "hash": "2779024F6167AE20", "target": "Membri del Gruppo" },
     { "gameKey": "MainCommand#12.6", "hash": "3911888F3C1F1CFA", "target": "Mostra i membri del gruppo. Puoi cambiarne l'ordine e, se sei <if(gnum4,la capogruppo,il capogruppo)>, espellere un membro o sciogliere il gruppo." },
     { "gameKey": "MainCommand#13.5", "hash": "425C7A1D0B7D1A93", "target": "Lista Amici" },
-    { "gameKey": "MainCommand#13.6", "hash": "82E61535A0DD5A64", "target": "Apre la lista amici. Puoi mandare messaggi privati con /sussurrare o invitare altri giocatori nel gruppo." },
+    { "gameKey": "MainCommand#13.6", "hash": "82E61535A0DD5A64", "target": "Apre la lista amici. Puoi mandare messaggi privati con /sussurra o invitare altri giocatori nel gruppo." },
     { "gameKey": "MainCommand#14.5", "hash": "19FDEAABC7075C47", "target": "Lista Nera" },
     { "gameKey": "MainCommand#14.6", "hash": "F1A5C4E3B87DA316", "target": "Mostra i giocatori nella lista nera. Non vedrai i loro personaggi né i loro messaggi. Non potranno scambiare oggetti con te o invitarti in gruppo." },
     { "gameKey": "MainCommand#15.5", "hash": "3093E2395BE71628", "target": "Ricerca Giocatori" },
