@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/035/LucKzi019_03555#TEXT_LUCKZI019_03555_SEQ_00", "hash": "0F525A547A799564", "target": "<colortype(508)><edgecolortype(509)> Sincromissione<edgecolortype(0)><colortype(0)><br>Riott sembra desideroso di condividere le usanze di Tomra." },
-    { "gameKey": "quest/035/LucKzi019_03555#TEXT_LUCKZI019_03555_TODO_00", "hash": "C0932A68D5FDEE04", "target": "Abbatti gli Gnomi dei ghiaioni e ottieni pietre dell'anima dello gnomo" },
+    { "gameKey": "quest/035/LucKzi019_03555#TEXT_LUCKZI019_03555_TODO_00", "hash": "C0932A68D5FDEE04", "target": "Abbatti gli Gnomi di Ghiaione e ottieni pietre dell'anima dello gnomo" },
     { "gameKey": "quest/035/LucKzi019_03555#TEXT_LUCKZI019_03555_TODO_01", "hash": "F8038A3C110BCA21", "target": "Consegna le pietre dell'anima dello gnomo a Riott" },
     { "gameKey": "quest/035/LucKzi019_03555#TEXT_LUCKZI019_03555_TODO_02", "hash": "CCA43DF9EE707FB0", "target": "Versa le bottiglie di birra di pietra di Tomra sulla statua di Zigutt" },
     { "gameKey": "quest/035/LucKzi019_03555#TEXT_LUCKZI019_03555_TODO_03", "hash": "58B839002DF366A9", "target": "Parla con Riott" },
@@ -11,7 +11,7 @@
     { "gameKey": "quest/035/LucKzi019_03555#TEXT_LUCKZI019_03555_RIOTT_000_001", "hash": "37572AD325C8431B", "target": "Se devo darti il benvenuto a Tomra come si deve, sarà bene che t'insegni le nostre usanze, no? A cominciare dal rendere omaggio alla statua di Zigutt!" },
     { "gameKey": "quest/035/LucKzi019_03555#TEXT_LUCKZI019_03555_RIOTT_000_002", "hash": "7C792216E3D0FEB0", "target": "...Ah, tu non sapresti distinguere un Riott da un Ronitt, vero? Zigutt è uno dei nostri antichi capi, il guerriero più forte della storia dei Tholl! Ricordatelo bene, <if(gnum4,ragazza,ragazzo)>." },
     { "gameKey": "quest/035/LucKzi019_03555#TEXT_LUCKZI019_03555_RIOTT_000_004", "hash": "DE1F16EABE3CB398", "target": "Per prima cosa dobbiamo preparare l'offerta. Dovrai portarmi un paio di pietre dell'anima da quegli gnomi testa di roccia laggiù al Ghiaione. Vedi di non farti spiaccicare, eh?" },
-    { "gameKey": "quest/035/LucKzi019_03555#TEXT_LUCKZI019_03555_RIOTT_000_005", "hash": "B05A799EF76C6629", "target": "Per cominciare, due pietre dell'anima! Prendile agli Gnomi dei ghiaioni. E bada, non te le molleranno tanto facilmente!" },
+    { "gameKey": "quest/035/LucKzi019_03555#TEXT_LUCKZI019_03555_RIOTT_000_005", "hash": "B05A799EF76C6629", "target": "Per cominciare, due pietre dell'anima! Prendile agli Gnomi di Ghiaione. E bada, non te le molleranno tanto facilmente!" },
     { "gameKey": "quest/035/LucKzi019_03555#TEXT_LUCKZI019_03555_RIOTT_000_010", "hash": "F7205684CFC188ED", "target": "Vediamo quelle pietre dell'anima, allora!" },
     { "gameKey": "quest/035/LucKzi019_03555#TEXT_LUCKZI019_03555_RIOTT_000_011", "hash": "C2F24335CEB27674", "target": "Adesso tiro fuori il martello e... \\<crac>... con tutta la delicatezza possibile... \\<crac>... le riduco in polvere!" },
     { "gameKey": "quest/035/LucKzi019_03555#TEXT_LUCKZI019_03555_RIOTT_000_012", "hash": "81B1923605FFC5BD", "target": "Ecco fatto! Un bel giro di bottiglie di birra di pietra, insaporite con una spruzzata di pietra dell'anima di gnomo!" },
