@@ -550,7 +550,7 @@ Per le etichette delle armi, *One<hex:021F0103>handed* e *Two<hex:021F0103>hande
 | CRP | FAL | `corpus/flat/ClassJobCategory.json#ClassJobCategory#9:target` | Sigla del Falegname. |
 | BSM | FBR | `corpus/flat/ClassJobCategory.json#ClassJobCategory#10:target` | Sigla del Fabbro. |
 | ARM | COR | `corpus/flat/ClassJobCategory.json#ClassJobCategory#11:target` | Sigla del Corazziere. |
-| GSM | ORE | `corpus/flat/ClassJobCategory.json#ClassJobCategory#12:target` | Sigla dell'Orefice. |
+| GSM | ORF | `corpus/flat/ClassJobCategory.json#ClassJobCategory#12:target` | Sigla dell'Orafo (decisione dell'utente del 21 dicembre 2026). |
 | LTW | CON | `corpus/flat/ClassJobCategory.json#ClassJobCategory#13:target` | Sigla del Conciatore. |
 | WVR | TES | `corpus/flat/ClassJobCategory.json#ClassJobCategory#14:target` | Sigla del Tessitore. |
 | ALC | ALC | `corpus/flat/ClassJobCategory.json#ClassJobCategory#15:target` | Sigla dell'Alchimista. |
@@ -1101,7 +1101,7 @@ Le voci identificano strutture, aree, visioni, missioni e mammets del Rifugio In
 | Skysteel engineer | Ingegnere di Ferrocielo | Decisione dell'utente | Ruolo nei nomi autonomi; plurale «Ingegneri di Ferrocielo». Nella prosa usare la minuscola. |
 | Bombardier researcher | ricercatore dei Bombardieri | Decisione dell'utente | Ruolo; concordare genere e numero, mantenendo «Bombardieri» come nome proprio della compagnia. |
 | Wood Wailer sentry | Guardia delle Sentinelle del Bosco | Decisione dell'utente | Ruolo; plurale «Guardie delle Sentinelle del Bosco». Sostituisce «Sentinella Guardabosco» e la proposta «Sentinella del Bosco di guardia». Riferimenti: `corpus/flat/BNpcName.json#BNpcName#453.0:target`; `corpus/flat/ENpcResident.json#ENpcResident#1041741.0:target`. |
-| Bloody Executioner deckhand | Mozzo degli Esecutori Sanguinari | Decisione dell'utente | Ruolo; concordare «Mozzo/Mozzi» e conservare il nome della nave. |
+| Bloody Executioner deckhand | Mozzo dei Boia Sanguinari | Decisione dell'utente | Ruolo; concordare «Mozzo/Mozzi» e conservare il nome della nave («Boia Sanguinari»). |
 | Lightning (personaggio di Final Fantasy XIII) | Lightning | Fonte ufficiale Square Enix | Nome proprio della protagonista; mantenerlo invariato in `BNpcName#2216.0/.2` ed `ENpcResident#1008256.0/.2`. Distinguere dal nome comune `lightning` («fulmine») e dal titolo FATE `Lightning Strikes`, adattato «Il Fulmine Colpisce». |
 | Sprite (creatura) / sprites | spiritello / spiritelli | Decisione dell'utente del 17 novembre 2026: usare questa forma per la creatura Sprite e distinguerla dagli Imp («folletto/folletti»). Non applicarla ai woodland sprites che nel contesto delle Sylphs indicano le Silfidi. |
 | fire sprite / aetherial fire sprite | spiritello di fuoco / spiritello etereo di fuoco | Decisione dell'utente; forme singolari e plurali in `BNpcName#116.0/.2`, `#12811.0/.2`, `#13134.0/.2`, `#5495.0/.2`. |

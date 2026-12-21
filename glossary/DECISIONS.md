@@ -1013,3 +1013,37 @@ Decisione dell'utente del 20 dicembre 2026. **Grifone della Raffica Tonante** (p
 ## Incantatore d'Ombra Zeless Gah
 
 Decisione dell'utente durante l'audit dei banner boss. **Incantatore d'Ombra** e' l'appellativo di Zeless Gah (`BNpcName#11393.0/.2`, `InstanceContentTextData#34272`, `Achievement#3149.2`, `TripleTriadCard#363.0`, `Item#38435.0/.2/.9`). Il banner `181082` riprende l'appellativo con l'aggiunta **Non Morto** per tradurre `Undead Shadowcaster`.
+
+## Swift, comandante delle Fiamme Immortali
+
+Decisione dell'utente del 20 dicembre 2026. **Swift** e' il nome del comandante delle Fiamme Immortali e sostituisce **Lesto**. La scelta si applica al PNG (`ENpcResident#1004576.0/.2`), al nome con grado (`BNpcName#7560.0/.2`) e alle sue menzioni nei testi.
+
+## Soothe e Rally nei richiami di gioco
+
+Nei suggerimenti che evidenziano l'azione `soothe` senza slash, usa **rassicura** e riprendi la maiuscola quando la sorgente scrive **Soothe**. Quando la sorgente indica il comando **`/soothe`**, usa **`/rassicura`** (`TextCommand#436.7/.8`). **Calmare** e' l'etichetta nel menu delle emote (`Emote#35`). Il verbo comune segue la sintassi della battuta.
+
+Il `Rally` del domatore che converte gli accumuli di Istinto Padroneggiato in TP e' **Slancio** (`Action#44905`, `GuidePageString#164`). L'emote omonima e' **Incitare** (`Emote#34`) e il suo comando e' **`/incoraggia`** (`TextCommand#435.7/.8`).
+
+## Gesti evidenziati e comandi di testo
+
+Riprendi maiuscole e minuscole dell'inglese anche nel testo evidenziato dai SeString. Mantieni lo slash quando la fonte cita un comando digitabile e usa la forma italiana di TextCommand. In una frase che allude al gesto, rendi l'azione o il nome del gesto con la sintassi italiana. La stessa enfasi puo' indicare un'azione del personaggio, un comando del famiglio o un elemento dell'interfaccia.
+
+Nelle istruzioni delle mappe, **Decifrare** e' il nome dell'azione generale (`Action#1694`). Nella descrizione di **Ringhio** (`ActionTransient#46751`), il domatore ordina al famiglio di eseguire **Minacciare** (`Action#46752`, EN `Threaten`, JA ??).
+
+## Riconciliazioni da revisione ENpcResident (2026-12-21)
+
+- **Equable amaro**: **amaro docile** / **amaro docili** (invariabile `amaro`). Riconciliati `ENpcResident#1028954.0/.2` e `BNpcName#8665.0/.2` con `Fate#1481.3`, `Fate#1531.3` e `glossary/overrides.json`; rimosse le due eccezioni obsolete in `gubal-validator/false-positive-reviews.json`.
+- **unruffled girl (`ENpcResident#1058452.0/.2`)**: **ragazzo imperturbabile** / **ragazzi imperturbabili** per coerenza con `gender: male`, FR (`garçon conservant son sang-froid`, `Les deux garçons` in `FesXmx202_05465#SYSMES_100_151`) e JA (`冷静な様子の少年`), correggendo l'incoerenza di EN/DE (`girl`/`Mädchen`).
+- **savvy stable master (`ENpcResident#1051043.0`)**: confermato **capostalla esperto** (maschile in FR, DE e nella quest `KinGza011_05027`; `gender: female` nello sheet EN ritenuto sospetto).
+- **expedition bishop**: **perita della spedizione** / **perite della spedizione**, sostituendo **vescovo della spedizione** (PNG femminile, FR `conjuratrice`, DE `Archäologin`, JA `鑑定士`). Aggiornati `ENpcResident#1017659.0/.2`, `DescriptionString#831`, `DeepDungeonGacha`, `CtsDdd1Gacha_00822` e `glossary/overrides.json`.
+- **Turali (azioni e stato)**: uniformati a **Turaliano/Turaliana** secondo `glossary/demonyms.json` (`Action#37114/#37115/#39706/#40616` `Pietra Turaliana II/III/IV`, `#39234` `Tuono Turaliano II`, `#39705` `Aero Turaliano II`, `#39707` `Energia Turaliana II`, `#39708` `Medica Turaliana`, `#37429/#39996/#40567` e `Status#3946.0` `Volontà Turaliana`).
+- **sabotender guia**: **sabotender guida** in `ENpcResident#1016306.0/.2` e `GoldSaucerTalk#497.17` (dallo spagnolo *guía* e JA `ギア・サボテンダー`).
+- **Kojin Sango Exchange / Sango Exchange**: **Scambio di Coralli dei Kojin** in `ENpcResident#1024219.8`, `SpecialShop#1769818` e `glossary/overrides.json`, allineato a `Item#21081` (**Corallo/Coralli dei Kojin**) e `Orchestrion#179.1`.
+
+## Cactuar Jack
+
+Decisione dell'utente del 21 dicembre 2026. **Kyactus Jack** sostituisce **Jack Kyactus** in `BNpcName#866.0/.2`, `Achievement#10.2` e `Fate#348.1`.
+
+## hooked (nemici pescati da Isari)
+
+Decisione dell'utente del 21 dicembre 2026. Resa **pescato/pescati** (JA `釣られた`, DE `geangelt`) per `BNpcName#5897–5900` (`shiranui pescato`, `yumemi pescato`, `unkiu pescato`, `pesce bomba pescato`), `EventItem#2002376–2002377`, `EventItemHelp#2002376–2002377` e le missioni `StmBdz325_02721`, `StmBdz326_02722` e `StmBdz327_02723`, sostituendo `all'amo` e il residuo errato `uncinato`.
