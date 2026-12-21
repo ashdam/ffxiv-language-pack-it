@@ -10,7 +10,7 @@
     { "gameKey": "quest/005/SubWil096_00504#TEXT_SUBWIL096_00504_TODO_01", "hash": "ABC5B66C25BC65BA", "target": "Trova il vecchio martello" },
     { "gameKey": "quest/005/SubWil096_00504#TEXT_SUBWIL096_00504_TODO_02", "hash": "2CE7B58DAC5C6BDB", "target": "Trova la pesante mazza" },
     { "gameKey": "quest/005/SubWil096_00504#TEXT_SUBWIL096_00504_TODO_03", "hash": "C967316B1D5121FA", "target": "Restituisci gli attrezzi da minatore a Sussurro Torrido" },
-    { "gameKey": "quest/005/SubWil096_00504#TEXT_SUBWIL096_00504_SOLIDTRUNK_000", "hash": "F0859D5FD99C4CF9", "target": "<if(gnum4,Avventuriera,Avventuriere)>, ti prego! Hai un momento? Stai per entrare nelle miniere?" },
+    { "gameKey": "quest/005/SubWil096_00504#TEXT_SUBWIL096_00504_SOLIDTRUNK_000", "hash": "F0859D5FD99C4CF9", "target": "<if(gnum4,Avventuriera,Avventuriero)>, ti prego! Hai un momento? Stai per entrare nelle miniere?" },
     { "gameKey": "quest/005/SubWil096_00504#TEXT_SUBWIL096_00504_SOLIDTRUNK_001", "hash": "3F52902A30DEA235", "target": "Quando sono sbucati i coblyn me la sono data a gambe per salvare la pelle, e mi sono accorto solo dopo di aver lasciato laggiù gli attrezzi." },
     { "gameKey": "quest/005/SubWil096_00504#TEXT_SUBWIL096_00504_SOLIDTRUNK_002", "hash": "4ACB4FC55DC4ED41", "target": "Ti scongiuro, devi recuperarmeli: il piccone affilato, il vecchio martello e la pesante mazza. Senza quelli, sono praticamente un uomo finito!" },
     { "gameKey": "quest/005/SubWil096_00504#TEXT_SUBWIL096_00504_SOLIDTRUNK_010", "hash": "56719FF9BE381DF4", "target": "Ti prego, trova il mio piccone affilato, il vecchio martello e la pesante mazza. Per me valgono più della vita!" },
