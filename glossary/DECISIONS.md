@@ -1039,3 +1039,11 @@ Nelle istruzioni delle mappe, **Decifrare** e' il nome dell'azione generale (`Ac
 - **Turali (azioni e stato)**: uniformati a **Turaliano/Turaliana** secondo `glossary/demonyms.json` (`Action#37114/#37115/#39706/#40616` `Pietra Turaliana II/III/IV`, `#39234` `Tuono Turaliano II`, `#39705` `Aero Turaliano II`, `#39707` `Energia Turaliana II`, `#39708` `Medica Turaliana`, `#37429/#39996/#40567` e `Status#3946.0` `Volontà Turaliana`).
 - **sabotender guia**: **sabotender guida** in `ENpcResident#1016306.0/.2` e `GoldSaucerTalk#497.17` (dallo spagnolo *guía* e JA `ギア・サボテンダー`).
 - **Kojin Sango Exchange / Sango Exchange**: **Scambio di Coralli dei Kojin** in `ENpcResident#1024219.8`, `SpecialShop#1769818` e `glossary/overrides.json`, allineato a `Item#21081` (**Corallo/Coralli dei Kojin**) e `Orchestrion#179.1`.
+
+## Cactuar Jack
+
+Decisione dell'utente del 21 dicembre 2026. **Kyactus Jack** sostituisce **Jack Kyactus** in `BNpcName#866.0/.2`, `Achievement#10.2` e `Fate#348.1`.
+
+## hooked (nemici pescati da Isari)
+
+Decisione dell'utente del 21 dicembre 2026. Resa **pescato/pescati** (JA `釣られた`, DE `geangelt`) per `BNpcName#5897–5900` (`shiranui pescato`, `yumemi pescato`, `unkiu pescato`, `pesce bomba pescato`), `EventItem#2002376–2002377`, `EventItemHelp#2002376–2002377` e le missioni `StmBdz325_02721`, `StmBdz326_02722` e `StmBdz327_02723`, sostituendo `all'amo` e il residuo errato `uncinato`.
