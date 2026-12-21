@@ -550,7 +550,7 @@ Per le etichette delle armi, *One<hex:021F0103>handed* e *Two<hex:021F0103>hande
 | CRP | FAL | `corpus/flat/ClassJobCategory.json#ClassJobCategory#9:target` | Sigla del Falegname. |
 | BSM | FBR | `corpus/flat/ClassJobCategory.json#ClassJobCategory#10:target` | Sigla del Fabbro. |
 | ARM | COR | `corpus/flat/ClassJobCategory.json#ClassJobCategory#11:target` | Sigla del Corazziere. |
-| GSM | ORE | `corpus/flat/ClassJobCategory.json#ClassJobCategory#12:target` | Sigla dell'Orefice. |
+| GSM | ORF | `corpus/flat/ClassJobCategory.json#ClassJobCategory#12:target` | Sigla dell'Orafo (decisione dell'utente del 21 dicembre 2026). |
 | LTW | CON | `corpus/flat/ClassJobCategory.json#ClassJobCategory#13:target` | Sigla del Conciatore. |
 | WVR | TES | `corpus/flat/ClassJobCategory.json#ClassJobCategory#14:target` | Sigla del Tessitore. |
 | ALC | ALC | `corpus/flat/ClassJobCategory.json#ClassJobCategory#15:target` | Sigla dell'Alchimista. |
