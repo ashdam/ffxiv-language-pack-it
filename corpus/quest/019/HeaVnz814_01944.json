@@ -24,11 +24,11 @@
     { "gameKey": "quest/019/HeaVnz814_01944#TEXT_HEAVNZ814_01944_SLOWFIX_000_048", "hash": "9DDE8BDFD00AA7C0", "target": "Pshhh... Shkohhh...<br>Dripwix è molto, molto arrabbiato. Fa paura a Slowfix..." },
     { "gameKey": "quest/019/HeaVnz814_01944#TEXT_HEAVNZ814_01944_DRIPWIX_000_040", "hash": "DB5418023FAE6B09", "target": "Pshhh... Shkohhh...<br>Che tempismo perfetto, <if(gnum4,nogobba,nogobbo)>. Per favore, fallo capire a questo cervellosvampito!" },
     { "gameKey": "quest/019/HeaVnz814_01944#TEXT_HEAVNZ814_01944_DRIPWIX_000_041", "hash": "56B5ECA7C06DF2BE", "target": "Dripwix l'ha spiegato da tempo: una nazione ha bisogno di regole! Niente regole vuol dire grandi guai!" },
-    { "gameKey": "quest/019/HeaVnz814_01944#TEXT_HEAVNZ814_01944_SLOWFIX_000_042", "hash": "86B5F64783B0EE20", "target": "Pshhh... Shkohhh...<br>Questa è nazione libera per gente libera! Non è meglio non avere regole?" },
-    { "gameKey": "quest/019/HeaVnz814_01944#TEXT_HEAVNZ814_01944_DRIPWIX_000_043", "hash": "1EB4A38753A8DF5A", "target": "Ti sbagli! La nazione ha così tanti problemi che ti sei ridotto a chiedere prestamano a Dripwix!" },
+    { "gameKey": "quest/019/HeaVnz814_01944#TEXT_HEAVNZ814_01944_SLOWFIX_000_042", "hash": "86B5F64783B0EE20", "target": "Pshhh... Shkohhh...<br>Questa è una nazione libera per gente libera! Non è meglio non avere regole?" },
+    { "gameKey": "quest/019/HeaVnz814_01944#TEXT_HEAVNZ814_01944_DRIPWIX_000_043", "hash": "1EB4A38753A8DF5A", "target": "Ti sbagli! La nazione ha così tanti problemi che ti sei ridotto a chiedere una mano a Dripwix!" },
     { "gameKey": "quest/019/HeaVnz814_01944#TEXT_HEAVNZ814_01944_DRIPWIX_000_044", "hash": "7A523FC9CB4A5425", "target": "Tu presti gli attrezzi ai gobbi con regole vaghe sul prestito, e quelli spariscono!" },
     { "gameKey": "quest/019/HeaVnz814_01944#TEXT_HEAVNZ814_01944_DRIPWIX_000_045", "hash": "C2ACC1C212746CF4", "target": "Le tue sentinelle non hanno regole su come difendere la nazione: sono tutte confuse! I confini restano scoperti e nessuno sa nemmeno dove finiscano!" },
     { "gameKey": "quest/019/HeaVnz814_01944#TEXT_HEAVNZ814_01944_SLOWFIX_000_046", "hash": "E9015FD0ADB2237B", "target": "Pshhh... Shkohhh...<br>S-Slowfix capisce. Slowfix capisce. Forse Borgopace ha bisogno di regole." },
-    { "gameKey": "quest/019/HeaVnz814_01944#TEXT_HEAVNZ814_01944_DRIPWIX_000_047", "hash": "1AC5A36FCDB21A55", "target": "Pshhh... Shkohhh...<br>Dripwix stilerà le regole. Speriamo che <if(gnum4,la nogobba,il nogobbo)> possa darci ancora prestamano!" }
+    { "gameKey": "quest/019/HeaVnz814_01944#TEXT_HEAVNZ814_01944_DRIPWIX_000_047", "hash": "1AC5A36FCDB21A55", "target": "Pshhh... Shkohhh...<br>Dripwix stilerà le regole. Speriamo che <if(gnum4,la nogobba,il nogobbo)> possa darci ancora una mano!" }
   ]
 }

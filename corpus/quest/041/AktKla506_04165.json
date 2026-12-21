@@ -50,6 +50,6 @@
     { "gameKey": "quest/041/AktKla506_04165#TEXT_AKTKLA506_04165_TLAQATIA_000_046", "hash": "11AD0EDF1B9F1C19", "target": "Lo giuro: finché ci sei tu al mio fianco, mi pare che non esistano limiti a ciò che possiamo compiere!" },
     { "gameKey": "quest/041/AktKla506_04165#TEXT_AKTKLA506_04165_SYSTEM_000_047", "hash": "3D1E77DD842F2DED", "target": "T'laqa Tia è entusiasta del tuo lavoro. Ora ti considera <colortype(500)><edgecolortype(501)><if(gnum4,una pescatrice eccezionale,un pescatore eccezionale)><edgecolortype(0)><colortype(0)>!" },
     { "gameKey": "quest/041/AktKla506_04165#TEXT_AKTKLA506_04165_SYSTEM_000_048", "hash": "1627946FBC03976B", "target": "La prossima richiesta sarà disponibile presso T'laqa Tia al livello 90 come <if(gnum4,pescatrice,pescatore)>." },
-    { "gameKey": "quest/041/AktKla506_04165#TEXT_AKTKLA506_04165_SYSTEM_000_049", "hash": "39B5F959F63E8878", "target": "Per intraprendere la missione successiva, devi prima completare la missione dello scenario principale «Il Cammino della Fine»." }
+    { "gameKey": "quest/041/AktKla506_04165#TEXT_AKTKLA506_04165_SYSTEM_000_049", "hash": "39B5F959F63E8878", "target": "Per intraprendere la missione successiva, devi prima completare la missione dello scenario principale «Viandante della Fine»." }
   ]
 }
