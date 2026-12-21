@@ -1126,3 +1126,7 @@ Decisioni esplicite dell'utente a seguito della revisione dei mandati:
 - **Geniere / Dirigibili**: confermati **Geniere della Resistenza** (`LeveClient#160`, Imblen, termine militare italiano per EN *sapper*/JA `工兵`) e **Meccanico di Dirigibili** (`LeveClient#276`, Huvool Ja, coerente con `Leve#1702.1/#1730.1/#1742.1`).
 - **Specie Leafbleed**: confermata la distinzione di `glossary/overrides.json` tra la malattia (**morbo delle foglie**) e la specie **Leafbleed** (`BNpcName#177/#178/#180/#495/#496/#497/#505/#1145`); ripristinato `limacce Leafbleed` in `Leve#537.1` e `#539.1`.
 - **Maiuscole titoli `Leve#*.0`**: uniformati al Title Case coerente con la sorgente EN (escluse le 13 voci con sorgente esclusivamente giapponese), mantenendo minuscoli articoli, preposizioni semplici/articolate, congiunzioni (`e`, `ed`, `o`, `od`, `ma`, `che`) interni al titolo.
+
+## Verme di Lambton (`Wellwick worm`, 21 dicembre 2026)
+
+- **Wellwick worm / Wellwick worms -> Verme di Lambton / Vermi di Lambton**: decisione esplicita dell'utente di seguire `FR` (*ver de Lambton*) e `JA` (*ラムトンウォーム*), richiamando la leggenda inglese del verme di Lambton ed evitando un falso legame geografico con `PlaceName#252` (*Bosco di Pozzobuono*, nel Thanalan Orientale). Riconciliati i 6 file del corpus (`BNpcName#1978.0/.2`, `EObjName#2002046/#2002576`, `EventItem#2000833.0/.2/.9`, `EventItemHelp#2000662/#2000833`, `quest/008/GaiUsb103_00822` e `quest/012/BanAma003_01219`, 20 voci totali) e registrato in `glossary/overrides.json`. `Bosco di Pozzobuono` resta invariato.

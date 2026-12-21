@@ -6655,6 +6655,7 @@
     {"en": "Steelskins", "it": "Pelli d'Acciaio", "protect": false, "note": "Decisione dell'utente del 21 dicembre 2026 (revisione LeveClient): nome della bottega d'armature di Doddard in LeveClient#217."},
     {"en": "Hack and Slash", "it": "Taglia e Squarcia", "protect": false, "note": "Decisione dell'utente del 21 dicembre 2026 (revisione LeveClient): nome della bottega d'armi di Shai-Tistt in LeveClient#219, allineato a KTGTypeWordTextData#1321."},
     {"en": "Wild Crafts", "it": "Artigianato Selvaggio", "protect": false, "note": "Decisione dell'utente del 21 dicembre 2026 (revisione LeveClient): nome della bottega di Mittahwo in LeveClient#277 (FR «Nature et Artisanat», DE «Wildwerk»)."},
-    {"en": "Hammerin' Bros.", "it": "Fratelli Martellatori", "protect": false, "note": "Decisione dell'utente del 21 dicembre 2026 (revisione Leve/LeveClient): nome della bottega di Bol Ty'ukuk in LeveClient#275 e Leve#1704.1."}
+    {"en": "Hammerin' Bros.", "it": "Fratelli Martellatori", "protect": false, "note": "Decisione dell'utente del 21 dicembre 2026 (revisione Leve/LeveClient): nome della bottega di Bol Ty'ukuk in LeveClient#275 e Leve#1704.1."},
+    {"en": "Wellwick worm", "it": "Verme di Lambton", "protect": false, "note": "Decisione esplicita dell'utente del 21 dicembre 2026: adattamento secondo FR («ver de Lambton») e JA («ラムトンウォーム»), dal folklore del verme di Lambton (BNpcName#1978, EObjName#2002046/#2002576, EventItem#2000833, EventItemHelp#2000662/#2000833, GaiUsb103_00822, BanAma003_01219). Non riguarda «Bosco di Pozzobuono» (PlaceName#252, Thanalan Orientale)."}
   ]
 }
