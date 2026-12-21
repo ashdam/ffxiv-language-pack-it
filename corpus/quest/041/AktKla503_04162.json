@@ -47,6 +47,6 @@
     { "gameKey": "quest/041/AktKla503_04162#TEXT_AKTKLA503_04162_TLAQATIA_100_046", "hash": "575D8D02C9B28014", "target": "Splendido! Mai avuto tanta voglia di mettermi all'opera! Dunque, da dove comincio...?" },
     { "gameKey": "quest/041/AktKla503_04162#TEXT_AKTKLA503_04162_SYSTEM_000_047", "hash": "8D965E45366282EB", "target": "T'laqa Tia è entusiasta del tuo lavoro. Ora ti considera <colortype(500)><edgecolortype(501)><if(gnum4,una pescatrice formidabile,un pescatore formidabile)><edgecolortype(0)><colortype(0)>!" },
     { "gameKey": "quest/041/AktKla503_04162#TEXT_AKTKLA503_04162_SYSTEM_000_048", "hash": "A18DEFBF6DC004AC", "target": "La prossima missione sarà disponibile presso T'laqa Tia al livello 85 come <if(gnum4,pescatrice,pescatore)>." },
-    { "gameKey": "quest/041/AktKla503_04162#TEXT_AKTKLA503_04162_SYSTEM_000_100", "hash": "5B5ED6015C3DC4F1", "target": "Per intraprendere la missione successiva, devi prima completare la missione dello scenario principale «Il martire»." }
+    { "gameKey": "quest/041/AktKla503_04162#TEXT_AKTKLA503_04162_SYSTEM_000_100", "hash": "5B5ED6015C3DC4F1", "target": "Per intraprendere la missione successiva, devi prima completare la missione dello scenario principale «Il Martire»." }
   ]
 }
