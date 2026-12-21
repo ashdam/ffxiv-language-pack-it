@@ -1047,3 +1047,23 @@ Decisione dell'utente del 21 dicembre 2026. **Kyactus Jack** sostituisce **Jack 
 ## hooked (nemici pescati da Isari)
 
 Decisione dell'utente del 21 dicembre 2026. Resa **pescato/pescati** (JA `釣られた`, DE `geangelt`) per `BNpcName#5897–5900` (`shiranui pescato`, `yumemi pescato`, `unkiu pescato`, `pesce bomba pescato`), `EventItem#2002376–2002377`, `EventItemHelp#2002376–2002377` e le missioni `StmBdz325_02721`, `StmBdz326_02722` e `StmBdz327_02723`, sostituendo `all'amo` e il residuo errato `uncinato`.
+
+## Riconciliazioni da revisione PlaceName (2026-12-21)
+
+Decisione dell'utente del 21 dicembre 2026 a seguito della revisione integrale di `corpus/flat/PlaceName.json`:
+
+- **Whitebrim / Whitebrim Front (`PlaceName#383.0/.2`, `#402.0/.2`)**: **Orlobianco** (parola unica) e **Avamposto di Orlobianco**, sostituendo **Orlo Bianco** in `PlaceName.json`, 14 file del corpus (incluso banner `120266`: `Mandati di Orlobianco Sbloccati`).
+- **Eshtaime's Lapidaries (`PlaceName#632.0/.2`, `#634.0/.2`)**: **Bottega Lapidaria Eshtaime** (femminile singolare; accordati articoli, verbi e possessivi in `SubWil072_00326`, `FesPdy004_01305`, `FesPdy005_01306`, `FesPdy006_01307` e negli altri 7 file correlati), sostituendo **Laboratori Lapidari Eshtaime**.
+- **Crick (`PlaceName#2774.0/.2`)**: **Fortino Storto**, sostituendo **Rivolo** (`Adventure#2162888.13`, `Item#21898`, `Orchestrion#224.1`, `StmBdz215_02687`, `StmBdy701_03131`).
+- **Laxan Loft (`PlaceName#3053.0/.2`, `#3620.0/.2`)**: **Rocca di Laxan**, sostituendo **Mansarda Laxan** (11 file del corpus).
+- **Deepwood Swim (`PlaceName#3154.0/.2`, `#3345.0/.2`)**: **La Pozza del Bosco Profondo** / **Pozza del Bosco Profondo**, sostituendo **La Nuotata del Bosco Profondo** / **Nuotata del Bosco Profondo** (4 file del corpus).
+- **Spineless Basin (`PlaceName#247.0/.2`)**: **Bacino Senza Spine**, sostituendo **Bacino Smidollato** (9 file del corpus).
+- **Royal Allagan Starway (`PlaceName#284.0/.2`)**: **La Via Allagana delle Stelle** / **Via Allagana delle Stelle**, sostituendo **La Via Reale Allagana delle Stelle** (`PlaceName.json`, `Fate.json`).
+- **Longstop Headgate (`PlaceName#762.0/.2`)**: **Porta Principale dell'Accampamento**, sostituendo **Chiusa Superiore dell'Accampamento** (`PlaceName.json`, `EObjName#2001465.0`).
+- **Hawkers' Alley (`PlaceName#767.0/.2`)**: **Vicolo degli Ambulanti**, sostituendo **Vicolo dei Mercanti** (23 file del corpus).
+- **Third Floor (`PlaceName#875.0/.2`, `#1529.0/.2`)**: **Secondo Piano** / **secondo piano**, secondo la numerazione europea dei piani (`#935–#939`: 1F=Piano Terra, 2F=Primo Piano, 3F=Secondo Piano). Non applicare a `Fourth Floor` (`#936`).
+- **789th Order (`PlaceName#944.0/.2` e ricorrenze)**: ordinale maschile **789º** (`U+00BA`) al posto di `789°` (`U+00B0`) in 29 file del corpus e nei banner `120604` e `120614`.
+- **Porta Praetoria (`PlaceName#2670.0/.2`)**: forma latina **Porta Praetoria** (sostituisce **Porta Pretoria** in 19 file). **Praetentura (`#3483.0/.2`)**, **Alta Strata (`#3921.0/.2`)** e **Transeptimum (`#5500.0/.2`)** conservano la forma latina in `PlaceName.json`.
+- **The Drowning Brand (`PlaceName#3952.0/.2`)**: **La Lama Sommersa** / **Lama Sommersa**, sostituendo **La Spada Sommersa** / **Spada Sommersa** (6 file).
+- **The Source (`PlaceName#3039.0/.2`, lago di Lakeland)**: **Lago dell'Origine** (aggiornato `glossary/placename-aliases.json`), distinto dal pianeta **La Sorgente** (`PlaceName#3700`).
+- **Altri aggiornamenti in `PlaceName.json`**: **Onio il Bagnante** (`#2765.0/.2`), **Luogo Esterno** (`#3598.0/.2`, `#3599.2`, `#3600.2`), **La Piattaforma Idraulica Perduta** (`#4026.0/.2`), **Suddivisione delle Terme di Shirakumo** / **Terme di Shirakumo, Distretto Secondario** (`#1915.0/.2`) e uniformazione dei 72 suffissi `.2` delle suddivisioni abitative a `, Distretto Secondario`.
