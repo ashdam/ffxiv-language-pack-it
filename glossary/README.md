@@ -1,31 +1,54 @@
 # Glossario italiano
 
-Il canone e' conservato in questo repository; non serve il vecchio checkout dev.
-Il corpus e' la memoria delle traduzioni correnti, senza implicare approvazione editoriale globale.
+Il canone italiano vive in questo repository, organizzato in **4 livelli** allineati ai controlli della CI (`CorpusValidator`). Prima di registrare o cercare un termine, rispetta questa gerarchia:
+
+## 1. Glossari viventi del corpus (`corpus/flat/`) — Fonte primaria verificata dalla CI
+
+Questi fogli del corpus sono letti direttamente dalla CI (`lp-consistency-*` e `lp-terminology-drift-*`) come fonte canonica: **non duplicarne le voci nei file di `glossary/`**.
+
+| Dominio | Foglio `corpus/flat/` | Regole CI / uso |
+| --- | --- | --- |
+| Oggetti | `Item.json` (`.9`, `.0`, `.2`, `.8`) | `lp-consistency-items`, `lp-terminology-drift-items` |
+| Creature e nemici | `BNpcName.json` (`.0`, `.2`) | `lp-consistency-bnpcname`, `lp-terminology-drift-bnpcname` |
+| PNG e titoli | `ENpcResident.json` (`.0`, `.2`, `.8`) | `lp-consistency-enpcname` |
+| Toponimi | `PlaceName.json` (`.0`, `.2`, `.8`) | `lp-terminology-drift-placenames` (+ `placename-aliases.json`) |
+| FATE | `Fate.json` (`.0`) | `lp-terminology-drift-fates` (macro `<sheet(Fate,id,0)>` tra `«...»`) |
+| Titoli quest e diario | `Quest.json`, `CompleteJournal.json` | `lp-consistency-quests`, `lp-terminology-drift-questtitles` |
+| Classi, job e sigle | `ClassJob.json`, `ClassJobCategory.json` | `lp-consistency-class-job-categories`, `lp-terminology-drift-classjobs` |
+| Azioni e stati | `Action.json`, `CraftAction.json`, `Status.json` | `lp-consistency-actionnamecollisions`, `lp-consistency-actionstatusnames` |
+| Comandi con slash | `TextCommand.json` | Riferimento unico per `/comando` nei testi rivolti al giocatore |
+
+## 2. Glossari sincronizzati con `corpus-en` (letti dalla CI/sync)
+
+Ogni file dichiara `source` verso i cataloghi condivisi in sola lettura (`../ffxiv-corpus-en/glossary/`), che forniscono chiavi `en` e attestazioni ufficiali `fr/de/ja`. Un campo `it` vuoto indica una decisione ancora da definire.
+
+| File in `glossary/` | Dominio | Regola CI |
+| --- | --- | --- |
+| `peoples.json` | Popoli, razze, tribù e clan | `lp-structure-glossary`, `lp-terminology-drift-peoples` |
+| `creature-families.json` | Famiglie e specie di creature | `lp-structure-glossary`, `lp-terminology-drift-creature-families` |
+| `demonyms.json` | Demonimi e aggettivi di appartenenza (base minuscola; maiuscola da EN) | `lp-structure-glossary` |
+| `placename-aliases.json` | Alias e forme brevi di `PlaceName#<row>.0` | `lp-structure-glossary`, `lp-terminology-drift-placenames` |
+| `forms-of-address.json` | Eccezioni italiane per `tu`/`voi` (integra `forms-of-address-manual.json` e `-auto.json` di `corpus-en`) | `lp-structure-glossary` |
+
+## 3. Canone editoriale e disambiguazioni (non coperti dai fogli `flat/`)
 
 | File | Funzione |
 | --- | --- |
-| `Glossary.md` | Decisioni editoriali, varianti, accordi, registri e limiti d'uso. Include le regole discorsive e composte non rappresentabili da una coppia letterale. |
-| `DECISIONS.md` | Scelte specifiche confermate durante la riconciliazione; risolve la precedenza rispetto alle forme storiche. |
-| `overrides.json` | Termini, varianti e protezioni; leggere sempre la nota contestuale. |
-| `demonyms.json`, `peoples.json` | Demonimi e nomi dei popoli. |
-| `creature-families.json` | Famiglie di creature, forme e distinzioni semantiche. |
-| `placename-aliases.json` | Nomi alternativi per chiave `PlaceName`. Le etichette della mappa sono in `corpus/flat/PlaceName.json`. |
-| `forms-of-address.json` | Riferimento italiano per le forme allocutive per parlante, destinatario e scena. Indica le fonti manuali e automatiche nel corpus EN. |
-| `register.json` | Archivio storico delle attestazioni allocutive. |
-| `gubal-validator/grammar-onomatopoeias.json`, `gubal-validator/grammar-expressions.json`, `gubal-validator/grammar-spelling.json` | Dizionari del correttore. |
+| `Glossary.md` | Regole editoriali, accordi di genere, distinzioni semantiche, parlati speciali, Arcadion, Pixel Remaster e nomi dei Loporrit. |
+| `overrides.json` | Termini, appellativi, protezioni (`protect: true`) ed eccezioni **non coperti** dai fogli `flat/` né dai glossari synced. Leggere sempre `note`. |
+| `DECISIONS.md` | Registro delle decisioni puntuali confermate e dei limiti d'ambito (disambiguazioni, banner, riconciliazioni recenti). |
+| `register.json` | Archivio storico allocutivo di supporto per parlanti non ancora presenti in `forms-of-address-manual.json`. |
 
-Le istruzioni dell'utente e le decisioni specifiche successive prevalgono sulle attestazioni storiche.
-Una regola per gameKey o referente preciso non si estende automaticamente a omonimi o parole comuni.
-Il nome di un luogo puo' includere l'articolo nell'etichetta e richiederne uno diverso nella frase.
-Non usare i JSON come una lista di sostituzioni globali: lo stesso inglese puo' avere rese contestuali diverse.
+## 4. Configurazione correttore e review (`gubal-validator/`)
 
-Nei termini JSON, `protect: true` conserva l'inglese; `protect: false` richiede una resa italiana nel proprio ambito.
-`it` e' la forma principale, `forms` contiene le varianti ammesse, `note` descrive fonti e limiti.
-Le forme base dei demònimi in `demonyms.json` sono minuscole; nei testi si adattano le maiuscole alla sorgente EN secondo la regola generale.
-Non aggiungere una forma obsoleta a `forms` per far passare un controllo. Le note possono citare fonti storiche,
-ma le regole e le decisioni necessarie al lavoro sono riportate localmente.
+- `gubal-validator/grammar-onomatopoeias.json`, `grammar-expressions.json`, `grammar-spelling.json`: dizionari del correttore ortografico/grammaticale.
+- `gubal-validator/false-positive-reviews.json`: archivio dei falsi positivi confermati (`rule`, `gameKey`, `hash` = `ReviewHash`, `why`).
 
-Per aggiornare il canone, applica la [riconciliazione](../../dev/docs/TRANSLATION.md#2-corpus-decisioni-e-discrepanze):
-verifica referente e fonte, chiedi solo per conflitti reali irrisolti, uniforma i campi pertinenti e registra l'ambito.
-Evita nuove copie complete del glossario o del corpus nei report.
+---
+
+## Principi d'uso
+
+- Le istruzioni esplicite dell'utente e le decisioni specifiche successive prevalgono sempre.
+- Non usare i JSON come sostituzioni globali per sottostringa: lo stesso inglese può avere rese contestuali diverse.
+- In `overrides.json`: `protect: true` conserva l'inglese; `protect: false` indica la resa italiana nel solo ambito descritto in `note`. Non aggiungere forme obsolete a `forms` per zittire un controllo.
+- Per aggiornare il canone e riconciliare le occorrenze segui [Traduzione](../../dev/docs/TRANSLATION.md#2-glossari-canone-e-riconciliazioni) (o interroga tutti i livelli insieme con `python tools/glossary_lookup.py` dal workbench `dev/`).
