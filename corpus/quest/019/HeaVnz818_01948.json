@@ -29,6 +29,6 @@
     { "gameKey": "quest/019/HeaVnz818_01948#TEXT_HEAVNZ818_01948_TAPKLIX_000_032", "hash": "CA5840ED3956CA0D", "target": "Confini su mappa troppo complicati! I gobbi devono ricordare tutte quelle righe? Tapklix dubita che gobbi riescano a ricordare mappa tanto intricata..." },
     { "gameKey": "quest/019/HeaVnz818_01948#TEXT_HEAVNZ818_01948_TAPKLIX_000_033", "hash": "7C569B7295355659", "target": "Pshhh... Shkohhh...<br>A Tapklix fanno ancora male gli occhi per la mappa..." },
     { "gameKey": "quest/019/HeaVnz818_01948#TEXT_HEAVNZ818_01948_DRIPWIX_000_040", "hash": "E4EE0F54D886C6A9", "target": "Pshhh... Shkohhh...<br><if(gnum4,Nogobba,Nogobbo)>! <if(gnum4,Bentornata,Bentornato)>. Ora i guai delle guardavedette dovrebbero essere sistemati del tutto!" },
-    { "gameKey": "quest/019/HeaVnz818_01948#TEXT_HEAVNZ818_01948_DRIPWIX_000_041", "hash": "FDA9DA85573C319D", "target": "Pshhh... Shkohhh...<br>Dripwix apprezza moltissimo prestamano <if(gnum4,della nogobba,del nogobbo)>. Dripwix cercherà altri problemi e conta ancora sul tuo aiuto appena li trova!" }
+    { "gameKey": "quest/019/HeaVnz818_01948#TEXT_HEAVNZ818_01948_DRIPWIX_000_041", "hash": "FDA9DA85573C319D", "target": "Pshhh... Shkohhh...<br>Dripwix apprezza moltissimo l'aiuto <if(gnum4,della nogobba,del nogobbo)>. Dripwix cercherà altri problemi e conta ancora sul tuo aiuto appena li trova!" }
   ]
 }

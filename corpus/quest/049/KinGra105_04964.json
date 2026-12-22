@@ -41,6 +41,6 @@
     { "gameKey": "quest/049/KinGra105_04964#TEXT_KINGRA105_04964_ARCADIAOWNER_000_215", "hash": "BF69B6C0FF743D6F", "target": "(-Voce rimbombante-)Interessante... Molto interessante..." },
     { "gameKey": "quest/049/KinGra105_04964#TEXT_KINGRA105_04964_METEM_000_216", "hash": "6ABF92BE26F99C6D", "target": "Q-Questa voce! È il presidente!" },
     { "gameKey": "quest/049/KinGra105_04964#TEXT_KINGRA105_04964_ARCADIAOWNER_000_217", "hash": "D806C601DFCE7613", "target": "(-Presidente dell'Ascension Arcadia-)Autorizzo un incontro dimostrativo speciale. Preparate il ring di Wicked Thunder. E tu, rivelazione... fatti trovare in forma." },
-    { "gameKey": "quest/049/KinGra105_04964#TEXT_KINGRA105_04964_METEM_000_218", "hash": "6EB35DB6C40051C8", "target": "Avete sentito, amici! Il presidente ha dato il suo assenso. L'incontro si farà! Chi la spunterà, la strega neoterica o <if(gnum4,la guerriera,il guerriero)> senza potenziamenti?! Non vorrete mica perdervelo!" }
+    { "gameKey": "quest/049/KinGra105_04964#TEXT_KINGRA105_04964_METEM_000_218", "hash": "6EB35DB6C40051C8", "target": "Avete sentito, amici! Il presidente ha dato il suo assenso. L'incontro si farà! Chi la spunterà, la strega neoterica o <if(gnum4,la guerriera non potenziata,il guerriero non potenziato)>?! Non vorrete mica perdervelo!" }
   ]
 }

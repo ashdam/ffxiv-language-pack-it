@@ -52,6 +52,6 @@
     { "gameKey": "quest/041/AktKla406_04158#TEXT_AKTKLA406_04158_HINAGESHI_000_088", "hash": "BF086ADD4CC49F6F", "target": "Mi lusingate, professore. Non ho detto niente che meriti tanti elogi." },
     { "gameKey": "quest/041/AktKla406_04158#TEXT_AKTKLA406_04158_SYSTEM_000_089", "hash": "F55DF044C38C6981", "target": "Hinageshi è entusiasta del tuo lavoro. Ora ti considera <colortype(500)><edgecolortype(501)><if(gnum4,una sensale veterana,un sensale veterano)><edgecolortype(0)><colortype(0)>!" },
     { "gameKey": "quest/041/AktKla406_04158#TEXT_AKTKLA406_04158_SYSTEM_000_090", "hash": "4D30F5711FBF7E2D", "target": "È disponibile una nuova missione che prosegue la storia della Facoltà di Antropologia. Per intraprenderla, parla con Hinageshi come <if(gnum4,minatrice o botanica,minatore o botanico)> di livello 90 o superiore." },
-    { "gameKey": "quest/041/AktKla406_04158#TEXT_AKTKLA406_04158_SYSTEM_000_100", "hash": "D07ACD940F8579F2", "target": "Per intraprendere la missione successiva, devi prima completare la missione dello scenario principale «Il Cammino della Fine»." }
+    { "gameKey": "quest/041/AktKla406_04158#TEXT_AKTKLA406_04158_SYSTEM_000_100", "hash": "D07ACD940F8579F2", "target": "Per intraprendere la missione successiva, devi prima completare la missione dello scenario principale «Viandante della Fine»." }
   ]
 }

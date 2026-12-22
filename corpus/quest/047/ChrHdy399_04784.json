@@ -2,7 +2,7 @@
   "conversation": "quest/047/ChrHdy399_04784",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/047/ChrHdy399_04784#TEXT_CHRHDY399_04784_SYSTEM_000_000", "hash": "155B8F2B7BBF3D19", "target": "L'Alchimista di Casa Manderville può ridistribuire gli attributi delle tue armi Manderville." },
+    { "gameKey": "quest/047/ChrHdy399_04784#TEXT_CHRHDY399_04784_SYSTEM_000_000", "hash": "155B8F2B7BBF3D19", "target": "L'Alchimista della Casata Manderville può ridistribuire gli attributi delle tue armi Manderville." },
     { "gameKey": "quest/047/ChrHdy399_04784#TEXT_CHRHDY399_04784_MANDERVILALCHEMIST_000_001", "hash": "C31851B8ACDBFDFB", "target": "Se le proprietà della vostra arma non vi convincono, o se volete soltanto fare qualche prova, ne regolerò volentieri i percorsi eterei." },
     { "gameKey": "quest/047/ChrHdy399_04784#TEXT_CHRHDY399_04784_Q1_000_100", "hash": "2DD12056062A1564", "target": "Che cosa farai?" },
     { "gameKey": "quest/047/ChrHdy399_04784#TEXT_CHRHDY399_04784_A1_000_100", "hash": "E5F2DB69504084B3", "target": "Modifica gli attributi delle armi Manderville." },
@@ -13,7 +13,7 @@
     { "gameKey": "quest/047/ChrHdy399_04784#TEXT_CHRHDY399_04784_SYSTEM_000_011", "hash": "02FCD6A387472E52", "target": "Quando hai regolato i valori come preferisci, seleziona «Conferma»." },
     { "gameKey": "quest/047/ChrHdy399_04784#TEXT_CHRHDY399_04784_SYSTEM_000_012", "hash": "854646FC1588AE76", "target": "Per ridistribuire gli attributi delle armi serve un altro pezzo di acondrite amplificante. Scegli con cura." },
     { "gameKey": "quest/047/ChrHdy399_04784#TEXT_CHRHDY399_04784_SYSTEM_100_012", "hash": "A45F04729511902A", "target": "Per ridistribuire gli attributi delle armi serve un altro frammento di cristallite cosmico. Scegli con cura." },
-    { "gameKey": "quest/047/ChrHdy399_04784#TEXT_CHRHDY399_04784_SYSTEM_100_013", "hash": "3EFD5BDB7DE74751", "target": "L'arma che hai equipaggiato non si può modificare. Equipaggia l'arma Manderville di cui vuoi cambiare gli attributi, poi parla con l'Alchimista di Casa Manderville." },
+    { "gameKey": "quest/047/ChrHdy399_04784#TEXT_CHRHDY399_04784_SYSTEM_100_013", "hash": "3EFD5BDB7DE74751", "target": "L'arma che hai equipaggiato non si può modificare. Equipaggia l'arma Manderville di cui vuoi cambiare gli attributi, poi parla con l'Alchimista della Casata Manderville." },
     { "gameKey": "quest/047/ChrHdy399_04784#TEXT_CHRHDY399_04784_MANDERVILALCHEMIST_000_020", "hash": "F3309430FF4E8CA0", "target": "Ehm, avete per caso ancora un po' di acondrite? Mi basta un pezzo, ma senza quello non posso procedere..." },
     { "gameKey": "quest/047/ChrHdy399_04784#TEXT_CHRHDY399_04784_SYSTEM_000_021", "hash": "30CDBD9D1D6F2C38", "target": "Puoi ottenere pezzi di acondrite amplificante da Jubrunnah alla Piazza dell'Eterite di Radz-at-Han." },
     { "gameKey": "quest/047/ChrHdy399_04784#TEXT_CHRHDY399_04784_MANDERVILALCHEMIST_100_020", "hash": "4627644BB31CEBB5", "target": "Ehm, avete per caso ancora un po' di cristallite? Mi basta un frammento, ma senza quello non posso procedere..." },

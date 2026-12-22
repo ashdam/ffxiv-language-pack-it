@@ -10,7 +10,7 @@
     { "gameKey": "MiniGameTurnBreakAction#3.9", "hash": "0207E2CD1EEC036D", "target": "Infligge <num(lnum1)> danni a tutti i nemici.<br>Costo in PM: <num(lnum3)>   <if([lnum4>1],Turni di ricarica,Turno di ricarica)>: <num(lnum4)>" },
     { "gameKey": "MiniGameTurnBreakAction#4.8", "hash": "1E03801D76C86D2C", "target": "Pom Energia" },
     { "gameKey": "MiniGameTurnBreakAction#4.9", "hash": "AE9D32811BF4F337", "target": "Ripristina <num(lnum1)> PV.<br>Costo in PM: <num(lnum3)>   <if([lnum4>1],Turni di ricarica,Turno di ricarica)>: <num(lnum4)>" },
-    { "gameKey": "MiniGameTurnBreakAction#5.8", "hash": "0B260E7D35C5CEF7", "target": "Pom Esuna" },
+    { "gameKey": "MiniGameTurnBreakAction#5.8", "hash": "0B260E7D35C5CEF7", "target": "Pom Esna" },
     { "gameKey": "MiniGameTurnBreakAction#5.9", "hash": "3435CB069FCAA15E", "target": "Rimuove tutti gli effetti nocivi tranne Sentenza.<br>Costo in PM: <num(lnum3)>   <if([lnum4>1],Turni di ricarica,Turno di ricarica)>: <num(lnum4)>" },
     { "gameKey": "MiniGameTurnBreakAction#6.8", "hash": "7520D95FD37453E2", "target": "Pom Barriera" },
     { "gameKey": "MiniGameTurnBreakAction#6.9", "hash": "F51D97C6C3C878FE", "target": "Crea una barriera che ti rende immune ai danni.<br><if([lnum5>1],Turni di durata,Turno di durata)>: <num(lnum5)><br>Costo in PM: <num(lnum3)>   <if([lnum4>1],Turni di ricarica,Turno di ricarica)>: <num(lnum4)>" },
