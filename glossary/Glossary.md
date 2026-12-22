@@ -224,9 +224,9 @@ La decisione non riguarda la lavorazione dei metalli, il carattere, l'allenament
 | Elite Enemy | Nemico d'élite | `corpus/flat/Addon.json#Addon#17542:target` | Etichetta con numero dinamico; abbreviare il numero come «n.»; varianti ammesse in prosa: «nemici d'élite», «nemici élite». |
 | Rival Wings | Ali Rivali | `corpus/flat/Addon.json#Addon#5559:target` | Modalità PvP. |
 | Soaring | Ascesa | Decisione dell'utente | Nome dell'effetto di Ali Rivali; non usarlo per il senso generico di «volteggiare». Riferimenti: `corpus/flat/Status.json#Status#1465.0:target`; `corpus/flat/DescriptionString.json#DescriptionString#144:target`. |
-| Cruise Chaser | Inseguitore | Decisione dell'utente | Nome del machina di Ali Rivali; adattare articolo e numero. |
-| Oppressor | Oppressore | Decisione dell'utente | Nome del machina di Ali Rivali; adattare articolo e numero. |
-| Brute Justice | Giustizia Brutale | Decisione dell'utente | Nome del machina di Ali Rivali; adattare articolo e numero. |
+| Cruise Chaser | Inseguitore | Decisione dell'utente | Nome della machina di Ali Rivali; adattare articolo e numero. |
+| Oppressor | Oppressore | Decisione dell'utente | Nome della machina di Ali Rivali; adattare articolo e numero. |
+| Brute Justice | Giustizia Brutale | Decisione dell'utente | Nome della machina di Ali Rivali; adattare articolo e numero. |
 | Triple Triad | Triple Triad | `corpus/flat/Addon.json#Addon#9529:target` | Nome ufficiale del minigioco; varianti ammesse in prosa: «Tris». |
 | Lord of Verminion | Lord of Verminion | `corpus/flat/Addon.json#Addon#9550:target` | Nome invariato del minigioco. |
 | Gold Saucer | Gold Saucer | `corpus/flat/Addon.json#Addon#8612:target` | Nome invariato della destinazione. |
@@ -616,7 +616,7 @@ Per le etichette delle armi, *One<hex:021F0103>handed* e *Two<hex:021F0103>hande
 | Moca Leaf | foglia di moca | `corpus/flat/EventItem.json#EventItem#2001639.0/.9:target`; `corpus/flat/EObjName.json#EObjName#2005714.0:target` | In prosa usare «foglia/foglie di moca»; il nome del raccoglibile è «Foglia di Moca». |
 | Artemis Bow | arco di Artemide | Decisione dell'utente | Controllo automatico: residuo. Arma relic per Bardo e relativi stadi evolutivi. |
 | Stardust Rod | verga della Polvere Stellare | Decisione dell'utente | Controllo automatico: residuo. Arma relic per Mago Nero e relativi stadi evolutivi. |
-| Chicken Knife | Coltello da Pollo | Decisione dell'utente | Controllo automatico: residuo. Arma iconica per Mago Rosso. |
+| Chicken Knife | Coltello del Codardo | Decisione dell'utente | Aggiornato il 22 dicembre 2026 (sostituisce «Coltello da Pollo»): arma iconica per Mago Rosso (`Item#16038`, `BNpcName#9507`, `Action#20438`; FR «Couteau de poltron»). |
 | break blade | lama spezzante | Decisione dell'utente | Spada da gladiatore. |
 | thousand needle | ago dei mille aghi | Decisione dell'utente | Strumento da tessitore. |
 | dual haken | doppio haken | Decisione dell'utente | Ascia da marauder. |
@@ -1227,7 +1227,7 @@ Rese attestate nelle correzioni del corpus: il qualificatore inglese delimita il
 | Miacid(s) | miacide / miacidi | `corpus/flat/BNpcName.json#BNpcName#3577.0/.2`, `#4195.0/.2`, `#4457.0/.2`, `#5097.0/.2`, `#5536.0/.2` | Nome del mammifero; singolare «miacide», plurale «miacidi». Estendere la forma alle menzioni della creatura in FATE, quest, yell e aiuto dell'oggetto. Riferimento lessicale: [Treccani, miacidi](https://www.treccani.it/vocabolario/miacidi/). EN/hash verificati nelle occorrenze riconciliate. |
 | wisent / wisents | bisonte europeo / bisonti europei | `corpus/flat/BNpcName.json#BNpcName#3504.0/.2`; `corpus/flat/EventItem.json#EventItem#2001655.0/.2/.9` | Nome della specie; applicare anche alle descrizioni e alle menzioni della stessa specie. Il toponimo `Wisent Herd` resta «Mandria di Bisonti» (`PlaceName#2153.0/.2`). |
 | Drakespur(s) | sperone draconico / speroni draconici | `corpus/flat/BNpcName.json#BNpcName#3803.0/.2`; `corpus/flat/NpcYell.json#NpcYell#15065–#15066` | Nome della pianta nemica; rendere il composto in italiano anche nei richiami. FR «éperon draconique»; EN/hash verificati. |
-| Scarlet/Sable Price (nemici) | gemma scarlatta / gemme scarlatte; gemma d'ebano / gemme d'ebano | `corpus/flat/BNpcName.json#BNpcName#3459.0/.2`, `#3460.0/.2`, `#10338.0/.2` | «the Scarlet Price» è «Gemma Scarlatta» anche nelle Action omonime `#3904`, `#3905`, `#15001`, `#30205`, per decisione utente del 25 novembre 2026. Non estendere alla distinta Sable Price: Action#3908/#30203 mantengono la resa distinta «Prezzo Oscuro» per la Sable Price. |
+| Scarlet/Sable Price (nemici) | gemma scarlatta / gemme scarlatte; gemma d'ebano / gemme d'ebano | `corpus/flat/BNpcName.json#BNpcName#3459.0/.2`, `#3460.0/.2`, `#10338.0/.2` | «the Scarlet Price» è «Gemma Scarlatta» anche nelle Action omonime `#3904`, `#3905`, `#15001`, `#30205`; «the Sable Price» (`Action#3908/#30203`) è uniformata a «Gemma d'Ebano» (decisione del 22 dicembre 2026, sostituisce «Prezzo Oscuro»). |
 | Melia(e) | melia / melie | `corpus/flat/BNpcName.json#BNpcName#3568.0/.2`, `#3668.0/.2`, `#4284.0/.2`; menzioni in Fate e quest | Plurale italiano «melie» per la specie; applicato anche a «melie arboree», ai richiami nelle quest e a «melie nodose/irate». EN/hash verificati. |
 | Moundrinx Eightclinks | Moundrinx Ottoanelli | `corpus/flat/BNpcName.json#BNpcName#3942.0/.2`; `corpus/flat/Fate.json#Fate#767.1`; `corpus/flat/MountTransient.json#MountTransient#141.2` | Nome proprio del goblin; usare «Ottoanelli» anche nel FATE, in sostituzione della precedente forma «Ottoferri». Decisione dell'utente; EN/hash verificati. |
 | Roundsman(s) | fattorino / fattorini | `corpus/flat/BNpcName.json#BNpcName#377.0/.2`, `#1832.0/.2`, `#2516.0/.2`, `#2518.0/.2`, `#2684.0/.2`, `#4556.0/.2`, `#9874.0/.2`, `#10049.0/.2` | Ruolo di garzone/corriere dei koboldi; applicare anche ai riferimenti a Ge Ga in FATE e quest. Conservare in «Il fattorino non fa più il suo giro?» il gioco di parole inglese *The roundsman makes his rounds no more*. FR «livreur» e DE «Laufbursche» confermano il ruolo. Non applicare a `groundsman` (`BNpcName#1271.0/.2`, «custode»). |
