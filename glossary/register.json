@@ -1,10 +1,9 @@
 {
   "_comment": [
-    "Estinien and Alphinaud use tu with each other from VoiceMan_06000_000140 onwards; earlier voi entries apply before that scene.",
-    "Y'shtola and Alisaie use tu with each other from Endwalker (VoiceMan_06001_002310 onwards, including VoiceMan_06500_003220); earlier voi entries apply before Endwalker.",
-    "How each speaker addresses the player and, where it matters, other characters. Format: docs/glossary.md of ffxiv-corpus-en.",
-    "player is «tu» or «voi»; «Lei» is never used. Spanish tú maps to tu and usted to voi, so corpus-es/glossary/register.json decides a speaker it already measured.",
-    "why names the source that settled it: the Spanish file, the Japanese (number and the cases French defaults away from) or the French (formality)."
+    "Archivio storico delle attestazioni allocutive italiane (sola consultazione di supporto).",
+    "La fonte primaria per tu/voi e' forms-of-address.json (che integra forms-of-address-manual.json e forms-of-address-auto.json di ffxiv-corpus-en).",
+    "In caso di discordanza o copertura assente, il fallback italiano canonico e' la localizzazione francese (fr in corpus-en). Il Lei non si usa.",
+    "L'eccezione Endwalker+ per Y'shtola -> Alisaie (familiar) e' stata migrata in forms-of-address.json; Estinien -> Alphinaud e' gia' in forms-of-address-manual.json."
   ],
   "register": {
     "KIKIOROON": {"player":"tu","voice":"Keep the long vowels and the stammer. Uses his name in place of I.","confidence":"high","why":"French tu and German du address the single player familiarly.","examples":["quest/010/JobMnk451_01065#TEXT_JOBMNK451_01065_KIKIOROON_000_075"]},

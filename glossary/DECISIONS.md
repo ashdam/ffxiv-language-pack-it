@@ -1,8 +1,6 @@
 # Decisioni confermate e ambiti
 
-Sintesi delle scelte specifiche conservate dalla riconciliazione conclusa. Le regole operative sono nei JSON e in [Glossario](Glossary.md).
-
-Il trasferimento generale dalla memoria legacy e' concluso: non e' un ordine di rieseguire importazioni o sostituzioni. Vale il corpus corrente.
+Registro delle decisioni puntuali confermate, disambiguazioni contestuali e limiti d'ambito che integrano i glossari viventi (`corpus/flat/`), i glossari synced e le regole generali in [Glossary.md](Glossary.md).
 
 Scelte successive confermate: Highlander = Altomonte; Midlander = Mezzocolle; Warring Triad = Triade della Discordia; Ultima Weapon = Arma Ultima. Non ripristinare le forme storiche superate.
 
@@ -72,7 +70,6 @@ Scelte successive confermate: Highlander = Altomonte; Midlander = Mezzocolle; Wa
 | Beast Gauge | Barra della Bestia | Risorsa del Guerriero; sostituisce «Indicatore della Bestia», «Barra Bestiale» e «Indicatore Bestiale». Fonti: GuidePageString#6, ActionTransient#35; scelta dell'utente. |
 | Foul | Corruzione | Incantesimo del Mago Nero, relativa combo, tratto e status (revisione 21 dicembre 2026: sostituisce «Eresia», disallineato rispetto a *foul*/ファウル/Infect/Moder). Fonti: Action#7422, ActionComboRoute#40, Trait#461, Status#3169.1; decisione dell'utente. |
 | Final / Endless / Rising Conflict (ranghi stagionali) | Re del Conflitto / Principe del Conflitto / Asso del Conflitto | Nelle stagioni 1–21, rispettivamente; usare le forme flesse richieste da titoli e ricompense. Fonti: BannerDecoration#33–35, BannerBg#32–34, BannerFrame#33–35, BannerDesignPreset#57–59, Title#630.0–#632.1, Item#36806.0, #36807.0, #36808.0, #37269.0, #37270.0, #37271.0; scelta dell'utente del 13 novembre 2026. |
-| The Wolves' Den | L'Antro dei Lupi | Destinazione e arena PvP |
 | Brayflox's Runstop / Brayflox's Longstop | L'Arresto di Brayflox / Accampamento di Brayflox | Decisione dell'utente del 14 novembre 2026: usare le rese descrittive, Runstop = Arresto e Longstop = Accampamento. Riconciliare i riferimenti allo stesso luogo, comprese porte, sezioni, equipaggiamento e dialoghi; conservare il titolo musicale «Lipflaps on Longstops» e il gioco di parole su «longstop». Riferimenti EN/hash: `PlaceName#683.0/.2`, `#685.0/.2`, `#1057.0/.2`; `EObjName#2001462.0`, `#2001465.0`; `ContentFinderCondition#8.43`; `Item#31468.0`; `quest/048/KinGba251_04829`. |
 | Archon egg (uovo stagionale) | Uovo di Arconte; attributi concordati | Decisione dell'utente del 14 novembre 2026: «Uovo di Arconte» per i nomi delle uova decorative stagionali e le relative varianti, comprese le etichette d'oro, d'argento e di bronzo. Scelta specifica per gli oggetti; la prosa «uova degli Arconti» resta contestuale. Riferimenti EN/hash: `EObjName#2003598.0/.2`, `#2003600.0/.2`, `Item#5849.0/.9`, `Item#5852.0/.9`, `EventItem#2001972.9`, `Addon#3609`–`#3611`. |
 | Ultima Weapon | Arma Ultima | Nome della macchina da guerra in nomi, dialoghi e altri riferimenti. Fonti: BNpcName#2137.0 e OpenContentCandidateName#17. |
@@ -93,145 +90,18 @@ Scelte successive confermate: Highlander = Altomonte; Midlander = Mezzocolle; Wa
 | Unsevered Despair | Disperazione Inscindibile | Decisione dell'utente del 14 novembre 2026: nome del luogo e obiettivo dell'attività. Riferimenti: PlaceName#1767.0/.2; InstanceContentTextData#12400. |
 | School of Nihility | Sala di Lettura del Nulla | Decisione dell'utente del 14 novembre 2026: nome della sala di lettura, non di una scuola filosofica. Riferimenti: PlaceName#1796.0/.2. |
 | Cold Arms' Quietus | Deposito delle Armi Fredde | Decisione dell'utente del 14 novembre 2026: «fredde» segue EN e DE; «deposito» rende la funzione confermata da FR e JA. Riferimenti: PlaceName#4214.0/.2. |
-| Miscellany | Oggetti Vari | Categoria del forziere di Compagnia Libera |
-| Priority Aetheryte Pass | Pass Eterite Prioritario | Status/bonus per il teletrasporto prioritario |
-| Preferred World Bonus | Bonus Mondo Preferenziale | Bonus per personaggio su Mondo Preferito |
 | General / Special | Generali / Speciali | Categorie del menu Emote (EmoteCategory#1/#2) |
-| Leap of Faith | Salto della Fede | Titolo del GATE del Gold Saucer |
 | Duskwight | Crepuscolare / Crepuscolari | Nome del clan/tribu dei Duskwight |
-| Seeker of the Sun | Cercasole | Clan dei Cercasole in prosa e label Tribe |
 | Sylphs | Silfidi | Nome del popolo e delle creature (silfide/silfidi). Decisione dell'utente del 20 dicembre 2026. Usare il femminile per ogni silfide, nominata o sottintesa, nelle etichette e da qualunque voce. Vale anche per l'autoreferenza e gli appellativi fra silfidi. Gli altri referenti seguono il proprio genere. Sylphie è un nome proprio estraneo alla specie. |
-| Game QA | QA del Gioco | Etichetta status OnlineStatus#1 |
-| Battle Mentor | Mentore di Battaglia | Etichetta status OnlineStatus#11 |
-| Viewing Cutscene | In una Scena | Etichetta status OnlineStatus#15 |
-| Trade Mentor | Mentore dei Mestieri | Etichetta status OnlineStatus#29 |
-| Alliance Leader | Capo dell'Alleanza | Etichetta status OnlineStatus#33 |
-| Camera Mode | Modalità Telecamera | Etichetta status OnlineStatus#18 |
-| Self | Se stesso | Tipo di bersaglio per XBMActionTarget#1 |
-| Ground | Terreno | Tipo di bersaglio per XBMActionTarget#2 |
-| Highest Enmity | Massima Ostilità | Tipo di bersaglio per XBMActionTarget#3 |
-| Monster Toss | Mostro nel Cesto | Nome della macchina arcade Gold Saucer #2359297 |
-| Crystal Tower Striker | Il Martello della Torre di Cristallo | Nome della macchina arcade Gold Saucer #2359299 |
-| Cuff-a-Cur | Picchia Chi Può | Nome della macchina arcade Gold Saucer #2359300 |
-| The Finer Miner | Il Minatore Matto | Nome della macchina arcade Gold Saucer #2359301 |
-| Out on a Limb | Il Potatore Matto | Nome della macchina arcade Gold Saucer #2359302 |
-| All | Tutte | Categoria attività della Compagnia Libera FCActivityCategory#0 |
-| Entitlements | Vantaggi | Categoria attività della Compagnia Libera FCActivityCategory#1 |
-| Company Workshop | Officina della Compagnia | Categoria attività della Compagnia Libera FCActivityCategory#8 |
-| Airship/Submersible | Aeronavi/Sommergibili | Categoria attività della Compagnia Libera FCActivityCategory#9 |
-| Scrip Exchange | Scambio Gettoni | Etichetta del negozio dei certificati Scrip |
-| Gatherers' Scrip Exchange | Scambio Gettoni dei Raccoglitori | Etichetta del negozio dei certificati Scrip dei raccoglitori |
-| Apex | Supremo | Grado classifica PvP XBMScoreRank#1 |
-| Elite | Élite | Grado classifica PvP XBMScoreRank#2 |
-| Journeyman | Praticante | Grado classifica PvP XBMScoreRank#6 |
-| Novice | Novizio | Grado classifica PvP XBMScoreRank#7 |
-| Same | Uguale | Regola Triple Triad TripleTriadRule#4 |
-| Sudden Death | A Oltranza | Regola Triple Triad TripleTriadRule#5 |
-| Random | Casuale | Regola Triple Triad TripleTriadRule#7 |
-| Reverse | Inverso | Regola Triple Triad TripleTriadRule#10 |
-| Ascension | Ascensione | Regola Triple Triad TripleTriadRule#12 |
-| Descension | Discensione | Regola Triple Triad TripleTriadRule#13 |
 | Only C10 / No C10 | Solo Costo 10 / Escluso Costo 10 | Filtri di costo minion C10 |
-| Under 60 DEF | Meno di 60 DIF | Abbreviazione statistica Defense/DEF nel filtro minion |
 | Only Critters / Critter | Solo Animali | Categoria di razza delle mascotte Critter |
-| Swift AP Regen | Rigenerazione PA Rapida | Abbreviazione dei punti azione nel requisito minion |
-| Search Eyes Damaged | Occhi Vigili Danneggiati | Nome dell'effetto per la regola minion |
-| ATK Bonus | Bonus ATT | Abbreviazione statistica Attack/ATK nel filtro minion |
 | Locales | Luoghi I/II (main) | Categorie di brani orchestrion per località |
-| Making Friends | Fare Nuove Amicizie | Categoria di attivita sociali |
-| Novice Support | Supporto ai Novizi | Categoria di attivita sociali |
-| Casual | Rilassato | Categoria di attivita sociali |
-| Hardcore | Intensivo | Categoria di attivita sociali |
-| Leveling | Avanzamento di Livello | Categoria di attivita sociali |
-| Crafting | Fabbricazione | Categoria di attivita sociali |
-| Performance | Esibizione | Categoria di attivita sociali |
-| Collectables | Collezionabili | Categoria di attivita sociali |
-| Chatting | Conversazioni | Categoria di attivita sociali |
-| Designer Home | Casa d'Autore | Categoria di appeal abitativo |
-| Immersive Experience | Esperienza Immersiva | Categoria di appeal abitativo |
-| Venue | Locale | Categoria di appeal abitativo |
-| Florist | Fiorista | Categoria di appeal abitativo |
-| Bathhouse | Stabilimento Termale | Categoria di appeal abitativo |
-| Stage 2: Hatching a Plan | Fase 2: Un Piano da Schiudere | Titolo fase Minion Mayhem |
-| Stage 4: Little Big Beast | Fase 4: Piccolo Grande Bestione | Titolo fase Minion Mayhem |
-| Stage 6: Off the Deepcroft | Fase 6: Fuori dalla Cripta | Titolo fase Minion Mayhem |
-| Stage 8: Always Darkest | Fase 8: Il Buio Più Profondo | Titolo fase Minion Mayhem |
 | Stage 9: Mine Your Minions | Fase 9: Mascotte e Miniere | Titolo fase Minion Mayhem; allineato alla decisione del 17 novembre 2026 (`Minion` → `mascotte`) e confermato il 21 dicembre 2026. |
-| Stage 14: Like a Nut | Fase 14: Testa di Noce | Titolo fase Minion Mayhem |
 | Stage 15: Urth's Spout | Fase 15: Il Getto di Urth | Titolo fase Minion Mayhem; riferimenti: `corpus/flat/MinionStage.json#MinionStage#15:target`, `corpus/flat/ContentFinderCondition.json#ContentFinderCondition#566.43:target`. Scelta dell'utente del 16 novembre 2026. |
-| Stage 23: The Binding Coil | Fase 23: Le Spire Vincolanti | Titolo fase Minion Mayhem |
-| Stage 24: The Final Coil | Fase 24: Le Spire Finali | Titolo fase Minion Mayhem |
-| No Beast Left Behind | Nessuna Bestia Abbandonata | Nome della condizione XBMScoreBonus |
-| Beast Squad I | Squadra Bestiale I | Nome della condizione XBMScoreBonus |
-| Beast Squad II | Squadra Bestiale II | Nome della condizione XBMScoreBonus |
-| Beast Squad III | Squadra Bestiale III | Nome della condizione XBMScoreBonus |
-| Selfless | Altruista | Nome della condizione XBMScoreBonus |
-| Infinity and Beyond I | Verso l'Infinito e Oltre I | Nome della condizione XBMScoreBonus |
-| Infinity and Beyond II | Verso l'Infinito e Oltre II | Nome della condizione XBMScoreBonus |
-| Infinity and Beyond III | Verso l'Infinito e Oltre III | Nome della condizione XBMScoreBonus |
-| Unbeastable | Imbestiabile | Nome della condizione XBMScoreBonus |
-| Nameday Attire | Abito dell'Onomastico | Nome della condizione XBMScoreBonus |
-| Economic Ethos | Etica Economica | Nome della condizione XBMScoreBonus |
-| Habitual Hoarder | Accumulatore Incallito | Nome della condizione XBMScoreBonus |
-| Starve the Fever | Digiuno Forzato | Nome della condizione XBMScoreBonus |
-| Feed the Bold | Il Coraggio va Nutrito | Nome della condizione XBMScoreBonus |
-| Coin Clutcher | Avaro di Gettoni | Nome della condizione XBMScoreBonus |
-| Rolling in Riches | Ricchezza sfrenata | Nome della condizione XBMScoreBonus |
-| Beastkin Gambit | Strategia dei Bestiomorfi | Nome della condizione XBMScoreBonus |
-| Cloudkin Gambit | Strategia degli Aeromorfi | Nome della condizione XBMScoreBonus |
-| Wavekin Gambit | Strategia degli Idromorfi | Nome della condizione XBMScoreBonus |
-| Soulkin Gambit | Strategia degli Animamorfi | Nome della condizione XBMScoreBonus |
-| Ashkin Gambit | Strategia dei Necromorfi | Nome della condizione XBMScoreBonus |
-| Enjoying New Game+ | Giocare a Nuova Partita+ | Titolo di sistema Description |
-| Ocean Fishing | Pesca Oceanica | Titolo di sistema Description |
-| Triple Triad Tournaments: Short Modes | Tornei di Triple Triad: Formati Brevi | Titolo di sistema Description |
-| Resistance Rank | Grado della Resistenza | Titolo di sistema Description |
-| Small Talk | Chiacchiera | Titolo di sistema Description |
-| Phantom Freelancer | Tuttofare Spettrale | Nome del Phantom job/support job |
-| Phantom Knight | Cavaliere Spettrale | Nome del Phantom job/support job |
-| Phantom Berserker | Berserker Spettrale | Nome del Phantom job/support job |
-| Phantom Monk | Monaco Spettrale | Nome del Phantom job/support job |
-| Phantom Ranger | Ranger Spettrale | Nome del Phantom job/support job |
-| Phantom Samurai | Samurai Spettrale | Nome del Phantom job/support job |
-| Phantom Bard | Bardo Spettrale | Nome del Phantom job/support job |
-| Phantom Geomancer | Geomanziere Spettrale | Nome del Phantom job/support job |
-| Phantom Time Mage | Mago Temporale Spettrale | Nome del Phantom job/support job |
-| Phantom Cannoneer | Cannoniere Spettrale | Nome del Phantom job/support job |
-| Phantom Chemist | Alchimista Spettrale | Nome del Phantom job/support job |
-| Phantom Oracle | Oracolo Spettrale | Nome del Phantom job/support job |
-| Phantom Thief | Ladro Spettrale | Nome del Phantom job/support job |
-| Phantom Mystic Knight | Cavaliere Mistico Spettrale | Nome del Phantom job/support job |
-| Phantom Gladiator | Gladiatore Spettrale | Nome del Phantom job/support job |
-| Phantom Dancer | Danzatore Spettrale | Nome del Phantom job/support job |
-| Phantom Ninja | Ninja Spettrale | Nome del Phantom job/support job |
-| Phantom White Mage | Mago Bianco Spettrale | Nome del Phantom job/support job |
-| Phantom Black Mage | Mago Nero Spettrale | Nome del Phantom job/support job |
-| Phantom Dragoon | Dragone Spettrale | Nome del Phantom job/support job |
-| Phantom Summoner | Evocatore Spettrale | Nome del Phantom job/support job |
-| Phantom Blue Mage | Mago Blu Spettrale | Nome del Phantom job/support job |
-| Phantom Red Mage | Mago Rosso Spettrale | Nome del Phantom job/support job |
-| Phantom Necromancer | Negromante Spettrale | Nome del Phantom job/support job |
 | Phantom jobs, MKDSupportJob .4 | Nome italiano canonico già definito | Decisione esplicita dell'utente del 16 novembre 2026: localizzare anche i nove campi .4 rimasti in inglese e allinearli ai rispettivi .0. Riferimenti EN/hash: MKDSupportJob#0.4, #4.4, #8.4, #9.4, #10.4, #11.4, #13.4, #21.4, #23.4. |
-| Crest Design | Personalizzazione dell'Emblema | Permesso/azione della Free Company |
-| Promotion/Demotion | Promozione/Declassamento | Permesso/azione della Free Company |
-| Discarding Actions | Eliminazione delle Azioni | Permesso/azione della Free Company |
-| Purchase/Relinquish Land | Acquisto/Cessione del Terreno | Permesso/azione della Free Company |
-| No Furnishing Privileges | Nessun Permesso Sugli Arredi | Permesso/azione della Free Company |
-| Paint Fixtures/Furnishings | Tintura degli elementi fissi e degli arredi | Permesso/azione della Free Company |
-| Retainer Dispatchment | Assegnazione dei servitori | Permesso/azione della Free Company |
-| Outfitting | Allestimento | Permesso/azione della Free Company |
-| Voyage Deployment/Recall | Invio/Richiamo delle Spedizioni | Permesso/azione della Free Company |
 | Voyage Finalization | Invio/Richiamo delle Spedizioni | Permesso/azione della Free Company |
 | Hedgetree / The Hedgetree | Decisione utente già registrata nel glossario main: Albero di Confine | Toponimo e oggetto dell'Albero di Confine |
 | PlaceName overrides — 91 keyed differences | 185 regole senza nota/unverified allineate alla legacy per decisione utente; 13 campi classificati con note/fonti/decisioni; i restanti 78 verificati uno per uno come ambiti contestuali, varianti grammaticali o canoni locali già documentati. | PlaceName#gameKey.0/.2 |
-| The Northern Empty | Il Vuoto Settentrionale | Regione marittima |
-| The Pillars | Altocastello | Quartiere di Ishgard |
-| The Dravanian Forelands | L'Avanterra Dravaniana | Regione geografica |
-| The Dravanian Hinterlands | L'Entroterra Dravaniano | Regione geografica |
-| The Lavender Beds | Lavandeti | Quartiere residenziale |
-| The Split Hull | Lo Scafo Squarciato | Luogo costiero di Kholusia |
-| the Offer | L'Offerta | Ufficio di Vauthry |
-| Ceruleum Processing Plant | L'Impianto di Raffinazione del Ceruleo | Impianto di lavorazione del ceruleo |
 | adamantoise | Adamantoise per la prosa; forme legacy esatte per label e titoli; «Adamantoise» nelle due prose scelte dall'utente | Specie generica in prosa e adattamenti legacy diretti |
 | Morbol/Malboro in prosa generica | prosa generica: molboro/molbori; titoli e nomi completi secondo fonte | 22 occorrenze difformi in corpus main |
 | Ul'dahn | ul'dahno con apostrofo; varianti di Ul'dah valide | Demonimo di Ul'dah in prosa e nelle label nominali; forma base minuscola, maiuscole secondo la sorgente EN |
@@ -239,8 +109,6 @@ Scelte successive confermate: Highlander = Altomonte; Midlander = Mezzocolle; Wa
 | coeurl | iaguaro/iaguari in tutto il corpus (con `lo`/`uno`/`gli`); `Coeurlfist` -> `Pugnoiaguaro`; `Coeurlclaw(s)` -> `Zanne di Iaguaro`; `Coeurlregina` -> `Iaguaroregina`; `bandercoeurl` -> `banderiaguaro/i`; `Coeurl o' Nine Tails` -> `Iaguaro a Nove Code`; adattamenti Monaco e `Enter the Coeurl` -> `L'Arrivo dello Iaguaro`; esclusi `CreditListText#4642` e `Action#699`–`#700` | specie coeurl, composti, titoli, abilità e linee correlate in tutto il corpus (10 novembre 2026) |
 | Nagxian | nagxiano/nagxiana/nagxiani/nagxiane in prosa; «di Nagxia» per origine geografica; label complete per fonte | Demonimo/aggettivo di Nagxia in prosa; distinto da origine geografica e label complete |
 | Tonberry | Tomberry in prosa, invariabile | specie tonberry in prosa generica; titoli e label completi seguono il campo sorgente |
-| Cactuar | Kyactus | specie generica Cactuar in prosa e label |
-| Mother Miounne | Madre Miounne | Appellativo e nome visualizzato del personaggio Mother Miounne |
 | Infrastructure Index | Decisione utente del 16 novembre 2026: «Indice Infrastrutture» vale per DescriptionString#1280 e per tutte le occorrenze di Infrastructure Index in MassivePcContentTextData. | Titolo del repertorio Infrastructure Index nei messaggi di avanzamento del progetto |
 | Shielding Wall | Decisione utente: Muro Schermante | Shielding Wall |
 | Falsifying Wall | Decisione utente: Muro Falsificante | Falsifying Wall |
@@ -252,13 +120,8 @@ Scelte successive confermate: Highlander = Altomonte; Midlander = Mezzocolle; Wa
 | Timberlodge | Decisione utente: main «Rifugio del Bosco» | Timberlodge |
 | the Spinner (Nymeia) | Decisione del glossario dev: la Tessitrice | Epiteto della dea Nymeia, distinto da esca e usi comuni |
 | Clear the [location] | Decisione utente: Completa | Obiettivi di completamento delle aree |
-| Vanguard | L'Avanguardia | Nome del dungeon e della zona della Ferrovia di Xak Tural |
 | Goblet subdivision | Mantenere PlaceName#1164.2 «Calice - Distretto Secondario» | PlaceName#1164.2, denominazione breve della zona residenziale |
-| Greeting Pond | Stagno dei Lamenti | Decisione utente del 16 novembre 2026 | PlaceName#1386.0/.2 (hash verificati: D0D05B56078D18A8 / 6BF0F6BBA6CB465B). Forma scelta nonostante la discrepanza tra EN «Greeting Pond» e il senso dei lamenti in FR/DE/JA; vale solo per questo toponimo. |
-| The Martial Court | Corte Marziale | Decisione utente del 16 novembre 2026 | PlaceName#3375.0/.2 e InstanceContentTextData#23400/#23401 (hash verificati). Forma scelta per il toponimo e i relativi obiettivi; non generalizzare ai riferimenti comuni alla corte marziale. |
 | Ul'dah, Steps of Thal / Ul'dah - Steps of Thal | Pozzo di Thal ovunque; titolo e prosa uniformati | Stessa zona Steps of Thal in titolo PlaceName e prosa DescriptionString |
-| Fragrant Chamber | Camera Profumata | Nome di luogo a Ul'dah |
-| Singing Bows | Archi Canori | Fazione dei custodi della Grande Foresta in FATE Tojil |
 | Elderblade | L'Antica Lama | La spada leggendaria cercata da Rhal Ral e menzionata nei dialoghi FATE |
 | Children of the Everlasting Dark | Figli del Buio Eterno | Setta/fazione religiosa di Rak'tika, distinta dai Benedetti della Notte |
 | Sea of Clouds | Mare di Nuvole | Nome del mare in prosa, `ContentFinderConditionTransient#11` |
@@ -266,7 +129,6 @@ Scelte successive confermate: Highlander = Altomonte; Midlander = Mezzocolle; Wa
 | Doxy's Pull | Canale del Diavolo | Toponimo ricorrente; applicato alle occorrenze narrative con adattamento sintattico. Decisione dell'utente dell'11 novembre 2026. |
 | Pom <Spell/Motif/Muse> | Pom <Magia/Motivo/Musa> (`Pom Meteora`, `Pom Sancta`, `Pom Cura`, `Doppia Pom Meteora`, `Pom Motivo`, `Pom Musa`) | Magie dei Moguri e abilita Pittomante con prefisso `Pom`; ordine `Pom <termine>` applicato in tutto il corpus. Decisione dell'utente dell'11 novembre 2026. |
 | Choco <Action> | Choco <Azione> (`Choco Meteora`, `Doppie Choco Lame`, `Choco Massacro`, `Choco Cura`, ecc.) | Canone prefissato `Choco ...` per le abilita e magie Chocobo (`Action`, `Status`, corse chocobo, oggetti/testi correlati). Decisione dell'utente dell'11 novembre 2026. |
-| Eikonizer | Eonizzatore | `Action#6938`, `#7597`. Decisione dell'utente dell'11 novembre 2026. |
 | Mindjack | Controllo Mentale (`Controllo Mentale: Marcia Avanti`, `Dietrofront`, `Fronte a Sinistra`, `Fronte a Destra`) | `Action#8270`, `#8954`, `#17599`, `#48187`, `#9319`–`#9322` e riferimenti correlati. Decisione dell'utente dell'11 novembre 2026. |
 | Camp Dragonhead | Campo Testadrago | Decisione dell'utente dell'11 novembre 2026: tutto il corpus, incluse PlaceName#388.0/.2, Adventure#2162762.13 e le etichette dei dipinti Item#17110. Sostituisce Campo Capodrago; Dragonhead senza Camp resta distinto. |
 | Landlord Colony | Colonia dei Signori di Sotto | Decisione dell'utente dell'11 novembre 2026: luogo e riferimenti pertinenti, comprese PlaceName#2014.0/.2 e Adventure#2162819.13; sostituisce Colonia dei Signori della Terra. |
@@ -341,7 +203,6 @@ I nomi dei Loporrit seguono gli adattamenti confermati dall'utente (prevalenteme
 | friendly one (Noraxia) | chi porta amicizia | Appellativo invariabile in terza persona rivolto al giocatore; decisione dell'utente del 15 novembre 2026. Cinque occorrenze, tre target aggiornati; `DefaultTalk#591365.20/.21` erano già coerenti. Riferimenti: `DefaultTalk#590938.20`, `quest/007/GaiUsa711_00784#TEXT_GAIUSA711_00784_NORAXIA_000_011`, `quest/038/XxaUsa711_03863#TEXT_XXAUSA711_03863_NORAXIA_000_011`. |
 | shorewalker(s) | camminatore/i della costa; camminatrice/camminatrici della costa | Appellativo Sahagin per chi vive sulla terraferma; decisione dell'utente del 15 novembre 2026. Trentanove riferimenti EN/hash verificati, 37 target aggiornati. Riferimenti: `quest/013/BanSah005_01378#TEXT_BANSAH005_01378_SEQ_08`, `quest/041/AktKba331_04117`, `cut_scene/022/VoiceMan_02200#TEXT_VOICEMAN_02200_700160_WUUR`. |
 | Beastman / Beastmen | uomo bestia / Uomini bestia | Decisione dell'utente del 15 novembre 2026 per la stessa popolazione; distinguere Beastkin = Bestiomorfi (categoria tassonomica dei famigli). Quattrocentoquarantasei riferimenti EN/hash verificati, 231 target allineati; aggiornata anche la resa di `Beastman Alliance` negli overrides. Riferimenti: `DefaultTalk#591341.20/#591729.20`, `cut_scene/022/VoiceMan_02200#TEXT_VOICEMAN_02200_000980_ALISAIE`. |
-
 
 ## Esplorazione Cosmica
 
@@ -453,7 +314,6 @@ I nomi dei Loporrit seguono gli adattamenti confermati dall'utente (prevalenteme
 | Inglese | Forma canonica | Ambito e fonti |
 | --- | --- | --- |
 | Big Bang fortune(s) | Ruota Big Bang (pl. Ruote Big Bang) | Decisione esplicita dell'utente del 16 novembre 2026 per il nome dell'attività di lotteria; distinta dall'attacco «Big Bang» e dagli oggetti «Biglietto Big Bang». Applicare ai testi del sorteggio e alla descrizione UI. Riferimenti EN/hash: `corpus/custom/009/CtsWksLot_00918#TEXT_CTSWKSLOT_00918_ORBITINGWAY_000_020` (`5A558ED242975939`), `_010_000` (`0DF491D4B7740456`), `_050_010` (`419C89CF65C6C078`), `_050_011` (`779EE06BB75D3366`), `_070_010` (`0695A76AB27ADCEB`); `corpus/flat/Addon.json#Addon#16934` (`B368DC19EE04CB4B`); `corpus/flat/DescriptionString.json#DescriptionString#1313` (`AFB903855B2A4DB7`) e `#1377` (`CBC97B662D1C4B7F`). |
-
 
 ## Decisione terminologica: gli arcidemoni di Golbez
 
@@ -570,7 +430,6 @@ Verifica del 20 novembre 2026 delle scelte gia' confermate dall'utente; non este
 - 2026-11-23, indicazione esplicita dell'utente: adattare Pom Hemlock (L) dall'inglese come «Pom Cicuta (L)», mantenendo Pom e traducendo Hemlock con il toponimo già attestato «Cicuta». Riferimento EN/hash: Leve#1116.0 (BA4B7BF944CAF8F3).
 - 2026-11-23, decisione esplicita dell'utente: Nuvy's Leavings = «Vecchie Miniere di Nuvy» in tutti i riferimenti alla località; sostituisce «Avanzi di Nuvy», con articoli e preposizioni adattati. Riferimenti EN/hash: PlaceName#3138.0 (AB9F6647DAD29355), #3138.2 (38C9988F48E73BE6), quest/035/LucKzh101_03525#TEXT_LUCKZH101_03525_TODO_01 (C502CA7CE7772389).
 - 2026-11-23, decisione esplicita dell'utente: Foundation = «Fondo» quando indica il quartiere di Ishgard; non estendere a foundation generico o ad altri toponimi composti come Foundation Sector. Riferimenti EN/hash: PlaceName#2300.0 (E03E9D5BAA3C2398), #2300.2 (7BF4820C2A7ED46F), DefaultTalk#592661.20 (45955658A7992966).
-- 2026-11-25, scelta iniziale esplicita dell’utente per i riferimenti narrativi a Nidhogg: «great wyrm» = «grande drago». Superata il 2026-11-25 dalla convenzione generale delle classi draconiche riportata sotto. Riferimenti EN/hash: custom/000/JobDefDrg_00092#TEXT_JOBDEFDRG_00092_ALBERIC_000_6 (C815E2B4DF3EBD45), #TEXT_JOBDEFDRG_00092_ALBERIC_000_111 (1736367AD711E580).
 - 2026-11-25, scelta iniziale esplicita dell'utente per Hraesvelgr: «great wyrm» = «grande dragone». La forma è confermata dalla convenzione generale delle classi draconiche riportata sotto. Riferimento EN/hash: custom/002/RegDra2Asah_00288#TEXT_REGDRA2ASAH_00288_MOGPEP_000_022 (5A13F7E5B306BDE6).
 - 2026-11-25, decisione esplicita dell'utente: Quickthinx Allthoughts = «Quickthinx l'Onnisciente»; usare la forma completa italiana in tutte le occorrenze dello stesso personaggio, incluse le voci di nome. Riferimenti EN/hash: custom/002/RegDra2BigwestShortstop_00286#TEXT_REGDRA2BIGWESTSHORTSTOP_00286_BACKRIXREPORT_000_502 (2CCA0FE6F0A2F1F6), #TEXT_REGDRA2BIGWESTSHORTSTOP_00286_BACKRIXREPORT_000_603 (0873753C3B5625DB), BNpcName#3376.0 (142E1C95D23C29A4), ENpcResident#1012488.0 (3992693A9F32F238).
 - 2026-11-25, decisione esplicita dell'utente: Chieftain Moglin = «Capoclan Moglin» in tutte le occorrenze riferite al capo di Mogucasa. Riferimenti EN/hash: custom/002/RegDra2Moghome_00287#TEXT_REGDRA2MOGHOME_00287_MOGGIE_010 (758154D079A3772A), #TEXT_REGDRA2MOGHOME_00287_MOGGIE_011 (5A2D58B083D7157B), BNpcName#4943.0 (D1E6F1F560C5F1A2), custom/003/RegDra2Mogzin_00360#TEXT_REGDRA2MOGZIN_00360_MOGZIN_000_012 (3F24987EC0C5695A).
@@ -605,7 +464,6 @@ Verifica del 20 novembre 2026 delle scelte gia' confermate dall'utente; non este
 - 2026-11-25, decisione esplicita dell'utente durante la revisione CI: Chaosphere = «Sfera del Caos» nelle quattro Action, in accordo con i BNpc omonimi. Riferimenti EN/hash: Action#12629 (0AC283465C9B6624), #12630 (9A6EDE8FE145D105), #12662 (246E6C9115A83859), #12663 (04056978C7BB3F71); BNpcName#4382/#7692/#7693.
 - 2026-11-25, decisione esplicita dell'utente durante la revisione CI: l'abilità Morningstar, che indica la mazza ferrata, è «Mazza Ferrata», come BNpcName#8251 («mazza ferrata» / «mazze ferrate»). Riferimenti EN/hash: Action#9010 (D3B09675723DC823), #9545 (CD004C602139680D), #12339 (BD558D75FDB61855).
 - 2026-11-25, revisione CI: «Tempered Virtue» indica un bastone della temperanza, non una virtù; correggere l'azione e il BNpc dello stesso oggetto in «Bastone/i della Temperanza», come confermato da FR/DE/JA (Bâton/Stab/杖). Riferimenti EN/hash: Action#15928 (EE737206CB03D3CB), BNpcName#8779.0 (ABFDA8FF36025CD2)/.2 (729A7B01D4363B79).
-- 2026-11-25, decisione esplicita dell'utente durante la revisione CI: «Blizzard Sphere» = «Sfera di Gelo» per l'azione e il BNpc dello stesso tipo; mantenere maiuscole e plurale coerenti. *(Superata il 21 dicembre 2026 dalla uniformazione FFPR `Blizzard` → «Bufera»: `Sfera di Bufera` / `Sfere di Bufera`.)* Riferimenti EN/hash: Action#4341 (A0B4A0FDAB348EBE), Action#18365 (5DD98E51F8F25926), BNpcName#6940.0 (25670AA5914E591C)/.2 (C96570BDA8ABA894).
 - 2026-11-25, revisione CI: «J Storm» abbrevia Justice Storm, come confermano «Tempête justicière», «Gerechter Sturm» e il giapponese; correggere «J Tempesta» in «Tempesta della Giustizia». Riferimento EN/hash: Action#18550 (886D789155344567).
 - 2026-11-25, revisione CI: Depth Grip = «Presa degli Abissi» nell'azione, in accordo con BNpcName#9265 e con il nome corrispondente nelle altre lingue. Riferimenti EN/hash: Action#19332 (8A461EE9EF6E80EE), BNpcName#9265.0 (763AE07C0695D830).
 - 2026-11-25, revisione CI: mantenere Gunshield nel composto italiano «scudo-fucile»; le cinque Action che omettevano la componente “fucile” ora corrispondono a BNpcName#9359, conservando i modificatori. Riferimenti EN/hash: BNpcName#9359.0 (96C7F9B69B73C7B8); Action#19671 (9A2DF083A8320799), #19672 (1DDAAE2E5EEF5A28), #19673 (1C2A1E1B5A060F9C), #19787 (E4F97CD5782C2A9B), #19788 (86DE14B787F7093C).
@@ -626,7 +484,6 @@ Verifica del 20 novembre 2026 delle scelte gia' confermate dall'utente; non este
 - 2026-11-25, decisione esplicita dell'utente durante la revisione CI: Pyric Sphere = «Sfera Pirica» (pl. «sfere piriche») nelle Action e nel BNpcName#10395. Riferimenti EN/hash: Action#25744 (397314A3EC3CD1C6), #25745 (A473F21A233E7A6B); BNpcName#10395.0/.2.
 - 2026-11-25, decisione esplicita dell'utente durante la revisione CI: Darkblaze Twister = «Turbine della Fiamma Oscura» nell'Action, in accordo con BNpcName#10728.0/.2. Riferimento EN/hash: Action#26360 (EF4102294FF6FA43).
 - 2026-11-25, decisione esplicita dell'utente durante la revisione CI: mantenere «Colpo d'Etere» per le Action Aethershot; la forma resta distinta da «proiettile etereo» del BNpc. Riferimenti EN/hash: Action#23708 (F47C7AE072B52A6B), #23902 (3F42C9E89EB87F78), #28135 (807832E10B594367), #39042 (DD8FE35C28E59148); BNpcName#10291.
-- 2026-11-25, decisione esplicita dell'utente durante la revisione CI: Articulated Bits = «Punte Articolate» (pl.; «Punta Articolata» al singolare) nelle Action e nel BNpcName#9954. *(Superata il 22 dicembre 2026: **Droni Articolati** / **drone articolato**.)* Riferimenti EN/hash: Action#24489 (E0160E23E614B05E), #24513 (CE128BA636D1033F), #28441 (85D5F613091F2258); BNpcName#9954.0/.2.
 - 2026-11-25, decisione esplicita dell'utente durante la revisione CI: Fell Lightning = «Fulmine Corrotto». Riferimento EN/hash: Action#28559 (C5B7D5178B0A5BE5).
 - 2026-11-25, decisione esplicita dell'utente durante la revisione CI: Holy Light = «Luce Sacra» nelle Action e nel BNpc corrispondente. Riferimento EN/hash: Action#28627 (5FCD7DC606D559C0), BNpcName#9318.
 - 2026-11-25, revisione CI: Infern Ward = «Barriera Infernale»; «Reparto dell'Inferno» era una falsa lettura di ward. Riferimento EN/hash: Action#29846 (734A7600C684FCE3).
@@ -634,7 +491,6 @@ Verifica del 20 novembre 2026 delle scelte gia' confermate dall'utente; non este
 - 2026-11-25, revisione CI: Gelid Gale = «Burrasca Gelida»; correggere l'accordo di «Gelido Burrasca» in tutte le Action omonime. Riferimenti EN/hash: Action#30665 (2F9EF773C1785A30), Action#31065 (F899241A18839F01), Action#31089 (511498551DDAB6BA).
 
 - 2026-11-25, revisione CI: conservare il nome proprio Glaukopis nelle Action; le tre occorrenze «Glaucopi» vengono corrette in «Glaukopis», come in BNpcName#7729 e nel testo narrativo. Riferimenti EN/hash: Action#33493 (BA93D049A9E1BE61), Action#33532 (05F360B8008A6AAC), Action#33533 (78E23104DDCAF104); BNpcName#7729.
-- 2026-11-25, revisione CI: Demi Parhelion = «Demi-Parhelio», seguendo la resa canonica di Parhelion = «Parhelio» nelle Action e BNpcName#10451. *(Superata il 22 dicembre 2026: ortografia italiana **Demi-Parelio** / **Parelio** / **Sottoparelio** / **pareli**.)* Riferimenti EN/hash: Action#33575 (4C28597A613407C4), Action#33576 (378F03929261C656), Action#33580 (1625849F8C2C7665), Action#33581 (85DA6AFDE5BF7ECC), Action#33620 (A579803336888212); BNpcName#10451.
 
 - 2026-11-25, revisione CI: Electrolance, singolare, = «Elettrolancia»; correggere il plurale «Elettrolance» in Action#36429, coerentemente con EN e le Action adiacenti. Riferimento EN/hash: Action#36429 (FCEEF789084C8717); confronto Action#36430/#36431.
 
@@ -651,15 +507,12 @@ Verifica del 20 novembre 2026 delle scelte gia' confermate dall'utente; non este
 - 2026-11-25, decisioni esplicite dell'utente durante la revisione CI: Whirling Gaol = «Prigione Turbinante» (pl. «prigioni turbinanti») anche nel BNpcName#4381; Electromine = «Elettromina» (pl. «elettromine») anche nel BNpcName#13060; Sublime Estoc = «Stocco Sublime» nell'Action e nell'apostrofe narrativa al medesimo stocco; Energy Orb = «Globo d'Energia» (pl. «globi d'energia») nell'Action e nel BNpcName#14232. Riferimenti EN/hash: Action#3695 (8D1C69FDFB26E0E1), #3697 (1CF73BA7A341BBAD), #21654 (75B07610F41AFA33), #43626 (4D11CB345469A23F), #43765 (63D27F477EF4A865), #43766 (AD199754D3BC4FA5), #43771 (879E0E14FA869D71), #44204 (1576DA76336E1F90), #44296 (59D856A6736BF0D8); BNpcName#4381, #13060, #14045, #14232.
 - 2026-11-25, estensione della decisione «Sublime Estoc» = «Stocco Sublime» al testo ambientale che apostrofa la stessa arma: InstanceContentTextData#42525 (9E4F3FDF3188A81D).
 - 2026-11-25, applicazione estesa della scelta utente Ouroboros = «Uroboro» al composto «Ashen Ouroboros» = «Uroboro Cinereo» nell'Action#30190 (44557590287BED88); ActionTransient#34631 aveva già la forma «Uroboro».
-`n
-- 2026-11-25, decisione esplicita dell'utente durante la revisione CI: Sick Swell = «Onda Malsana» (pl. «Onde Malsane») nelle Action e nel BNpcName#14372. *(Superata il 22 dicembre 2026: **Onda Pazzesca** / **onde pazzesche**.)* Riferimenti EN/hash: Action#46480 (03B162070B77866D), #46481 (E86AA0BDC8CAC9F1), #46539 (88009FC3E47DEFBB), #46540 (854376E1E78050C0), BNpcName#14372.0/.2.
 
 - 2026-11-25, decisioni esplicite dell'utente durante la revisione CI: Necrohaze = «Necrofoschia» nelle Action e in BNpcName#14788. Riferimenti EN/hash: Action#48263 (801858149928194D), #48268 (BD7B75590431BAB0), #48269 (D0036AE502EFD1BA), #50484 (67619BC6BD848D45); BNpcName#14788.0/.2.
 - 2026-11-25, decisione esplicita dell'utente durante la revisione CI: Combusting Blades = «Lame Incandescenti» nelle Action e nei BNpcName#14593/#14694. Riferimenti EN/hash: Action#48591 (E7A25C5ADE3C196F), #48592 (86B077604A31FFB3), #48593 (EE8A6991FB25956C), #48594 (88970CB69C8D313F), #48595 (7F5B7279E8D41CDD), #48596 (231293D9676562E5), #48598 (27D336F3660ABD1B), #48601 (24E8E65847C6CB70), #49437 (B468BB5AB9CBACD7), #49438 (FAE6EEC9C2B4A878), #49439 (1FD07449B3F3A6AF), #49440 (C4808905D5CACC71), #49441 (F43D18937730F930), #49442 (A829EAF283728C42), #49444 (955325AB51E23381), #49447 (2CE0C154488D6DD4); BNpcName#14593/#14694.
 
 - 2026-11-25, revisione CI: Harping Aether va reso «Arpione d'Etere»; il nome indica un arpione d'etere, non l'atto di arpeggiare. Riferimenti EN/hash: Action#49837 (10B48A1A2F4A4303), #50421 (9501D38BBF60AB66).
 
-- 2026-11-25, revisione CI: nel testo dell'abilità ActionTransient#3575 il riferimento all'incantesimo Blizzard IV è «Gelo IV», come nelle Action dello stesso incantesimo; correggere tutti i rami da «Bufera IV». *(Superata il 21 dicembre 2026 dalla uniformazione FFPR `Blizzard` → «Bufera»: tutti i rami usano «Bufera IV».)* Hash EN: ActionTransient#3575 (E75E37F927D3621D); riferimento: Action#3576 (B2891770EBD42FAB).
 - 2026-11-25, decisione esplicita dell'utente durante la revisione CI: Holy Flame = «Fiamma Sacra» nelle Action#1783/#50150, in accordo con BNpcName#4400 e Action#4156. Hash EN: Action#1783 (DB9E0DF96939763D), #50150 (E875EF0C13BEC9DE), BNpcName#4400.0 (CD8DB5C3C5115CC7).
 - 2026-11-25, revisione CI: Rook Autoturret = «Torretta Automatica Rook» anche nelle descrizioni ActionTransient#7415/#7416 e LogMessage#5330, in accordo con Action#2864, Pet#8 e BNpcName#3666. Hash EN: ActionTransient#7415 (D7B43857205C9256), #7416 (5B6F090802FF8F68), LogMessage#5330 (4B8F431FEA6B02A7).
 
@@ -667,8 +520,6 @@ Verifica del 20 novembre 2026 delle scelte gia' confermate dall'utente; non este
 
 - 2026-11-25, decisione esplicita dell'utente durante la revisione CI: Black/White Wall = «muro nero/bianco» (pl. «muri neri/bianchi») nelle ActionTransient e nei BNpcName, come da scelta lessicale. Riferimenti EN/hash: ActionTransient#24619 (4AC439F162B7364E), #24620 (A23C32970BA50A98); BNpcName#9987.0/.2 (56CBB48EDDC0C958, 7C394325672F0C4E), #9986.0/.2 (C974E8D55A35AD04, B369BF904D24044A).
 - 2026-11-25, revisione CI: Barreltender è il mount canonico «portabarili»; uniformare le menzioni nella ActionTransient e nei nomi/descrizioni degli oggetti associati, incluso il prisma magico che ne riproduce l'aspetto. Riferimenti EN/hash: Mount#356.0/.2 (93FEBCC333F6335F, 93506C20AC4EB8AD), ActionTransient#42057 (FDAF7C68C7C7E9F9), Item#44502.0/.2/.8/.9 (A7CFAFDF9AC352BD, 999D02017A12FB89, EF752E730526C643, 134E21EBEA0770A5), Item#44959.0/.2/.9 (6DCFC19F2CF14AC7, 866EC3AD0C23A6BA, 80141B51BB15459A).
-
-- 2026-11-25, revisione CI: le ActionTransient#49072/#49074 devono riferirsi a «Gelo Occulto III», come nell'Action#49073; corretto il nome «Bufera Occulta III» in entrambe le descrizioni. *(Superata il 21 dicembre 2026 dalla uniformazione FFPR `Blizzard` → «Bufera»: `Bufera Occulta III`.)* Hash EN: ActionTransient#49072 (3294811AA0A2BC7E), #49074 (902320BCAF51E5D3), Action#49073 (8DD6B0CBDCE5F9EC).
 
 - 2026-12-21, revisione editoriale Action/Trait e riconciliazione globale con FF Pixel Remaster (approvata dall'utente):
   - `Flare` → **Fusione** (inclusi `Verfusione`, `Megafusione`, `Gigafusione`, `Terafusione`, `Exafusione`, `Fusione Mortale`, `Fusione Dolorosa`, `Fusione Solare`, `Fusione Astrale`, `Fusione Umbrale`, `Fusione Stellare`); `Flare Star` → **Folgore Astrale** (FFVI PR, incl. `Folgore Astrale Perduta`/`del Vuoto`/`della Settima Alba`); `Meltdown` → **Liquefazione** (FFVI PR). Comando italiano `/megafusione` (con `/megaflare` conservato come alias in `TextCommand#463.7`).
@@ -816,12 +667,6 @@ Decisione esplicita dell'utente del 2 dicembre 2026:
 - Ambito: solo i riferimenti al sistema alexandriano di archiviazione delle memorie/anime (`ContentFinderConditionTransient#1061`, `TripleTriadCard#448.8`, `GimmickTalk#38`, `DefaultTalk#600728.21`, `VoiceMan_07003`, `VoiceMan_07100`, `VoiceMan_07200`, `KinGmd119_04930`, `KinGmd120_04931`, `KinGme112_04943`, `KinGzf105_05159`, `KinGzf202_05161`, `KinGzg010_05173`, `KinGmh103_05301`, `KinGmh104_05302`). Escluse le nuvole atmosferiche/fisiche (es. *sopra le nuvole* in `KinGmb105_04884`) e *Nube Oscura*.
 - Maiuscole **Ammiraglio / ammiraglio**: allineare alle maiuscole della sorgente EN (`Admiral` -> **Ammiraglio**, `admiral` -> **ammiraglio**, fermo restando il titolo maschile anche per Merlwyb Bloefhiswyn).
 
-## Borgocancello e il capitano Lyna
-
-Decisioni esplicite dell'utente del 3 dicembre 2026 (revisione `quest` Shadowbringers `[047]` e riconciliazione globale):
-- **Gatetown -> Borgocancello**: estendere **Borgocancello** (senza articolo, preposizioni naturali **a/di Borgocancello**) all'intero corpus al posto di *Borgo della Porta* (`PlaceName#3085`, `Adventure#2162909.13`, `Item#28680`, `custom/005`–`006`, `cut_scene/050`–`051`, `quest/036/LucKme101`–`104` e `LucKmg106`–`109`).
-- **Captain Lyna -> il capitano Lyna**: usare il titolo militare maschile invariabile **il capitano** (come `Ammiraglio`) per Lyna e i riferimenti alla sua carica nella guardia del Crystarium (`quest/034`, `036`, `037`, `044`, `047`, `custom/005`, `cut_scene/050`, `flat/DefaultTalk` x11, `flat/Leve#1443.1`, `flat/CompanionTransient#416.1`), mantenendo femminili *a senso* gli accordi personali/predicativi riferiti a lei. Restano femminili le altre capitane (Rhoswen, H'rhanbolo, Alpa, Makoto, Radlia, Yedlihmad, Eulmore `DefaultTalk#595418.20`, Guardia Radiosa) e le forme variabili del giocatore (`<if(gnum4,capitana,capitano)>`).
-
 ## Brethren of Br'aax → Confraternita di Br'aax
 
 L'utente ha confermato **Confraternita di Br'aax** per la compagnia di cacciatori di Iq Br'aax (`Balloon#7971`, `DefaultTalk#600794.20`, `quest/051/KinGzd201_05110`). La forma breve **confraternita** indica la compagnia nel contesto delle prove di caccia. **Confratelli di Br'aax** indica i membri (`EventItemHelp#2003755`).
@@ -858,11 +703,9 @@ L'utente ha confermato **Cristallo Memoria** (plurale **Cristalli Memoria**) per
 
 L'utente ha confermato **Luna Gialla** per Yellow Moon, la donna che Neve Amara aspetta alla Gilda dei Tessitori di Ul'dah. La scelta vale per il nome, le battute, i diari di missione e i riferimenti ai suoi ammiratori. Conservare l'allungamento delle vocali quando il personaggio viene chiamato a gran voce. Riferimenti: `ENpcResident#1001691.0/.2`, `DefaultTalk#590333.21`, `Balloon#2125/#2128` e `quest/003/SubWil019_00392`.
 
-
 ## Trionfo (nave)
 
 Il 4 dicembre 2026 l'utente ha confermato **Trionfo** per l'ammiraglia della Flotta Cremisi. In prosa usare il femminile («la Trionfo», «della Trionfo») e il corsivo nei casi in cui lo usa la sorgente. Fonti EN/hash: `Adventure#2162688.15` (EC48529FB6E25DF5), `ContentFinderConditionTransient#72` (A387B0418C79B5F2), `DefaultTalk#593728.20` (3BF9DC3210A9FDBD). La scelta riguarda la nave; il brano omonimo è registrato come «Triumph» (es. `Item#22485.8`).
-
 
 ## Stella Guida
 
@@ -947,9 +790,13 @@ Forme confermate dall'utente, con riferimenti per identificare gli stessi refere
 
 - Decisione dell'utente del 6 dicembre 2026: `Bleeder of the Pack` = **Il Flagello del Branco** in `Quest#65854`, `CompleteJournal#4367` e `quest/003/ClsExc250_00318#TEXT_CLSEXC250_00318_INSTANCE_BATTLE_YESNO_TITLE`, sostituendo «Il Più Ferito del Branco».
 
-- Decisione dell'utente del 6 dicembre 2026: `Weggfarr Wideaxe` / `Wideaxe` = **Weggfarr Ascia Larga** / **Ascia Larga** (`BNpcName#907`, `ClsPgl100_00555`, `ClsPgl101_00698`, `ClsPgl200_00562`, `ClsPgl300_00567`).
+- Decisione dell'utente del 22 dicembre 2026 (aggiorna la scelta del 6 dic): `Weggfarr Wideaxe` / `Wideaxe` = **Weggfarr Ascialarga** / **Ascialarga** (`BNpcName#907`, `ClsPgl100_00555`, `ClsPgl101_00698`, `ClsPgl200_00562`, `ClsPgl300_00567`).
 
-- Decisione dell'utente del 6 dicembre 2026: per l'oggetto reliquia ARR `howling gale` usare **burrasca ululante** (`EventItem#2001033..#2001041`, `#2001456` e tutte le missioni *Una Reliquia Rinata*, incluse le minuscole in prosa di `JobNin001_01579` come «brace incandescente» e «minerale iperfuso»).
+- Decisione dell'utente del 22 dicembre 2026 (aggiorna la scelta del 6 dic): per l'oggetto reliquia ARR `howling gale` usare **vento ululante** / **Vento Ululante** (pl. **venti ululanti**) in `EventItem#2001033..#2001041`, `#2001456` e tutte le 10 missioni *Una Reliquia Rinata* (inclusa `JobNin001_01579`).
+
+- Decisione dell'utente del 22 dicembre 2026: `the Godsbow` = **Arco degli Dei** ovunque, inclusi `Title#6.0/.1` (`L'Arco degli Dei`), `BNpcName#1395.0/.2`, `EventItemHelp#2001021` (senza accento su `Dei`) e le missioni del Bardo.
+
+- Decisione dell'utente del 22 dicembre 2026: `Spoken Blood` / `bottle of spoken blood` = **Sangue di Senziente** / **bottiglia di sangue di senziente** (coerente con FR *Sang de conscient*, DE *Beseeltes Blut* e JA *六識の血*) in `Item#5494.0/.2/.8/.9`, `EventItem#2000215/#2000243/#2000957`, `EventItemHelp#2000215/#2000243` e `ClsLnc005_00438`.
 - Decisione dell'utente del 7 dicembre 2026: `leafkin` = **fillomorfo** / **fillomorfi** nei glossari (`creature-families.json`, `overrides.json`, `Glossary.md`) e in tutto il corpus (`BNpcName#11477`, `#12966`, `#13231`, `#13265`, `#13501`, `#13959`, `Companion#545`, `CompanionTransient#545`, `Mount#409`, `MountTransient#409`, `Item#47962`, `#48001`, `#50844–50846`, `#52257`, `TripleTriadCard#441`, `CharaCardDecoration#610`, `GroupPoseStamp#815`, `ActionTransient#42039`, `Addon#3612`, `DefaultTalk#601120.20`, `#601123.21`, `DescriptionString#1577/#1582/#1584`, `MassivePcContentTextData#2006/#2007`, `PhantomWeaponExTodoDetailTxt#13.0`, `Status#4628.1`, `quest/051/KinGzd104_05103` e `quest/054/FesEsx101_05425`). Accordo maschile; `blue leafkin` → **fillomorfo/i blu**, `old-growth blue leafkin` → **fillomorfo/i blu secolare/i**, `Ja Tiika leafkin` → **fillomorfo/i di Ja Tiika**, `interstellar leafkin` → **fillomorfo/i interstellare/i**.
 - Decisione dell'utente del 7 dicembre 2026: invertita e canonizzata la distinzione delle mosse: `Bad Breath` = **Alito Fetido** (mossa iconica del molboro; sostituisce «Alito Cattivo» in `Action.json` [28 voci], `ActionTransient#45012`, `AozActionTransient#6.3`, `CompanionTransient#12.3`, `Fate#1833.0`, `KTGTypeWordTextData#492` e nei riferimenti a molboro/stroper `CompanionTransient#12.1`, `EventItemHelp#2000862`, `Leve#904.1`); `Foul Breath` = **Alito Mefitico** (sostituisce «Alito Fetido» in `Action#317/#6954/#18146/#24435/#39263/#45002` e `ActionTransient#45002`, senza collisioni con altre azioni `Alito/Respiro/Soffio`); `Rancid Breath` in `KTGTypeWordTextData#1451` diventa **Alito Rancido** per evitare collisione con `Bad Breath`. Restano invariati gli usi comuni di alitosi umana/chocobo (`Item#9899.8`, `Item#33212.8`, `GaiUse111_01185`) e i descrittori comuni di stroper e draghi.
 - Decisione dell'utente del 7 dicembre 2026: uniformare `Alexandrian` a **Alexandriano / Alexandriana / Alexandriani / Alexandriane** (al posto della precedente alternanza con *Alexandrino/a/i/e*) in tutto il corpus (35 file tra `custom/`, `cut_scene/`, `flat/` e `quest/` per 477 voci) e nei glossari (`Glossary.md`, `overrides.json`, `demonyms.json`), adeguando le maiuscole alla sorgente e lasciando invariato il toponimo **Alexandria**.
@@ -1078,22 +925,6 @@ Decisione dell'utente del 21 dicembre 2026 a seguito della revisione integrale d
 - **The Source (`PlaceName#3039.0/.2`, lago di Lakeland)**: **Lago dell'Origine** (aggiornato `glossary/placename-aliases.json`), distinto dal pianeta **La Sorgente** (`PlaceName#3700`).
 - **Altri aggiornamenti in `PlaceName.json`**: **Onio il Bagnante** (`#2765.0/.2`), **Luogo Esterno** (`#3598.0/.2`, `#3599.2`, `#3600.2`), **La Piattaforma Idraulica Perduta** (`#4026.0/.2`), **Suddivisione delle Terme di Shirakumo** / **Terme di Shirakumo, Distretto Secondario** (`#1915.0/.2`) e uniformazione dei 72 suffissi `.2` delle suddivisioni abitative a `, Distretto Secondario`.
 
-## Revisione leggibilità parlata Goblin (21 dicembre 2026)
-
-Decisione esplicita dell'utente per rendere la parlata dei **Goblin** chiara e fruibile in gioco, prevalente sulla sezione Goblin del 15 dicembre 2026 (**non** si estende ai **Moblin**, né al luogo `The Braincase` = «La Scatola Cranica», né al nome `Tègoblin`, né all'appellativo `Quickthinx l'Onnisciente`):
-
-- **Si conservano** (senza limite numerico per frase): `Pshhh...`/`Shkohhh...`/`Pshhhkoh...`, la terza persona dei parlanti goblin e il nucleo iconico trasparente: `nogobbo/a/i/e` (`uplander`), `nogobbamico/a/i/e` (`uplanderfriend`), `gobbo/a/i/e` (`gobbie`), `gobbogente` (`gobbieflock`), `gobbamico/a/i` (`gobbiefriend`), `bravigobbi` (`goodgobbies`), `capogobbo/i` (`headgob`), `maxicapo/i` (`bigboss`), `Manoblu` (`bluehand`), `gentelibera`, `genteamica`, `bruttagente`, `orecchielunghe`, `spilungone/a/i`, `minigente` (nel parlato goblin), `codapelosa/codepelose`, `lucertoloni/e`, `sbrilladindi` (`jinglyshine`), `sbrillucchi/o` (`shinystuff`), `affarucci/o` (`busydeal`/`busydeals`), `gobbosacco/i` (`gobbiebag`), `gobbozaino/i` (`gobbiepack`), `Roccagoblin` (`gobbiekeep`), `gobbocasa/e`, `gobbotenda/e` (`tent-ring`), `gobbosalone` (`gobbiehall`), `caciogobbo` (`gobbiecheese`), `gobbosucco/i` (`gobbiejuice`), `gobbomaschera/e` (`gobbiemask`), `sassiluce/sassoluce` (`glowstones`), `gobbobum` (`gobbieboom`), `frizzabotti/o` (`whizzlepops`), `cannabum` (`boomstick`), macchine `gobbocarro/i`, `gobbocassa/e`, `gobbocamminatore/i`, `gobbovedova/e`, `gobbopressa/e`, `girarotella/e` (`whirlycog`), `gnamgnam` (`bellyfill`), `brontolapancia`, `piedilesti`, `maxicuore`, `occhivispi`, `occhimaxi`, `occhivogliosi`, `gobbotrucchi/o`, `gobbotesta`, `gobbosangue`, `gobbocintura`, `gobboschiena`, `gobbocervello`, `fuggi-fuggi`, `clac-clac`, `pungipungi`.
-- **Rese semplificate / naturali**: `braincase` -> **zucca** (`zucche`, sostituisce `pensazucca`); `brainfruit` / `mindfruit` (nel parlato goblin) -> **genio** / **cervellone** / **mente** secondo il contesto (sostituisce `fruttozucca` / `fruttimente`); `thinkmeat` -> **cervello**; `tongueflaps` / `lipflaps` / `mouthflaps` -> **chiacchiere** / **parole** (sostituisce `ciarlalingua`, `ciarlalabbra`, `ciarlabocca`); `trade tongueflaps` -> **scambiare due parole** / **chiacchierare** / **parlare** (sostituisce `scambiaparole`); `knowings` -> **saperi** / **conoscenze** / **segreti** (sostituisce `sapitutto`); `fighty-tool(s)` -> **arma** / **armi** (sostituisce `ferrobotte` / `ferribotte` / `strumentilotta`); `airyself` -> **etere** (sostituisce `ariaetere`); `crafty-make` (solo Goblin) -> **costruire** / **creare** / **fabbricare** (sostituisce `furbofare` nel parlato goblin; per i Moblin resta invariata la scelta precedente); `shifty-making` -> **trasmutare** / **trasmutazione** (e «trasforma-roba» solo nel contrasto metalinguistico di Kokosamu); `hand-lending` / `lenthand` / `handy-help` -> **una mano** / **aiuto** (sostituisce `prestamano` / `aiutamano` / `manoaiuta`); `eyecatch` / `earcatch` -> **occhiata** / **vedere** / **sentire** (sostituisce `pigliaocchio` / `pigliaorecchio`); `word-papers` / `wordleaves` -> **pagine** / **foglietti** / **appunti** (sostituisce `leggifogli` / `fogliparole`); `shiveryshakes` / `shivershakes` -> **terremoto** / **scosse** / **tremarella** / **brividi** secondo il contesto (sostituisce `tremolibrividi`); `wordbond` -> **promessa** / **parola data**; `chance-game` -> **azzardo** / **scommessa**; `stayplace` -> **alloggio** / **rifugio**; `hail-call` -> **chiamata** / **cenno**; `underlearner` -> **apprendista**; `brainblocks` -> **blocchi mentali**; `secret joiny-skill` -> **tecnica segreta d'innesto**; `nowtimes` / `past-time` / `farsoon` / `not farsoon` / `latertimes` / `earlytimes` / `nevertimes` e gli altri verbi/composti opachi o `unverified` (`backtoss`, `backwalk`, `backfall`, `backrun`, `backtake`, `backsnatch`, `backgive`, `backstab`, `overtumble`, `undercrumble`, `frontcharge`, `smashstrike`, ecc.) si rendono in italiano naturale e grammaticalmente corretto.
-- **Grammatica**: eliminare infiniti spezzati (`stare`, `avere`, `essere`), ripristinare gli articoli essenziali e usare `<if(gnum4,...)>` ogni volta che `nogobbo/nogobba` si riferisce al personaggio giocante.
-
-## Revisione leggibilità parlata Moblin (21 dicembre 2026)
-
-Decisione esplicita dell'utente di applicare ai **Moblin** la stessa revisione di leggibilità già adottata per i Goblin (Opzione A, `zucca` per `braincase`, nessun limite numerico ai termini iconici trasparenti, grammatica italiana corretta):
-
-- **Si conservano** (senza limite numerico per frase): `Pfff... Pfffkohhh...`/`Pfff... Kohhh...`, la terza persona dei parlanti moblin e i termini culturali trasparenti: `Borgoargilla` (`Earthenshire`), `giurativasi` (`potsworn`), `pattovasi` (`potpact`), `cocci` (`pots`), `scintille` (`inspirations`), `scuotiterra` (`earth-shakers`), `faccepiatte` (`flat-faces`), `maniaiuto` (`helphand/helphands`), `maniarte` (`crafthand/crafthands`), `bassaterra`/`bassoterrestre` (`lowlander`), `mobbie` (`Mobbie`), `sbrilladindi` (`jinglyshine`), `terradono/i` (`earthgift`), `tenuta` (`gainery`), `granscale` (`bigstairs`/`bigsteps`), `mobmaschera` (`mobbiemask`), `amicavasi/amicovasi` (`potfriend`), `marcitè` (`rot-tea`).
-- **Rese semplificate / naturali**: si sciolgono in italiano naturale tutti i verbi composti e i sostantivi astratti opachi (`crafty-make`/`furbofare`, `furbofuga`, `ciarlalingua`, `pensazucca → zucca`, `prestamano`/`aiutamano`, `sudorfatica`, `graziecuore`, `cuorgrata`, `speracuore`, `scappalabbra`, `arraffarubare`, `ditopuntare`, `bevubriacano`, `curabevanda`, `sentifelice`, `gioiosorrisi`/`sentisorrisi`/`dentisorriso`, `calunniasvolazzi`, `brontolparole`, `scusaparole`, `domandedirette`, `pensieroipotesi → intuito`, `oziomassa`, `pescabacchetta → canna da pesca`, `pescamobbie → pescatore mobbie`, `artelavoro`, `artemateriali`, `artecompito`, `cercamateriali`, `scavomateriali`, `scavosito`, `miscelasuccosa → succo / miscela di succhi`, `brillapietre → pietre lucenti`, `fruttimente → ispirazione / idee`, `donaddio → regalo d'addio`, `buonvivere → bella vita / vita agiata`, `guardagiri → visite guidate / giro turistico`, `proveardimento → prove di valore`, `moltigrazie → molte grazie / grazie mille`, ecc.) e si corregge ogni intrusione di `nogobbo/nogobba` nei dialoghi Moblin.
-- **Grammatica**: eliminare infiniti spezzati e ripristinare gli articoli essenziali.
-
 ## Riconciliazioni da revisione ContentFinderCondition e ContentFinderConditionTransient (21 dicembre 2026)
 
 Decisioni esplicite dell'utente a seguito della revisione integrale di `corpus/flat/ContentFinderCondition.json` e `corpus/flat/ContentFinderConditionTransient.json`:
@@ -1124,7 +955,6 @@ Decisioni esplicite dell'utente a seguito della revisione dei mandati:
 - **Negozi senza canone in `LeveClient.json`**: **Steelskins** -> **Pelli d'Acciaio** (`#217`, Doddard); **Hack and Slash** -> **Taglia e Squarcia** (`#219`, Shai-Tistt, allineato a `KTGTypeWordTextData#1321`); **Wild Crafts** -> **Artigianato Selvaggio** (`#277`, Mittahwo); **Hammerin' Bros.** -> **Fratelli Martellatori** (`#275`, coerente con `Leve#1704.1`).
 - **Committenti privi di scheda NPC (`LeveClient.json`)**: genere allineato al francese (femminile) per Kanamari (`#175`), Shimoyo (`#178`, *Addetta*), Sangoya (`#183`, *Cuoca*), Isuka (`#184`, corretto anche il refuso EN *Iskua* -> **Isuka**), Tazuna (`#191–#192`, *Venditrice*, *Mercante Autorizzata*).
 - **Geniere / Dirigibili**: confermati **Geniere della Resistenza** (`LeveClient#160`, Imblen, termine militare italiano per EN *sapper*/JA `工兵`) e **Meccanico di Dirigibili** (`LeveClient#276`, Huvool Ja, coerente con `Leve#1702.1/#1730.1/#1742.1`).
-- **Specie Leafbleed**: confermata la distinzione di `glossary/overrides.json` tra la malattia (**morbo delle foglie**) e la specie **Leafbleed** (`BNpcName#177/#178/#180/#495/#496/#497/#505/#1145`); ripristinato `limacce Leafbleed` in `Leve#537.1` e `#539.1`. *(Superata il 22 dicembre 2026 dalla decisione `leafbleed` → «fogliasangue» per malattia e creature.)*
 - **Maiuscole titoli `Leve#*.0`**: uniformati al Title Case coerente con la sorgente EN (escluse le 13 voci con sorgente esclusivamente giapponese), mantenendo minuscoli articoli, preposizioni semplici/articolate, congiunzioni (`e`, `ed`, `o`, `od`, `ma`, `che`) interni al titolo.
 
 ## Verme di Lambton (`Wellwick worm`, 21 dicembre 2026)
