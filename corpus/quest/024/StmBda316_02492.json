@@ -21,7 +21,7 @@
     { "gameKey": "quest/024/StmBda316_02492#TEXT_STMBDA316_02492_ISSE_000_054", "hash": "9A28E8FC6A061996", "target": "(-Isse-)Gosetsu, al servizio di Lord Kaien, uno dei capi della ribellione! Il famigerato fuggitivo che l'Impero vuole vivo o morto!" },
     { "gameKey": "quest/024/StmBda316_02492#TEXT_STMBDA316_02492_GOSETSU_000_055", "hash": "ECBF54D18375C646", "target": "Ah ah ah ah ah! È questo il motivo di tanta agitazione?" },
     { "gameKey": "quest/024/StmBda316_02492#TEXT_STMBDA316_02492_GOSETSU_000_056", "hash": "5C68CB3987AE7E19", "target": "Non sono certo il primo a essersi attirato l'ira dell'Impero, né sarò l'ultimo." },
-    { "gameKey": "quest/024/StmBda316_02492#TEXT_STMBDA316_02492_GOSETSU_000_057", "hash": "204E345AD39704AE", "target": "Namai non era forse la patria di guerrieri coraggiosi e leali, che combatterono sotto il nostro stendardo per il re e per la patria?" },
+    { "gameKey": "quest/024/StmBda316_02492#TEXT_STMBDA316_02492_GOSETSU_000_057", "hash": "204E345AD39704AE", "target": "Namai non ha forse dato i natali a guerrieri coraggiosi e leali, che combatterono sotto i nostri stendardi per il re e per la patria?" },
     { "gameKey": "quest/024/StmBda316_02492#TEXT_STMBDA316_02492_ISSE_000_058", "hash": "DAB7854B21A405F3", "target": "(-Isse-)Hanno combattuto e sono morti, fino all'ultimo. E poi gli imperiali sono venuti a cercarne altri, per colpa loro." },
     { "gameKey": "quest/024/StmBda316_02492#TEXT_STMBDA316_02492_ISSE_000_059", "hash": "6A6863F5E9C241E9", "target": "(-Isse-)È mancato <italic(1)>tanto così<italic(0)> che ci ammazzassero tutti e radessero al suolo il villaggio. Abbiamo appena ricominciato a vivere un po' in pace..." },
     { "gameKey": "quest/024/StmBda316_02492#TEXT_STMBDA316_02492_ISSE_000_060", "hash": "084B7A379FBCB3CB", "target": "(-Isse-)Mai più. Mai più, mi capite!? Ne abbiamo fin sopra i capelli di voi e dei vostri! Qualsiasi cosa stiate tramando, lasciatecene fuori!" },
@@ -34,6 +34,6 @@
     { "gameKey": "quest/024/StmBda316_02492#TEXT_STMBDA316_02492_GOSETSU_000_081", "hash": "7CC3958C45C6B0CF", "target": "Non temete, <split(<string(gstr1)>, ,1)>: il tratto è breve e non dovrete trattenere il fiato a lungo!" },
     { "gameKey": "quest/024/StmBda316_02492#TEXT_STMBDA316_02492_RESSIANGATEKEEPER_000_085", "hash": "D77B6B4AA9141912", "target": "Siano lodati i kami! Vi conosco!" },
     { "gameKey": "quest/024/StmBda316_02492#TEXT_STMBDA316_02492_GOSETSU_000_090", "hash": "B376808B90AEC175", "target": "\\<anf> \\<anf> Ah ah ah! Proprio quel che ci voleva per rinvigorirsi!" },
-    { "gameKey": "quest/024/StmBda316_02492#TEXT_STMBDA316_02492_GOSETSU_000_091", "hash": "8C80C1191BDBC7D9", "target": "Ben fatto, amici! Eccoci alla Casa dei Fieri!" }
+    { "gameKey": "quest/024/StmBda316_02492#TEXT_STMBDA316_02492_GOSETSU_000_091", "hash": "8C80C1191BDBC7D9", "target": "Ben fatto, <if(gnum4,amiche,amici)>! Eccoci alla Casa dei Fieri!" }
   ]
 }

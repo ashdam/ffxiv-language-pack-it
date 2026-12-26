@@ -2784,7 +2784,7 @@
     { "gameKey": "LogMessage#2956", "hash": "69176CA721A098A8", "target": "Se vai K.O., puoi rialzarti quando compare l'avviso automatico e tornare in battaglia.<br>L'incarico fallisce al terzo K.O. complessivo del gruppo." },
     { "gameKey": "LogMessage#2957", "hash": "91B4DCAE203CCBD4", "target": "<ifself(lnum1,Sei,<head(<pcname(lnum1)>)> è)> K.O." },
     { "gameKey": "LogMessage#2958", "hash": "512ED56C850F42F4", "target": "Midgardsormr scatena la sua furia!" },
-    { "gameKey": "LogMessage#2959", "hash": "347602396E03B7C7", "target": "Si forma un cristallo oscuro." },
+    { "gameKey": "LogMessage#2959", "hash": "347602396E03B7C7", "target": "Si forma un cristallo nero." },
     { "gameKey": "LogMessage#2960", "hash": "2FD9DC91759EC69B", "target": "Suzaku risorge dalle ceneri!" },
     { "gameKey": "LogMessage#2961", "hash": "78C6519E5BD16306", "target": "I servitori di Suzaku esultano per la forza appena acquisita!" },
     { "gameKey": "LogMessage#2962", "hash": "47F20B6AD5B44FF5", "target": "L'aramitama comincia ad alterare il Flusso Vitale." },

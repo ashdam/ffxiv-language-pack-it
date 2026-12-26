@@ -2,7 +2,7 @@
   "conversation": "quest/038/XxaUse411_03886",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_SEQ_00", "hash": "2E77595F935235F6", "target": "Ilberd è convinto di sapere chi si cela dietro il nome dell'Edera. Si prepara a prendere la spia Garleana." },
+    { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_SEQ_00", "hash": "2E77595F935235F6", "target": "Ilberd è convinto di sapere chi si cela dietro il nome dell'Edera. Si prepara a prendere la spia garleana." },
     { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_SEQ_01", "hash": "2C4E694A162A36BA", "target": "Ilberd rivela che l'Edera è proprio la Marescialla della Fiamma Eline Roaille, la vice di Raubahn. Crede che sia venuta a Gridania per tradirli e vuole coglierla sul fatto. Unisciti a lui e sorveglia ogni mossa di Roaille." },
     { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_SEQ_02", "hash": "59C50F529B2AAD84", "target": "A quanto pare Eline Roaille è diretta alla Porta del Tasso Blu. Continua a pedinare la sospettata." },
     { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_SEQ_03", "hash": "2AD66A01CB78602B", "target": "Eline Roaille è entrata nel Baldacchino di Carline. Ilberd ti chiede di cercarla là dentro. Se al piano superiore non c'è, scendi all'attracco delle Aeronavi e parla con la Brava di Cristallo Ephemie." },
@@ -13,16 +13,16 @@
     { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_TODO_02", "hash": "90E2DAF1684A6212", "target": "Parla con Ephemie all'Attracco delle Aeronavi" },
     { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_TODO_03", "hash": "62936A4E9E183FF4", "target": "Fai rapporto a Ilberd" },
     { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_SYSTEM_100_000", "hash": "03C7AF5BF54FCDF9", "target": "Per accettare questa missione, devi abbandonare quella dello scenario principale in corso. Apri la voce corrispondente nel Diario o nella Lista degli Incarichi e seleziona «Abbandona»." },
-    { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_ILBERD_000_020", "hash": "E0F5D3C11CDF70DF", "target": "Roaille è diretta verso la Porta del Tasso Blu. Venite con me, Erede." },
+    { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_ILBERD_000_020", "hash": "E0F5D3C11CDF70DF", "target": "Roaille è diretta verso la Porta del Tasso Blu. Vieni con me, Erede." },
     { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_ROAILLE_000_030", "hash": "0854DEEB49437CE4", "target": "Ahhh... Che aria pura, in questo bosco. Ogni volta che torno a Gridania mi sento rinascere." },
     { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_ILBERD_000_040", "hash": "5AE384FE19156B23", "target": "Roaille è entrata nel Baldacchino di Carline... Ha un appuntamento? O vuole prendere un'aeronave?" },
-    { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_ILBERD_000_041", "hash": "38B3BB304F498F92", "target": "Cercatela là dentro. Se di sopra non c'è, scendete all'attracco delle Aeronavi." },
+    { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_ILBERD_000_041", "hash": "38B3BB304F498F92", "target": "Cercala là dentro. Se di sopra non c'è, scendi all'attracco delle Aeronavi." },
     { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_ILBERD_000_042", "hash": "1BC96F018E453F2E", "target": "Lì ho messo di guardia Ephemie. Può darsi che abbia visto qualcosa. Io aspetto qui, caso mai Roaille ricomparisse." },
-    { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_ILBERD_000_050", "hash": "5DC29B029F5B7B05", "target": "Presto, cercate Roaille al Baldacchino di Carline. Se di sopra non c'è, scendete all'attracco delle Aeronavi. Chiedete a Ephemie se ha visto qualcosa." },
+    { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_ILBERD_000_050", "hash": "5DC29B029F5B7B05", "target": "Presto, cerca Roaille al Baldacchino di Carline. Se di sopra non c'è, scendi all'attracco delle Aeronavi. Chiedi a Ephemie se ha visto qualcosa." },
     { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_EPHEMIE_000_060", "hash": "00725FCC11BA0DE5", "target": "<string(gstr1)>! Che bella sorpresa! Come mai da queste parti?" },
     { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_EPHEMIE_000_061", "hash": "483952E9AC16E609", "target": "Ehm. <italic(1)>Una visita di cortesia<italic(0)>, dici? Che piacere! (No, non è passata di qui. Ho preso nota di tutti i passeggeri. Nessuno le somigliava.) Be', non ti trattengo!" },
     { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_EPHEMIE_000_070", "hash": "8B5B8AF135AE9402", "target": "Del tuo amico ancora nessuna traccia! (Parlo sul serio.) Spero proprio che tu trovi il tuo <italic(1)>amico<italic(0)>!" },
-    { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_ILBERD_000_080", "hash": "1C0CC41DB9A75707", "target": "...Non l'avete trovata da nessuna parte? E siete certi che non si sia imbarcata?" },
+    { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_ILBERD_000_080", "hash": "1C0CC41DB9A75707", "target": "...Non l'hai trovata da nessuna parte? E hai la certezza che non si sia imbarcata?" },
     { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_ILBERD_000_081", "hash": "3994BD70B89C1EDF", "target": "Hmph. Eppure di qui non è uscita. Per i sette inferni, dove si sarà cacciata...?" },
     { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_ILBERD_000_082", "hash": "8973630DA1C667AE", "target": "...Il Posatoio! Come ho fatto a dimenticarmene!?" },
     { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_SHINOBI00079_000_174", "hash": "8E94255973DCB958", "target": "(-Venditore ambulante-)Salute, signore. Vi va un po' di tonico Mun-Tuy? Un bicchiere al giorno e ritroverete tutto il vostro <italic(1)>vigore<italic(0)>, se mi intendete. Eh eh..." },
@@ -31,6 +31,6 @@
     { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_SHINOBI00079_000_177", "hash": "053E05B844406FE8", "target": "La donna che cercate ha lasciato Gridania dal Molo della Riva Ovest." },
     { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_SHINOBI00079_000_178", "hash": "E8649E4E5EBF9E7F", "target": "Si era vestita da mercante. Ma ci vuol altro per ingannare questi occhi." },
     { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_SHINOBI00079_000_179", "hash": "31806FAF469F0289", "target": "Continuate a cercarla nel Velo Orientale. Contate pure su di noi. Vi daremo una mano dall'ombra." },
-    { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_ILBERD_000_180", "hash": "3960E5496850F871", "target": "Grazie ai Dodici che ci sono i Domani. Senza di loro, Roaille sarebbe sparita senza lasciare traccia." }
+    { "gameKey": "quest/038/XxaUse411_03886#TEXT_XXAUSE411_03886_ILBERD_000_180", "hash": "3960E5496850F871", "target": "Grazie ai Dodici che ci sono quelli di Doma. Senza di loro, Roaille sarebbe sparita senza lasciare traccia." }
   ]
 }

@@ -13,7 +13,7 @@
     { "gameKey": "quest/007/GaiUsa701_00774#TEXT_GAIUSA701_00774_TODO_02", "hash": "5F9C0C58F27F33FA", "target": "Consegna le corna di antilope a Buscarron" },
     { "gameKey": "quest/007/GaiUsa701_00774#TEXT_GAIUSA701_00774_TODO_03", "hash": "3E71FE790A2DA244", "target": "Consegna l'unguento alle erbe a Faramund" },
     { "gameKey": "quest/007/GaiUsa701_00774#TEXT_GAIUSA701_00774_MEFFRID_000_000", "hash": "459390DBF21D1329", "target": "Ho portato qui i miei uomini in cerca di un rifugio. Non gliene è importato niente a nessuno. Quei bastardi senza cuore ci vogliono fuori e non vedo l'ora di accontentarli. Ma alcuni dei miei non reggono il viaggio. Diamine, Gallien non riesce nemmeno a <italic(1)>stare in piedi<italic(0)>!" },
-    { "gameKey": "quest/007/GaiUsa701_00774#TEXT_GAIUSA701_00774_MEFFRID_000_001", "hash": "F0488D569A2C2D72", "target": "L'hai visto anche tu. Quel maledetto paese non ha nessuna intenzione di aiutarci. Mi resti solo tu." },
+    { "gameKey": "quest/007/GaiUsa701_00774#TEXT_GAIUSA701_00774_MEFFRID_000_001", "hash": "F0488D569A2C2D72", "target": "L'hai visto anche tu. Questo maledetto paese non ha nessuna intenzione di aiutarci. Mi resti solo tu." },
     { "gameKey": "quest/007/GaiUsa701_00774#TEXT_GAIUSA701_00774_MEFFRID_000_002", "hash": "9F99AFA5F391F4F0", "target": "Dalle mie parti si usano le lunghe corna di antilope per cacciare il veleno dal corpo. Se me ne porti quattro, te ne sarò debitore finché campo." },
     { "gameKey": "quest/007/GaiUsa701_00774#TEXT_GAIUSA701_00774_MEFFRID_000_010", "hash": "F18C371176F8546E", "target": "Ah, eccoti! Dimmi che ne hai trovate quattro!" },
     { "gameKey": "quest/007/GaiUsa701_00774#TEXT_GAIUSA701_00774_MEFFRID_000_020", "hash": "C4AC9034A06EAA0F", "target": "Sei un dono degli dèi! Sia lodato Rhalgr. Da queste parti c'è almeno <italic(1)><if(gnum4,una donna,un uomo)><italic(0)> a cui importi un accidenti di noi. Ora dobbiamo solo capire come prepararle..." },
@@ -25,6 +25,6 @@
     { "gameKey": "quest/007/GaiUsa701_00774#TEXT_GAIUSA701_00774_BUSCARRON_000_042", "hash": "D8026B596B10F66A", "target": "Come dici? È <italic(1)>per<italic(0)> un soldato di Ala Mhigo a Cavamulino? Eh, ecco come gira il mondo... Spero che faccia bene a quel poveraccio. Quanto al conto, non darti pensiero. Mi sa che sono io a doverti ancora parecchio." },
     { "gameKey": "quest/007/GaiUsa701_00774#TEXT_GAIUSA701_00774_FARAMUND_000_050", "hash": "B3D128D8C055D36F", "target": "È bello rivedervi. Avete portato il rimedio per nostro fratello d'armi?" },
     { "gameKey": "quest/007/GaiUsa701_00774#TEXT_GAIUSA701_00774_FARAMUND_000_060", "hash": "23E4843FA70C89DB", "target": "Che gli dèi vi benedicano! Provvedo subito a curare Gallien!" },
-    { "gameKey": "quest/007/GaiUsa701_00774#TEXT_GAIUSA701_00774_FARAMUND_000_061", "hash": "3A73316E1875818C", "target": "Forse adesso il capitano riuscirà a tirare il fiato. Far sì che tutti i suoi uomini restassero vivi è stato un gran peso per lui. Ci avete fatto un favore enorme." }
+    { "gameKey": "quest/007/GaiUsa701_00774#TEXT_GAIUSA701_00774_FARAMUND_000_061", "hash": "3A73316E1875818C", "target": "Forse adesso il capitano riuscirà a tirare il fiato. Tenere in vita tutti i suoi uomini è stato un gran peso per lui. Ci avete fatto un favore enorme." }
   ]
 }

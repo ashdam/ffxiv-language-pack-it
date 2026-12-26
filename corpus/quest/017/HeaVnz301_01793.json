@@ -5,7 +5,7 @@
     { "gameKey": "quest/017/HeaVnz301_01793#TEXT_HEAVNZ301_01793_SEQ_00", "hash": "37ABA7E7302EFC76", "target": "Il Vath vorace fissa il cielo a sud." },
     { "gameKey": "quest/017/HeaVnz301_01793#TEXT_HEAVNZ301_01793_SEQ_01", "hash": "E0C41808F4083625", "target": "Il Vath vorace ti chiede di raccogliere quattro ciottoli gialli. Li trovi nei crateri a sud di Anyx Trino." },
     { "gameKey": "quest/017/HeaVnz301_01793#TEXT_HEAVNZ301_01793_SEQ_02", "hash": "651167D3BB23FA54", "target": "Hai raccolto i ciottoli richiesti. Riportali al Vath vorace, a Loth ast Vath." },
-    { "gameKey": "quest/017/HeaVnz301_01793#TEXT_HEAVNZ301_01793_SEQ_03", "hash": "092CA4D7F1BD4802", "target": "Il Vath vorace rimane colpito dalla rapidità con cui hai trovato i ciottoli gialli. Ti rivela che sono uno degli ingredienti principali della polvere esplosiva dei Gnath, ma sembra poco propenso a scendere nei dettagli su cos'altro serva." },
+    { "gameKey": "quest/017/HeaVnz301_01793#TEXT_HEAVNZ301_01793_SEQ_03", "hash": "092CA4D7F1BD4802", "target": "Il Vath vorace rimane colpito dalla rapidità con cui hai trovato i ciottoli gialli. Ti rivela che sono uno degli ingredienti principali della polvere esplosiva degli Gnath, ma sembra poco propenso a scendere nei dettagli su cos'altro serva." },
     { "gameKey": "quest/017/HeaVnz301_01793#TEXT_HEAVNZ301_01793_TODO_00", "hash": "53A1A2FAAC7E6481", "target": "Raccogli dei ciottoli gialli" },
     { "gameKey": "quest/017/HeaVnz301_01793#TEXT_HEAVNZ301_01793_TODO_01", "hash": "64B19951DE233EC4", "target": "Consegna i ciottoli al Vath vorace" },
     { "gameKey": "quest/017/HeaVnz301_01793#TEXT_HEAVNZ301_01793_NANKAEATER_000_000", "hash": "3C766BCA045A4573", "target": "Cerchi lavoro, <if(gnum4,cacciatrice,cacciatore)>? Arrivi proprio al momento giusto. Ne abbiamo per te. Vorremmo che ci portassi dei materiali." },
@@ -13,6 +13,6 @@
     { "gameKey": "quest/017/HeaVnz301_01793#TEXT_HEAVNZ301_01793_NANKAEATER_000_010", "hash": "53EEC17916762BA7", "target": "I ciottoli gialli dovrebbero trovarsi nei crateri, a sud di Anyx Trino." },
     { "gameKey": "quest/017/HeaVnz301_01793#TEXT_HEAVNZ301_01793_NANKAEATER_000_020", "hash": "4F62B3ADD9E8D88F", "target": "Hai i ciottoli, <if(gnum4,cacciatrice,cacciatore)>?" },
     { "gameKey": "quest/017/HeaVnz301_01793#TEXT_HEAVNZ301_01793_NANKAEATER_000_021", "hash": "CC4EBCB9CAC1E771", "target": "Grazie, <if(gnum4,generosa cacciatrice,generoso cacciatore)>. Non perdi certo tempo." },
-    { "gameKey": "quest/017/HeaVnz301_01793#TEXT_HEAVNZ301_01793_NANKAEATER_000_022", "hash": "6E69763768CE3D52", "target": "Questi ciottoli servono a produrre la polvere esplosiva dei Gnath. Li maciniamo e li mescoliamo con il nostro... ehm... \\<clic> \\<clic> \\<clic> \\<clic> A dire il vero, preferiremmo non entrare nei dettagli." }
+    { "gameKey": "quest/017/HeaVnz301_01793#TEXT_HEAVNZ301_01793_NANKAEATER_000_022", "hash": "6E69763768CE3D52", "target": "Questi ciottoli servono a produrre la polvere esplosiva degli Gnath. Li maciniamo e li mescoliamo con il nostro... ehm... \\<clic> \\<clic> \\<clic> \\<clic> A dire il vero, preferiremmo non entrare nei dettagli." }
   ]
 }

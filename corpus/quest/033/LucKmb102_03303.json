@@ -37,7 +37,7 @@
     { "gameKey": "quest/033/LucKmb102_03303#TEXT_LUCKMB102_03303_LYNA_000_054", "hash": "44BE0B370444CC08", "target": "Prima di raggiungere le vostre posizioni, dovrete presentarvi a Chessamile alla Spagirica." },
     { "gameKey": "quest/033/LucKmb102_03303#TEXT_LUCKMB102_03303_LYNA_000_055", "hash": "B90CC7017EEF7637", "target": "Vi consegnerà un siero che vi proteggerà dagli effetti della polvere onirica." },
     { "gameKey": "quest/033/LucKmb102_03303#TEXT_LUCKMB102_03303_ALPHINAUD_000_056", "hash": "A72AD56F65541854", "target": "Allora andiamo. Abbi cura di te, <if(gnum4,amica mia,amico mio)>. Ci vediamo sul campo." },
-    { "gameKey": "quest/033/LucKmb102_03303#TEXT_LUCKMB102_03303_LYNA_000_057", "hash": "29586299048BCA04", "target": "La strada fino all'Imperativo di Ostall è piuttosto lunga, quindi potete servirvi di un amaro della voliera. Dopo aver ritirato il siero, naturalmente." },
+    { "gameKey": "quest/033/LucKmb102_03303#TEXT_LUCKMB102_03303_LYNA_000_057", "hash": "29586299048BCA04", "target": "La strada fino all'Imperativo di Ostall è piuttosto lunga, quindi potete servirvi di un amaro della Colombaia. Dopo aver ritirato il siero, naturalmente." },
     { "gameKey": "quest/033/LucKmb102_03303#TEXT_LUCKMB102_03303_CHESSAMILE_000_060", "hash": "92A62288BB649441", "target": "Sì, tesoro? Ti serve qualcosa? ...Ah, sei della guardia e sei qui per la tua dose, vero?" },
     { "gameKey": "quest/033/LucKmb102_03303#TEXT_LUCKMB102_03303_CHESSAMILE_000_061", "hash": "86349C94BBEC1840", "target": "Eccoti il siero. Ti basta una dose per restare <if(gnum4,ben sveglia,ben sveglio)> mentre i nemici saranno nel mondo dei sogni." },
     { "gameKey": "quest/033/LucKmb102_03303#TEXT_LUCKMB102_03303_CHESSAMILE_000_062", "hash": "AB010040B09E567A", "target": "Se è la prima volta, ti avverto: è di un amaro tremendo. Lo chiamano bacio del principe, ma secondo me dovrebbe chiamarsi il bacio <italic(1)>della megera<italic(0)>! Ih ih!" },
@@ -46,9 +46,9 @@
     { "gameKey": "quest/033/LucKmb102_03303#TEXT_LUCKMB102_03303_CHESSAMILE_000_080", "hash": "E24F661592363816", "target": "(-Chessamile-)Ben fatto, tesoro! Sono fiera di te! Direi quasi che ti è piaciuto, se non sapessi quant'è amaro! Sul campo non dovrai più temere di addormentarti. Bada solo a non rimetterci qualche arto, va bene? Di solito non ricrescono." },
     { "gameKey": "quest/033/LucKmb102_03303#TEXT_LUCKMB102_03303_SYSTEM_000_081", "hash": "5CADB2826CA0E6D3", "target": "Bevi il siero dove Chessamile può vederti, o dovrai berne una seconda dose." },
     { "gameKey": "quest/033/LucKmb102_03303#TEXT_LUCKMB102_03303_CHESSAMILE_000_082", "hash": "E7D7C20957FCE3C9", "target": "Oh? Ti è piaciuto così tanto che ne vuoi ancora? Ih ih, quanto sei <if(gnum4,strana,strano)>! Ti accontenterei volentieri, ma devo tenerne un po' per gli altri. Su, ora va' a finire di prepararti!" },
-    { "gameKey": "quest/033/LucKmb102_03303#TEXT_LUCKMB102_03303_SZEMDJENMAI_000_090", "hash": "240A27E510EDF277", "target": "Sì? Cosa ti serve?" },
+    { "gameKey": "quest/033/LucKmb102_03303#TEXT_LUCKMB102_03303_SZEMDJENMAI_000_090", "hash": "240A27E510EDF277", "target": "Sì? Cosa vi serve?" },
     { "gameKey": "quest/033/LucKmb102_03303#TEXT_LUCKMB102_03303_SZEMDJENMAI_000_091", "hash": "6F7E2F9BDF242C05", "target": "Un amaro per raggiungere l'Imperativo di Ostall, eh?" },
-    { "gameKey": "quest/033/LucKmb102_03303#TEXT_LUCKMB102_03303_SZEMDJENMAI_000_092", "hash": "1D73023E09123168", "target": "Ti aiuterei volentieri, ma tutte le nostre cavalcature sono riservate per l'operazione imminente. Temo che dovrai andare a piedi." },
-    { "gameKey": "quest/033/LucKmb102_03303#TEXT_LUCKMB102_03303_SZEMDJENMAI_000_093", "hash": "E9DE98AC5DDCC88D", "target": "Mmmm, ma aspetta. Potrebbe esserci un altro modo, se accetti di dare una mano." }
+    { "gameKey": "quest/033/LucKmb102_03303#TEXT_LUCKMB102_03303_SZEMDJENMAI_000_092", "hash": "1D73023E09123168", "target": "Vi aiuterei volentieri, ma tutte le nostre cavalcature sono riservate per l'operazione imminente. Temo che dovrete andare a piedi." },
+    { "gameKey": "quest/033/LucKmb102_03303#TEXT_LUCKMB102_03303_SZEMDJENMAI_000_093", "hash": "E9DE98AC5DDCC88D", "target": "Mmmm, ma aspettate. Potrebbe esserci un altro modo, se accettate di dare una mano." }
   ]
 }

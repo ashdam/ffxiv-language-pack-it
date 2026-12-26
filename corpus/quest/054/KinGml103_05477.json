@@ -29,7 +29,7 @@
     { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_VISNA_300_113", "hash": "11D3AE7B6BECBCF2", "target": "E sulla <italic(1)>Glaðr<italic(0)> ci siamo noi, la nostra allegra compagnia!" },
     { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_ALPHINAUD_000_114", "hash": "9780279A862EFCDF", "target": "Capisco. Quindi è qui che farete gli scavi." },
     { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_ALPHINAUD_100_114", "hash": "ED5297EB81FAF1BE", "target": "Se siete d'accordo, potremmo darvi una mano." },
-    { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_ALPHINAUD_200_114", "hash": "47AF2E475092FCFF", "target": "È poca cosa in confronto a quel che avete fatto per noi, ma almeno vi saremo d'aiuto. Stare con le mani in mano non ci va." },
+    { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_ALPHINAUD_200_114", "hash": "47AF2E475092FCFF", "target": "È poca cosa in confronto a quel che avete fatto per noi, ma preferiamo renderci utili piuttosto che restare con le mani in mano." },
     { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_KETILL_000_115", "hash": "53F82397B539027C", "target": "Be', un po' d'aiuto fa sempre comodo. Ecco, prendete questi." },
     { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_ALPHINAUD_000_116", "hash": "6218AEC563F8B952", "target": "Che calore... Sono cristalli di fuoco?" },
     { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_KETILL_000_117", "hash": "9040E716C03D5C30", "target": "Sì, e di quelli scadenti. Ma li abbiamo trattati perché scaldino di più." },
@@ -48,7 +48,7 @@
     { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_VISNA_000_301", "hash": "A3035D33783DCF04", "target": "<if(gnum4,Un'avventuriera,Un avventuriero)>? Non sapevo che ci fosse un mestiere così. Girare il mondo e prendere gli incarichi che capitano... Da noi non sarebbe nemmeno pensabile." },
     { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_VISNA_000_302", "hash": "DFAE05C0D716E43E", "target": "Dimmi... Dalle tue parti, chiunque può viaggiare fin dove vuole?" },
     { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_VISNA_000_303", "hash": "7E5F32FD53585B69", "target": "O ci riesci solo tu perché sai fare cose fuori dal comune? Viaggiare così lontano, addirittura fino a un altro mondo..." },
-    { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_VISNA_000_304", "hash": "D547532726B08CE6", "target": "...Scusa. Ci siamo appena conosciuti, devi ancora raccapezzarti e io ti tempesto già di domande strane." },
+    { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_VISNA_000_304", "hash": "D547532726B08CE6", "target": "...Scusa. Ci conosciamo appena, devi ancora raccapezzarti e io ti tempesto già di domande strane." },
     { "gameKey": "quest/054/KinGml103_05477#TEXT_KINGML103_05477_VISNA_000_305", "hash": "6B8BA28F9DA66CC1", "target": "Grazie! Avete sistemato i cristalli in un lampo. Ormai il capitano dovrebbe tornare da un momento all'altro. Aspettate qui!" }
   ]
 }

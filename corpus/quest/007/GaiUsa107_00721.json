@@ -12,7 +12,7 @@
     { "gameKey": "quest/007/GaiUsa107_00721#TEXT_GAIUSA107_00721_LAXIO_000_001", "hash": "88A03083E0767317", "target": "Quelli vili chiamati djigga ronzanti pensano che queste qui siano cibo. Attaccano queste qui! Attaccano ogni volta che queste qui vanno nel bosco a bagnarsi di sole!" },
     { "gameKey": "quest/007/GaiUsa107_00721#TEXT_GAIUSA107_00721_LAXIO_000_002", "hash": "8FC2D729E62CEE4F", "target": "Alcune di queste qui sono andate nel bosco, nel bosco per attirare quelli vili. Questa qui vuole che <if(gnum4,la camminante,il camminante)> aspetti quelli vili, li aspetti lì vicino e abbatta quelli vili in arrivo." },
     { "gameKey": "quest/007/GaiUsa107_00721#TEXT_GAIUSA107_00721_LAXIO_000_010", "hash": "5A6E1C5F141FB52C", "target": "Queste qui devono bagnarsi di sole per sopravvivere. Senza sole, queste qui si ammalano, si ammalano e avvizziscono fino a diventare nessuno!" },
-    { "gameKey": "quest/007/GaiUsa107_00721#TEXT_GAIUSA107_00721_LAXIO_000_011", "hash": "C6F5F5C740819A6C", "target": "Grazie <if(gnum4,alla camminante,al camminante)>, queste qui possono di nuovo bagnarsi di sole al sicuro! Lode <if(gnum4,alla camminante,al camminante)>!" },
+    { "gameKey": "quest/007/GaiUsa107_00721#TEXT_GAIUSA107_00721_LAXIO_000_011", "hash": "C6F5F5C740819A6C", "target": "Grazie <if(gnum4,a quella che cammina,a quello che cammina)>, queste qui possono di nuovo bagnarsi di sole al sicuro! Lode <if(gnum4,alla camminante,al camminante)>!" },
     { "gameKey": "quest/007/GaiUsa107_00721#TEXT_GAIUSA107_00721_POP_MESSAGE_000", "hash": "E78FA8A77E325D48", "target": "Avverti una presenza ostile!" }
   ]
 }

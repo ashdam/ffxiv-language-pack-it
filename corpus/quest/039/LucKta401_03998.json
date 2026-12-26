@@ -69,8 +69,8 @@
     { "gameKey": "quest/039/LucKta401_03998#TEXT_LUCKTA401_03998_KONOGG_000_060", "hash": "D478DC0558177785", "target": "Ci sarà <italic(1)>pure<italic(0)> qualcosa che posso fare... un modo per rendermi utile..." },
     { "gameKey": "quest/039/LucKta401_03998#TEXT_LUCKTA401_03998_VILLAGERB03954_000_100", "hash": "F63D2E2205F34CA4", "target": "Guarda chi si vede. Spero che tu non stia combinando altri guai con Anogg e Konogg." },
     { "gameKey": "quest/039/LucKta401_03998#TEXT_LUCKTA401_03998_VILLAGERB03954_000_101", "hash": "6DFA320F81185F7A", "target": "Una donna gravemente ferita e un marito furioso... Sì, so di chi parli." },
-    { "gameKey": "quest/039/LucKta401_03998#TEXT_LUCKTA401_03998_VILLAGERB03954_000_102", "hash": "1B6F8FAA97D5C067", "target": "Dubito che ci sia molto da fare, ma prova pure. Quei due sono sempre stati inseparabili. Non credo di averli mai visti <italic(1)>senza<italic(0)> tenersi per mano. Chissà che cosa sta passando lui, ora che lei è ridotta così." },
-    { "gameKey": "quest/039/LucKta401_03998#TEXT_LUCKTA401_03998_VILLAGERB03954_000_103", "hash": "A05AB6F3C4C62065", "target": "Sei <if(gnum4,amica,amico)> di quei poverini, vero?" },
+    { "gameKey": "quest/039/LucKta401_03998#TEXT_LUCKTA401_03998_VILLAGERB03954_000_102", "hash": "1B6F8FAA97D5C067", "target": "Dubito che ci sia molto da fare, ma prova pure. Quei due sono sempre stati inseparabili. Non credo di averli mai visti che <italic(1)>non<italic(0)> si tenessero per mano. Chissà che cosa sta passando lui, ora che lei è ridotta così." },
+    { "gameKey": "quest/039/LucKta401_03998#TEXT_LUCKTA401_03998_VILLAGERB03954_000_103", "hash": "A05AB6F3C4C62065", "target": "Tu e quei poverini siete grandi amici, vero?" },
     { "gameKey": "quest/039/LucKta401_03998#TEXT_LUCKTA401_03998_VILLAGERD03954_000_104", "hash": "6B2F684361179F16", "target": "Amici per la pelle. Come mi mancano quei giorni a bere senza un pensiero al mondo! A lei l'idromele piaceva da matti... A tutti noi piaceva..." },
     { "gameKey": "quest/039/LucKta401_03998#TEXT_LUCKTA401_03998_VILLAGERD03954_000_105", "hash": "DAF262025FE37A51", "target": "\\<sniff> Era proprio un buon idromele..." },
     { "gameKey": "quest/039/LucKta401_03998#TEXT_LUCKTA401_03998_VILLAGERB03954_000_106", "hash": "3F8349047B2CC949", "target": "...Era buono, sì. Su, su." },
@@ -142,7 +142,7 @@
     { "gameKey": "quest/039/LucKta401_03998#TEXT_LUCKTA401_03998_KONOGG_000_701", "hash": "8D8FBE52495BD836", "target": "Anogg! Guarda qui!" },
     { "gameKey": "quest/039/LucKta401_03998#TEXT_LUCKTA401_03998_ANOGG_000_702", "hash": "C04755095E22C3E9", "target": "Non correre avanti, Konogg! È pericoloso. Lascia che sia tua sorella maggiore a farti strada." },
     { "gameKey": "quest/039/LucKta401_03998#TEXT_LUCKTA401_03998_KONOGG_000_703", "hash": "C901864D6862CD44", "target": "Uaaah!" },
-    { "gameKey": "quest/039/LucKta401_03998#TEXT_LUCKTA401_03998_ANOGG_000_704", "hash": "42D1CA81896F3931", "target": "Maledetta Luce! Konogg, spostati!" },
+    { "gameKey": "quest/039/LucKta401_03998#TEXT_LUCKTA401_03998_ANOGG_000_704", "hash": "42D1CA81896F3931", "target": "Maledetto Bianco! Konogg, spostati!" },
     { "gameKey": "quest/039/LucKta401_03998#TEXT_LUCKTA401_03998_KONOGG_100_705", "hash": "0A517124F5EF5443", "target": "A-Anogg? Anogg! Sei là sotto? Arrivo!" },
     { "gameKey": "quest/039/LucKta401_03998#TEXT_LUCKTA401_03998_KONOGG_000_705", "hash": "2263BD0139435566", "target": "Anogg! Rispondimi!" },
     { "gameKey": "quest/039/LucKta401_03998#TEXT_LUCKTA401_03998_KONOGG_000_706", "hash": "E2C6370752CE6EA9", "target": "No..." },
@@ -173,6 +173,6 @@
     { "gameKey": "quest/039/LucKta401_03998#TEXT_LUCKTA401_03998_DWARFMASTER03671_000_804", "hash": "BCD68EEED455181C", "target": "Non promette bene, lo ammetto. Ma quei due li ho trovati io anni fa, proprio qui in queste gallerie." },
     { "gameKey": "quest/039/LucKta401_03998#TEXT_LUCKTA401_03998_DWARFMASTER03671_000_805", "hash": "C2E3838BCE187685", "target": "Fin da piccoli erano due combinaguai, e un po' strani lo sono sempre stati. Ma hanno un cuore d'oro. Tutti e due." },
     { "gameKey": "quest/039/LucKta401_03998#TEXT_LUCKTA401_03998_DWARFMASTER03671_000_806", "hash": "4AA24CD85BEB3753", "target": "Anogg è troppo testarda per lasciarsi abbattere da una caduta. Sono sicuro che tornerà prima che tu te ne accorga." },
-    { "gameKey": "quest/039/LucKta401_03998#TEXT_LUCKTA401_03998_DWARFMASTER03671_000_807", "hash": "7CE912BB99C9A055", "target": "Quanto alla sfera... non ne so un bel niente, perciò non andare a stuzzicarla. E per ora acqua in bocca. Magari Konogg troverà il modo di scappare di nuovo, ma per ora almeno possiamo tenere calmi gli animi." }
+    { "gameKey": "quest/039/LucKta401_03998#TEXT_LUCKTA401_03998_DWARFMASTER03671_000_807", "hash": "7CE912BB99C9A055", "target": "Quanto alla sfera... non ne so un bel niente, perciò non andare a stuzzicarla. E per ora acqua in bocca. Magari Konogg troverà il modo di scappare di nuovo, ma intanto almeno possiamo tenere calmi gli animi." }
   ]
 }

@@ -2,7 +2,7 @@
   "conversation": "quest/048/KinGmb117_04896",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/048/KinGmb117_04896#TEXT_KINGMB117_04896_SEQ_00", "hash": "DDA82F72A05C20D5", "target": "Erenville sa come proseguire." },
+    { "gameKey": "quest/048/KinGmb117_04896#TEXT_KINGMB117_04896_SEQ_00", "hash": "DDA82F72A05C20D5", "target": "Erenville ha una proposta su come proseguire." },
     { "gameKey": "quest/048/KinGmb117_04896#TEXT_KINGMB117_04896_TODO_00", "hash": "9E71B059B30D25E3", "target": "Parla con Erenville" },
     { "gameKey": "quest/048/KinGmb117_04896#TEXT_KINGMB117_04896_TODO_01", "hash": "0C0ABB67B3F7DD8C", "target": "Parla con l'assistente di cabina" },
     { "gameKey": "quest/048/KinGmb117_04896#TEXT_KINGMB117_04896_TODO_02", "hash": "EAB2F37FE46DFFC6", "target": "Parla con Wuk Lamat" },
@@ -31,7 +31,7 @@
     { "gameKey": "quest/048/KinGmb117_04896#TEXT_KINGMB117_04896_WUKLAMAT_000_070", "hash": "EC1676865FDB2CA4", "target": "Il modo migliore che conosco..." },
     { "gameKey": "quest/048/KinGmb117_04896#TEXT_KINGMB117_04896_PESHEKWA_000_071", "hash": "866FCFB0E174319B", "target": "Il rito di successione dev'essere estenuante. Quando vorrete riposare, <if(gnum4,signora,signore)>, la vostra cabina è a disposizione." },
     { "gameKey": "quest/048/KinGmb117_04896#TEXT_KINGMB117_04896_XBALAALEMPLOYEE04896_000_080", "hash": "17B7032516DC501E", "target": "<if(gnum4,Bentornata,Bentornato)>, <if(gnum4,signora,signor)> <split(<string(gstr1)>, ,2)>. In cabina è tutto come l'avete lasciato. A parte un velo di polvere, quello l'ho tolto!" },
-    { "gameKey": "quest/048/KinGmb117_04896#TEXT_KINGMB117_04896_WUKLAMAT_000_090", "hash": "6348F19D2B55806D", "target": "Scusa se ti ho tirato fuori dalla tua bella cabina. Lì dentro mi sentivo le pareti addosso." },
+    { "gameKey": "quest/048/KinGmb117_04896#TEXT_KINGMB117_04896_WUKLAMAT_000_090", "hash": "6348F19D2B55806D", "target": "Scusa se <if(gnum4,ti ho tirata,ti ho tirato)> fuori dalla tua bella cabina. Lì dentro mi sentivo le pareti addosso." },
     { "gameKey": "quest/048/KinGmb117_04896#TEXT_KINGMB117_04896_WUKLAMAT_000_091", "hash": "9DD83DA766D502AA", "target": "Ah, ci sono! Ti porto in uno dei posti di Tuliyollal che mi piacciono di più. Magari mi schiarisco un po' le idee." },
     { "gameKey": "quest/048/KinGmb117_04896#TEXT_KINGMB117_04896_WUKLAMAT_000_092", "hash": "1C0E7769D9DEC37A", "target": "Andiamo al Rione Splendente, poi da lì si sale!" },
     { "gameKey": "quest/048/KinGmb117_04896#TEXT_KINGMB117_04896_PESHIWA_000_100", "hash": "09C283E50B1293B6", "target": "Oh, salve, <if(gnum4,cara,caro)>. Siete <if(gnum4,una delle nuove amiche,uno dei nuovi amici)> di Wuk Lamat...?" },

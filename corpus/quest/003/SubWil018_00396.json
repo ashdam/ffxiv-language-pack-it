@@ -2,10 +2,10 @@
   "conversation": "quest/003/SubWil018_00396",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/003/SubWil018_00396#TEXT_SUBWIL018_00396_SEQ_00", "hash": "435E5DEA280821A2", "target": "Signora Genevieve vuole che tu raccolga i gil che le hai fatto cadere a terra." },
-    { "gameKey": "quest/003/SubWil018_00396#TEXT_SUBWIL018_00396_SEQ_01", "hash": "A71647546DC39B72", "target": "Sconvolta perché <if(gnum4,una comune avventuriera,un comune avventuriero)> ha osato rivolgerle la parola, Signora Genevieve ha lasciato cadere un mucchio di gil per terra. Raccogli le monete e chiedile perdono." },
+    { "gameKey": "quest/003/SubWil018_00396#TEXT_SUBWIL018_00396_SEQ_00", "hash": "435E5DEA280821A2", "target": "Lady Genevieve vuole che tu raccolga i gil che le hai fatto cadere a terra." },
+    { "gameKey": "quest/003/SubWil018_00396#TEXT_SUBWIL018_00396_SEQ_01", "hash": "A71647546DC39B72", "target": "Sconvolta perché <if(gnum4,una comune avventuriera,un comune avventuriero)> ha osato rivolgerle la parola, Lady Genevieve ha lasciato cadere un mucchio di gil per terra. Raccogli le monete e chiedile perdono." },
     { "gameKey": "quest/003/SubWil018_00396#TEXT_SUBWIL018_00396_SEQ_02", "hash": "E950E687C08CC6FB", "target": "Hai raccolto tutti i gil di Genevieve. Restituisciglieli prima di beccarti un'altra ramanzina." },
-    { "gameKey": "quest/003/SubWil018_00396#TEXT_SUBWIL018_00396_SEQ_03", "hash": "CDD694D89FA72193", "target": "Signora Genevieve si rabbonisce non appena riottiene i suoi preziosi gil. Anziché spendere una parola di gratitudine, ti liquida con due spiccioli e riprende a ignorarti." },
+    { "gameKey": "quest/003/SubWil018_00396#TEXT_SUBWIL018_00396_SEQ_03", "hash": "CDD694D89FA72193", "target": "Lady Genevieve si rabbonisce non appena riottiene i suoi preziosi gil. Anziché spendere una parola di gratitudine, ti liquida con due spiccioli e riprende a ignorarti." },
     { "gameKey": "quest/003/SubWil018_00396#TEXT_SUBWIL018_00396_TODO_00", "hash": "3E97984DFBBB06F8", "target": "Raccogli i gil caduti" },
     { "gameKey": "quest/003/SubWil018_00396#TEXT_SUBWIL018_00396_TODO_01", "hash": "991E28B4A32C2BEE", "target": "Restituisci i gil a Genevieve" },
     { "gameKey": "quest/003/SubWil018_00396#TEXT_SUBWIL018_00396_GENEVIEVE_000_1", "hash": "FDF8D03104F2E2E9", "target": "Ah!" },

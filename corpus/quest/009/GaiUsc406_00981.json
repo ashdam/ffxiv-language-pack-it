@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/009/GaiUsc406_00981#TEXT_GAIUSC406_00981_SEQ_00", "hash": "BB99FCC030CE381E", "target": "Ser Pierremons ha notizie dei due fuggitivi e vuole parlartene." },
-    { "gameKey": "quest/009/GaiUsc406_00981#TEXT_GAIUSC406_00981_SEQ_01", "hash": "493BB3537A433B13", "target": "All'ingresso della Valdorata, Ser Pierremons ti conferma che due prigionieri sono riusciti a fuggire durante l'atterraggio di fortuna dell'aeronave. Gli indizi portano tutti da questa parte. Cerca impronte nei dintorni." },
+    { "gameKey": "quest/009/GaiUsc406_00981#TEXT_GAIUSC406_00981_SEQ_01", "hash": "493BB3537A433B13", "target": "All'ingresso di Valdorata, Ser Pierremons ti conferma che due prigionieri sono riusciti a fuggire durante l'atterraggio di fortuna dell'aeronave. Gli indizi portano tutti da questa parte. Cerca impronte nei dintorni." },
     { "gameKey": "quest/009/GaiUsc406_00981#TEXT_GAIUSC406_00981_SEQ_02", "hash": "66993A91F7EBCA9C", "target": "Hai trovato delle impronte. Cercane altre nella zona." },
     { "gameKey": "quest/009/GaiUsc406_00981#TEXT_GAIUSC406_00981_SEQ_03", "hash": "F69F41BCEDC0DBE1", "target": "Trovi un'altra traccia. Continua a cercare impronte nei dintorni." },
     { "gameKey": "quest/009/GaiUsc406_00981#TEXT_GAIUSC406_00981_SEQ_04", "hash": "E39A7EA96D5A2D5D", "target": "Trovi una terza traccia. Le impronte sembrano puntare a nord. Segui la pista." },
@@ -32,7 +32,7 @@
     { "gameKey": "quest/009/GaiUsc406_00981#TEXT_GAIUSC406_00981_CID_000_027", "hash": "ACF07EC6FD3EB1CA", "target": "...Capisco. Da quell'omone me l'aspettavo. A Wedge fa un sacco di lavate di capo, ma gli ha sempre guardato le spalle." },
     { "gameKey": "quest/009/GaiUsc406_00981#TEXT_GAIUSC406_00981_CID_000_028", "hash": "CCF7B324F70C1D52", "target": "Ho battuto la zona attorno alla Fortezza Oscura di Dzemael. Niente. Di una cosa siamo sicuri: Biggs è andato a ovest. Lo stanno cercando anche Yda e Y'shtola. Vedrai che salterà fuori presto." },
     { "gameKey": "quest/009/GaiUsc406_00981#TEXT_GAIUSC406_00981_CID_000_029", "hash": "49D0E3F3956E14CB", "target": "Vengo verso di te. Nel frattempo continuo a cercare Biggs." },
-    { "gameKey": "quest/009/GaiUsc406_00981#TEXT_GAIUSC406_00981_CID_000_030", "hash": "F298A4CE40967A90", "target": "Se la memoria non mi inganna, poco a ovest di dove sei c'è una postazione Ishgardiana. Torre del Monumento, mi pare che si chiami. Ci vediamo lì." },
+    { "gameKey": "quest/009/GaiUsc406_00981#TEXT_GAIUSC406_00981_CID_000_030", "hash": "F298A4CE40967A90", "target": "Se la memoria non mi inganna, poco a ovest di dove sei c'è una postazione ishgardiana. Torre del Monumento, mi pare che si chiami. Ci vediamo lì." },
     { "gameKey": "quest/009/GaiUsc406_00981#TEXT_GAIUSC406_00981_WEDGE_000_031", "hash": "C1168A10C2A859A4", "target": "Oh, se fosse davvero lui... Quello con cui parlavi era... Mastro Garlond!?" },
     { "gameKey": "quest/009/GaiUsc406_00981#TEXT_GAIUSC406_00981_WEDGE_000_032", "hash": "3DB58F91BB5EDDCF", "target": "\\<sniff> Dopo cinque lunghi anni... \\<sob> Grazie al cielo è vivo..." },
     { "gameKey": "quest/009/GaiUsc406_00981#TEXT_GAIUSC406_00981_WEDGE_000_033", "hash": "D30802702BE24515", "target": "Va già molto meglio, <split(<string(gstr1)>, ,1)>! Andiamo alla Torre del Monumento ad aspettare il capo!" },

@@ -27,7 +27,7 @@
     { "gameKey": "quest/044/AktKme111_04429#TEXT_AKTKME111_04429_HYTHLODAEUS_000_031", "hash": "1F0D71A07A8097D9", "target": "Lì troveremo un neus. È così che chiamano i teletrasporti che collegano le isole di Elpis." },
     { "gameKey": "quest/044/AktKme111_04429#TEXT_AKTKME111_04429_HYTHLODAEUS_000_032", "hash": "30BA7612198E52EF", "target": "La prima volta ti deve accompagnare qualcuno che abbia già il permesso. Io ce l'ho. Basta che lo usiamo insieme una volta, poi puoi servirtene quando vuoi." },
     { "gameKey": "quest/044/AktKme111_04429#TEXT_AKTKME111_04429_HYTHLODAEUS_000_033", "hash": "47F4AB6C4F0A9D38", "target": "Andiamo?" },
-    { "gameKey": "quest/044/AktKme111_04429#TEXT_AKTKME111_04429_EMETSELCH_000_040", "hash": "E5494AD4E5921E4A", "target": "A meno che sia urgente, non userò la vista eterea per seguire Hermes. È di cattivo gusto spiare chi va e chi viene. Quindi non chiedermelo." },
+    { "gameKey": "quest/044/AktKme111_04429#TEXT_AKTKME111_04429_EMETSELCH_000_040", "hash": "E5494AD4E5921E4A", "target": "A meno che non sia urgente, non userò la vista eterea per seguire Hermes. È di cattivo gusto spiare chi va e chi viene. Quindi non chiedermelo." },
     { "gameKey": "quest/044/AktKme111_04429#TEXT_AKTKME111_04429_EMETSELCH_000_041", "hash": "7F5A81D87E4B8165", "target": "E le buone maniere sono solo una parte del problema. Per vedere l'etere dobbiamo concentrarci a fondo. Di solito gli occhi li teniamo sul mondo materiale." },
     { "gameKey": "quest/044/AktKme111_04429#TEXT_AKTKME111_04429_HYTHLODAEUS_000_050", "hash": "162E4E97C3BD6BD8", "target": "Eccoci a Notoneus. Questo neus ci porterà sull'isola a ovest, Kallimelios Zephyros." },
     { "gameKey": "quest/044/AktKme111_04429#TEXT_AKTKME111_04429_HYTHLODAEUS_000_051", "hash": "1B284D9C3E3B7AC2", "target": "Eccola lassù. È quell'enorme massa di roccia sopra di noi." },
@@ -59,6 +59,6 @@
     { "gameKey": "quest/044/AktKme111_04429#TEXT_AKTKME111_04429_VENAS_000_100", "hash": "22EC72713F00A679", "target": "Da quando ho lasciato il mio posto <if(gnum4,alla mia estrosa erede,al mio estroso erede)>, naturalmente, non mi tocca più viaggiare tanto..." },
     { "gameKey": "quest/044/AktKme111_04429#TEXT_AKTKME111_04429_VENAS_000_101", "hash": "102BE8B409B0FB32", "target": "Eppure, se un vecchio amico ha bisogno di me o mi viene voglia di indagare su qualcosa, accorro ancora volentieri." },
     { "gameKey": "quest/044/AktKme111_04429#TEXT_AKTKME111_04429_VENAS_000_102", "hash": "D8721AA84C6F8693", "target": "È proprio per questo che sono a Elpis. Mi chiamano spesso per chiedermi quale habitat sia più adatto a questa o quella creazione." },
-    { "gameKey": "quest/044/AktKme111_04429#TEXT_AKTKME111_04429_VENAS_000_103", "hash": "BCC8C50BEE9A6FEF", "target": "Ritrovare il cristallo doveva essere una piccola deviazione... E adesso chi sa che cosa verrò a sapere! È strano e meraviglioso dove può portarti un incontro. Non trovi?" }
+    { "gameKey": "quest/044/AktKme111_04429#TEXT_AKTKME111_04429_VENAS_000_103", "hash": "BCC8C50BEE9A6FEF", "target": "Ritrovare il cristallo doveva essere una piccola deviazione... E adesso chissà che cosa verrò a sapere! È strano e meraviglioso dove può portarti un incontro. Non trovi?" }
   ]
 }

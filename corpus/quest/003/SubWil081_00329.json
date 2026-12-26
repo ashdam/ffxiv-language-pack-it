@@ -14,6 +14,6 @@
     { "gameKey": "quest/003/SubWil081_00329#TEXT_SUBWIL081_00329_DRUNKENSTAG_003", "hash": "89C54CF2B78D47A0", "target": "Fa' la tua parte e sconfiggine qualche sciame. Poi fallo sapere a Fufulupa. Ti ricompenserà per il disturbo, e magari ti offrirà anche altro lavoro." },
     { "gameKey": "quest/003/SubWil081_00329#TEXT_SUBWIL081_00329_FUFULUPA_010", "hash": "8747D4DA83534F2A", "target": "Saluti e ossequi, <if(gnum4,avventuriera,avventuriero)>. A cosa devo questo-<br>Come, avete sconfitto <italic(1)>quanti<italic(0)> sciami di moscerini solari!?" },
     { "gameKey": "quest/003/SubWil081_00329#TEXT_SUBWIL081_00329_FUFULUPA_011", "hash": "3A907AB28AFFF846", "target": "Avete i miei più sinceri ringraziamenti! Le Lame d'Ottone stentano a tenerli a bada, quindi il vostro aiuto è molto apprezzato." },
-    { "gameKey": "quest/003/SubWil081_00329#TEXT_SUBWIL081_00329_FUFULUPA_012", "hash": "6EC583C77685F251", "target": "Vi fermerete a lungo a Orizzonte? Se sì, qui potete fare ancora molto per dare una mano." }
+    { "gameKey": "quest/003/SubWil081_00329#TEXT_SUBWIL081_00329_FUFULUPA_012", "hash": "6EC583C77685F251", "target": "Vi fermerete a lungo a Orizzonte? In tal caso, qui c'è ancora molto che potete fare per dare una mano." }
   ]
 }

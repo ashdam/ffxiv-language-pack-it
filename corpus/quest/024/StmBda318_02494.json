@@ -18,7 +18,7 @@
     { "gameKey": "quest/024/StmBda318_02494#TEXT_STMBDA318_02494_AZAMI_000_030", "hash": "CC3F9FC665DF97D1", "target": "Grazie, grazie, grazie! Senza di voi, non so proprio come me la sarei cavata!" },
     { "gameKey": "quest/024/StmBda318_02494#TEXT_STMBDA318_02494_AZAMI_000_031", "hash": "C1CD7D5278586DD3", "target": "Che ci faccio qui? Oh... cerco dei fiori. Mi servono per le tombe di mamma e papà." },
     { "gameKey": "quest/024/StmBda318_02494#TEXT_STMBDA318_02494_AZAMI_000_032", "hash": "16DA3A35B65B5D85", "target": "Quelli che io e mio fratello portiamo di solito sono gialli, perché era il colore preferito di mia madre. Non ne avete visti, vero?" },
-    { "gameKey": "quest/024/StmBda318_02494#TEXT_STMBDA318_02494_AZAMI_000_040", "hash": "4D29B113CFC2E303", "target": "Se trovate dei fiori gialli, me li portereste? Ma state attenti ai vilomorfi, mio fratello dice che sono pericolosi!" },
+    { "gameKey": "quest/024/StmBda318_02494#TEXT_STMBDA318_02494_AZAMI_000_040", "hash": "4D29B113CFC2E303", "target": "Se trovate dei fiori gialli, me li portereste? Ma fate attenzione ai vilomorfi, mio fratello dice che sono pericolosi!" },
     { "gameKey": "quest/024/StmBda318_02494#TEXT_STMBDA318_02494_AZAMI_000_050", "hash": "DE51E6CDAB029873", "target": "Devono essere gialli. La mamma non avrebbe voluto nient'altro..." },
     { "gameKey": "quest/024/StmBda318_02494#TEXT_STMBDA318_02494_AZAMI_000_051", "hash": "F3E0B5E05CB1DB90", "target": "Ah! Li avete trovati! Grazie di cuore, <if(gnum4,signorina,signore)>. È già la seconda volta che mi salvate!" },
     { "gameKey": "quest/024/StmBda318_02494#TEXT_STMBDA318_02494_AZAMI_000_052", "hash": "BECAF9FF86D8FCDB", "target": "Ehm, se avete un momento, vi andrebbe di venire con me? Mamma e papà vorrebbero conoscere chi è stato così gentile con me." },
@@ -30,7 +30,7 @@
     { "gameKey": "quest/024/StmBda318_02494#TEXT_STMBDA318_02494_AZAMI_000_064", "hash": "A5971E38AB73FF1F", "target": "Non essere maleducato! Mi ha salvata dai mostri, e mi ha perfino aiutata a raccogliere i fiori per mamma e papà!" },
     { "gameKey": "quest/024/StmBda318_02494#TEXT_STMBDA318_02494_ISSE_000_065", "hash": "D753B776B1FB506E", "target": "Torna al villaggio. Subito." },
     { "gameKey": "quest/024/StmBda318_02494#TEXT_STMBDA318_02494_AZAMI_000_066", "hash": "4ECE445D8373DD65", "target": "M-Mi fai paura..." },
-    { "gameKey": "quest/024/StmBda318_02494#TEXT_STMBDA318_02494_ISSE_000_067", "hash": "84DE13186A2CCAF9", "target": "Ho detto di andare! Resta in casa e chiudi a chiave finché non torno!" },
+    { "gameKey": "quest/024/StmBda318_02494#TEXT_STMBDA318_02494_ISSE_000_067", "hash": "84DE13186A2CCAF9", "target": "Ti ho detto di andare! Resta in casa e chiudi a chiave finché non torno!" },
     { "gameKey": "quest/024/StmBda318_02494#TEXT_STMBDA318_02494_ISSE_000_068", "hash": "C8E383A83B4A5ECA", "target": "...Non pensare che non te ne sia grato. Mia sorella è l'unica famiglia che mi resta e, se l'hai salvata, allora... grazie. Ma questo non cambia nulla: ti avevo chiesto di andartene e te lo chiedo di nuovo." },
     { "gameKey": "quest/024/StmBda318_02494#TEXT_STMBDA318_02494_ISSE_000_069", "hash": "FAB526F44041420D", "target": "Non ho intenzione di denunciarti agli imperiali o fare qualche idiozia simile, ma è troppo pericoloso che tu resti qui. Ti prego, ti scongiuro: lasciaci in pace!" },
     { "gameKey": "quest/024/StmBda318_02494#TEXT_STMBDA318_02494_Q1_000_070", "hash": "13F6140FFE621354", "target": "Che cosa dirai?" },
@@ -49,7 +49,7 @@
     { "gameKey": "quest/024/StmBda318_02494#TEXT_STMBDA318_02494_LYSE_000_090", "hash": "FD218814DFEAF56F", "target": "Cosa c'è, <split(<string(gstr1)>, ,1)>? È successo qualcosa?" },
     { "gameKey": "quest/024/StmBda318_02494#TEXT_STMBDA318_02494_YUGIRI_000_100", "hash": "D49A72AC1CC56CE9", "target": "Arrivate al momento giusto, <split(<string(gstr1)>, ,1)>. Noi abbiamo appena finito di fare domande. E voi?" },
     { "gameKey": "quest/024/StmBda318_02494#TEXT_STMBDA318_02494_YUGIRI_000_101", "hash": "569CAD305C3CDB87", "target": "Io... non sapevo nulla di tutto questo. È stato Isse a raccontarvelo?" },
-    { "gameKey": "quest/024/StmBda318_02494#TEXT_STMBDA318_02494_YUGIRI_000_102", "hash": "4C72A3C39A79BFBD", "target": "Che delitti infami, spregevoli... Se sapessi chi è stato, gli darei la caccia e..." },
+    { "gameKey": "quest/024/StmBda318_02494#TEXT_STMBDA318_02494_YUGIRI_000_102", "hash": "4C72A3C39A79BFBD", "target": "Che delitti infami, spregevoli... Se sapessi chi sono i responsabili, non esiterei a dar loro la caccia e..." },
     { "gameKey": "quest/024/StmBda318_02494#TEXT_STMBDA318_02494_YUGIRI_000_103", "hash": "6C66D9C683F19A38", "target": "Perdonatemi, quello sfogo è stato indegno di me. Più scopro cosa hanno commesso gli imperiali in mia assenza, più mi riesce difficile dominare le emozioni..." },
     { "gameKey": "quest/024/StmBda318_02494#TEXT_STMBDA318_02494_YUGIRI_000_104", "hash": "42D6CC3AB4AF1F37", "target": "Possibile che Lord Hien avesse previsto tutto questo? Che la nostra gente sarebbe stata così prostrata? All'inizio non ho preso sul serio le sue parole, ma ora temo davvero che possa decidere di consegnarsi..." }
   ]

@@ -27,7 +27,7 @@
     { "gameKey": "quest/027/StmBdz604_02782#TEXT_STMBDZ604_02782_ESUGEN_000_015", "hash": "C1609D0A10348219", "target": "Mentre tutti gli altri partono per la caccia, io rimango qui a cucinare ciò che hanno riportato dalla battuta precedente." },
     { "gameKey": "quest/027/StmBdz604_02782#TEXT_STMBDZ604_02782_ESUGEN_000_016", "hash": "E79F1FA342445389", "target": "Quasi tutti gli Oroniri giurano che ogni fratello sia uguale davanti al nostro radioso Magnai, ma nulla è più lontano dal vero. Voglio farmi forte... abbastanza forte da provare loro che non sono un buono a nulla!" },
     { "gameKey": "quest/027/StmBdz604_02782#TEXT_STMBDZ604_02782_ESUGEN_000_017", "hash": "613BD389F33487F2", "target": "Senti, ti andrebbe di darmi una mano ai fornelli ogni tanto? Così mi ritaglierei un po' di tempo per allenarmi e conquistarmi un posto fra i guerrieri!" },
-    { "gameKey": "quest/027/StmBdz604_02782#TEXT_STMBDZ604_02782_ESUGEN_000_018", "hash": "9B882F87D9763F8B", "target": "Ahah! Sai davvero come sollevare il morale a un uomo! Grazie, <if(gnum4,madama,messere)>...?" },
+    { "gameKey": "quest/027/StmBdz604_02782#TEXT_STMBDZ604_02782_ESUGEN_000_018", "hash": "9B882F87D9763F8B", "target": "Ahah! Sai davvero come sollevare il morale a un uomo! Grazie, <if(gnum4,signora,signore)>...?" },
     { "gameKey": "quest/027/StmBdz604_02782#TEXT_STMBDZ604_02782_ESUGEN_000_019", "hash": "F03FEF740A67A5AB", "target": "<split(<string(gstr1)>, ,1)>? Che gioia dare finalmente un nome al tuo volto!" }
   ]
 }

@@ -34,6 +34,6 @@
     { "gameKey": "quest/020/ClsCul580_02046#TEXT_CLSCUL580_02046_MELKOKO_000_049", "hash": "72509652434F516B", "target": "Affare fatto! Ma se perdi, devi giurare di smettere di fare il cuoco!" },
     { "gameKey": "quest/020/ClsCul580_02046#TEXT_CLSCUL580_02046_HMHASITIA_000_050", "hash": "1BDAD26447380EAB", "target": "Mastro Dellemont, vi chiediamo di fare da testimone all'accordo?" },
     { "gameKey": "quest/020/ClsCul580_02046#TEXT_CLSCUL580_02046_DELLEMMONT_000_051", "hash": "52EC195EE404258C", "target": "Un ristorante e un mestiere! Con una posta così, il concorso si fa molto più interessante. Non vedo l'ora di sapere come va a finire!" },
-    { "gameKey": "quest/020/ClsCul580_02046#TEXT_CLSCUL580_02046_LYNGSATH_000_058", "hash": "AB6729C9F25F0195", "target": "N-non ho avuto le traveggole, vero? Melkoko ha davvero scommesso il Bismarck sulla tua vittoria al Dellemont d'Or? Non è mancanza di fiducia, <if(gnum4,ragazza,ragazzo)>... ma non sta certo a lei giocarsi la mia taverna! Arrrgh, che gli dei se la portino!" }
+    { "gameKey": "quest/020/ClsCul580_02046#TEXT_CLSCUL580_02046_LYNGSATH_000_058", "hash": "AB6729C9F25F0195", "target": "N-non ho avuto le traveggole, vero? Melkoko ha davvero scommesso il Bismarck sulla tua vittoria al Dellemont d'Or? Non è mancanza di fiducia, <if(gnum4,ragazza,ragazzo)>... ma non sta certo a lei giocarsi la mia taverna! Arrrgh, che gli dèi se la portino!" }
   ]
 }

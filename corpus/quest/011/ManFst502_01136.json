@@ -79,7 +79,7 @@
     { "gameKey": "quest/011/ManFst502_01136#TEXT_MANFST502_01136_LIVIA_000_327", "hash": "D2F21AE9DACF50AA", "target": "Ma <italic(1)>lui non me lo porterai via<italic(0)>!" },
     { "gameKey": "quest/011/ManFst502_01136#TEXT_MANFST502_01136_LIVIA_000_328", "hash": "3C7865F4BD47BAD0", "target": "I suoi sogni e le sue ambizioni, il suo corpo e la sua anima... È <italic(1)>tutto mio<italic(0)>, mi senti!? <italic(1)>Tutto mio<italic(0)>!" },
     { "gameKey": "quest/011/ManFst502_01136#TEXT_MANFST502_01136_LIVIA_000_329", "hash": "AFB48619FD042F73", "target": "Ho già perso tutto una volta! <italic(1)>Non<italic(0)> permetterò che accada di nuovo!" },
-    { "gameKey": "quest/011/ManFst502_01136#TEXT_MANFST502_01136_LIVIA_000_330", "hash": "6170C9DAB2B7EC22", "target": "Ti ucciderò, <if(gnum4,avventuriera,avventuriero)>! Solo la tua morte può darmi pace!" },
+    { "gameKey": "quest/011/ManFst502_01136#TEXT_MANFST502_01136_LIVIA_000_330", "hash": "6170C9DAB2B7EC22", "target": "Ti ucciderò, <if(gnum4,avventuriera,avventuriero)>! Solo la tua morte potrà darmi pace!" },
     { "gameKey": "quest/011/ManFst502_01136#TEXT_MANFST502_01136_LIVIA_000_360", "hash": "A5F935252EBDF197", "target": "No... \\<sob> Sta succedendo... tutto di nuovo..." },
     { "gameKey": "quest/011/ManFst502_01136#TEXT_MANFST502_01136_LIVIA_000_361", "hash": "A1AB82443B5F6647", "target": "Ti prego... Non lo sopporto... \\<sob> Non portarlo... via da me..." },
     { "gameKey": "quest/011/ManFst502_01136#TEXT_MANFST502_01136_LIVIA_000_362", "hash": "5BC23255868901D5", "target": "Mio signore Gaius!!!" },

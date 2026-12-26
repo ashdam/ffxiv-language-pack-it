@@ -17,7 +17,7 @@
     { "gameKey": "quest/033/LucKmc110_03331#TEXT_LUCKMC110_03331_THANCRED_000_020", "hash": "B6D83AC6F49D4837", "target": "Urianger ha medicato le ferite di Minfilia, ma temo che abbia anche parlato un po' troppo." },
     { "gameKey": "quest/033/LucKmc110_03331#TEXT_LUCKMC110_03331_RYNE_000_025", "hash": "330C5929F5C1EEF0", "target": "<if(gnum4,Bentornata,Bentornato)>, <split(<string(gstr1)>, ,1)>. Senti, volevo chiederti una cosa." },
     { "gameKey": "quest/033/LucKmc110_03331#TEXT_LUCKMC110_03331_RYNE_000_026", "hash": "FC9F009BF316C9E2", "target": "Urianger dice che un tempo Thancred era un po' un furfante. «Come un lupo tra le pecore», ha detto. Tu sai che cosa voleva dire?" },
-    { "gameKey": "quest/033/LucKmc110_03331#TEXT_LUCKMC110_03331_URIANGER_000_030", "hash": "2040A7D4833FA298", "target": "Puoi starne <if(gnum4,certa,certo)>. Y'shtola e io ci affretteremo a decifrare la tavoletta e a svelarne i segreti." },
+    { "gameKey": "quest/033/LucKmc110_03331#TEXT_LUCKMC110_03331_URIANGER_000_030", "hash": "2040A7D4833FA298", "target": "Puoi starne <if(gnum4,certa,certo)>: Y'shtola e io ci affretteremo a decifrare la tavoletta e a svelarne i segreti." },
     { "gameKey": "quest/033/LucKmc110_03331#TEXT_LUCKMC110_03331_YSHTOLA_000_035", "hash": "EDB79F53EFB62937", "target": "Ora va' a riposare. Urianger e io ti chiameremo appena avremo finito." },
     { "gameKey": "quest/033/LucKmc110_03331#TEXT_LUCKMC110_03331_RUNAR_000_040", "hash": "BEFB1523A9A2DDDD", "target": "<split(<string(gstr1)>, ,1)>! La guardia mi ha detto che sei <if(gnum4,andata,andato)> al Giuramento Intrecciato con la Maestra Matoya." },
     { "gameKey": "quest/033/LucKmc110_03331#TEXT_LUCKMC110_03331_RUNAR_000_041", "hash": "32BB5F66DFD852B2", "target": "E appena tornate, lei si chiude in camera senza nemmeno una parola." },
@@ -27,7 +27,7 @@
     { "gameKey": "quest/033/LucKmc110_03331#TEXT_LUCKMC110_03331_THANCRED_000_060", "hash": "8A543B87985A7FBE", "target": "Eulmore ha messo piede in questi boschi. Non promette nulla di buono per i Benedetti della Notte." },
     { "gameKey": "quest/033/LucKmc110_03331#TEXT_LUCKMC110_03331_RYNE_000_065", "hash": "7ADD3854453E1981", "target": "Qualcosa potremo pur fare per i Benedetti della Notte... vero?" },
     { "gameKey": "quest/033/LucKmc110_03331#TEXT_LUCKMC110_03331_URIANGER_000_070", "hash": "C7E0DEC74BBE0223", "target": "Il veleno che ha colpito la guardia è di una potenza inaudita." },
-    { "gameKey": "quest/033/LucKmc110_03331#TEXT_LUCKMC110_03331_URIANGER_000_071", "hash": "859B166D4AD78C49", "target": "Abbiamo provato ogni incantesimo di guarigione. Ahimè, la guardia non dà segni di ripresa." },
+    { "gameKey": "quest/033/LucKmc110_03331#TEXT_LUCKMC110_03331_URIANGER_000_071", "hash": "859B166D4AD78C49", "target": "Abbiamo provato ogni incantesimo di guarigione. Ahimè, le sue condizioni restano invariate." },
     { "gameKey": "quest/033/LucKmc110_03331#TEXT_LUCKMC110_03331_URIANGER_000_072", "hash": "96E8EC3A67942F5F", "target": "Per ora possiamo solo frenare il veleno. Prego che questo ci dia il tempo di trovare una cura." }
   ]
 }
