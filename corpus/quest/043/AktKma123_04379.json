@@ -23,7 +23,7 @@
     { "gameKey": "quest/043/AktKma123_04379#TEXT_AKTKMA123_04379_ALPHINAUD_000_071", "hash": "FC4598A82767A48F", "target": "Attraversiamo la sala e prendiamo la più grande delle due porte. L'Alto Crogiolo è di là." },
     { "gameKey": "quest/043/AktKma123_04379#TEXT_AKTKMA123_04379_ALPHINAUD_000_072", "hash": "212E82840F270537", "target": "Immagino che gli altri abbiano già ritirato le scaglie protettive. Su, raggiungiamoli." },
     { "gameKey": "quest/043/AktKma123_04379#TEXT_AKTKMA123_04379_THANCRED_000_080", "hash": "71A6B1BCB9E0369D", "target": "Ce ne hai messo di tempo. Hai perso la strada, immagino?" },
-    { "gameKey": "quest/043/AktKma123_04379#TEXT_AKTKMA123_04379_URIANGER_000_085", "hash": "122C317629440362", "target": "Questa terra ha avuto una tregua, ma molte altre sono ancora in preda al caos. E molto ci resta da fare." },
+    { "gameKey": "quest/043/AktKma123_04379#TEXT_AKTKMA123_04379_URIANGER_000_085", "hash": "122C317629440362", "target": "A questa terra è stata concessa una tregua, eppure molte altre languono ancora nel caos. La nostra opera è ben lungi dall'essere compiuta." },
     { "gameKey": "quest/043/AktKma123_04379#TEXT_AKTKMA123_04379_ALPHINAUD_000_090", "hash": "9EFB71F0BF53A01E", "target": "Che laboratorio immenso... Chissà quanti altri ne avranno coinvolti per produrre le scaglie protettive." },
     { "gameKey": "quest/043/AktKma123_04379#TEXT_AKTKMA123_04379_YSHTOLA_000_095", "hash": "C73A859968C3F78A", "target": "Ottimo. Arrivi giusto in tempo per sentire le buone notizie." },
     { "gameKey": "quest/043/AktKma123_04379#TEXT_AKTKMA123_04379_KRILE_000_100", "hash": "F143BFE0D8E99852", "target": "Gli Studenti si sono già rivolti agli alchimisti di Radz-at-Han per farsi aiutare ad analizzare alcuni manufatti." },
@@ -42,9 +42,9 @@
     { "gameKey": "quest/043/AktKma123_04379#TEXT_AKTKMA123_04379_KRILE_000_141", "hash": "F5F872B931A58A26", "target": "Per ora non ci resta che aspettare. Gli altri torneranno appena avranno finito di parlare con i capi dell'Alleanza." },
     { "gameKey": "quest/043/AktKma123_04379#TEXT_AKTKMA123_04379_KRILE_000_142", "hash": "A91BD32CEF6AE309", "target": "Nel frattempo, fa' come diceva Thancred e riposati un po'!" },
     { "gameKey": "quest/043/AktKma123_04379#TEXT_AKTKMA123_04379_KRILE_000_150", "hash": "4EAAA60D54E9622E", "target": "Spero che la stanza sia comoda. Se hai freddo, dimmelo pure. Di coperte ne abbiamo quante ne vuoi." },
-    { "gameKey": "quest/043/AktKma123_04379#TEXT_AKTKMA123_04379_OJIKATSUNJIKA_000_160", "hash": "B32C0BA6CE5D8AFD", "target": "<if(gnum4,Bentornata,Bentornato)>, <split(<string(gstr1)>, ,1)>! Krile mi ha raccontato tutto. Hai abbattuto una torre e spianato la strada per affrontare le altre. Che impresa!" },
-    { "gameKey": "quest/043/AktKma123_04379#TEXT_AKTKMA123_04379_OJIKATSUNJIKA_000_161", "hash": "C793E45570FDCA8C", "target": "È poca cosa, ma ti ho cambiato le lenzuola e sprimacciato il cuscino. Dopo una gran fatica, che sia scrivere una tesi o sconfiggere creature d'aspetto divino, non c'è niente di meglio che crollare in un bel letto pulito!" },
-    { "gameKey": "quest/043/AktKma123_04379#TEXT_AKTKMA123_04379_OJIKATSUNJIKA_000_162", "hash": "579D81A4ACFFCC0D", "target": "Allora, vuoi vedere come ho sistemato la tua stanza?" },
+    { "gameKey": "quest/043/AktKma123_04379#TEXT_AKTKMA123_04379_OJIKATSUNJIKA_000_160", "hash": "B32C0BA6CE5D8AFD", "target": "<if(gnum4,Bentornata,Bentornato)>, <split(<string(gstr1)>, ,1)>! Krile mi ha raccontato tutto. Avete abbattuto una torre e spianato la strada per affrontare le altre. Che impresa!" },
+    { "gameKey": "quest/043/AktKma123_04379#TEXT_AKTKMA123_04379_OJIKATSUNJIKA_000_161", "hash": "C793E45570FDCA8C", "target": "È poca cosa, ma vi ho cambiato le lenzuola e sprimacciato il cuscino. Dopo una gran fatica, che sia scrivere una tesi o sconfiggere creature d'aspetto divino, non c'è niente di meglio che crollare in un bel letto pulito!" },
+    { "gameKey": "quest/043/AktKma123_04379#TEXT_AKTKMA123_04379_OJIKATSUNJIKA_000_162", "hash": "579D81A4ACFFCC0D", "target": "Allora, volete vedere come ho sistemato la vostra stanza?" },
     { "gameKey": "quest/043/AktKma123_04379#TEXT_AKTKMA123_04379_Q1_000_163", "hash": "6BC571B50176E858", "target": "Vuoi ritirarti nella tua stanza?" }
   ]
 }

@@ -48,9 +48,9 @@
     { "gameKey": "quest/044/AktKmg102_04451#TEXT_AKTKMG102_04451_KRILE_000_120", "hash": "04ADC2533AD5FB4B", "target": "Quei due almeno sembrano di buon umore. Ora li riporto all'Annesso per farli riposare come si deve, dovessi trascinarli per le orecchie." },
     { "gameKey": "quest/044/AktKmg102_04451#TEXT_AKTKMG102_04451_ALPHINAUD_000_130", "hash": "69BD73CE12E073B1", "target": "Dopo le consegne, alcuni dei nostri hanno deciso di fermarsi ancora un po' a Sharlayan. Ne hai incontrato qualcuno per strada?" },
     { "gameKey": "quest/044/AktKmg102_04451#TEXT_AKTKMG102_04451_ESTINIEN_000_135", "hash": "B5FDDAC0BA75B868", "target": "Mi resta solo da tornare all'Annesso a dare un'ultima lucidata all'armatura. Immagino che anche Alphinaud debba dare una sistemata a quei suoi... cosi che volano." },
-    { "gameKey": "quest/044/AktKmg102_04451#TEXT_AKTKMG102_04451_OJIKATSUNJIKA_000_140", "hash": "985AD765D79A7FFA", "target": "<if(gnum4,Bentornata,Bentornato)>, <split(<string(gstr1)>, ,1)>! Un'ultima dormita prima di partire per la missione?" },
-    { "gameKey": "quest/044/AktKmg102_04451#TEXT_AKTKMG102_04451_OJIKATSUNJIKA_000_141", "hash": "3830341A53E5008E", "target": "Troverai la stanza in ordine e le lenzuola fresche di bucato." },
-    { "gameKey": "quest/044/AktKmg102_04451#TEXT_AKTKMG102_04451_OJIKATSUNJIKA_000_142", "hash": "99CECFC48B104C16", "target": "Ti auguro sogni dolcissimi in quest'ultima notte prima del gran giorno..." },
+    { "gameKey": "quest/044/AktKmg102_04451#TEXT_AKTKMG102_04451_OJIKATSUNJIKA_000_140", "hash": "985AD765D79A7FFA", "target": "<if(gnum4,Bentornata,Bentornato)>, <split(<string(gstr1)>, ,1)>! Tornate per un'ultima dormita prima di partire per la missione, immagino?" },
+    { "gameKey": "quest/044/AktKmg102_04451#TEXT_AKTKMG102_04451_OJIKATSUNJIKA_000_141", "hash": "3830341A53E5008E", "target": "Troverete la vostra stanza in ordine e le lenzuola fresche di bucato." },
+    { "gameKey": "quest/044/AktKmg102_04451#TEXT_AKTKMG102_04451_OJIKATSUNJIKA_000_142", "hash": "99CECFC48B104C16", "target": "Vi auguro sogni dolcissimi in quest'ultima notte prima del gran giorno..." },
     { "gameKey": "quest/044/AktKmg102_04451#TEXT_AKTKMG102_04451_Q1_000_143", "hash": "D392F6AF14C85334", "target": "Vuoi ritirarti nella tua stanza?" }
   ]
 }

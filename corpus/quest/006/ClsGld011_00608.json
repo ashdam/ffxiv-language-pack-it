@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/006/ClsGld011_00608#TEXT_CLSGLD011_00608_SEQ_00", "hash": "4FC54D5577A261A3", "target": "Jemime vorrebbe che ribadissi il tuo desiderio di entrare nella Gilda degli Orafi." },
-    { "gameKey": "quest/006/ClsGld011_00608#TEXT_CLSGLD011_00608_SEQ_01", "hash": "84AF45FEB148D6E4", "target": "La receptionist ti invita a presentarti a Serendipity, la giovane capogilda: raggiungila e mostrale tutto il tuo ardore per l'oreficeria." },
+    { "gameKey": "quest/006/ClsGld011_00608#TEXT_CLSGLD011_00608_SEQ_01", "hash": "84AF45FEB148D6E4", "target": "La segretaria ti invita a presentarti a Serendipity, la giovane capogilda: raggiungila e mostrale tutto il tuo ardore per l'oreficeria." },
     { "gameKey": "quest/006/ClsGld011_00608#TEXT_CLSGLD011_00608_SEQ_02", "hash": "FD4DCFAFDA87262D", "target": "La Maestra Serendipity ti accoglie con entusiasmo tra gli iscritti e ti dona un martello da cesello logoro. Impugnato il tuo nuovo strumento del mestiere, parla nuovamente con la capogilda per avviare il cammino da <if(gnum4,orafa,orafo)>." },
     { "gameKey": "quest/006/ClsGld011_00608#TEXT_CLSGLD011_00608_TODO_00", "hash": "1B2F84AC0756AAB5", "target": "Parla con la Maestra Serendipity" },
     { "gameKey": "quest/006/ClsGld011_00608#TEXT_CLSGLD011_00608_JEMIME_000_1", "hash": "8DF0BC9EE91FC130", "target": "Prima di incamminarvi lungo la via dell'oreficeria, dovrete presentarvi alla nostra capogilda. Siete <if(gnum4,pronta,pronto)>?" },

@@ -6,11 +6,11 @@
     { "gameKey": "quest/055/JobXbm192_05501#TEXT_JOBXBM192_05501_SYSTEM_110_000", "hash": "1D96B61AB41654B5", "target": "1. Devi aver registrato FINAL FANTASY XIV: Dawntrail sul tuo account di servizio.<br>2. Devi essere un Domatore." },
     { "gameKey": "quest/055/JobXbm192_05501#TEXT_JOBXBM192_05501_SYSTEM_120_000", "hash": "C6EB5E25D3C95C6A", "target": "3. Devi aver completato la Prima Tavola del Maestro.<br>4. Devi aver stretto amicizia con almeno trenta bestie." },
     { "gameKey": "quest/055/JobXbm192_05501#TEXT_JOBXBM192_05501_SYLMOND_000_000", "hash": "572D07588E186808", "target": "Che prova hai dato nel Crogiolo! Da allora siamo tutti in fermento!" },
-    { "gameKey": "quest/055/JobXbm192_05501#TEXT_JOBXBM192_05501_SYLMOND_000_001", "hash": "A30FE9A399325E0A", "target": "Dama Lauda più di tutti. Non riesce a stare ferma e ultimamente ha un'aria così misteriosa... Se non avessi i sensi tanto acuti, non avrei mai scoperto che ha aggiunto un'altra tavola!" },
-    { "gameKey": "quest/055/JobXbm192_05501#TEXT_JOBXBM192_05501_SYLMOND_000_002", "hash": "BAE15CB5D5181048", "target": "A quanto ho capito, su quella tavola ti sfiderà dama Lauda in persona. E con lei ci sarà messer Guttler!" },
+    { "gameKey": "quest/055/JobXbm192_05501#TEXT_JOBXBM192_05501_SYLMOND_000_001", "hash": "A30FE9A399325E0A", "target": "Lady Lauda più di tutti. Non riesce a stare ferma e ultimamente ha un'aria così misteriosa... Se non avessi i sensi tanto acuti, non avrei mai scoperto che ha aggiunto un'altra tavola!" },
+    { "gameKey": "quest/055/JobXbm192_05501#TEXT_JOBXBM192_05501_SYLMOND_000_002", "hash": "BAE15CB5D5181048", "target": "A quanto ho capito, su quella tavola ti sfiderà Lady Lauda in persona. E con lei ci sarà Ser Guttler!" },
     { "gameKey": "quest/055/JobXbm192_05501#TEXT_JOBXBM192_05501_SYLMOND_000_003", "hash": "A3F9AAE9D8A2C336", "target": "Ci credi!? Una rivincita come non se ne sono mai viste!" },
     { "gameKey": "quest/055/JobXbm192_05501#TEXT_JOBXBM192_05501_SYLMOND_000_004", "hash": "9F24DEC1FEE1E8E2", "target": "Ti verrà voglia di prenderla sul personale, ma tieni alta la guardia. Se uniscono le forze, quei due saranno quasi impossibili da fermare." },
-    { "gameKey": "quest/055/JobXbm192_05501#TEXT_JOBXBM192_05501_SYLMOND_000_005", "hash": "8FA728A3FC79A882", "target": "Eppure sono convinto che vincerai <italic(1)>tu<italic(0)>. Avanti, <if(gnum4,Dama,Messer)> <split(<string(gstr1)>, ,1)>! Alla vittoria!" },
+    { "gameKey": "quest/055/JobXbm192_05501#TEXT_JOBXBM192_05501_SYLMOND_000_005", "hash": "8FA728A3FC79A882", "target": "Eppure sono convinto che vincerai <italic(1)>tu<italic(0)>. Avanti, <if(gnum4,Lady,Ser)> <split(<string(gstr1)>, ,1)>! Alla vittoria!" },
     { "gameKey": "quest/055/JobXbm192_05501#TEXT_JOBXBM192_05501_SYSTEM_000_020", "hash": "C2A7B9E6EC6B03E7", "target": "Hai sbloccato la Seconda Tavola del Maestro. Per affrontarla, parla con Lauda ai Prati di Ramostorto." }
   ]
 }

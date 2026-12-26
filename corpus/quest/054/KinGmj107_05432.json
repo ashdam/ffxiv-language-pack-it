@@ -2,7 +2,7 @@
   "conversation": "quest/054/KinGmj107_05432",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/054/KinGmj107_05432#TEXT_KINGMJ107_05432_SEQ_00", "hash": "BE0EFB0535A59D79", "target": "Krile si chiede come mai i vostri compagni non siano ancora tornati." },
+    { "gameKey": "quest/054/KinGmj107_05432#TEXT_KINGMJ107_05432_SEQ_00", "hash": "BE0EFB0535A59D79", "target": "Krile si chiede come mai i tuoi compagni non siano ancora tornati." },
     { "gameKey": "quest/054/KinGmj107_05432#TEXT_KINGMJ107_05432_TODO_00", "hash": "4EBE6D2EB278C6E5", "target": "Attendi al punto d'incontro" },
     { "gameKey": "quest/054/KinGmj107_05432#TEXT_KINGMJ107_05432_TODO_01", "hash": "FE223019E1D54231", "target": "Parla con Krile" },
     { "gameKey": "quest/054/KinGmj107_05432#TEXT_KINGMJ107_05432_TODO_02", "hash": "35CA8E1537B9D294", "target": "Parla con Lumull" },
@@ -21,7 +21,7 @@
     { "gameKey": "quest/054/KinGmj107_05432#TEXT_KINGMJ107_05432_EYANEY_000_025", "hash": "C82797CCC9A8F673", "target": "Alexandria!? Il regno oltre le montagne? Quello che è <italic(1)>scomparso<italic(0)>?" },
     { "gameKey": "quest/054/KinGmj107_05432#TEXT_KINGMJ107_05432_EYANEY_000_026", "hash": "D66488A55AE11C91", "target": "Mi chiedevo da dove veniste, ma non è la prima cosa che mi è venuta in mente. E neanche la quinta, a dirla tutta." },
     { "gameKey": "quest/054/KinGmj107_05432#TEXT_KINGMJ107_05432_YSHTOLA_000_031", "hash": "4FDD03ABB3AE4951", "target": "In momenti come questo non siamo fatti per stare a guardare. Ma prima ragioniamo su come ciascuno di noi possa rendersi utile..." },
-    { "gameKey": "quest/054/KinGmj107_05432#TEXT_KINGMJ107_05432_KRILE_000_041", "hash": "B9F0A13787BEA43D", "target": "Se c'è chi può fermare un'arma da guerra lanciata a tutta velocità, è <split(<string(gstr1)>, ,1)>. Ma ci sono anche le bestie che si porta dietro. Se il suo influsso è tanto forte che le bestie asservite gli tengono dietro a quella velocità, potrebbe attirarne ancora di più prima di arrivare." },
+    { "gameKey": "quest/054/KinGmj107_05432#TEXT_KINGMJ107_05432_KRILE_000_041", "hash": "B9F0A13787BEA43D", "target": "Se c'è chi può fermare un'arma da guerra lanciata a tutta velocità, è <split(<string(gstr1)>, ,1)>. Ma dobbiamo fare i conti anche con le bestie al suo seguito. Se il suo influsso è tanto forte da far sì che le creature asservite gli stiano dietro persino in corsa, potrebbe radunarne molte altre lungo il cammino." },
     { "gameKey": "quest/054/KinGmj107_05432#TEXT_KINGMJ107_05432_KRILE_000_042", "hash": "48FB4A8A89A354FA", "target": "Chissà quante bestie si getteranno contro la porta di Toleno. Meglio prepararsi al peggio. Forse Y'shtola e io dovremmo rimanere a difenderla." },
     { "gameKey": "quest/054/KinGmj107_05432#TEXT_KINGMJ107_05432_YSHTOLA_000_043", "hash": "46AD8C76679DC98D", "target": "Sono d'accordo." },
     { "gameKey": "quest/054/KinGmj107_05432#TEXT_KINGMJ107_05432_YSHTOLA_000_044", "hash": "1EE293501E728DE2", "target": "<split(<string(gstr1)>, ,1)>, pensa tu a tagliare la testa a quel serpente di metallo. Noi ci occupiamo della città." },

@@ -38,7 +38,7 @@
     { "gameKey": "quest/043/AktKma109_04365#TEXT_AKTKMA109_04365_A1_000_101", "hash": "9155B1C8BA845548", "target": "Parlare." },
     { "gameKey": "quest/043/AktKma109_04365#TEXT_AKTKMA109_04365_A1_000_102", "hash": "82490A3D6156E60F", "target": "Separarsi." },
     { "gameKey": "quest/043/AktKma109_04365#TEXT_AKTKMA109_04365_A1_000_103", "hash": "664E67F565EDD4F4", "target": "Niente." },
-    { "gameKey": "quest/043/AktKma109_04365#TEXT_AKTKMA109_04365_A1_000_104", "hash": "9F0CE85850E40EDE", "target": "<colortype(548)>Parla dei dintorni.<colortype(0)>" },
+    { "gameKey": "quest/043/AktKma109_04365#TEXT_AKTKMA109_04365_A1_000_104", "hash": "9F0CE85850E40EDE", "target": "<colortype(548)>Parlare dei dintorni.<colortype(0)>" },
     { "gameKey": "quest/043/AktKma109_04365#TEXT_AKTKMA109_04365_ALPHINAUD_000_110", "hash": "C61EAE24F307C8AD", "target": "Cra cra. Cra..." },
     { "gameKey": "quest/043/AktKma109_04365#TEXT_AKTKMA109_04365_ALPHINAUD_000_111", "hash": "90BED35F03B6B21B", "target": "Cra? Cra cra?" },
     { "gameKey": "quest/043/AktKma109_04365#TEXT_AKTKMA109_04365_ALISAIE_000_115", "hash": "448D0FA5EBD83BBD", "target": "Cra? Cra cra!" },
@@ -61,6 +61,6 @@
     { "gameKey": "quest/043/AktKma109_04365#TEXT_AKTKMA109_04365_YSHTOLA_000_165", "hash": "B00D4F0B142F1C71", "target": "<if(gnum4,Sei tornata da sola,Sei tornato da solo)>? Dove sono i tuoi compagni bitorzoluti?" },
     { "gameKey": "quest/043/AktKma109_04365#TEXT_AKTKMA109_04365_ALPHINAUD_000_170", "hash": "A8D66D68ED0C7CFD", "target": "Dovevamo immaginarlo. Un raccoglitore che si occupa di catturare animali non si lascia ingannare così facilmente... Eppure sembrava disposto a fidarsi di noi lo stesso." },
     { "gameKey": "quest/043/AktKma109_04365#TEXT_AKTKMA109_04365_ALPHINAUD_000_171", "hash": "21962B787E30D093", "target": "Ma forse conta di più il nuovo indizio che abbiamo trovato. Quel «dovere di straordinaria importanza» di cui parlava l'agente del Forum." },
-    { "gameKey": "quest/043/AktKma109_04365#TEXT_AKTKMA109_04365_ALPHINAUD_000_172", "hash": "89B5A82F5DAD1E94", "target": "È stata la dichiarazione dei Telophoroi a spingere Sharlayan ad agire. Qualunque cosa debbano fare, la ritengono tanto importante da scombussolare tutto Labyrinthos e persino ignorare la richiesta d'aiuto di Eorzea..." }
+    { "gameKey": "quest/043/AktKma109_04365#TEXT_AKTKMA109_04365_ALPHINAUD_000_172", "hash": "89B5A82F5DAD1E94", "target": "È stata la dichiarazione dei Telophoroi a spingere Sharlayan ad agire. Qualunque cosa debbano fare, la ritengono tanto importante da sconvolgere tutto Labyrinthos e persino ignorare la richiesta d'aiuto di Eorzea..." }
   ]
 }

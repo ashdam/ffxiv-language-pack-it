@@ -14,7 +14,7 @@
     { "gameKey": "quest/054/KinGmj106_05431#TEXT_KINGMJ106_05431_EYANEY_000_011", "hash": "EC743295B87FDB04", "target": "Una cosa mi tranquillizza. Ho appena rimesso in sesto il rilevatore e non ha captato niente di nuovo. Per ora almeno non è in pericolo." },
     { "gameKey": "quest/054/KinGmj106_05431#TEXT_KINGMJ106_05431_SYSTEM_000_021", "hash": "114C1D66DA1F509A", "target": "Vedi parecchie persone di bassa statura qui intorno, ma non trovi Krile." },
     { "gameKey": "quest/054/KinGmj106_05431#TEXT_KINGMJ106_05431_SYSTEM_000_022", "hash": "688B73531F37D786", "target": "Forse qualcuno l'ha vista passare..." },
-    { "gameKey": "quest/054/KinGmj106_05431#TEXT_KINGMJ106_05431_RESIDENT05431_000_031", "hash": "59B791C7587346D9", "target": "Avete tutta l'aria di esservi pers<if(gnum4,a,o)>, <if(gnum4,ragazza,ragazzo)>. Posso darvi una mano?" },
+    { "gameKey": "quest/054/KinGmj106_05431#TEXT_KINGMJ106_05431_RESIDENT05431_000_031", "hash": "59B791C7587346D9", "target": "Avete tutta l'aria di esservi <if(gnum4,persa,perso)>, <if(gnum4,ragazza,ragazzo)>. Posso darvi una mano?" },
     { "gameKey": "quest/054/KinGmj106_05431#TEXT_KINGMJ106_05431_Q1_000_032", "hash": "94361064A713F6D0", "target": "Che cosa dirai?" },
     { "gameKey": "quest/054/KinGmj106_05431#TEXT_KINGMJ106_05431_A1_000_001", "hash": "AFF1ECF9BD198A98", "target": "Avete visto una donna con un cappuccio giallo?" },
     { "gameKey": "quest/054/KinGmj106_05431#TEXT_KINGMJ106_05431_A1_000_002", "hash": "596D51461C7873C4", "target": "Sto cercando una mia amica Milalla..." },

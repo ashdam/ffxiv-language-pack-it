@@ -32,12 +32,12 @@
     { "gameKey": "quest/044/AktKme114_04432#TEXT_AKTKME114_04432_A1_000_029", "hash": "B08EB628761E61E2", "target": "E se si rivelasse un brutto ricordo...?" },
     { "gameKey": "quest/044/AktKme114_04432#TEXT_AKTKME114_04432_VENAS_000_030", "hash": "D9CB73451B16AF30", "target": "Mi piace la tua sicurezza!" },
     { "gameKey": "quest/044/AktKme114_04432#TEXT_AKTKME114_04432_VENAS_000_031", "hash": "98F33C1C21A09727", "target": "Mi aspettavo una risposta del genere. E allora sai che «devi» anche fare bella figura!" },
-    { "gameKey": "quest/044/AktKme114_04432#TEXT_AKTKME114_04432_VENAS_000_032", "hash": "EC63EFEC30631EE7", "target": "Dipende da te, no? Se perdere ti brucerebbe, non ti resta che vincere!" },
+    { "gameKey": "quest/044/AktKme114_04432#TEXT_AKTKME114_04432_VENAS_000_032", "hash": "EC63EFEC30631EE7", "target": "Dipende da te, no? Se perdere ti bruciasse, faresti meglio a vincere!" },
     { "gameKey": "quest/044/AktKme114_04432#TEXT_AKTKME114_04432_VENAS_000_033", "hash": "EF13C7DB995FEADA", "target": "Sgombra la mente e prepara le armi. Ti aspetto nella radura laggiù." },
     { "gameKey": "quest/044/AktKme114_04432#TEXT_AKTKME114_04432_SYSTEM_000_040", "hash": "B3C126E42B729959", "target": "Riconosci subito l'Argos che hai incontrato a Mare Lamentorum... Solo che <italic(1)>questo<italic(0)> Argos fa di tutto per ignorarti." },
     { "gameKey": "quest/044/AktKme114_04432#TEXT_AKTKME114_04432_VENAS_000_050", "hash": "17838318472CB192", "target": "Cominciamo? Ti avverto, non ci andrò piano!" },
     { "gameKey": "quest/044/AktKme114_04432#TEXT_AKTKME114_04432_SYSTEM_000_055", "hash": "33F59FC019767BCF", "target": "Per proseguire devi essere <if(gnum4,una Discepola,un Discepolo)> della Guerra o della Magia di livello 87 o superiore." },
     { "gameKey": "quest/044/AktKme114_04432#TEXT_AKTKME114_04432_VENAS_000_060", "hash": "0A27B578ABE751E5", "target": "Fra poco Argos ci porterà dove le Meteia hanno spiccato il volo nel cielo notturno. Con un po' di fortuna, capiremo qualcosa di più delle intenzioni di Hermes." },
-    { "gameKey": "quest/044/AktKme114_04432#TEXT_AKTKME114_04432_VENAS_000_061", "hash": "B15E13492DEA7BB3", "target": "Spero che non ci sia alcun legame. Che in Hermes non covi alcun desiderio di vedere tutto finire. Allora lui e tutto il suo sapere potrebbero esserci d'aiuto, anziché rivolgersi contro di noi." }
+    { "gameKey": "quest/044/AktKme114_04432#TEXT_AKTKME114_04432_VENAS_000_061", "hash": "B15E13492DEA7BB3", "target": "Spero che non ci sia alcun legame, che in Hermes non covi alcun desiderio di oblio. Allora lui e tutto il suo sapere potrebbero esserci d'aiuto, anziché volgersi contro di noi." }
   ]
 }

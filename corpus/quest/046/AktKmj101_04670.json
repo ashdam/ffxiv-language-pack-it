@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/046/AktKmj101_04670#TEXT_AKTKMJ101_04670_SEQ_00", "hash": "88EDC977A8373767", "target": "Gli occhi di Varshahn sembrano illuminarsi al tuo arrivo." },
     { "gameKey": "quest/046/AktKmj101_04670#TEXT_AKTKMJ101_04670_SEQ_01", "hash": "1D6A0B1839DB37BB", "target": "Zero aveva bisogno di tempo per recuperare le forze dopo l'arrivo sulla Sorgente. Varshahn ti dice che adesso, grazie ai pasti regolari, si è rimessa del tutto. Non vede l'ora di tornare a cercare sua sorella e ti chiede di dirlo a Zero. Probabilmente la troverai ad ammirare la città dal passaggio fra Yuj e Kama." },
-    { "gameKey": "quest/046/AktKmj101_04670#TEXT_AKTKMJ101_04670_SEQ_02", "hash": "998CEE702AB375CE", "target": "Trovi Zero che osserva gli abitanti di Radz-at-Han e riflette su quanto sia breve la vita dei mortali. Quando finalmente ti dà retta, le dici perché sei lì. Poi andate insieme a Meghaduta a raggiungere gli altri." },
+    { "gameKey": "quest/046/AktKmj101_04670#TEXT_AKTKMJ101_04670_SEQ_02", "hash": "998CEE702AB375CE", "target": "Trovi Zero che osserva gli abitanti di Radz-at-Han e riflette su quanto sia breve la vita dei mortali. Quando finalmente ti rivolge la sua attenzione, le spieghi il motivo della tua visita e vi incamminate insieme verso Meghaduta per raggiungere gli altri." },
     { "gameKey": "quest/046/AktKmj101_04670#TEXT_AKTKMJ101_04670_SEQ_03", "hash": "005AD7B234BA9C43", "target": "È tutto pronto per tornare nel Vuoto. Proprio mentre state per partire, Vrtra esce all'improvviso dal palazzo e lancia un ruggito possente. Quando riprende a parlare attraverso Varshahn, vi rivela che ha sentito la presenza di sua sorella molto più a nord. Cambiate subito rotta: ora siete diretti a Garlemald." },
     { "gameKey": "quest/046/AktKmj101_04670#TEXT_AKTKMJ101_04670_TODO_00", "hash": "04C16D899EBC4B6D", "target": "Parla con Zero" },
     { "gameKey": "quest/046/AktKmj101_04670#TEXT_AKTKMJ101_04670_TODO_01", "hash": "A9086E272B21E6CE", "target": "Parla con Varshahn" },
@@ -18,8 +18,8 @@
     { "gameKey": "quest/046/AktKmj101_04670#TEXT_AKTKMJ101_04670_VARSHAHN_000_009", "hash": "01AB300A545CD0ED", "target": "Sono passato dalle sue stanze poco fa, ma non l'ho trovata. Dovresti trovarla nel passaggio fra Yuj e Kama. Pare che le piaccia la vista sulla città da lassù." },
     { "gameKey": "quest/046/AktKmj101_04670#TEXT_AKTKMJ101_04670_VARSHAHN_000_010", "hash": "D5690081F469A82B", "target": "Quando avremo sbrigato quel che ci spetta, ritroviamoci qui." },
     { "gameKey": "quest/046/AktKmj101_04670#TEXT_AKTKMJ101_04670_YSHTOLA_000_020", "hash": "8F689C4DBE79BBAD", "target": "Sono stata alla Grande Opera. Ho raccontato agli alchimisti quel che abbiamo visto nel Vuoto." },
-    { "gameKey": "quest/046/AktKmj101_04670#TEXT_AKTKMJ101_04670_YSHTOLA_000_025", "hash": "3675E54F83E4F2B3", "target": "Li ha sorpresi un po' tutto quel che ho raccontato. Ma sapere che l'Oscurità toglie alle anime la possibilità di riposare li ha sconvolti." },
+    { "gameKey": "quest/046/AktKmj101_04670#TEXT_AKTKMJ101_04670_YSHTOLA_000_025", "hash": "3675E54F83E4F2B3", "target": "Molto di quel che ho riferito li ha sorpresi, ma sapere che l'Oscurità impedisce alle anime di trovare riposo li ha sconvolti." },
     { "gameKey": "quest/046/AktKmj101_04670#TEXT_AKTKMJ101_04670_ESTINIEN_000_030", "hash": "EADCE330B56DAA9C", "target": "Se te la senti di riprendere, io ci sono." },
-    { "gameKey": "quest/046/AktKmj101_04670#TEXT_AKTKMJ101_04670_MYSTERIOUSPERSON_000_035", "hash": "428AAF913BFEB2B6", "target": "Quanto etere... Non ricordo l'ultima volta che ho mangiato a sazietà. Potrei abituarmici." }
+    { "gameKey": "quest/046/AktKmj101_04670#TEXT_AKTKMJ101_04670_MYSTERIOUSPERSON_000_035", "hash": "428AAF913BFEB2B6", "target": "Quanto etere... Non ricordo l'ultima volta che mi sono sentita così sazia. Potrei abituarmici." }
   ]
 }

@@ -20,7 +20,7 @@
     { "gameKey": "quest/003/SubWil060_00303#TEXT_SUBWIL060_00303_GAGARI_000_14", "hash": "08A9555F4890F086", "target": "Conoscete la strada per il Forziere e la Bara, giusto? È oltre il ponte a nordovest. Cercate un posto dove si rilassano i lavoratori della zona." },
     { "gameKey": "quest/003/SubWil060_00303#TEXT_SUBWIL060_00303_ROGER_000_50", "hash": "C44784A9BE68A5D3", "target": "Qualcosa da bere, <if(gnum4,ragazza,ragazzo)>? Birra o distillati migliori a questo prezzo li trovi solo da me." },
     { "gameKey": "quest/003/SubWil060_00303#TEXT_SUBWIL060_00303_ROGER_000_51", "hash": "56653937491CBE71", "target": "Cosa? Il piccolo Cicidoa ti ha chiesto di portarmi questa? Ahah! Così anche quell'ubriacone sboccato sa cosa vuol dire il rimorso. Direi che è per la volta che l'ho riportato a casa sbronzo marcio." },
-    { "gameKey": "quest/003/SubWil060_00303#TEXT_SUBWIL060_00303_ROGER_000_52", "hash": "E6934B872BC2B96F", "target": "Ma per gli inferni, una vera e propria zucca delle Piantagioni Reali! Non vedo l'ora di vedere cosa ne faranno i cuochi." },
+    { "gameKey": "quest/003/SubWil060_00303#TEXT_SUBWIL060_00303_ROGER_000_52", "hash": "E6934B872BC2B96F", "target": "Ma per gli inferni, una vera e propria zucca delle Piantagioni Reali! Non vedo l'ora di scoprire cosa ne faranno i cuochi." },
     { "gameKey": "quest/003/SubWil060_00303#TEXT_SUBWIL060_00303_ROGER_000_53", "hash": "98C51DACA8D1F5FE", "target": "I ragazzi qui si ingozzano di quantità bestiali di carne, e la loro salute comincia a risentirne. Gli farà bene avere più verdura in pancia, sempre che riesca a far provare qualcosa di nuovo a quei bastardi ostinati. Grazie dell'aiuto, <if(gnum4,ragazza,ragazzo)>!" }
   ]
 }

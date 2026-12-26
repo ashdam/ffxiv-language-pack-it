@@ -10,7 +10,7 @@
     { "gameKey": "quest/044/AktKmg107_04456#TEXT_AKTKMG107_04456_TODO_04", "hash": "D3C6B2F799AEDF64", "target": "Comunica con le dimore cristalline" },
     { "gameKey": "quest/044/AktKmg107_04456#TEXT_AKTKMG107_04456_TODO_05", "hash": "9ED50244C2F85B28", "target": "Parla con Coph-coodg" },
     { "gameKey": "quest/044/AktKmg107_04456#TEXT_AKTKMG107_04456_ALISAIE_000_000", "hash": "F170A14EA1D4ADD2", "target": "Dobbiamo andare avanti. Anche se Estinien non è qui a vederci, so che Alphinaud non vorrebbe deluderlo." },
-    { "gameKey": "quest/044/AktKmg107_04456#TEXT_AKTKMG107_04456_URIANGER_000_005", "hash": "8F4771B003E1868B", "target": "Ci tocca proseguire, o il loro nobile sacrificio sarà stato vano..." },
+    { "gameKey": "quest/044/AktKmg107_04456#TEXT_AKTKMG107_04456_URIANGER_000_005", "hash": "8F4771B003E1868B", "target": "Non ci resta altra scelta che proseguire, affinché il loro nobile sacrificio non sia stato vano..." },
     { "gameKey": "quest/044/AktKmg107_04456#TEXT_AKTKMG107_04456_YSHTOLA_000_010", "hash": "57C8F4E6B3461FF9", "target": "Mi duole dirlo, ma ora non possiamo permetterci di fermarci a piangere i compagni che abbiamo perso. Lo faremo dopo." },
     { "gameKey": "quest/044/AktKmg107_04456#TEXT_AKTKMG107_04456_GRAHATIA_000_015", "hash": "C3EDA0FDB6D4F123", "target": "A parole è facile fingersi coraggiosi. Ma di fronte alla dynamis siamo impotenti se la nostra volontà non è altrettanto forte." },
     { "gameKey": "quest/044/AktKmg107_04456#TEXT_AKTKMG107_04456_GRAHATIA_000_016", "hash": "582EEC00E0AFAF84", "target": "Ci vuole una convinzione che nulla possa scuotere... E io non so se ne sono all'altezza." },
@@ -21,7 +21,7 @@
     { "gameKey": "quest/044/AktKmg107_04456#TEXT_AKTKMG107_04456_ALISAIE_000_035", "hash": "4C5787B7773C487C", "target": "Sabbia... Sabbia dappertutto. \\<sigh>" },
     { "gameKey": "quest/044/AktKmg107_04456#TEXT_AKTKMG107_04456_YSHTOLA_000_040", "hash": "9EE186C601D23CE9", "target": "Se ti preoccupa la mia vista, sta' senza pensieri. Vedo ancora benissimo." },
     { "gameKey": "quest/044/AktKmg107_04456#TEXT_AKTKMG107_04456_GRAHATIA_000_045", "hash": "B4C3A82E138A05BF", "target": "Un altro mondo che sembra deserto... Almeno l'aria non è così viziata, anche se è piuttosto secca. E presto o tardi questa sabbia ci darà fastidio." },
-    { "gameKey": "quest/044/AktKmg107_04456#TEXT_AKTKMG107_04456_URIANGER_000_050", "hash": "89CACB1771FB08CD", "target": "A parte il cristallo violetto incastonato qui, sembrerebbe pietra come un'altra." },
+    { "gameKey": "quest/044/AktKmg107_04456#TEXT_AKTKMG107_04456_URIANGER_000_050", "hash": "89CACB1771FB08CD", "target": "Se non fosse per il cristallo violetto incastonato nella sua superficie, parrebbe pietra comune." },
     { "gameKey": "quest/044/AktKmg107_04456#TEXT_AKTKMG107_04456_URIANGER_000_051", "hash": "D434F5F124EA053C", "target": "Qualcuno vi ha inciso dei caratteri davvero curiosi. Ahimè, non riconosco la lingua." },
     { "gameKey": "quest/044/AktKmg107_04456#TEXT_AKTKMG107_04456_YSHTOLA_000_052", "hash": "CD4106DBAABE5FF1", "target": "Nemmeno io la riconosco." },
     { "gameKey": "quest/044/AktKmg107_04456#TEXT_AKTKMG107_04456_GRAHATIA_000_053", "hash": "0F6A1E333FD0BD3D", "target": "Neanche io. A quanto ricordo, i draghi non scrivono. È con il canto che tramandano quel che sanno. Possiamo quindi supporre che questi segni siano opera di un popolo che ancora non conosciamo..." },
@@ -92,6 +92,6 @@
     { "gameKey": "quest/044/AktKmg107_04456#TEXT_AKTKMG107_04456_COPHCOODG_000_210", "hash": "7D504197F6DF0831", "target": "Avete trovato le risposte che cercavate?" },
     { "gameKey": "quest/044/AktKmg107_04456#TEXT_AKTKMG107_04456_COPHCOODG_000_211", "hash": "B70E65D4A15C7D97", "target": "Capisco..." },
     { "gameKey": "quest/044/AktKmg107_04456#TEXT_AKTKMG107_04456_COPHCOODG_000_212", "hash": "1083C8FBBB0F209D", "target": "Se non avete avuto risposta, con ogni probabilità il lungo ozio ha dissolto le loro menti. Ora di loro resta soltanto etere concentrato." },
-    { "gameKey": "quest/044/AktKmg107_04456#TEXT_AKTKMG107_04456_COPHCOODG_000_213", "hash": "72304B80043FC801", "target": "Non preoccupatevi. Possono restare dove sono. Nessun altro ha bisogno di quelle dimore e la loro presenza non intralcia nessuno. Piuttosto, avete detto che alcuni hanno accettato di parlarvi, giusto? Immagino che ci raggiungeranno presto." }
+    { "gameKey": "quest/044/AktKmg107_04456#TEXT_AKTKMG107_04456_COPHCOODG_000_213", "hash": "72304B80043FC801", "target": "Non preoccupatevi. Possono restare dove sono: nessun altro ha bisogno di quelle dimore, e non saranno d'intralcio. Piuttosto, avete detto che alcuni hanno accettato di parlarvi, giusto? Immagino che ci raggiungeranno presto." }
   ]
 }

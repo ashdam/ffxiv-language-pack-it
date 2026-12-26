@@ -27,8 +27,8 @@
     { "gameKey": "quest/025/StmBda407_02506#TEXT_STMBDA407_02506_HIEN_000_032", "hash": "BED1F550EB8A0426", "target": "Supereremo questa prova, poi la prossima e poi quella dopo, fino alla vittoria. Tutto qui, no?" },
     { "gameKey": "quest/025/StmBda407_02506#TEXT_STMBDA407_02506_HIEN_000_033", "hash": "968811C442CFD363", "target": "Seguitemi, amici! A ovest, alle Prove di Bardam!" },
     { "gameKey": "quest/025/StmBda407_02506#TEXT_STMBDA407_02506_CIRINA_000_034", "hash": "6DC30DCA2BEA99FC", "target": "A-Aspetta, Hien! Oh cielo, lo sapevo che mi sarei dimenticata qualcosa." },
-    { "gameKey": "quest/025/StmBda407_02506#TEXT_STMBDA407_02506_CIRINA_000_035", "hash": "5F3D391F8C773E24", "target": "Ecco, prendete questi fischietti. Quando avrete domato i vostri yol, potrete richiamarli col fischio." },
-    { "gameKey": "quest/025/StmBda407_02506#TEXT_STMBDA407_02506_LYSE_000_036", "hash": "951114D5499706B2", "target": "Grazie. Li proveremo quando avremo completato la prova." },
+    { "gameKey": "quest/025/StmBda407_02506#TEXT_STMBDA407_02506_CIRINA_000_035", "hash": "5F3D391F8C773E24", "target": "Ecco, prendete questi fischietti. Quando avrete domato i vostri yol, risponderanno al loro richiamo." },
+    { "gameKey": "quest/025/StmBda407_02506#TEXT_STMBDA407_02506_LYSE_000_036", "hash": "951114D5499706B2", "target": "Grazie. Li proveremo appena avremo superato la prova." },
     { "gameKey": "quest/025/StmBda407_02506#TEXT_STMBDA407_02506_LYSE_000_037", "hash": "884C81413106EE75", "target": "Raggiungiamo Hien e Gosetsu!" },
     { "gameKey": "quest/025/StmBda407_02506#TEXT_STMBDA407_02506_CIRINA_000_040", "hash": "4EA59CB5681B1A37", "target": "Il viaggio è pericoloso, è vero. Ma so che ce la farete, come ce l'ho fatta io a suo tempo." },
     { "gameKey": "quest/025/StmBda407_02506#TEXT_STMBDA407_02506_LYSE_000_050", "hash": "19022DB355249AD3", "target": "Abbiamo ancora molta strada da fare, ma credo di vedere il monumento di cui parlava Cirina." },
@@ -36,7 +36,7 @@
     { "gameKey": "quest/025/StmBda407_02506#TEXT_STMBDA407_02506_LYSE_000_060", "hash": "32ED512CA96BA6DC", "target": "Ehi... non so tu, ma a me pare proprio che qualcuno ci stia osservando." },
     { "gameKey": "quest/025/StmBda407_02506#TEXT_STMBDA407_02506_LYSE_000_061", "hash": "1A25C524533CC14A", "target": "Cirina ci aveva parlato di tribù che rapiscono i guerrieri e li obbligano a combattere per loro. Secondo me stiamo per incontrarne una..." },
     { "gameKey": "quest/025/StmBda407_02506#TEXT_STMBDA407_02506_BALLOON_000_062", "hash": "977B5DC2B3FECDFF", "target": "<if(gnum4,Le straniere,Gli stranieri)>!" },
-    { "gameKey": "quest/025/StmBda407_02506#TEXT_STMBDA407_02506_BALLOON_000_063", "hash": "DFCE66BD09B1EA64", "target": "Il tuo sangue irrigherà il suolo." },
+    { "gameKey": "quest/025/StmBda407_02506#TEXT_STMBDA407_02506_BALLOON_000_063", "hash": "DFCE66BD09B1EA64", "target": "Il tuo sangue bagnerà la terra." },
     { "gameKey": "quest/025/StmBda407_02506#TEXT_STMBDA407_02506_LYSE_000_070", "hash": "DF6399D1BE7EC28D", "target": "Vestono di giallo. Quegli abiti li ho già visti da qualche parte..." },
     { "gameKey": "quest/025/StmBda407_02506#TEXT_STMBDA407_02506_GOSETSU_000_075", "hash": "86D55D1176F707AD", "target": "È questo il meglio che sapete fare!? Avanti, canaglie! Fatevi sotto!" },
     { "gameKey": "quest/025/StmBda407_02506#TEXT_STMBDA407_02506_HIEN_000_080", "hash": "5FC57B5A4CDDA21D", "target": "Ah, eccoti. Come vedi, ci hanno lasciato ben poca scelta." },
@@ -45,8 +45,8 @@
     { "gameKey": "quest/025/StmBda407_02506#TEXT_STMBDA407_02506_BALLOON_000_083", "hash": "90E95364951A8B37", "target": "Sono qui!? Alle armi!" },
     { "gameKey": "quest/025/StmBda407_02506#TEXT_STMBDA407_02506_LYSE_000_090", "hash": "CE13E9F727856CBA", "target": "\\<anf> \\<anf> Ci siamo! La vera prova!" },
     { "gameKey": "quest/025/StmBda407_02506#TEXT_STMBDA407_02506_GOSETSU_000_095", "hash": "DD9D15C2FA1A5723", "target": "Procedete in silenzio. Ci avviciniamo a un luogo sacro, e i kami sono inquieti..." },
-    { "gameKey": "quest/025/StmBda407_02506#TEXT_STMBDA407_02506_HIEN_000_100", "hash": "F5A226F4EBEAFCDC", "target": "Giusto. Dev'essere questo il passo che conduce alle Prove di Bardam." },
-    { "gameKey": "quest/025/StmBda407_02506#TEXT_STMBDA407_02506_HIEN_000_101", "hash": "305603DCB89BE376", "target": "Dicono che nessuno da fuori abbia mai superato la prova, ma c'è una prima volta per tutto, no?" },
+    { "gameKey": "quest/025/StmBda407_02506#TEXT_STMBDA407_02506_HIEN_000_100", "hash": "F5A226F4EBEAFCDC", "target": "Bene. Dev'essere questo il passo che conduce alle Prove di Bardam." },
+    { "gameKey": "quest/025/StmBda407_02506#TEXT_STMBDA407_02506_HIEN_000_101", "hash": "305603DCB89BE376", "target": "Dicono che nessuno straniero abbia mai superato la prova, ma c'è una prima volta per tutto, no?" },
     { "gameKey": "quest/025/StmBda407_02506#TEXT_STMBDA407_02506_HIEN_000_102", "hash": "B5AD70E0ED1AA2E2", "target": "Forse non provieni da queste terre, ma i tuoi antenati sì. Oggi rendi loro onore portando avanti la loro eredità." }
   ]
 }

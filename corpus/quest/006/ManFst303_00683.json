@@ -48,8 +48,8 @@
     { "gameKey": "quest/006/ManFst303_00683#TEXT_MANFST303_00683_MINFILIA_000_043", "hash": "6CBC3DD151BE72FB", "target": "Naturalmente, per farlo avevamo bisogno delle conoscenze di alcuni esperti. Abbiamo quindi chiesto l'aiuto delle Officine Garlond, che ci hanno gentilmente inviato due dei loro migliori ingegneri." },
     { "gameKey": "quest/006/ManFst303_00683#TEXT_MANFST303_00683_MINFILIA_000_044", "hash": "5DEAF0814416A022", "target": "La nostra è una famiglia felice e sempre più numerosa. A nome degli Eredi, vi do il benvenuto alle Sabbie del Risveglio!" },
     { "gameKey": "quest/006/ManFst303_00683#TEXT_MANFST303_00683_MINFILIA_000_045", "hash": "0096400C42BC1E6C", "target": "Come ogni anima qui presente, amo Eorzea." },
-    { "gameKey": "quest/006/ManFst303_00683#TEXT_MANFST303_00683_MINFILIA_000_046", "hash": "8E6625D802CF4413", "target": "E mi ritengo fortunata di aver avuto l'opportunità di stare al fianco di tutti voi per lottare per il futuro del reame." },
+    { "gameKey": "quest/006/ManFst303_00683#TEXT_MANFST303_00683_MINFILIA_000_046", "hash": "8E6625D802CF4413", "target": "E mi ritengo fortunata di poter stare al fianco di tutti voi e lottare per il futuro del reame." },
     { "gameKey": "quest/006/ManFst303_00683#TEXT_MANFST303_00683_MINFILIA_000_047", "hash": "D71F15109ADE96DB", "target": "Non avevo mai provato un simile appagamento, una simile felicità." },
-    { "gameKey": "quest/006/ManFst303_00683#TEXT_MANFST303_00683_GUIDE_000_200", "hash": "07ED9F6238A0F552", "target": "<if(gnum4,Bentornata,Bentornato)>, <split(<string(gstr1)>, ,1)>! La Signora Minfilia vi aspetta dentro." }
+    { "gameKey": "quest/006/ManFst303_00683#TEXT_MANFST303_00683_GUIDE_000_200", "hash": "07ED9F6238A0F552", "target": "<if(gnum4,Bentornata,Bentornato)>, <split(<string(gstr1)>, ,1)>! Lady Minfilia vi aspetta dentro." }
   ]
 }

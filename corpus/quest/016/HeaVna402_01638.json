@@ -37,13 +37,13 @@
     { "gameKey": "quest/016/HeaVna402_01638#TEXT_HEAVNA402_01638_ALPHINAUD_000_026", "hash": "2547DAFDD9A53E5A", "target": "A dire il vero, dubito che qualcuno vorrà parlare di questa «Meticcia». Ma potremmo almeno verificare l'esattezza delle informazioni di Tataru." },
     { "gameKey": "quest/016/HeaVna402_01638#TEXT_HEAVNA402_01638_TATARU_000_027", "hash": "11C1F3F04339DCE5", "target": "All'inizio qui erano un po' diffidenti, ma con un po' d'impegno e parecchie chiacchiere mi sono fatta un sacco di amici!" },
     { "gameKey": "quest/016/HeaVna402_01638#TEXT_HEAVNA402_01638_EDMONT_100_027", "hash": "4E18AA92B6671BF5", "target": "Muovetevi con cautela, <if(gnum4,signora,signor)> <split(<string(gstr1)>, ,2)>. Le persone che cercate potrebbero fraintendere le vostre intenzioni." },
-    { "gameKey": "quest/016/HeaVna402_01638#TEXT_HEAVNA402_01638_HAURCHEFANT_100_028", "hash": "8B3814C137587BAE", "target": "Dunque spera di trovare un'amica in chi è nemico del nostro nemico... Ma guarda un po'..." },
+    { "gameKey": "quest/016/HeaVna402_01638#TEXT_HEAVNA402_01638_HAURCHEFANT_100_028", "hash": "8B3814C137587BAE", "target": "Dunque spera di trovare un amico nel nemico del nostro nemico... Ma guarda un po'..." },
     { "gameKey": "quest/016/HeaVna402_01638#TEXT_HEAVNA402_01638_THEPOORA01638_000_030", "hash": "8056A3E381C55ACE", "target": "Una meticcia? Non so cosa intendi. Per chi ha il sangue blu, quaggiù siamo tutti cani." },
     { "gameKey": "quest/016/HeaVna402_01638#TEXT_HEAVNA402_01638_THEPOORA01638_000_031", "hash": "4BE22D47C693D6C1", "target": "Guardati intorno, <if(gnum4,mia signora,mio signore)>. Meticci a perdita d'occhio." },
     { "gameKey": "quest/016/HeaVna402_01638#TEXT_HEAVNA402_01638_THEPOORB01638_000_040", "hash": "B09BE1B99FED2403", "target": "Eh? Cosa? Parla più forte! Non ci sento più come una volta." },
     { "gameKey": "quest/016/HeaVna402_01638#TEXT_HEAVNA402_01638_THEPOORB01638_000_041", "hash": "5C29732B72019205", "target": "Stai sussurrando? Ti giuro che non sento una parola di quel che dici." },
     { "gameKey": "quest/016/HeaVna402_01638#TEXT_HEAVNA402_01638_THEPOORC01638_000_050", "hash": "007883762B8ED53A", "target": "Non so un accidente della Meticcia, ma anche se sapessi qualcosa, di certo non lo direi a te!" },
-    { "gameKey": "quest/016/HeaVna402_01638#TEXT_HEAVNA402_01638_THEPOORC01638_000_051", "hash": "57A92C129C955279", "target": "Levati dalle palle, <if(gnum4,forestiera,forestiero)>, e torna a casa tua! Da me non saprai niente!" },
+    { "gameKey": "quest/016/HeaVna402_01638#TEXT_HEAVNA402_01638_THEPOORC01638_000_051", "hash": "57A92C129C955279", "target": "Levati dai piedi e torna da dove vieni, <if(gnum4,forestiera,forestiero)>! Da me non saprai niente!" },
     { "gameKey": "quest/016/HeaVna402_01638#TEXT_HEAVNA402_01638_ALPHINAUD_000_060", "hash": "9D1C0E31B82B29F4", "target": "Nemmeno una briciola d'informazione? Come mi aspettavo. Questi rivoluzionari non sarebbero sfuggiti alla cattura tanto a lungo senza la complicità della gente. Almeno sappiamo che a Tataru non sfugge niente, come sempre." }
   ]
 }

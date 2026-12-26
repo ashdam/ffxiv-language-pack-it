@@ -10,10 +10,10 @@
     { "gameKey": "quest/007/GaiUsa108_00722#TEXT_GAIUSA108_00722_TODO_01", "hash": "8C9B5332897E44BC", "target": "Ispeziona il cespuglio e sconfiggi il cinghiale zannuto" },
     { "gameKey": "quest/007/GaiUsa108_00722#TEXT_GAIUSA108_00722_TODO_02", "hash": "252F1B2F9044A56D", "target": "Fai rapporto ad Ameexia" },
     { "gameKey": "quest/007/GaiUsa108_00722#TEXT_GAIUSA108_00722_AMMEXIA_000_000", "hash": "0CA2D69BB8396FA4", "target": "Oh, camminante, ascolta, per favore! Questa qui si svagava nel bosco, come piace a questa qui, quando brutti esseri zannuti sono sbucati sbuffando e caricando! Questa qui si è spaventata tanto!" },
-    { "gameKey": "quest/007/GaiUsa108_00722#TEXT_GAIUSA108_00722_AMMEXIA_000_001", "hash": "6951559E0D7A45A2", "target": "Questa qui ha troppa paura per tornare nel bosco. <if(gnum4,La camminante,Il camminante)> sa mandare via quelli zannuti, sì? Questa qui ballerebbe di gioia! Quelli zannuti si nascondono nei cespugli: <if(gnum4,la camminante stia attenta,il camminante stia attento)>!" },
+    { "gameKey": "quest/007/GaiUsa108_00722#TEXT_GAIUSA108_00722_AMMEXIA_000_001", "hash": "6951559E0D7A45A2", "target": "Questa qui ha troppa paura per tornare nel bosco. <if(gnum4,Quella che cammina,Quello che cammina)> sa mandare via quelli zannuti, sì? Questa qui ballerebbe di gioia! Quelli zannuti si nascondono nei cespugli: bisogna fare attenzione!" },
     { "gameKey": "quest/007/GaiUsa108_00722#TEXT_GAIUSA108_00722_AMMEXIA_000_010", "hash": "44FFFCCE6499945C", "target": "" },
     { "gameKey": "quest/007/GaiUsa108_00722#TEXT_GAIUSA108_00722_AMMEXIA_000_015", "hash": "8C220B8CBD304C47", "target": "" },
-    { "gameKey": "quest/007/GaiUsa108_00722#TEXT_GAIUSA108_00722_AMMEXIA_000_020", "hash": "796F65391988054A", "target": "<if(gnum4,La camminante,Il camminante)> ha fatto andare via quelli zannuti? Questa qui può giocare di nuovo nel bosco? Questa qui ringrazia <if(gnum4,la camminante,il camminante)>! Questa qui è amica <if(gnum4,della camminante,del camminante)> per sempre, sempre!" },
+    { "gameKey": "quest/007/GaiUsa108_00722#TEXT_GAIUSA108_00722_AMMEXIA_000_020", "hash": "796F65391988054A", "target": "<if(gnum4,Quella che cammina,Quello che cammina)> ha fatto andare via quelli zannuti? Questa qui può giocare di nuovo nel bosco? Questa qui <if(gnum4,la,lo)> ringrazia tanto! Questa qui sarà sua amica per sempre, sempre!" },
     { "gameKey": "quest/007/GaiUsa108_00722#TEXT_GAIUSA108_00722_POP_MESSAGE_000", "hash": "89813E73812DA3F1", "target": "L'aria è squarciata da grugniti assordanti!" }
   ]
 }
