@@ -18,7 +18,7 @@
     { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_YSHTOLA_000_013", "hash": "6D8022E2C8246B5B", "target": "\\<sigh> Hai ragione. Dopo quel che gli ho detto, Thancred penserà di sicuro che sia cambiata in peggio. Dovrò parlargli più tardi." },
     { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_YSHTOLA_000_014", "hash": "8E833BABCB159DBC", "target": "So di non essere più quella che ero nella Sorgente, ma non rimpiango le decisioni che mi hanno condotta fin qui." },
     { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_YSHTOLA_000_015", "hash": "C1CA686D4F93A9EE", "target": "Ehm. Torniamo a noi. Devo mettermi a decifrare la tavoletta. Intanto, perché non fai un giro per Fendiscoglio?" },
-    { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_YSHTOLA_000_016", "hash": "3F0C1FF78AAE76C2", "target": "Se ti serve qualcosa, parla con Runar nella piazza." },
+    { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_YSHTOLA_000_016", "hash": "3F0C1FF78AAE76C2", "target": "Se ti serve qualcosa, parla con Runar in piazza." },
     { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_YSHTOLA_000_020", "hash": "2293359A8D10E98C", "target": "Per qualsiasi cosa ti serva, conta pure su Runar. Gli ho già parlato." },
     { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_RUNAR_000_030", "hash": "287F13C885418633", "target": "<if(gnum4,Benvenuta\\, amica mia,Benvenuto\\, amico mio)>! E perdonaci per come ti abbiamo <if(gnum4,accolta,accolto)> prima." },
     { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_RUNAR_000_031", "hash": "9534A51ACD9D1891", "target": "Dimmi, come ti chiami? Da dove vieni?" },
@@ -39,7 +39,7 @@
     { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_RYNE_000_046", "hash": "8B9518C9F94BEDF4", "target": "Per mostrare rispetto all'Oscurità?" },
     { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_RUNAR_000_047", "hash": "5B6E307EC84BA97F", "target": "Sì, in sostanza. Non c'è da preoccuparsi, niente di complicato." },
     { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_RUNAR_000_048", "hash": "6CA9359DF4492170", "target": "Cominciamo con qualcosa di facile. Seguitemi." },
-    { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_RYNE_000_050", "hash": "E8C8F25E20D6C2C2", "target": "Pensavo che la Maestra Matoya tenesse buia la stanza perché non le serviva luce, ma sono tutte come la sua..." },
+    { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_RYNE_000_050", "hash": "E8C8F25E20D6C2C2", "target": "Pensavo che la Maestra Matoya tenesse buia la stanza perché non le serviva la luce, ma sono tutte come la sua..." },
     { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_RUNAR_000_060", "hash": "C32549241CC08B69", "target": "Se vedete entrare qui qualcuno dei nostri, probabilmente è appena tornato da un viaggio fuori da Rak'tika." },
     { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_RUNAR_000_061", "hash": "962347F6F69429AA", "target": "Conserviamo qui quest'acqua per lavarci di dosso le impurità della Luce." },
     { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_RUNAR_000_062", "hash": "9A97478BD4E6A476", "target": "È un'usanza semplice, forse un po' strana, ma per noi conta moltissimo." },
@@ -75,7 +75,7 @@
     { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_VONDIA_000_125", "hash": "D30D2B50BFEFD1ED", "target": "Ah, una faccia nuova. Allin chi'si. <if(gnum4,Benvenuta,Benvenuto)> a Fendiscoglio." },
     { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_VONDIA_000_126", "hash": "624E1C3CB497443F", "target": "Perdonaci se sembriamo un po' riservati. Siamo gente tranquilla e di poche parole." },
     { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_VONDIA_000_127", "hash": "57AA32F93A4A8BE4", "target": "Silenziosi e sereni come il mare senza sole. Qui nel bosco, se stiamo in silenzio, ci accorgiamo prima dei divorapeccati e degli altri pericoli." },
-    { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_VONDIA_000_128", "hash": "6FB1048D919F77A9", "target": "Fa' piano quando cammini, <if(gnum4,amica,amico)>. Che le ombre ti proteggano." },
+    { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_VONDIA_000_128", "hash": "6FB1048D919F77A9", "target": "Cammina con passo leggero, <if(gnum4,amica,amico)>. Che le ombre ti proteggano." },
     { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_ASGEIR_000_129", "hash": "C323F80FB5DEF2EC", "target": "Andatevene." },
     { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_ASGEIR_000_130", "hash": "7166D8E310510640", "target": "Allin chi'si. <if(gnum4,Benvenuta,Benvenuto)>, <if(gnum4,amica,amico)>. Resterete in questi boschi per qualche tempo, vero?" },
     { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_ASGEIR_000_131", "hash": "4ABFD53B41BE4EA8", "target": "Fate attenzione qui nel bosco: quasi tutto è velenoso. Per fortuna il nostro tè medicinale vi terrà al riparo. Se ne volete, basta chiedere." },
@@ -83,7 +83,7 @@
     { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_RUNAR_000_140", "hash": "70AE45E9874A34F2", "target": "Spero che il giro per Fendiscoglio ti abbia aiutato a conoscerci meglio." },
     { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_RYNE_000_150", "hash": "3D2EA2BE850DC04D", "target": "Sono stati tutti così gentili con me..." },
     { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_RYNE_000_151", "hash": "879F70D460A98999", "target": "All'inizio ero nervosa, ma comincio già a sentirmi a casa." },
-    { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_RYNE_000_152", "hash": "A74EC6096817903D", "target": "Ho ancora tanto da imparare sui Benedetti della Notte. Mi colpisce quanto siano saldi nella fede e quanto siano tenaci. Sono davvero un esempio." },
+    { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_RYNE_000_152", "hash": "A74EC6096817903D", "target": "Ho ancora tanto da imparare sui Benedetti della Notte. Mi colpisce quanto siano saldi nella fede e tenaci. Sono davvero un esempio." },
     { "gameKey": "quest/033/LucKmc104_03325#TEXT_LUCKMC104_03325_RYNE_000_153", "hash": "804A85390A3928EA", "target": "Ora capisco come abbiano fatto a tirar su un villaggio così pieno di vita..." }
   ]
 }

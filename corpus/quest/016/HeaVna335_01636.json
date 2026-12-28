@@ -9,6 +9,6 @@
     { "gameKey": "quest/016/HeaVna335_01636#TEXT_HEAVNA335_01636_ESTINIEN_101_010", "hash": "5F2A6D8CEC6502AB", "target": "Pur senza muovere un artiglio, Hraesvelgr sembra essersi vendicato di noi a modo suo..." },
     { "gameKey": "quest/016/HeaVna335_01636#TEXT_HEAVNA335_01636_ICEHEART_000_010", "hash": "0B037CD309D8FF6E", "target": "E così il tradimento ha generato una vendetta senza fine..." },
     { "gameKey": "quest/016/HeaVna335_01636#TEXT_HEAVNA335_01636_ESTINIEN_000_020", "hash": "65A8E51141B43ACC", "target": "Vediamo quanto durerà questa pace..." },
-    { "gameKey": "quest/016/HeaVna335_01636#TEXT_HEAVNA335_01636_HAURCHEFANT_100_050", "hash": "E0FC19E1D07B8806", "target": "Per un soffio, <if(gnum4,amica mia,amico mio)>! Pare che per strada stia tornando la calma, ma io ho ancora mille domande che mi frullano in testa! A Ishgard ti si rivede davvero in una strana compagnia!" }
+    { "gameKey": "quest/016/HeaVna335_01636#TEXT_HEAVNA335_01636_HAURCHEFANT_100_050", "hash": "E0FC19E1D07B8806", "target": "C'è mancato poco, ma pare che per strada stia tornando la calma. Tuttavia ho ancora mille domande che mi frullano in testa! Torni a Ishgard nella compagnia più singolare, <if(gnum4,amica mia,amico mio)>!" }
   ]
 }

@@ -11,8 +11,8 @@
     { "gameKey": "quest/032/LucKma307_03297#TEXT_LUCKMA307_03297_TODO_05", "hash": "834FC8B3EECDC7EC", "target": "Parla con Alisaie" },
     { "gameKey": "quest/032/LucKma307_03297#TEXT_LUCKMA307_03297_TODO_06", "hash": "03F154316A842276", "target": "Parla con Alisaie" },
     { "gameKey": "quest/032/LucKma307_03297#TEXT_LUCKMA307_03297_TODO_07", "hash": "8C47642C8B04C1E4", "target": "Consegna la nettarina a Tesleen" },
-    { "gameKey": "quest/032/LucKma307_03297#TEXT_LUCKMA307_03297_ALISAIE_000_000", "hash": "314965D28CB73D05", "target": "Ecco cosa ci guadagno a confidarmi! Forse farò un'altra pattuglia..." },
-    { "gameKey": "quest/032/LucKma307_03297#TEXT_LUCKMA307_03297_TESLEEN_000_010", "hash": "9C7FF4A615674742", "target": "Mi piacerebbe prepararvi un pasto di benvenuto, ma i compiti che ho rimandato quando sono andata al mercato mi aspettano ancora..." },
+    { "gameKey": "quest/032/LucKma307_03297#TEXT_LUCKMA307_03297_ALISAIE_000_000", "hash": "314965D28CB73D05", "target": "Ecco cosa ci guadagno a confidarmi! Forse farò un altro giro di pattuglia..." },
+    { "gameKey": "quest/032/LucKma307_03297#TEXT_LUCKMA307_03297_TESLEEN_000_010", "hash": "9C7FF4A615674742", "target": "Mi piacerebbe prepararvi un pasto di benvenuto, ma le faccende che ho rimandato quando sono andata al mercato mi aspettano ancora..." },
     { "gameKey": "quest/032/LucKma307_03297#TEXT_LUCKMA307_03297_TESLEEN_000_011", "hash": "CBF9E3334EC4133C", "target": "Argh! Ho mille cose da fare! Scusatemi, vi spiace aspettare qui con Alisaie?" },
     { "gameKey": "quest/032/LucKma307_03297#TEXT_LUCKMA307_03297_ALISAIE_000_012", "hash": "4729D6AA1A775859", "target": "E starcene con le mani in mano mentre tu ti ammazzi di lavoro? Ci sarà pure qualcosa che possiamo fare!" },
     { "gameKey": "quest/032/LucKma307_03297#TEXT_LUCKMA307_03297_TESLEEN_000_013", "hash": "6AAA448CBA13E942", "target": "...In effetti, un aiuto mi <italic(1)>farebbe<italic(0)> comodo. Grazie. Alisaie, per cominciare potresti darmi una mano a sistemare la dispensa." },
@@ -32,7 +32,7 @@
     { "gameKey": "quest/032/LucKma307_03297#TEXT_LUCKMA307_03297_TESLEEN_000_070", "hash": "E72F1F20C8FF479D", "target": "Vi siete <if(gnum4,occupata,occupato)> dei pazienti? Come stavano?" },
     { "gameKey": "quest/032/LucKma307_03297#TEXT_LUCKMA307_03297_TESLEEN_000_071", "hash": "B821FB8180BBF8BA", "target": "...Bene. Molto bene. Sapevo che sarebbero stati felici di conoscervi." },
     { "gameKey": "quest/032/LucKma307_03297#TEXT_LUCKMA307_03297_TESLEEN_000_072", "hash": "7404699F4C3894AF", "target": "Halric, però, mi preoccupa... Dovrò parlarne con i miei colleghi, ma credo che per lui manchi ormai poco." },
-    { "gameKey": "quest/032/LucKma307_03297#TEXT_LUCKMA307_03297_ALISAIE_000_073", "hash": "767119D2340B9D70", "target": "Vi lasciamo dunque parlarne. Stavo per portare <split(<string(gstr1)>, ,1)> a Mord Souq: hai qualche commissione da sbrigare laggiù?" },
+    { "gameKey": "quest/032/LucKma307_03297#TEXT_LUCKMA307_03297_ALISAIE_000_073", "hash": "767119D2340B9D70", "target": "Vi lasciamo parlarne, allora. Stavo per portare <split(<string(gstr1)>, ,1)> a Mord Souq: hai qualche commissione da sbrigare laggiù?" },
     { "gameKey": "quest/032/LucKma307_03297#TEXT_LUCKMA307_03297_TESLEEN_000_074", "hash": "2E3DC508842F643B", "target": "Be', in effetti ci sarebbe una cosa..." },
     { "gameKey": "quest/032/LucKma307_03297#TEXT_LUCKMA307_03297_TESLEEN_000_075", "hash": "0C58A14B25B8F663", "target": "Potresti prendere una nettarina al mercato, per favore? La carovana di Cassard è appena passata, quindi Rhon Ron dovrebbe avere della frutta fresca." },
     { "gameKey": "quest/032/LucKma307_03297#TEXT_LUCKMA307_03297_ALISAIE_000_076", "hash": "03E5D9C8A175C643", "target": "Vieni, <split(<string(gstr1)>, ,1)>, voglio mostrarti una cosa. Subito dopo esserci <if(gnum4,fermate,fermati)> alla bancarella di Rhon Ron, ovviamente." },
@@ -61,7 +61,7 @@
     { "gameKey": "quest/032/LucKma307_03297#TEXT_LUCKMA307_03297_ALISAIE_000_135", "hash": "8B5A921539F35955", "target": "Vai pure. Credo che ci stia aspettando." },
     { "gameKey": "quest/032/LucKma307_03297#TEXT_LUCKMA307_03297_TESLEEN_000_140", "hash": "65098F3A51143E6C", "target": "Eccovi di ritorno. Spero che <if(gnum4,vi siate divertite,vi siate divertiti)>. Avete... trovato una nettarina?" },
     { "gameKey": "quest/032/LucKma307_03297#TEXT_LUCKMA307_03297_TESLEEN_000_141", "hash": "279F219FC6E422F1", "target": "Grazie. Alisaie vi ha spiegato perché la volevo, vero? Lo vedo nei vostri occhi." },
-    { "gameKey": "quest/032/LucKma307_03297#TEXT_LUCKMA307_03297_TESLEEN_000_142", "hash": "CCCCB0EB5D9A222F", "target": "Ma forse non ci servirà ancora. Ho parlato con gli altri e abbiamo deciso di tenere d'occhio Halric per ora." },
+    { "gameKey": "quest/032/LucKma307_03297#TEXT_LUCKMA307_03297_TESLEEN_000_142", "hash": "CCCCB0EB5D9A222F", "target": "Ma forse non ci servirà subito. Ho parlato con gli altri e abbiamo deciso di tenere d'occhio Halric per ora." },
     { "gameKey": "quest/032/LucKma307_03297#TEXT_LUCKMA307_03297_TESLEEN_000_143", "hash": "107AE496E2D16F65", "target": "Grazie a voi, però, se il suo momento dovesse arrivare all'improvviso, saremo pronti ad accompagnarlo offrendogli un assaggio di giorni più felici..." }
   ]
 }

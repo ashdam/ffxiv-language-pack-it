@@ -3,16 +3,16 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/008/GaiUsb315_00856#TEXT_GAIUSB315_00856_SEQ_00", "hash": "7961D01E2B02C23D", "target": "Stavolta Wheiskaet ha davvero intenzione di dirti come arrivare da Titano." },
-    { "gameKey": "quest/008/GaiUsb315_00856#TEXT_GAIUSB315_00856_SEQ_01", "hash": "AF7488F0B47AD8DB", "target": "Wheiskaet ti manda da Riol al Lago di Bronzo, a La Noscea Superiore. Sa come raggiungere Titano e custodisce gelosamente il segreto. Si farà vedere solo quando gli avrai dato il segnale giusto. Fischia forte nei tre punti segnati sulla mappa." },
+    { "gameKey": "quest/008/GaiUsb315_00856#TEXT_GAIUSB315_00856_SEQ_01", "hash": "AF7488F0B47AD8DB", "target": "Per raggiungere Titano, Wheiskaet ti manda al Lago di Bronzo, a La Noscea Superiore, a incontrare un certo Riol. Custodisce gelosamente il suo segreto e si farà vedere solo quando gli avrai dato il segnale giusto. Fischia forte nei tre punti segnati sulla mappa." },
     { "gameKey": "quest/008/GaiUsb315_00856#TEXT_GAIUSB315_00856_SEQ_02", "hash": "C8F063DB1C4A0864", "target": "I tuoi fischi si sentono a malmi di distanza, tutt'intorno al Lago di Bronzo. Riol deve averli sentiti. Va' al punto d'incontro e, se lo trovi lì, parlagli." },
-    { "gameKey": "quest/008/GaiUsb315_00856#TEXT_GAIUSB315_00856_SEQ_03", "hash": "4799D78B20124142", "target": "Prima di cominciare, Riol ti chiede di stare a sentire. Vuole spiegarti tutto una volta sola. Quando <if(gnum4,sei pronta,sei pronto)> ad ascoltarlo, digli che può cominciare." },
+    { "gameKey": "quest/008/GaiUsb315_00856#TEXT_GAIUSB315_00856_SEQ_03", "hash": "4799D78B20124142", "target": "Prima di iniziare la spiegazione, Riol ti chiede la massima attenzione, perché non ha intenzione di ripetersi. Quando <if(gnum4,sei pronta,sei pronto)> ad ascoltarlo, digli pure di procedere." },
     { "gameKey": "quest/008/GaiUsb315_00856#TEXT_GAIUSB315_00856_TODO_00", "hash": "A895C09BEFA214F7", "target": "Fischia forte nei luoghi indicati" },
     { "gameKey": "quest/008/GaiUsb315_00856#TEXT_GAIUSB315_00856_TODO_01", "hash": "93EF0DCB9E6482E7", "target": "Parla con Riol" },
     { "gameKey": "quest/008/GaiUsb315_00856#TEXT_GAIUSB315_00856_WHEISKAET_000_000", "hash": "684F0B95883D9671", "target": "Immagino tu non veda l'ora di affrontare Titano. Come promesso, ti mostreremo la strada." },
     { "gameKey": "quest/008/GaiUsb315_00856#TEXT_GAIUSB315_00856_WHEISKAET_000_001", "hash": "8B04A19B3757DF6B", "target": "Va' al Lago di Bronzo, a La Noscea Superiore. Lì incontrerai Riol. Anche lui era nella Compagnia." },
     { "gameKey": "quest/008/GaiUsb315_00856#TEXT_GAIUSB315_00856_WHEISKAET_000_002", "hash": "F87C9C98C76E392B", "target": "Quello che sa non deve finire nelle mani sbagliate. Si farà vedere solo quando gli darai il segnale giusto." },
     { "gameKey": "quest/008/GaiUsb315_00856#TEXT_GAIUSB315_00856_WHEISKAET_000_003", "hash": "DBA0E7D612415D62", "target": "Dammi la mappa. Ti segno tre punti. Fischia forte in ognuno di quei posti, e solo allora Riol verrà a incontrarti qui, al quarto punto. Ti sembrerà troppo, ma quando saprai che rischi comporta arrivare a Titano a modo nostro, mi darai ragione." },
-    { "gameKey": "quest/008/GaiUsb315_00856#TEXT_GAIUSB315_00856_RIOL_000_020", "hash": "D55F8C7FB72C8ACD", "target": "Ehilà, <if(gnum4,ragazza,compare)>. Il capitano mi aveva detto che sarebbe passato qualcuno. Aspettavo te?" },
+    { "gameKey": "quest/008/GaiUsb315_00856#TEXT_GAIUSB315_00856_RIOL_000_020", "hash": "D55F8C7FB72C8ACD", "target": "Ehilà, <if(gnum4,ragazza,compare)>. Il capitano mi aveva detto che sarebbe passato qualcuno. Sei tu?" },
     { "gameKey": "quest/008/GaiUsb315_00856#TEXT_GAIUSB315_00856_RIOL_000_021", "hash": "CAB8A8A82D25F21E", "target": "Sì, me l'ero immaginato. Ora ascolta bene, perché non lo spiego due volte." }
   ]
 }
