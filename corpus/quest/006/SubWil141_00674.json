@@ -14,7 +14,7 @@
     { "gameKey": "quest/006/SubWil141_00674#TEXT_SUBWIL141_00674_BADERON_000_21", "hash": "6AA6FC0AA391BCFB", "target": "Guarda un po', se non è l'inimitabile <string(gstr1)>!" },
     { "gameKey": "quest/006/SubWil141_00674#TEXT_SUBWIL141_00674_BADERON_000_22", "hash": "0163E2AB09D33A20", "target": "Mi avevano detto che sarebbe <if(gnum4,arrivata un'avventuriera,arrivato un avventuriero)> <italic(1)>illustre<italic(0)>. E guarda chi si presenta: proprio tu!" },
     { "gameKey": "quest/006/SubWil141_00674#TEXT_SUBWIL141_00674_BADERON_000_23", "hash": "3B2154F0A2A55EFB", "target": "Mm? Sì, sono proprio Baderon. Chi lo chiede?" },
-    { "gameKey": "quest/006/SubWil141_00674#TEXT_SUBWIL141_00674_BADERON_000_24", "hash": "70CF1BFA225D98F6", "target": "Ah, hai sentito che ho un incarico per una persona capace? Be', hai proprio ragione!" },
+    { "gameKey": "quest/006/SubWil141_00674#TEXT_SUBWIL141_00674_BADERON_000_24", "hash": "70CF1BFA225D98F6", "target": "Ah, hai sentito che ho un incarico per <if(gnum4,un'avventuriera capace,un avventuriero capace)>? Be', ci hai preso in pieno!" },
     { "gameKey": "quest/006/SubWil141_00674#TEXT_SUBWIL141_00674_BADERON_000_25", "hash": "550EABF2974EEC24", "target": "Però è meglio che tu sappia una cosa: non è un incarico per i deboli di cuore. Potrebbe diventare maledettamente pericoloso. Se ti interessa ancora, dimmelo e ti spiegherò i dettagli." }
   ]
 }

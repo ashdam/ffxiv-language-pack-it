@@ -11,11 +11,11 @@
     { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_TODO_02", "hash": "52D087FC2E2F9637", "target": "Sconfiggi i toporagni mordaci da gladiatore" },
     { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_TODO_03", "hash": "E0F73F70B2903769", "target": "Fai rapporto a Mylla" },
     { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_MYLLA_000_1", "hash": "2076D537EAAEFDE8", "target": "Eh, guarda che differenza fa una spada. Lo vedo dalla faccia e da come ti tieni. Sprizzi sicurezza da ogni poro." },
-    { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_MYLLA_000_2", "hash": "2B8A5CFA390CEDDA", "target": "Vediamo se la sicurezza ti basta, d'accordo?" },
+    { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_MYLLA_000_2", "hash": "2B8A5CFA390CEDDA", "target": "Vediamo se tutta questa sicurezza è ben riposta, d'accordo?" },
     { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_MYLLA_000_3", "hash": "C02690D3EEE161C2", "target": "Fuori dalle porte di Ul'dah è pieno di marmotte, calabroni e toporagni. Sconfiggine tre per specie e poi torna da me." },
     { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_MYLLA_000_4", "hash": "E21DD284CAA59696", "target": "E usa la tua spada, <split(<string(gstr1)>, ,1)>. Sono una gladiatrice e intendo addestrarti da <if(gnum4,gladiatrice,gladiatore)>. Ora vai." },
     { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_MYLLA_000_10", "hash": "0EB26045B3A527D1", "target": "<if(gnum4,Bentornata,Bentornato)>, <split(<string(gstr1)>, ,1)>. Direi che hai sconfitto le bestie senza troppi problemi." },
-    { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_MYLLA_000_11", "hash": "5E4668FB54DE0DE2", "target": "A ogni fendente e a ogni affondo impari qualcosa. Ripensa a ciascuno, finché non capisci dove sbagli e come rimediare." },
+    { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_MYLLA_000_11", "hash": "5E4668FB54DE0DE2", "target": "A ogni fendente e a ogni affondo impari qualcosa. Ricordali e riflettici sopra, finché non capisci dove sbagli e come rimediare." },
     { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_MYLLA_000_12", "hash": "FBD093A966CCB2AA", "target": "Riprenderemo l'addestramento quando l'elsa ti starà così bene in mano che non saprai più immaginare di impugnare altro. A presto, <split(<string(gstr1)>, ,1)>." },
     { "gameKey": "quest/002/ClsGla021_00286#TEXT_CLSGLA021_00286_SYSTEM_000_15", "hash": "A1D58FE001925715", "target": "Raggiungi il livello 5 da gladiatore per accettare la prossima missione da Mylla." }
   ]

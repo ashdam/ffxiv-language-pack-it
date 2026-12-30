@@ -2,7 +2,7 @@
   "conversation": "quest/016/HeaVna308_01609",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/016/HeaVna308_01609#TEXT_HEAVNA308_01609_SEQ_00", "hash": "DBF3DB53266FA4E0", "target": "Lady Cuordighiaccio è pronta a condurre te e i tuoi compagni a Dravania." },
+    { "gameKey": "quest/016/HeaVna308_01609#TEXT_HEAVNA308_01609_SEQ_00", "hash": "DBF3DB53266FA4E0", "target": "Lady Cuordighiaccio è pronta a condurre te e i tuoi compagni in Dravania." },
     { "gameKey": "quest/016/HeaVna308_01609#TEXT_HEAVNA308_01609_SEQ_01", "hash": "C7E543328A6FC273", "target": "Mostrando un calore inaspettato, Lady Cuordighiaccio ti invita a chiamarla col suo vero nome, Ysayle. Poi confessa di stupirsi delle improbabili alleanze che il destino sa stringere. Segui lei e i tuoi compagni verso ovest, nell'Avanterra Dravaniana." },
     { "gameKey": "quest/016/HeaVna308_01609#TEXT_HEAVNA308_01609_SEQ_02", "hash": "FF2972ABA9D25EE6", "target": "I campi innevati di Coerthas sono ormai alle tue spalle: ora sei in Dravania. Chiedi a Ysayle come proseguire." },
     { "gameKey": "quest/016/HeaVna308_01609#TEXT_HEAVNA308_01609_SEQ_03", "hash": "51E5BF3B0C0C7D93", "target": "Dopo una breve discussione, il gruppo decide di fermarsi in un villaggio vicino per riposare e raccogliere informazioni prima di proseguire verso Sohm Al. Parla con Marcechamp a Codapiuma per sapere cosa potrebbe riservarvi il cammino." },
@@ -16,7 +16,7 @@
     { "gameKey": "quest/016/HeaVna308_01609#TEXT_HEAVNA308_01609_ALPHINAUD_000_003", "hash": "0EF3F7E80DAB482C", "target": "Siamo diretti nella patria dei draghi, <split(<string(gstr1)>, ,1)>. Lo studioso che è in me arde dalla voglia di vedere dal vivo le meraviglie di cui finora ho soltanto letto... e, lo confesso, lo stesso vale per il bambino che è in me." },
     { "gameKey": "quest/016/HeaVna308_01609#TEXT_HEAVNA308_01609_ESTINIEN_000_004", "hash": "EF18092646D6EB28", "target": "Sta' in guardia, <if(gnum4,Guerriera,Guerriero)> della Luce. Con la guida degli eretici a indicarci la strada, potremmo scoprire che ci sta conducendo alla tomba." },
     { "gameKey": "quest/016/HeaVna308_01609#TEXT_HEAVNA308_01609_ICEHEART_000_010", "hash": "46387A418045D98E", "target": "Siamo alle porte di Dravania. Il cammino verso Sohm Al ci porterà molto più a ovest, oltre l'abbraccio delle fronde della foresta." },
-    { "gameKey": "quest/016/HeaVna308_01609#TEXT_HEAVNA308_01609_ICEHEART_000_011", "hash": "4F27C3F5642846DA", "target": "Sarà un viaggio lungo e faticoso. Che ne dici di riposare nel villaggio più avanti e di fare scorta di provviste prima di proseguire?" },
+    { "gameKey": "quest/016/HeaVna308_01609#TEXT_HEAVNA308_01609_ICEHEART_000_011", "hash": "4F27C3F5642846DA", "target": "Sarà un viaggio lungo e faticoso. Che ne dite di riposare nel villaggio più avanti e di fare scorta di provviste prima di proseguire?" },
     { "gameKey": "quest/016/HeaVna308_01609#TEXT_HEAVNA308_01609_ALPHINAUD_000_012", "hash": "4ACD7EF7971A6A74", "target": "C'è un villaggio qui? Ma credevo che queste terre fossero dominio esclusivo dei draghi. Perché mai qualcuno dovrebbe scegliere di vivere in un luogo tanto pericoloso?" },
     { "gameKey": "quest/016/HeaVna308_01609#TEXT_HEAVNA308_01609_ICEHEART_000_013", "hash": "7A0A014A9B07B5C7", "target": "Per i chocobo selvatici. Codapiuma è stata fondata da cacciatori che vivono catturando e vendendo quegli animali. Conosco il loro capo, Marcechamp." },
     { "gameKey": "quest/016/HeaVna308_01609#TEXT_HEAVNA308_01609_ICEHEART_000_014", "hash": "D85B2B0F4A44C767", "target": "È un tipo socievole, ci accoglierà senz'altro volentieri. Avrà anche notizie più fresche sulla strada che vogliamo percorrere. Immagino che non ci siano obiezioni?" },
@@ -33,6 +33,6 @@
     { "gameKey": "quest/016/HeaVna308_01609#TEXT_HEAVNA308_01609_MARCECHAMP_000_026", "hash": "DE2476BE8F77FD4A", "target": "Li hai visti quegli alberi celesti giganteschi tutt'intorno, no? Se volassi sopra le chiome, vedresti a malapena il suolo." },
     { "gameKey": "quest/016/HeaVna308_01609#TEXT_HEAVNA308_01609_MARCECHAMP_000_027", "hash": "7020D8B95C6E579A", "target": "E, come puoi immaginare, gli animali del posto sono abbastanza furbi da restare nascosti sotto le foglie. Ecco perché i draghi cacciano altrove e noi possiamo cacciare qui in pace." },
     { "gameKey": "quest/016/HeaVna308_01609#TEXT_HEAVNA308_01609_ALPHINAUD_000_028", "hash": "BA8A11A86232C7D1", "target": "...Capisco. Vi ringrazio per la spiegazione." },
-    { "gameKey": "quest/016/HeaVna308_01609#TEXT_HEAVNA308_01609_MARCECHAMP_000_029", "hash": "EBF449DF147D57BF", "target": "Figurati. So che questo non fermerà Ysayle, ma dovrai guardarti anche da altri pericoli oltre ai draghi, soprattutto se hai intenzione di andare a ovest..." }
+    { "gameKey": "quest/016/HeaVna308_01609#TEXT_HEAVNA308_01609_MARCECHAMP_000_029", "hash": "EBF449DF147D57BF", "target": "Figurati. So che questo non fermerà Ysayle, ma dovrete guardarvi anche da altri pericoli oltre ai draghi, soprattutto se avete intenzione di andare a ovest..." }
   ]
 }

@@ -3,7 +3,7 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/041/AktKla104_04135#TEXT_AKTKLA104_04135_SEQ_00", "hash": "1F8B046924D80B9C", "target": "Rurusha ha bisogno di un componente particolare." },
-    { "gameKey": "quest/041/AktKla104_04135#TEXT_AKTKLA104_04135_SEQ_01", "hash": "C1B38B6D0C80A606", "target": "Rurusha ti ha incaricato di fabbricare dei componenti motore d'oro.<br><br>※Il valore minimo di collezionabilità per questa consegna è 150. Consegnando oggetti con un valore di collezionabilità pari o superiore a 320 otterrai ricompense maggiori." },
+    { "gameKey": "quest/041/AktKla104_04135#TEXT_AKTKLA104_04135_SEQ_01", "hash": "C1B38B6D0C80A606", "target": "Rurusha ti ha affidato la fabbricazione di componenti motore d'oro.<br><br>※Il valore minimo di collezionabilità per questa consegna è 150. Consegnando oggetti con un valore di collezionabilità pari o superiore a 320 otterrai ricompense maggiori." },
     { "gameKey": "quest/041/AktKla104_04135#TEXT_AKTKLA104_04135_SEQ_02", "hash": "62FA85351FE7B3C2", "target": "Consegni i componenti a Rurusha. In attesa che giungano i materiali per il nucleo, hai il tempo di affinare ancora la tua arte." },
     { "gameKey": "quest/041/AktKla104_04135#TEXT_AKTKLA104_04135_TODO_00", "hash": "DA97D6D7C8EDC4BD", "target": "Consegna i componenti motore d'oro a Rurusha" },
     { "gameKey": "quest/041/AktKla104_04135#TEXT_AKTKLA104_04135_RURUSHA_000_001", "hash": "1B09B7B360B6968F", "target": "<split(<string(gstr1)>, ,1)>! Che bello rivederti." },
@@ -41,7 +41,7 @@
     { "gameKey": "quest/041/AktKla104_04135#TEXT_AKTKLA104_04135_RURUSHA_000_031", "hash": "79FEB622BD29DAD0", "target": "È una mia impressione, o oggi sembrava piuttosto di buonumore?" },
     { "gameKey": "quest/041/AktKla104_04135#TEXT_AKTKLA104_04135_RURUSHA_000_032", "hash": "C65DB201F04372CC", "target": "Be', spero non ti abbia <if(gnum4,scossa,scosso)> troppo, <split(<string(gstr1)>, ,1)>. Noi tiriamo dritto per la nostra strada: sono sicura che il nostro piccolo automa prenderà vita non appena avrà un nucleo nuovo!" },
     { "gameKey": "quest/041/AktKla104_04135#TEXT_AKTKLA104_04135_RURUSHA_000_033", "hash": "1495CEB69AFCF396", "target": "Come sempre, il tuo aiuto sarà indispensabile." },
-    { "gameKey": "quest/041/AktKla104_04135#TEXT_AKTKLA104_04135_SYSTEM_000_035", "hash": "CA9B552086AFE099", "target": "Rurusha è felicissima dei tuoi sforzi. Ora ti considera <colortype(500)><edgecolortype(501)><if(gnum4,Restauratrice di reliquie piuttosto brava,Restauratore di reliquie piuttosto bravo)><edgecolortype(0)><colortype(0)>!" },
+    { "gameKey": "quest/041/AktKla104_04135#TEXT_AKTKLA104_04135_SYSTEM_000_035", "hash": "CA9B552086AFE099", "target": "Rurusha è felicissima dei tuoi sforzi. Ora ti considera <colortype(500)><edgecolortype(501)><if(gnum4,una restauratrice di reliquie piuttosto brava,un restauratore di reliquie piuttosto bravo)><edgecolortype(0)><colortype(0)>!" },
     { "gameKey": "quest/041/AktKla104_04135#TEXT_AKTKLA104_04135_SYSTEM_000_036", "hash": "7EF875EDB98BA912", "target": "È disponibile una nuova missione della serie della Facoltà di Archeologia." }
   ]
 }

@@ -22,7 +22,7 @@
     { "gameKey": "quest/024/JobMnk650_02428#TEXT_JOBMNK650_02428_WIDARGELT_000_002", "hash": "D7A0B991F951CF63", "target": "Anche il nostro gruppo diventa più forte. La voce si è diffusa dopo il discorso. Altri sono venuti a imparare. Ma è troppo presto per dirsi soddisfatti." },
     { "gameKey": "quest/024/JobMnk650_02428#TEXT_JOBMNK650_02428_WIDARGELT_000_003", "hash": "89441EE76412E437", "target": "Vorrei accogliere altri fedeli. Ma in paese c'è ancora chi dubita che le nostre tecniche siano autentiche e che la nostra causa sia giusta." },
     { "gameKey": "quest/024/JobMnk650_02428#TEXT_JOBMNK650_02428_WIDARGELT_000_004", "hash": "D71C1C669D6963FB", "target": "Per convincerli vorrei mostrare loro le nostre tecniche in un vero combattimento. Un incontro tra scuole diverse." },
-    { "gameKey": "quest/024/JobMnk650_02428#TEXT_JOBMNK650_02428_WIDARGELT_000_005", "hash": "895BDB1300877EC9", "target": "Come avversari, avevo in mente i pugili di Ul'dah. Ammesso che siano disposti." },
+    { "gameKey": "quest/024/JobMnk650_02428#TEXT_JOBMNK650_02428_WIDARGELT_000_005", "hash": "895BDB1300877EC9", "target": "Come avversari, avevo in mente i pugili di Ul'dah. Ammesso che accettino." },
     { "gameKey": "quest/024/JobMnk650_02428#TEXT_JOBMNK650_02428_WIDARGELT_000_006", "hash": "0F517E6FEB38CB57", "target": "Alla Gilda dei Pugili vi conoscono bene. Se la proposta viene da voi, vi ascolteranno di sicuro." },
     { "gameKey": "quest/024/JobMnk650_02428#TEXT_JOBMNK650_02428_WIDARGELT_000_007", "hash": "3934B40D8BF68BF3", "target": "Parlerete con loro per conto nostro?" },
     { "gameKey": "quest/024/JobMnk650_02428#TEXT_JOBMNK650_02428_WIDARGELT_000_008", "hash": "EC1D92EF273D543D", "target": "Avete la mia gratitudine. Buon viaggio, <split(<string(gstr1)>, ,1)>. E portate i miei saluti al maestro Hamon." },
@@ -31,11 +31,11 @@
     { "gameKey": "quest/024/JobMnk650_02428#TEXT_JOBMNK650_02428_HAMON_000_020", "hash": "2D1680E21AF6CDB6", "target": "Oh oh! Guarda chi si vede, e che piacere!" },
     { "gameKey": "quest/024/JobMnk650_02428#TEXT_JOBMNK650_02428_HAMON_000_021", "hash": "F4A8C67A74AE9EEF", "target": "Chuchuto, Rurukuta! Abbiamo un ospite d'onore!" },
     { "gameKey": "quest/024/JobMnk650_02428#TEXT_JOBMNK650_02428_CHUCHUTO_000_022", "hash": "CDC8833E8B1BBBE7", "target": "<split(<string(gstr1)>, ,1)>! Dèi, quanto tempo è passato?" },
-    { "gameKey": "quest/024/JobMnk650_02428#TEXT_JOBMNK650_02428_RURUKUTA_000_023", "hash": "4D5F96B473133987", "target": "Oh, guarda un po'. A quanto pare ho scelto il momento giusto per fare una pausa dai miei viaggi. È bello rivederti." },
+    { "gameKey": "quest/024/JobMnk650_02428#TEXT_JOBMNK650_02428_RURUKUTA_000_023", "hash": "4D5F96B473133987", "target": "Oh, guarda un po'. A quanto pare ho scelto il momento giusto per fare una pausa dai miei viaggi. È bello rivedervi." },
     { "gameKey": "quest/024/JobMnk650_02428#TEXT_JOBMNK650_02428_HAMON_000_024", "hash": "20DD5D70DAAB5681", "target": "Proprio così! Allora, cosa ti porta qui, <if(gnum4,ragazza,ragazzo)>?" },
     { "gameKey": "quest/024/JobMnk650_02428#TEXT_JOBMNK650_02428_CHUCHUTO_000_025", "hash": "4F405CF2C1F03ED6", "target": "Un incontro tra scuole diverse? Che bello! Non siete d'accordo, maestro?" },
     { "gameKey": "quest/024/JobMnk650_02428#TEXT_JOBMNK650_02428_HAMON_000_026", "hash": "10AAC42E5A5B4A34", "target": "\\<mumble> Gyr Abania è così lontana... Tanto varrebbe andare dall'altra parte del mondo... \\<grumble> Quasi tutti Altomonte muscolosi... E per di più maschi..." },
-    { "gameKey": "quest/024/JobMnk650_02428#TEXT_JOBMNK650_02428_CHUCHUTO_000_027", "hash": "40450A92CC254DF0", "target": "Oh, senti chi parla, un Altomonte muscoloso e, per di più, vecchio e rugoso!" },
+    { "gameKey": "quest/024/JobMnk650_02428#TEXT_JOBMNK650_02428_CHUCHUTO_000_027", "hash": "40450A92CC254DF0", "target": "Oh, detto da un Altomonte muscoloso, e per di più vecchio e rugoso!" },
     { "gameKey": "quest/024/JobMnk650_02428#TEXT_JOBMNK650_02428_RURUKUTA_000_028", "hash": "B03BDA94F011F90F", "target": "Io ci sto volentieri. Cominciavo a stancarmi di prendere a pugni Chuchuto finché non vede le stelle." },
     { "gameKey": "quest/024/JobMnk650_02428#TEXT_JOBMNK650_02428_CHUCHUTO_000_029", "hash": "FB738291C4EBD1FA", "target": "Parla quello che non fa che perdere!" },
     { "gameKey": "quest/024/JobMnk650_02428#TEXT_JOBMNK650_02428_HAMON_000_030", "hash": "E131FB14AA6EC8BD", "target": "Ma certo che verremo. Dopo tutto ciò che hai fatto per noi, è il minimo." },
@@ -96,6 +96,6 @@
     { "gameKey": "quest/024/JobMnk650_02428#TEXT_JOBMNK650_02428_WIDARGELT_000_141", "hash": "FC4BE75288BA82B7", "target": "Conosco la sconfitta. L'ho assaggiata più di una volta. Ma stavolta ero senza difese, come un neonato." },
     { "gameKey": "quest/024/JobMnk650_02428#TEXT_JOBMNK650_02428_WIDARGELT_000_142", "hash": "7753ACF15EBBB739", "target": "«La forza di proteggere», proclamavo. Ma non ho saputo proteggere neanche i miei. Tutti i miei anni d'addestramento. Tutti inutili. Cos'ho da offrire alla gente?" },
     { "gameKey": "quest/024/JobMnk650_02428#TEXT_JOBMNK650_02428_WIDARGELT_000_143", "hash": "93E0217575D2E71E", "target": "E pensare... il re folle è mio zio. Sono il nipote dell'uomo che uccise i miei genitori. Che distrusse il nostro tempio. Che portò la nostra nazione alla rovina.<br>...Perdonatemi, <if(gnum4,sorella,fratello)>. Vorrei restare solo." },
-    { "gameKey": "quest/024/JobMnk650_02428#TEXT_JOBMNK650_02428_SYSTEM_000_150", "hash": "282ACA729C4A37D6", "target": "È stato piantato a terra un manichino d'addestramento di fattura Ala Mhigana." }
+    { "gameKey": "quest/024/JobMnk650_02428#TEXT_JOBMNK650_02428_SYSTEM_000_150", "hash": "282ACA729C4A37D6", "target": "È stato piantato a terra un manichino d'addestramento di fattura ala mhigana." }
   ]
 }

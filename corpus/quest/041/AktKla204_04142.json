@@ -2,7 +2,7 @@
   "conversation": "quest/041/AktKla204_04142",
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
-    { "gameKey": "quest/041/AktKla204_04142#TEXT_AKTKLA204_04142_SEQ_00", "hash": "4ED94160286907B6", "target": "Jude non vede l'ora di vederti." },
+    { "gameKey": "quest/041/AktKla204_04142#TEXT_AKTKLA204_04142_SEQ_00", "hash": "4ED94160286907B6", "target": "Jude ti aspetta con impazienza." },
     { "gameKey": "quest/041/AktKla204_04142#TEXT_AKTKLA204_04142_SEQ_01", "hash": "A901EDB4A663273D", "target": "Jude ti chiede di fabbricare degli amplificatori eterei.<br><br>※Il valore minimo di collezionabilità per questa consegna è 150. Consegnando oggetti con un valore di collezionabilità pari o superiore a 320, otterrai ricompense maggiori." },
     { "gameKey": "quest/041/AktKla204_04142#TEXT_AKTKLA204_04142_SEQ_02", "hash": "1F71ACCD6483A04D", "target": "Consegni gli amplificatori eterei a Jude. Il chocobo nel suo petto si è trasformato in un possente hobgoblin e, forte di tanto coraggio, il giovane sarà felice di rivederti quando sarà il momento." },
     { "gameKey": "quest/041/AktKla204_04142#TEXT_AKTKLA204_04142_TODO_00", "hash": "DC6D6D02FA1F181D", "target": "Consegna gli amplificatori eterei a Jude" },
@@ -19,7 +19,7 @@
     { "gameKey": "quest/041/AktKla204_04142#TEXT_AKTKLA204_04142_JEROMERE_000_101", "hash": "2610C03293685CA0", "target": "Jude, dev'essere il tuo giorno fortunato: l'occupatissimo Jeromere si è degnato di onorarti della sua presenza!" },
     { "gameKey": "quest/041/AktKla204_04142#TEXT_AKTKLA204_04142_JUDE_000_102", "hash": "D870681D68168E0C", "target": "Ch-chi sono questi qui?! Di sicuro vogliono estorcermi dei soldi! Devo avvertire subito le guardie dello Studium!" },
     { "gameKey": "quest/041/AktKla204_04142#TEXT_AKTKLA204_04142_JEROMERE_000_103", "hash": "248024042C447739", "target": "Stai di nuovo pensando ad alta voce, eh?" },
-    { "gameKey": "quest/041/AktKla204_04142#TEXT_AKTKLA204_04142_JEROMERE_000_104", "hash": "187A3D80F5CD0FD5", "target": "Non temere, stanno con me. Sono del circolo di poesia di cui ti parlavo: li ho portati qui così potete fare conoscenza." },
+    { "gameKey": "quest/041/AktKla204_04142#TEXT_AKTKLA204_04142_JEROMERE_000_104", "hash": "187A3D80F5CD0FD5", "target": "Non temere, sono con me. Fanno parte del circolo di poesia di cui ti parlavo: li ho portati qui così potete fare conoscenza." },
     { "gameKey": "quest/041/AktKla204_04142#TEXT_AKTKLA204_04142_COOLFEMALE04142_000_105", "hash": "9B3DE66CAE015D2A", "target": "Piacere di conoscerti, Jude!" },
     { "gameKey": "quest/041/AktKla204_04142#TEXT_AKTKLA204_04142_JUDE_000_106", "hash": "F872AA8E7DF28C8E", "target": "M-mi ha rivolto la parola!" },
     { "gameKey": "quest/041/AktKla204_04142#TEXT_AKTKLA204_04142_JEROMERE_000_107", "hash": "8F9792D74B44D46F", "target": "E certo che ti parla! Siamo venuti qui apposta, no?" },
@@ -45,7 +45,7 @@
     { "gameKey": "quest/041/AktKla204_04142#TEXT_AKTKLA204_04142_JUDE_000_124", "hash": "1F90EA7BFE6E725E", "target": "Ah, capisco! Era una prova. Senza dubbio <split(<string(gstr1)>, ,1)> voleva verificare quanti progressi ho fatto!" },
     { "gameKey": "quest/041/AktKla204_04142#TEXT_AKTKLA204_04142_JUDE_000_125", "hash": "FE09FFAEB1C4CF7D", "target": "Ma basta parlare di me! Siamo quasi al traguardo: ancora un ultimo sforzo e la lente stellare sarà finita!" },
     { "gameKey": "quest/041/AktKla204_04142#TEXT_AKTKLA204_04142_JUDE_000_126", "hash": "14D394CE45F2C0DF", "target": "Prima, però, devo accertarmi di una cosa." },
-    { "gameKey": "quest/041/AktKla204_04142#TEXT_AKTKLA204_04142_JUDE_000_127", "hash": "B175DFA1B38CABD2", "target": "Tornate pure da me non appena avete un po' di tempo, ve ne prego." },
+    { "gameKey": "quest/041/AktKla204_04142#TEXT_AKTKLA204_04142_JUDE_000_127", "hash": "B175DFA1B38CABD2", "target": "Tornate pure da me non appena avrete un po' di tempo, ve ne prego." },
     { "gameKey": "quest/041/AktKla204_04142#TEXT_AKTKLA204_04142_JUDE_000_128", "hash": "C0660E0F6FCADAE6", "target": "Grazie a <split(<string(gstr1)>, ,1)>, il chocobo che avevo nel cuore è diventato un possente goblin!" },
     { "gameKey": "quest/041/AktKla204_04142#TEXT_AKTKLA204_04142_SYSTEM_000_129", "hash": "F5DC542C78717CC2", "target": "Jude è felicissimo del tuo lavoro. Ora ti considera una <colortype(500)><edgecolortype(501)>Persona dal buon carattere<edgecolortype(0)><colortype(0)>!" },
     { "gameKey": "quest/041/AktKla204_04142#TEXT_AKTKLA204_04142_SYSTEM_000_130", "hash": "1112FEA0402E8D95", "target": "È disponibile una nuova missione che prosegue la storia della Facoltà di Astronomia." }

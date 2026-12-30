@@ -2870,7 +2870,7 @@
     "THEOMOCENT":{"player":"voi","confidence":"high","why":"Use voi. The ES register requires usted.","examples":["DefaultTalk#593447.20"]},
     "PASHENINE":{"player":"voi","confidence":"medium","why":"Use voi. FR Comme vous le savez addresses one player.","examples":["DefaultTalk#601195.21"]},
     "SKIP":{"player":"tu","confidence":"high","why":"Use tu. FR te and tu address one player.","examples":["DefaultTalk#595194.20"]},
-    "CEETOLJA":{"player":"tu","confidence":"medium","why":"Use tu. JA <PC>ちゃん is familiar address to one player.","examples":["DefaultTalk#601021.21"]},
+    "CEETOLJA":{"player":"voi","confidence":"high","why":"Use voi. FR vous consistently addresses the player (confirmed in P0006, aligned with forms-of-address-manual.json).","examples":["quest/048/KinGba401_04836#TEXT_KINGBA401_04836_CEETOLJA_000_102"]},
     "BATHUMOLKOH":{"player":"tu","confidence":"high","why":"Use tu. FR tu and toi address one player.","examples":["DefaultTalk#601327.22"]},
     "NONOWATO":{"player":"voi","confidence":"medium","why":"Use voi. FR vous and JA polite speech address one player.","examples":["DefaultTalk#594184.20"]},
     "CHUCHUTO": {"player":"tu","confidence":"high","why":"Use tu with the player. The ES register requires tú. Use voi for the group addressed by JA <PC>たち.","examples":["DefaultTalk#597867.20"],"others":{"HAMON":"voi","RURUKUTA":"tu"},"voice":"Keep the stammer when she challenges or interrupts a fight."},

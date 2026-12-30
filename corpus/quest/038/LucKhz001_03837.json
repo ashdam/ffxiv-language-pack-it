@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_SEQ_00", "hash": "3875453DEDE3D312", "target": "Ehll Tou ha una gran voglia di imparare." },
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_TODO_00", "hash": "5A8BFA5000E98972", "target": "Parla con Ehll Tou vicino al Sacrario" },
-    { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_TODO_01", "hash": "004BBC4BD64D9840", "target": "Parla con Ehll Tou al Nido del Falco" },
+    { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_TODO_01", "hash": "004BBC4BD64D9840", "target": "Parla con Ehll Tou a Nido di Falco" },
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_TODO_02", "hash": "938DC32882F729B5", "target": "Parla con Ehll Tou nel Firmamento" },
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_000", "hash": "93C253CEFBC9BEDB", "target": "Ah, <if(gnum4,eroina,eroe)>! Arrivi a proposito. Volevo chiederti una cosa." },
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_001", "hash": "1E6833D22E202867", "target": "Lo sai che discendo da Ratatoskr. Anch'io, come lei, voglio riempire il cielo di canti meravigliosi!" },
@@ -24,7 +24,7 @@
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_024", "hash": "E4F53DB820E86F63", "target": "C'è chi si sarebbe lasciato abbattere. Tu da quella perdita hai trovato la forza per andare avanti. Sì, proprio come <if(gnum4,un'eroina,un eroe)>." },
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_025", "hash": "1DB88E67A8217DAF", "target": "Se non vuoi parlarne, non insisto. Una storia raccontata controvoglia non potrebbe mai diventare uno dei canti che vorrei far ascoltare." },
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_026", "hash": "ED401914D3325C5D", "target": "Bene, qui abbiamo finito." },
-    { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_027", "hash": "53D368868CA0B716", "target": "Ora andiamo al Nido del Falco! Voglio vedere quel famoso bassorilievo sulla pace tra uomini e draghi." },
+    { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_027", "hash": "53D368868CA0B716", "target": "Ora andiamo a Nido di Falco! Voglio vedere quel famoso bassorilievo sulla pace tra uomini e draghi." },
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_HAUTDLONG_000_030", "hash": "497862CBEFD6A677", "target": "(-???-)Allora quel drago vuole conoscere meglio Ishgard..." },
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_040", "hash": "B7780E2D16D36F73", "target": "Ecco il bassorilievo... Ho già visto altre opere degli uomini. Che modo curioso di dire quello che provate! Però siete proprio bravi." },
     { "gameKey": "quest/038/LucKhz001_03837#TEXT_LUCKHZ001_03837_EHLLTOU_000_041", "hash": "F566CA297965099B", "target": "È magnifico, ma sa di tristezza. E di sangue. Il sangue di Vidofnir e degli altri..." },

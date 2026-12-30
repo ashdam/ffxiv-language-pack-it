@@ -3,9 +3,9 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/017/HeaVnz009_01734#TEXT_HEAVNZ009_01734_SEQ_00", "hash": "12553D5D9A0351CF", "target": "Sigan rievoca i giorni andati." },
-    { "gameKey": "quest/017/HeaVnz009_01734#TEXT_HEAVNZ009_01734_SEQ_01", "hash": "671D3B7E66786627", "target": "Sigan ti spiega che raccoglie cimeli del vecchio villaggio sepolto del Nido del Falco, risalenti alla Sesta Era Astrale. Gli averi degli abitanti giacciono ancora sotto spessi cumuli di neve, e ti chiede di tenere gli occhi aperti per eventuali reperti." },
+    { "gameKey": "quest/017/HeaVnz009_01734#TEXT_HEAVNZ009_01734_SEQ_01", "hash": "671D3B7E66786627", "target": "Sigan ti spiega che raccoglie cimeli del vecchio villaggio sepolto di Nido di Falco, risalenti alla Sesta Era Astrale. Gli averi degli abitanti giacciono ancora sotto spessi cumuli di neve, e ti chiede di tenere gli occhi aperti per eventuali reperti." },
     { "gameKey": "quest/017/HeaVnz009_01734#TEXT_HEAVNZ009_01734_SEQ_02", "hash": "451CE389EB33EE51", "target": "Hai recuperato diversi reperti della Sesta Era Astrale. Riportali a Sigan." },
-    { "gameKey": "quest/017/HeaVnz009_01734#TEXT_HEAVNZ009_01734_SEQ_03", "hash": "3860F2F5F30FA129", "target": "Sigan accoglie riconoscente i tuoi ritrovamenti. La ricostruzione voluta dalla Santa Sede ha mutato del tutto il volto del Nido del Falco: la fortezza s'erge più alta e imponente che mai, mentre sotto la neve dorme ancora il piccolo borgo dov'è cresciuto." },
+    { "gameKey": "quest/017/HeaVnz009_01734#TEXT_HEAVNZ009_01734_SEQ_03", "hash": "3860F2F5F30FA129", "target": "Sigan accoglie riconoscente i tuoi ritrovamenti. La ricostruzione voluta dalla Santa Sede ha mutato del tutto il volto di Nido di Falco: la fortezza s'erge più alta e imponente che mai, mentre sotto la neve dorme ancora il piccolo borgo dov'è cresciuto." },
     { "gameKey": "quest/017/HeaVnz009_01734#TEXT_HEAVNZ009_01734_TODO_00", "hash": "A66D338B76B8ADEA", "target": "Recupera gli oggetti antichi" },
     { "gameKey": "quest/017/HeaVnz009_01734#TEXT_HEAVNZ009_01734_TODO_01", "hash": "39AE2F598ABC4F7A", "target": "Consegna gli oggetti antichi a Sigan" },
     { "gameKey": "quest/017/HeaVnz009_01734#TEXT_HEAVNZ009_01734_SIGAN_000_000", "hash": "2E5DF913CC9B9C53", "target": "Quella piuma che m'avete portato... era una vita che non ne vedevo una. M'ha riportato alla mente tante cose..." },
@@ -18,9 +18,9 @@
     { "gameKey": "quest/017/HeaVnz009_01734#TEXT_HEAVNZ009_01734_SIGAN_000_010", "hash": "DDA14F14CEB332BC", "target": "Se scovate qualcosa nella neve, roba di prima della Calamità, fatemelo sapere." },
     { "gameKey": "quest/017/HeaVnz009_01734#TEXT_HEAVNZ009_01734_SIGAN_000_020", "hash": "6CF6735DA4C7206C", "target": "Avete trovato davvero qualcosa?" },
     { "gameKey": "quest/017/HeaVnz009_01734#TEXT_HEAVNZ009_01734_SIGAN_000_021", "hash": "359CD7E24AB528C2", "target": "Forse capite davvero come ci si sente, o forse aiutate un vecchio solo per pena. In entrambi i casi, vi devo la mia gratitudine." },
-    { "gameKey": "quest/017/HeaVnz009_01734#TEXT_HEAVNZ009_01734_SIGAN_000_022", "hash": "1A28058D39583FF1", "target": "Non sono mai stato tanto felice come quando iniziarono a parlare di ricostruire il Nido del Falco. Credevo ci avrebbero ridato il nostro vecchio villaggio." },
+    { "gameKey": "quest/017/HeaVnz009_01734#TEXT_HEAVNZ009_01734_SIGAN_000_022", "hash": "1A28058D39583FF1", "target": "Non sono mai stato tanto felice come quando iniziarono a parlare di ricostruire Nido di Falco. Credevo ci avrebbero ridato il nostro vecchio villaggio." },
     { "gameKey": "quest/017/HeaVnz009_01734#TEXT_HEAVNZ009_01734_SIGAN_000_023", "hash": "EA397A1BF11514DE", "target": "Alla Santa Sede, ovviamente, del villaggio non importava un accidente: volevano solo la loro fortezza. E adesso eccola lì, più grande e maestosa che mai." },
-    { "gameKey": "quest/017/HeaVnz009_01734#TEXT_HEAVNZ009_01734_SIGAN_000_024", "hash": "D20A80E1CB09BEAB", "target": "Il Nido del Falco che conoscevo io, il borghetto dov'ero cresciuto, dorme sepolto sotto la neve fin dalla Calamità." },
+    { "gameKey": "quest/017/HeaVnz009_01734#TEXT_HEAVNZ009_01734_SIGAN_000_024", "hash": "D20A80E1CB09BEAB", "target": "Nido di Falco che conoscevo io, il borghetto dov'ero cresciuto, dorme sepolto sotto la neve fin dalla Calamità." },
     { "gameKey": "quest/017/HeaVnz009_01734#TEXT_HEAVNZ009_01734_SIGAN_000_025", "hash": "9EF3C8DE15BB4E0E", "target": "Tutti i paesani che non hanno mai più rivisto casa hanno dovuto riparare nella capitale... È per loro che continuo a scavare in mezzo alla neve, per salvare quella memoria perduta." }
   ]
 }

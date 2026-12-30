@@ -48,10 +48,10 @@
     { "gameKey": "quest/025/StmBda417_02516#TEXT_STMBDA417_02516_MOLC02514_000_195", "hash": "D84E9675B76E4FFA", "target": "Quanto ti invidio, khagan! Potresti corteggiare <if(gnum4,l'uomo,la donna)> che preferisci!" },
     { "gameKey": "quest/025/StmBda417_02516#TEXT_STMBDA417_02516_MOLD02514_000_200", "hash": "C64D3ABEAFB3E73B", "target": "Fa' in modo che guarisca bene. C'è molto lavoro da fare e avremo bisogno di te." },
     { "gameKey": "quest/025/StmBda417_02516#TEXT_STMBDA417_02516_MOLE02514_000_205", "hash": "4B5A42377C206D21", "target": "Sì, sì, lo so... anche nella vittoria dobbiamo guardare al futuro." },
-    { "gameKey": "quest/025/StmBda417_02516#TEXT_STMBDA417_02516_CIRINA_000_210", "hash": "880C3630F81AED08", "target": "Ah, <split(<string(gstr1)>, ,1)>! Mi hanno detto che avete dato un magnifico spettacolo ai giovani guerrieri!" },
+    { "gameKey": "quest/025/StmBda417_02516#TEXT_STMBDA417_02516_CIRINA_000_210", "hash": "880C3630F81AED08", "target": "Ah, <split(<string(gstr1)>, ,1)>! Mi hanno detto che avete offerto un magnifico spettacolo ai giovani guerrieri!" },
     { "gameKey": "quest/025/StmBda417_02516#TEXT_STMBDA417_02516_CIRINA_000_211", "hash": "C3F7DABE0BA2912B", "target": "Io e la nonna ci siamo chieste in che modo esprimervi al meglio la nostra gratitudine. Le sole parole non ci sembravano abbastanza." },
     { "gameKey": "quest/025/StmBda417_02516#TEXT_STMBDA417_02516_CIRINA_000_212", "hash": "63343F7EBD647283", "target": "Questo è un morin khuur, uno strumento tradizionale del nostro popolo." },
-    { "gameKey": "quest/025/StmBda417_02516#TEXT_STMBDA417_02516_CIRINA_000_213", "hash": "301434483906C14A", "target": "Tramandiamo in musica le gesta dei nostri più grandi eroi, come Bardam e Chakha. Presto anche le vostre vivranno nei canti per gli anni a venire." },
+    { "gameKey": "quest/025/StmBda417_02516#TEXT_STMBDA417_02516_CIRINA_000_213", "hash": "301434483906C14A", "target": "Tramandiamo in musica le gesta dei nostri più grandi eroi, come Bardam e Chakha. Anche le vostre vivranno nei canti per gli anni a venire." },
     { "gameKey": "quest/025/StmBda417_02516#TEXT_STMBDA417_02516_CIRINA_000_214", "hash": "D517391CF5E14252", "target": "Chissà, forse un giorno imparerete persino a suonarlo! Ma anche se non accadesse, vi basterà posare lo sguardo sul morin khuur per ricordare questi giorni e questa terra, proprio come faremo noi ogni volta che ne ascolteremo la musica." }
   ]
 }

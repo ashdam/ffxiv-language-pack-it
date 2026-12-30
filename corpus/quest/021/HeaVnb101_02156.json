@@ -29,7 +29,7 @@
     { "gameKey": "quest/021/HeaVnb101_02156#TEXT_HEAVNB101_02156_TATARU_000_020", "hash": "D18F6215F2718D15", "target": "Non preoccupatevi per la nostra ospite. Y'shtola e io le riserveremo un caloroso benvenuto!" },
     { "gameKey": "quest/021/HeaVnb101_02156#TEXT_HEAVNB101_02156_ALPHINAUD_000_025", "hash": "7902473248145FC9", "target": "Nelle fiabe il bene trionfa invariabilmente sul male, ma tutte si guardano bene dal raccontare cosa succede dopo..." },
     { "gameKey": "quest/021/HeaVnb101_02156#TEXT_HEAVNB101_02156_TEMPLEKIGHTGATE_000_030", "hash": "C22A2FA5E6CEDC56", "target": "Il Lord Comandante è all'interno. Prego, entrate, <if(gnum4,signorina,signore)>." },
-    { "gameKey": "quest/021/HeaVnb101_02156#TEXT_HEAVNB101_02156_SCENE00010_EVENTAREA_WARP_YESNO_TITLE", "hash": "36F934036BDD3887", "target": "Procedere alla Sala del Lord Comandante?" },
+    { "gameKey": "quest/021/HeaVnb101_02156#TEXT_HEAVNB101_02156_SCENE00010_EVENTAREA_WARP_YESNO_TITLE", "hash": "36F934036BDD3887", "target": "Entrare nella Sala del Lord Comandante?" },
     { "gameKey": "quest/021/HeaVnb101_02156#TEXT_HEAVNB101_02156_SCENE00010_EVENTAREA_WARP_YESNO_YES", "hash": "F280BA679A6988A3", "target": "Sì" },
     { "gameKey": "quest/021/HeaVnb101_02156#TEXT_HEAVNB101_02156_SCENE00010_EVENTAREA_WARP_YESNO_NO", "hash": "8EEE15ECEE1519BD", "target": "No" },
     { "gameKey": "quest/021/HeaVnb101_02156#TEXT_HEAVNB101_02156_ALPHINAUD_000_031", "hash": "75D643DF2C48F5C6", "target": "Questa volta, almeno, il viaggio non dovrebbe darci grossi problemi." },
@@ -47,11 +47,11 @@
     { "gameKey": "quest/021/HeaVnb101_02156#TEXT_HEAVNB101_02156_TATARU_000_060", "hash": "8E75CC7063511086", "target": "Allora? Di cosa avete parlato nel vostro incontro segreto? Sono tutta orecchi!" },
     { "gameKey": "quest/021/HeaVnb101_02156#TEXT_HEAVNB101_02156_TATARU_000_061", "hash": "752A5490AC281C08", "target": "Una missione diplomatica ad Anyx Trino? Be', suppongo abbia la precedenza..." },
     { "gameKey": "quest/021/HeaVnb101_02156#TEXT_HEAVNB101_02156_TATARU_000_062", "hash": "5A4DA3ED6C6B9316", "target": "Ma se l'incontro con Vidofnir finisse presto, potreste raggiungere Y'shtola a Borgopace. Sarà lì ad accogliere la nostra ospite." },
-    { "gameKey": "quest/021/HeaVnb101_02156#TEXT_HEAVNB101_02156_TATARU_000_063", "hash": "EFC3437D3BE3EDD3", "target": "Non fraintendetemi, il vostro incontro con i draghi è terribilmente importante e tutto il resto, ma questa studiosa è proprio..." },
+    { "gameKey": "quest/021/HeaVnb101_02156#TEXT_HEAVNB101_02156_TATARU_000_063", "hash": "EFC3437D3BE3EDD3", "target": "Non fraintendetemi, il vostro incontro con i draghi è importantissimo e tutto il resto, ma questa studiosa è proprio..." },
     { "gameKey": "quest/021/HeaVnb101_02156#TEXT_HEAVNB101_02156_ALPHINAUD_000_064", "hash": "F3177A2795FF0CE2", "target": "<italic(1)>Tempo permettendo<italic(0)>, come ho detto. Faremo il possibile per raggiungere Y'shtola, ma se non potremo, porgile i nostri saluti." },
     { "gameKey": "quest/021/HeaVnb101_02156#TEXT_HEAVNB101_02156_ALPHINAUD_000_065", "hash": "C08ABF1EDC2D4478", "target": "Andiamo, <split(<string(gstr1)>, ,1)>. Abbiamo fatto aspettare abbastanza la prima comandante." },
     { "gameKey": "quest/021/HeaVnb101_02156#TEXT_HEAVNB101_02156_TATARU_000_070", "hash": "A53BA362450AD7F5", "target": "\\<sigh> Be', nessuno dica che non ci ho provato!" },
-    { "gameKey": "quest/021/HeaVnb101_02156#TEXT_HEAVNB101_02156_ALPHINAUD_000_075", "hash": "ACA319F16126598C", "target": "Un compito alla volta, <split(<string(gstr1)>, ,1)>. E sono certo che Y'shtola saprà badare da sola alla studiosa." },
+    { "gameKey": "quest/021/HeaVnb101_02156#TEXT_HEAVNB101_02156_ALPHINAUD_000_075", "hash": "ACA319F16126598C", "target": "Una cosa alla volta, <split(<string(gstr1)>, ,1)>. E sono certo che Y'shtola saprà badare da sola alla studiosa." },
     { "gameKey": "quest/021/HeaVnb101_02156#TEXT_HEAVNB101_02156_LUCIA_000_080", "hash": "4320C8C99480B4BE", "target": "Avete dunque già tutto pronto? Bene, anch'io." }
   ]
 }

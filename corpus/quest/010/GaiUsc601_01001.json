@@ -3,10 +3,10 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/010/GaiUsc601_01001#TEXT_GAIUSC601_01001_SEQ_00", "hash": "D99D9BB94331B2BC", "target": "Cid ha bisogno di una mano per preparare il salvataggio." },
-    { "gameKey": "quest/010/GaiUsc601_01001#TEXT_GAIUSC601_01001_SEQ_01", "hash": "CD2994F186E29A2C", "target": "Cid vuole mettere insieme un apparecchio di fortuna per disturbare le comunicazioni imperiali. Ti presta il suo lettore elettromagnetico e ti chiede di provarlo sull'ammasso di cristalli corrotti che sorge a ovest del Pedaggio del Redivivo, grande quanto una collina." },
+    { "gameKey": "quest/010/GaiUsc601_01001#TEXT_GAIUSC601_01001_SEQ_01", "hash": "CD2994F186E29A2C", "target": "Cid vuole mettere insieme un apparecchio di fortuna per disturbare le comunicazioni imperiali. Ti presta il suo lettore elettromagnetico e ti chiede di usarlo sull'ammasso di cristalli corrotti, grande quanto una collina, a ovest del Pedaggio del Redivivo." },
     { "gameKey": "quest/010/GaiUsc601_01001#TEXT_GAIUSC601_01001_SEQ_02", "hash": "55DF9B7D7DFF6BA1", "target": "Hai fatto abbastanza misurazioni. Torna al Pedaggio del Redivivo e riferisci i risultati a Cid." },
     { "gameKey": "quest/010/GaiUsc601_01001#TEXT_GAIUSC601_01001_SEQ_03", "hash": "3E6C3BD02D5E055F", "target": "Cid è soddisfatto. Quei cristalli faranno al caso suo, anche se spera di non doverne usare il potere." },
-    { "gameKey": "quest/010/GaiUsc601_01001#TEXT_GAIUSC601_01001_TODO_00", "hash": "EEBC0E6F3AC8C5F8", "target": "Usa il lettore elettromagnetico nelle posizioni ideali" },
+    { "gameKey": "quest/010/GaiUsc601_01001#TEXT_GAIUSC601_01001_TODO_00", "hash": "EEBC0E6F3AC8C5F8", "target": "Usa il lettore elettromagnetico nei punti ideali" },
     { "gameKey": "quest/010/GaiUsc601_01001#TEXT_GAIUSC601_01001_TODO_01", "hash": "952AC7F8C50BF8F4", "target": "Fai rapporto a Cid" },
     { "gameKey": "quest/010/GaiUsc601_01001#TEXT_GAIUSC601_01001_CID_000_000", "hash": "019822789B3C4347", "target": "Glaumunt sta pensando al piano. Intanto abbiamo anche noi qualcosa da preparare." },
     { "gameKey": "quest/010/GaiUsc601_01001#TEXT_GAIUSC601_01001_CID_000_001", "hash": "6505E82C7367E052", "target": "Sarebbe un guaio se gli imperiali si accorgessero che manca un'armatura." },
@@ -15,7 +15,7 @@
     { "gameKey": "quest/010/GaiUsc601_01001#TEXT_GAIUSC601_01001_CID_000_004", "hash": "F1D324AFCC8E9D7C", "target": "A ovest c'è quell'ammasso di cristalli corrotti grosso come una collina. Sappiamo che amplifica proprio quell'energia. Con quei cristalli dovremmo riuscire a coprire le voci degli imperiali." },
     { "gameKey": "quest/010/GaiUsc601_01001#TEXT_GAIUSC601_01001_CID_000_005", "hash": "31ADDB4E107179A1", "target": "Ci servono i cristalli più potenti dell'ammasso, altrimenti il segnale non sarà abbastanza forte. Vai a fare qualche misurazione con questo apparecchio. Ti segno sulla mappa i punti più promettenti." },
     { "gameKey": "quest/010/GaiUsc601_01001#TEXT_GAIUSC601_01001_CID_000_006", "hash": "06ECBA6B375EB900", "target": "Ah, quasi dimenticavo. L'energia del fulmine attira i plasmoidi. Potresti incontrarne qualcuno." },
-    { "gameKey": "quest/010/GaiUsc601_01001#TEXT_GAIUSC601_01001_CID_000_030", "hash": "133B17CE3CAB971A", "target": "Hai le misurazioni? Ottimo. Fammi vedere i numeri." },
+    { "gameKey": "quest/010/GaiUsc601_01001#TEXT_GAIUSC601_01001_CID_000_030", "hash": "133B17CE3CAB971A", "target": "Hai le misurazioni? Ottimo. Fammi vedere i dati." },
     { "gameKey": "quest/010/GaiUsc601_01001#TEXT_GAIUSC601_01001_CID_000_031", "hash": "2756EA8EA6E02198", "target": "...Sì, quattro di questi cristalli dovrebbero bastare. Spero solo che non ci tocchi ricorrere al loro potere. Grazie, <split(<string(gstr1)>, ,1)>." },
     { "gameKey": "quest/010/GaiUsc601_01001#TEXT_GAIUSC601_01001_POP_MESSAGE_000", "hash": "5E8C5D8C121F2E5E", "target": "Di colpo, l'aria attorno a te crepita di scintille!" }
   ]
