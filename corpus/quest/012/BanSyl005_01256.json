@@ -21,7 +21,7 @@
     { "gameKey": "quest/012/BanSyl005_01256#TEXT_BANSYL005_01256_TODO_05", "hash": "83C121B00C1150A1", "target": "Prendi il baccellino di silfide" },
     { "gameKey": "quest/012/BanSyl005_01256#TEXT_BANSYL005_01256_TODO_06", "hash": "03A1480E4BE10E8E", "target": "Porta il baccellino di silfide a Piccolo Rifugio" },
     { "gameKey": "quest/012/BanSyl005_01256#TEXT_BANSYL005_01256_TODO_07", "hash": "79B1DC6EF9C54309", "target": "Parla con Olmxio" },
-    { "gameKey": "quest/012/BanSyl005_01256#TEXT_BANSYL005_01256_TODO_08", "hash": "74229FEDE9380069", "target": "Fai rapporto a Vorsaile Heuloix al Nido delle Vipere a Gridania" },
+    { "gameKey": "quest/012/BanSyl005_01256#TEXT_BANSYL005_01256_TODO_08", "hash": "74229FEDE9380069", "target": "Fai rapporto a Vorsaile Heuloix a Nido delle Vipere a Gridania" },
     { "gameKey": "quest/012/BanSyl005_01256#TEXT_BANSYL005_01256_OLMXIO_000_001", "hash": "6617A7591031C2C3", "target": "Chi è <if(gnum4,amica,amico)>! Questa qui ha una buona notizia e una notizia orribile, miserabile, terribile. Quale vuole sentire prima chi è <if(gnum4,amica,amico)>?" },
     { "gameKey": "quest/012/BanSyl005_01256#TEXT_BANSYL005_01256_OLMXIO_000_002", "hash": "A8C1388939C8AFA6", "target": "Chi è <if(gnum4,amica,amico)> vuole sentire la buona notizia? Allora, queste qui hanno finalmente trovato quella cattiva di Diluxio e il baccellino!" },
     { "gameKey": "quest/012/BanSyl005_01256#TEXT_BANSYL005_01256_OLMXIO_000_003", "hash": "59E5C6F4FA86CE4D", "target": "La notizia orribile, miserabile, terribile? Hanno già cominciato il rito della germogliazione. La Persona Prescelta nascerà sotto gli occhi di quella cattiva di Diluxio!" },

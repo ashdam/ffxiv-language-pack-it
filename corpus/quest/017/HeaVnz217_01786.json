@@ -5,7 +5,7 @@
     { "gameKey": "quest/017/HeaVnz217_01786#TEXT_HEAVNZ217_01786_SEQ_00", "hash": "B045EF81CE8CDB48", "target": "Cibleroit ti fissa con sguardo famelico." },
     { "gameKey": "quest/017/HeaVnz217_01786#TEXT_HEAVNZ217_01786_SEQ_01", "hash": "88BDEFA0B11C537E", "target": "Cibleroit ha una gran voglia di uova di nanka e gli serve una mano per saziarsi. Raccogline cinque da un ninki nanka nel fiume vicino e portagliele." },
     { "gameKey": "quest/017/HeaVnz217_01786#TEXT_HEAVNZ217_01786_SEQ_02", "hash": "C8E1960D053A8020", "target": "Hai raccolto la covata viscida e appiccicosa di nanka. Consegnala al più presto a Cibleroit per togliertela dalle mani." },
-    { "gameKey": "quest/017/HeaVnz217_01786#TEXT_HEAVNZ217_01786_SEQ_03", "hash": "EBFA790005584E7D", "target": "Cibleroit accoglie con entusiasmo le uova, mentre l'Affamata le trova nauseanti. A differenza dell'Unamente degli Gnath, tra i Senzamente avere gusti diversi, e tutto ciò che ne consegue, sembra essere la norma." },
+    { "gameKey": "quest/017/HeaVnz217_01786#TEXT_HEAVNZ217_01786_SEQ_03", "hash": "EBFA790005584E7D", "target": "Cibleroit accoglie con entusiasmo le uova, mentre l'Affamata le trova nauseanti. A differenza dei Vincolati degli Gnath, tra gli Svincolati avere gusti diversi, e tutto ciò che ne consegue, sembra essere la norma." },
     { "gameKey": "quest/017/HeaVnz217_01786#TEXT_HEAVNZ217_01786_TODO_00", "hash": "E23E2F8ABD39DE58", "target": "Sconfiggi un ninki nanka e raccogli le sue uova" },
     { "gameKey": "quest/017/HeaVnz217_01786#TEXT_HEAVNZ217_01786_TODO_01", "hash": "1EB582BEF3620C64", "target": "Consegna le uova a Cibleroit" },
     { "gameKey": "quest/017/HeaVnz217_01786#TEXT_HEAVNZ217_01786_CIBLEROIT_000_000", "hash": "ACA4B5741533D9DB", "target": "<if(gnum4,Generosa cacciatrice,Generoso cacciatore)>, vorremmo chiederti un favore. Non è un incarico gravoso." },
@@ -15,6 +15,6 @@
     { "gameKey": "quest/017/HeaVnz217_01786#TEXT_HEAVNZ217_01786_CIBLEROIT_000_030", "hash": "45723DD436E7BAC1", "target": "Hai portato le uova di nanka? \\<clic> \\<clic> Saporite, succose uova di nanka... \\<clic> \\<clic> \\<clic>" },
     { "gameKey": "quest/017/HeaVnz217_01786#TEXT_HEAVNZ217_01786_CIBLEROIT_000_031", "hash": "B04297EF655D1B4A", "target": "\\<clic> \\<clic> Sììì. Grazie per queste uova. La consistenza è irresistibile. Potremmo divorarne mille... ma per ora ne basteranno cinque." },
     { "gameKey": "quest/017/HeaVnz217_01786#TEXT_HEAVNZ217_01786_UMASOU_000_032", "hash": "C32006BB75373365", "target": "Non comprendiamo cosa ci trovi nelle uova di nanka: sono rivoltanti. \\<clic> \\<clic> Hai davvero pessimi gusti." },
-    { "gameKey": "quest/017/HeaVnz217_01786#TEXT_HEAVNZ217_01786_CIBLEROIT_000_033", "hash": "BB0439A76EC39D02", "target": "E noi non comprendiamo perché ti ripugnino. Ma anche questo significa appartenere ai Senzamente." }
+    { "gameKey": "quest/017/HeaVnz217_01786#TEXT_HEAVNZ217_01786_CIBLEROIT_000_033", "hash": "BB0439A76EC39D02", "target": "E noi non comprendiamo perché ti ripugnino. Ma anche questo significa appartenere agli Svincolati." }
   ]
 }

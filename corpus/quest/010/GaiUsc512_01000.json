@@ -22,7 +22,7 @@
     { "gameKey": "quest/010/GaiUsc512_01000#TEXT_GAIUSC512_01000_GUOLGEIM_000_040", "hash": "175AD0B36B333A9A", "target": "Be', allora: magitec o marzapane? Avete trovato nulla di buono?" },
     { "gameKey": "quest/010/GaiUsc512_01000#TEXT_GAIUSC512_01000_GUOLGEIM_000_050", "hash": "C6E4A33B925C959F", "target": "Ma guarda un po', <if(gnum4,ragazza,ragazzo)>! Tutto cermet garleano, eh? Un mercante ce lo pagherà bene, anzi... <italic(1)>benissimo<italic(0)>!" },
     { "gameKey": "quest/010/GaiUsc512_01000#TEXT_GAIUSC512_01000_GUOLGEIM_000_051", "hash": "DB594AD74966ECD4", "target": "Come? Potrebbe cambiare le sorti della guerra? Il guaio con voi, <if(gnum4,ragazza,ragazzo)>, è che vi spremete troppo le meningi. Questa roba vale un bel mucchio di gil, e l'unica marea di cui dovreste curarvi è il fiume di birra che vi comprerete con la vostra quota!" },
-    { "gameKey": "quest/010/GaiUsc512_01000#TEXT_GAIUSC512_01000_GUOLGEIM_000_052", "hash": "36857BC77FA94EF4", "target": "Su una cosa però avete ragione: dovrei informarmi su queste leghe, così da non dover più elemosinare stime dai Figli col cappello in mano. Ecco la vostra parte: e non dimenticate la birra!" },
+    { "gameKey": "quest/010/GaiUsc512_01000#TEXT_GAIUSC512_01000_GUOLGEIM_000_052", "hash": "36857BC77FA94EF4", "target": "Su una cosa però avete ragione: dovrei informarmi su queste leghe, così da non dover più elemosinare stime dai Figli col cappello in mano. Ecco la vostra parte. E non dimenticate la birra!" },
     { "gameKey": "quest/010/GaiUsc512_01000#TEXT_GAIUSC512_01000_GUOLGEIM_000_053", "hash": "746D2ED2E1D1284B", "target": "Se trovo altri rottami di cermet come questi, chissà, magari in un paio di lune saldo il mio debito con Brezza Errante..." }
   ]
 }

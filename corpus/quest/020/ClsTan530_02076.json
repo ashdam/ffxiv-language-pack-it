@@ -39,8 +39,8 @@
     { "gameKey": "quest/020/ClsTan530_02076#TEXT_CLSTAN530_02076_ELDE_100_036", "hash": "0CE4CFF1CB7058F8", "target": "Oh... Signore, vi prometto che ne avrò presto molti uguali, ma quel paio non è in vendita." },
     { "gameKey": "quest/020/ClsTan530_02076#TEXT_CLSTAN530_02076_AUBRENARD_101_036", "hash": "57D17AF2064DFCC7", "target": "(-Passante-)Che peccato. Tenetemene da parte un paio quando li metterete in vendita." },
     { "gameKey": "quest/020/ClsTan530_02076#TEXT_CLSTAN530_02076_ELDE_102_036", "hash": "BFF2028F2D987EC2", "target": "Contateci!" },
-    { "gameKey": "quest/020/ClsTan530_02076#TEXT_CLSTAN530_02076_ELDE_000_037", "hash": "17456064EA60787A", "target": "Due ordini in così poco tempo: promette molto, <split(<string(gstr1)>, ,1)>! Gli stivali ispirati al modello di <if(gnum4,una «maestra di Gridania»,un «maestro di Gridania»)> andranno a ruba." },
-    { "gameKey": "quest/020/ClsTan530_02076#TEXT_CLSTAN530_02076_ORTEFAUCHEL_000_038", "hash": "711AAFBBD072A461", "target": "E in fretta. Quello era Aubrenard, un bardo piuttosto famoso. Se i suoi ammiratori lo vedranno con i tuoi stivali, Elde, dovrai scacciare i clienti con un bastone. Sono felice di aver prenotato prima di lui." },
+    { "gameKey": "quest/020/ClsTan530_02076#TEXT_CLSTAN530_02076_ELDE_000_037", "hash": "17456064EA60787A", "target": "Due ordini in così poco tempo: promette davvero bene, <split(<string(gstr1)>, ,1)>! Gli stivali ispirati al modello di <if(gnum4,una «maestra di Gridania»,un «maestro di Gridania»)> andranno a ruba." },
+    { "gameKey": "quest/020/ClsTan530_02076#TEXT_CLSTAN530_02076_ORTEFAUCHEL_000_038", "hash": "711AAFBBD072A461", "target": "E in fretta. Quello era Aubrenard, un bardo piuttosto famoso. Se i suoi ammiratori lo vedranno con i vostri stivali, Elde, dovrete scacciare i clienti con un bastone. Sono felice di aver prenotato prima di lui." },
     { "gameKey": "quest/020/ClsTan530_02076#TEXT_CLSTAN530_02076_ELDE_000_039", "hash": "0D96BB28A5EC1679", "target": "Sta andando tutto per il meglio. Al Pastorale Gemmato soffia un vento favorevole, e stavolta soffia dalla nostra parte!" }
   ]
 }

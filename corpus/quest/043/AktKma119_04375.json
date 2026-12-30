@@ -9,7 +9,7 @@
     { "gameKey": "quest/043/AktKma119_04375#TEXT_AKTKMA119_04375_TODO_03", "hash": "3BEC724C78FD58F1", "target": "Parla con Thancred" },
     { "gameKey": "quest/043/AktKma119_04375#TEXT_AKTKMA119_04375_ZEYNUHA_000_000", "hash": "BE77E5AE373043C2", "target": "Ecco qua, un sacco di fiele di gigante della migliore qualità. Ne teniamo sempre un po' da parte per i nostri amici alchimisti." },
     { "gameKey": "quest/043/AktKma119_04375#TEXT_AKTKMA119_04375_ZEYNUHA_000_001", "hash": "96E293EF9B2F5F65", "target": "Quando lo consegnate alla Grande Opera, dite agli alchimisti che siamo loro grati per quello che fanno. Se ne vogliono ancora, basta che lo chiedano." },
-    { "gameKey": "quest/043/AktKma119_04375#TEXT_AKTKMA119_04375_ZEYNUHA_000_010", "hash": "DF207A74014052C7", "target": "Pagarci? Non preoccupatevi, ci penserà il satrapo. Ma anche se non ci pagasse, daremmo comunque agli alchimisti quel che possiamo. In questa battaglia ci siamo tutti." },
+    { "gameKey": "quest/043/AktKma119_04375#TEXT_AKTKMA119_04375_ZEYNUHA_000_010", "hash": "DF207A74014052C7", "target": "Pagarci? Non preoccupatevi, ci penserà il satrapo. Ma anche se non lo facesse, non esiteremmo a dare quel che possiamo. In questa battaglia ci siamo tutti." },
     { "gameKey": "quest/043/AktKma119_04375#TEXT_AKTKMA119_04375_NIDHANA_000_020", "hash": "EB3DFA27A6FE59ED", "target": "Ah, <if(gnum4,bentornata,bentornato)>, <split(<string(gstr1)>, ,1)>. Dimmi, hai trovato il fiele di gigante?" },
     { "gameKey": "quest/043/AktKma119_04375#TEXT_AKTKMA119_04375_NIDHANA_000_021", "hash": "51F715FE7DA9AD09", "target": "Oh, che meraviglia! Dei campioni così belli! Grazie di averli portati!" },
     { "gameKey": "quest/043/AktKma119_04375#TEXT_AKTKMA119_04375_NIDHANA_000_022", "hash": "4599A4B50AD4F04A", "target": "Ora abbiamo tutto per il prossimo prototipo. Questo dovrebbe superare persino le prove più severe." },
@@ -21,17 +21,17 @@
     { "gameKey": "quest/043/AktKma119_04375#TEXT_AKTKMA119_04375_RADIANTHOST04375_000_045", "hash": "0642E198BC1ADDA8", "target": "Il satrapo ha messo questa barca a vostra disposizione. Vi auguro una buona traversata!" },
     { "gameKey": "quest/043/AktKma119_04375#TEXT_AKTKMA119_04375_NIDHANA_000_050", "hash": "3328222A31D7B746", "target": "Non mi aspettavo una barca così bella. Tanto meglio." },
     { "gameKey": "quest/043/AktKma119_04375#TEXT_AKTKMA119_04375_NIDHANA_000_051", "hash": "6CF0F5E2E6A8466F", "target": "Ora non resta che salire a bordo. Ah, se l'etere dovesse corrompermi, colpiscimi senza esitare. Spero che non si arrivi a tanto, ma devi pensare a salvarti." },
-    { "gameKey": "quest/043/AktKma119_04375#TEXT_AKTKMA119_04375_NIDHANA_000_052", "hash": "56B3CEC3A605C503", "target": "Un altro alchimista può prendere il mio posto. Tu e la tua benedizione siete un caso a parte... forse è solo grazie a te che potremo abbattere la torre. Per il bene di tutti, fa' quel che devi. Qualunque cosa sia." },
+    { "gameKey": "quest/043/AktKma119_04375#TEXT_AKTKMA119_04375_NIDHANA_000_052", "hash": "56B3CEC3A605C503", "target": "Un altro alchimista può prendere il mio posto, ma tu e la tua benedizione siete insostituibili... forse la nostra unica speranza per abbattere questa torre. Per il bene di tutti, non esitare a fare quel che devi. Qualunque cosa sia." },
     { "gameKey": "quest/043/AktKma119_04375#TEXT_AKTKMA119_04375_NIDHANA_000_053", "hash": "9C02C9BFD7C25D31", "target": "...Be', più rimando, più mi agito. Andiamo!" },
     { "gameKey": "quest/043/AktKma119_04375#TEXT_AKTKMA119_04375_Q1_000_056", "hash": "B34450788DDAACEE", "target": "Raggiungere la Torre di Zot con Nidhana?" },
     { "gameKey": "quest/043/AktKma119_04375#TEXT_AKTKMA119_04375_RADIANTHOST04375_000_060", "hash": "9CA2A8BCEA88A4C8", "target": "Ah, siete di ritorno! Ma... la Signora Nidhana dov'è?" },
-    { "gameKey": "quest/043/AktKma119_04375#TEXT_AKTKMA119_04375_RADIANTHOST04375_000_061", "hash": "EADA4807104436C6", "target": "Manusya, proteggeteci... Proprio adesso che eravamo riusciti a fare il talismano..." },
+    { "gameKey": "quest/043/AktKma119_04375#TEXT_AKTKMA119_04375_RADIANTHOST04375_000_061", "hash": "EADA4807104436C6", "target": "Manusya, proteggeteci... Proprio adesso che eravamo riusciti a creare il talismano..." },
     { "gameKey": "quest/043/AktKma119_04375#TEXT_AKTKMA119_04375_RADIANTHOST04375_000_062", "hash": "9EBE8A839D31D77F", "target": "D-Devo fare subito rapporto! Intanto vi prego, tornate alla Grande Opera!" },
     { "gameKey": "quest/043/AktKma119_04375#TEXT_AKTKMA119_04375_URIANGER_000_070", "hash": "B93E556F0904F45C", "target": "Lo sgomento ti si legge in volto, <split(<string(gstr1)>, ,1)>..." },
     { "gameKey": "quest/043/AktKma119_04375#TEXT_AKTKMA119_04375_ESTINIEN_000_075", "hash": "5F46FA2A841EE814", "target": "Mmm... A giudicare dalla faccia, non porti buone notizie." },
     { "gameKey": "quest/043/AktKma119_04375#TEXT_AKTKMA119_04375_THANCRED_000_080", "hash": "40CB61F7E9BF97AA", "target": "...Qualcosa è andato storto, vero? Cos'è successo?" },
     { "gameKey": "quest/043/AktKma119_04375#TEXT_AKTKMA119_04375_THANCRED_000_081", "hash": "92FBDB6EB0979288", "target": "Allora c'era davvero Fandaniel di mezzo... Quel maledetto bastardo!" },
     { "gameKey": "quest/043/AktKma119_04375#TEXT_AKTKMA119_04375_THANCRED_000_082", "hash": "2D065BF66D3097DB", "target": "Lo so, avresti voluto fare di più... ma hai fatto bene a tornare qui per prima cosa." },
-    { "gameKey": "quest/043/AktKma119_04375#TEXT_AKTKMA119_04375_THANCRED_000_083", "hash": "49960F1029EDBA71", "target": "Dobbiamo muoverci con cautela. Ci sono di mezzo Nidhana e gli altri prigionieri." }
+    { "gameKey": "quest/043/AktKma119_04375#TEXT_AKTKMA119_04375_THANCRED_000_083", "hash": "49960F1029EDBA71", "target": "Dobbiamo muoverci con cautela, per non mettere in pericolo Nidhana e gli altri prigionieri." }
   ]
 }

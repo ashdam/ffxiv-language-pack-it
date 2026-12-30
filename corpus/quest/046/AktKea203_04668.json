@@ -4,7 +4,7 @@
   "entries": [
     { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_SEQ_00", "hash": "6F3EBD8E5114E380", "target": "Deryk sembra pensieroso." },
     { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_SEQ_01", "hash": "1CFBBC224C0D68E2", "target": "Finito il giro delle pietre, Deryk ti confida che, dopo aver sentito Krile parlare con G'raha Tia, è in pensiero per lei. Decidete di andare a vedere come sta e fate tappa a Gridania." },
-    { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_SEQ_02", "hash": "6D9E9263EEA49602", "target": "A Gridania, Menphina e Halone percepiscono subito Nophica e Byregot. Stranamente, però, non sono nello stesso posto. Nophica è qui vicino. Halone corre a cercarla e tu ti affretti a seguirla." },
+    { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_SEQ_02", "hash": "6D9E9263EEA49602", "target": "A Gridania, Menphina e Halone percepiscono subito Nophica e Byregot, ma stranamente i due non sono nello stesso posto. Poiché Nophica è lì vicino, Halone corre a cercarla e tu ti affretti a seguirla." },
     { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_SEQ_03", "hash": "B551058A3DBEBDE6", "target": "Halone ti guida fino all'Altare di Nophica, dove in effetti trovate la Matrona. Le chiedete perché sia sola. Krile, vi spiega, voleva finire il lavoro senza avere di continuo gli dèi a vegliare su di lei. Byregot la segue comunque a distanza, senza farsi notare. Decidete di raggiungere il Costruttore nei pressi di Campo Tranquillo, nel Velo Meridionale." },
     { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_SEQ_04", "hash": "F7807457C965E70C", "target": "Byregot vi dice che Krile è in cammino verso la pietra di Althyk. Per risparmiarvi strada, chiama due falchi di Rhalgr su cui tu e Deryk potrete volare fin là." },
     { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_SEQ_05", "hash": "B99501CD7B058A08", "target": "Tu e Deryk prendete il volo e trovate Krile già alla pietra. Ha chiesto agli dèi di lasciarla sola perché voleva cercare le risposte a modo suo e dimostrare di potercela fare. Ora che vi ha tranquillizzati, Krile torna a occuparsi della pietra. Vi chiede di aspettarla a Cavamulino mentre raccoglie le informazioni." },
@@ -25,11 +25,11 @@
     { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_A1_000_002", "hash": "EE23683F3F71BDAA", "target": "Potresti chiederglielo direttamente." },
     { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_A1_000_003", "hash": "CAA2B51B791A12D9", "target": "..." },
     { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_DERYK_000_023", "hash": "BB8EEF00A848982D", "target": "Sì, immagino di sì..." },
-    { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_DERYK_000_024", "hash": "78D3D573FF2A9DA1", "target": "Quindi a te non è parso strano niente? Forse me lo sono immaginato, eppure sono in pensiero." },
+    { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_DERYK_000_024", "hash": "78D3D573FF2A9DA1", "target": "Quindi tu non hai notato niente di strano? Forse me lo sono immaginato, eppure sono in pensiero." },
     { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_DERYK_000_025", "hash": "921554CD07FF7882", "target": "Se per voi va bene, andiamo a cercare Krile." },
     { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_MENPHINA_000_026", "hash": "3B9B3571B745F1E3", "target": "È nel Bosco dei Dodici con Nophica e Byregot, giusto?" },
-    { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_MENPHINA_000_027", "hash": "2111749594611843", "target": "Da qui sono troppo lontani perché riusciamo a sentirli. Nel bosco dovremmo trovarli." },
-    { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_DERYK_000_028", "hash": "243864A32D9415EF", "target": "Capisco. Allora passiamo da Gridania." },
+    { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_MENPHINA_000_027", "hash": "2111749594611843", "target": "Da qui sono troppo lontani per sentirli, ma una volta nel bosco dovremmo riuscire a trovarli." },
+    { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_DERYK_000_028", "hash": "243864A32D9415EF", "target": "Capisco. Allora andiamo a Gridania." },
     { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_HALONE_000_030", "hash": "D96ADC19545994CA", "target": "A sentire i mortali, fra me e Nophica non corre buon sangue. Su questo, come su tutto il resto, sei <if(gnum4,libera,libero)> di credere quello che vuoi." },
     { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_MENPHINA_000_035", "hash": "9063C9FBA1CDCC2E", "target": "Deryk ama stare per conto suo, eppure gli importa davvero di come stanno gli altri. Curioso..." },
     { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_BABYOPOOPO_000_040", "hash": "DFFC7C69E7933638", "target": "Uuh!" },
@@ -62,7 +62,7 @@
     { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_BYREGOT_000_110", "hash": "CC8BE69C73265C01", "target": "...Cosa vi porta tutti qui?" },
     { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_DERYK_000_111", "hash": "3FD29F5D07837530", "target": "Sappiamo che hai seguito Krile. Dov'è?" },
     { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_BYREGOT_000_112", "hash": "24AD54C4A4CD4BD5", "target": "Ha già raccolto le informazioni dalla mia pietra. Ora va verso quella di Althyk." },
-    { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_BYREGOT_000_113", "hash": "1D11813E19B52043", "target": "Le tengo dietro senza farmi vedere. Stavo per seguirla quando siete arrivati." },
+    { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_BYREGOT_000_113", "hash": "1D11813E19B52043", "target": "La seguo a distanza per non farmi vedere. Stavo per rimettermi in cammino quando siete arrivati." },
     { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_NOPHICA_000_114", "hash": "18A69C76B0934721", "target": "La pietra di Althyk è la sua ultima tappa, vero? Andiamo tutti da lei." },
     { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_BYREGOT_000_115", "hash": "489F2DBFA0096FD5", "target": "E sia, se è quel che volete tutti." },
     { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_BYREGOT_000_116", "hash": "DA753FDFAD0AB6D1", "target": "Per sveltire il viaggio chiederò ai servitori del maestro Rhalgr di portare in volo i mortali." },
@@ -84,7 +84,7 @@
     { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_KRILE_000_208", "hash": "39B68893FEBF4658", "target": "Dopotutto, è da lì che nasce tutto quel che facciamo noi Studenti di Baldesion." },
     { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_KRILE_000_209", "hash": "9D29C62819AE01C6", "target": "Anch'io, come gli altri, voglio scoprire la verità sui Dodici. Capire quali desideri li muovono." },
     { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_KRILE_000_210", "hash": "2AB8B48F121D8757", "target": "A forza di vedere una persona a me cara partire per un'avventura dopo l'altra, è venuta anche a me voglia di girare il mondo, di vedere e provare tutto in prima persona." },
-    { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_KRILE_000_211", "hash": "FC0B0C9C303B8287", "target": "Là fuori ci sono dei pericoli, lo so. Volevo dimostrare che so affrontarli e che posso arrivare in fondo al mio incarico." },
+    { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_KRILE_000_211", "hash": "FC0B0C9C303B8287", "target": "Là fuori ci sono dei pericoli, lo so, ma volevo dimostrare che so affrontarli e che riesco a portare a termine il mio compito." },
     { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_DERYK_000_212", "hash": "041D610541D110BA", "target": "...Capisco. Dagli altri si può imparare tanto. Eppure niente vale quanto vedere le cose con i propri occhi." },
     { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_DERYK_000_213", "hash": "C027728BC3156B34", "target": "Nei tuoi vedo brillare la voglia di esplorare e di scoprire. Ci leggo tutto l'amore che provi per il nostro astro... e questo mi fa piacere." },
     { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_KRILE_000_214", "hash": "45D787D39FD5D8FE", "target": "C-Che ti prende, tutt'a un tratto? Mi metti in imbarazzo quando dici certe cose con quell'aria seria..." },
@@ -97,6 +97,6 @@
     { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_BABYOPOOPO_000_222", "hash": "647DFF55CFC00AEB", "target": "Uuh! Uuh, uuh!" },
     { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_DERYK_000_223", "hash": "4326E214EAAE0304", "target": "Sì, anche nella tua... Niente ti lega a me, eppure da quando ti ho curato le ferite mi vieni sempre dietro. Puoi andare dove vuoi, lo sai?" },
     { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_DERYK_000_224", "hash": "65318536A0C79FC1", "target": "La vita di ciascuno appartiene solo a chi la vive. Nessun altro può farsene carico, e per questo nessuno dovrebbe intromettersi." },
-    { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_DERYK_000_225", "hash": "82A96C3021F65189", "target": "Eppure, quando intravedo che cosa ha nel cuore qualcuno, non riesco a voltarmi dall'altra parte. Com'è difficile stare tra la gente..." }
+    { "gameKey": "quest/046/AktKea203_04668#TEXT_AKTKEA203_04668_DERYK_000_225", "hash": "82A96C3021F65189", "target": "Eppure, quando intravedo ciò che qualcuno ha nel cuore, non riesco a voltarmi dall'altra parte. Com'è difficile stare tra la gente..." }
   ]
 }

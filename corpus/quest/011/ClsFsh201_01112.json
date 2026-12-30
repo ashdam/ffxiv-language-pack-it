@@ -8,7 +8,7 @@
     { "gameKey": "quest/011/ClsFsh201_01112#TEXT_CLSFSH201_01112_TODO_00", "hash": "DB373C4A0B7A0314", "target": "Consegna le trote delle acque calde a Chuchuroon" },
     { "gameKey": "quest/011/ClsFsh201_01112#TEXT_CLSFSH201_01112_SISIPU_000_000", "hash": "A19868004977602C", "target": "Ricordate Chuchuroon, l'intenditore di pesce dalla parlantina inarrestabile? Forse no, ma lui si ricorda benissimo di voi." },
     { "gameKey": "quest/011/ClsFsh201_01112#TEXT_CLSFSH201_01112_SISIPU_000_001", "hash": "3DDA31880C9D5C87", "target": "A quanto pare, i pesci del mare non gli bastano, quindi ha messo gli occhi su quelli d'acqua dolce. Ha persino provato a pescarli da solo, anche se finora la cosa si è rivelata problematica." },
-    { "gameKey": "quest/011/ClsFsh201_01112#TEXT_CLSFSH201_01112_SISIPU_000_002", "hash": "2F7AB31DA46A6061", "target": "I Qiqirn hanno un sano appetito per i pesci, ma non hanno la pazienza necessaria e spesso finiscono per mangiarsi le proprie esche." },
+    { "gameKey": "quest/011/ClsFsh201_01112#TEXT_CLSFSH201_01112_SISIPU_000_002", "hash": "2F7AB31DA46A6061", "target": "I Qiqirn hanno un sano appetito per il pesce, ma mancano della pazienza necessaria e spesso finiscono per mangiarsi le proprie esche." },
     { "gameKey": "quest/011/ClsFsh201_01112#TEXT_CLSFSH201_01112_SISIPU_000_003", "hash": "8442C76C684D1AFB", "target": "Il problema ha una soluzione piuttosto semplice: usare un'esca artificiale al posto di una viva." },
     { "gameKey": "quest/011/ClsFsh201_01112#TEXT_CLSFSH201_01112_SISIPU_000_004", "hash": "CA41443C246F90D4", "target": "Purtroppo, questa soluzione semplice richiede una dimostrazione tortuosa, perché Chuchuroon fatica ad accettare l'idea di un'esca non commestibile." },
     { "gameKey": "quest/011/ClsFsh201_01112#TEXT_CLSFSH201_01112_SISIPU_000_005", "hash": "BAB446FA2FE1C1EC", "target": "Se riusciste a pescare cinque trote delle acque calde con delle mosche di piuma di corvo, forse finalmente aprirebbe gli occhi." },
@@ -16,8 +16,8 @@
     { "gameKey": "quest/011/ClsFsh201_01112#TEXT_CLSFSH201_01112_CHUCHUROON_000_010", "hash": "C63999270C1A9C6A", "target": "Come potere <split(<string(gstr1)>, ,1)> adescare pesci senza esca!?" },
     { "gameKey": "quest/011/ClsFsh201_01112#TEXT_CLSFSH201_01112_CHUCHUROON_000_011", "hash": "2A9D864CC8CB7D77", "target": "Tu davvero pescare trote usando finto cibo?" },
     { "gameKey": "quest/011/ClsFsh201_01112#TEXT_CLSFSH201_01112_SISIPU_000_012", "hash": "BB34FC405A0BC9A2", "target": "Proprio così! Per quanto ne sanno i pesci, l'esca artificiale potrebbe benissimo essere viva." },
-    { "gameKey": "quest/011/ClsFsh201_01112#TEXT_CLSFSH201_01112_SISIPU_000_013", "hash": "4735CCC7D779DF4D", "target": "<split(<string(gstr1)>, ,1)> le ha usate abilmente per pescare queste gustose bontà. Vedete, Chuchuroon, l'inganno sta al cuore della pesca." },
-    { "gameKey": "quest/011/ClsFsh201_01112#TEXT_CLSFSH201_01112_CHUCHUROON_000_014", "hash": "A48D60060B437424", "target": "Sì, sì, bugie stare al cuore pesca. Chuchuroon non fesso, Chuchuroon fare fessi pesci!" },
+    { "gameKey": "quest/011/ClsFsh201_01112#TEXT_CLSFSH201_01112_SISIPU_000_013", "hash": "4735CCC7D779DF4D", "target": "<split(<string(gstr1)>, ,1)> le ha usate abilmente per pescare queste gustose bontà. Vedete, Chuchuroon, l'inganno è il cuore della pesca." },
+    { "gameKey": "quest/011/ClsFsh201_01112#TEXT_CLSFSH201_01112_CHUCHUROON_000_014", "hash": "A48D60060B437424", "target": "Sì, sì, bugie essere cuore pesca. Chuchuroon non fesso, Chuchuroon fare fessi pesci!" },
     { "gameKey": "quest/011/ClsFsh201_01112#TEXT_CLSFSH201_01112_SISIPU_000_015", "hash": "99D8FD84F7AF77AD", "target": "Esattamente. Be', credo che siamo riusciti ad adescarvi, ehm... a guidarvi sulla strada della pesca autosufficiente." }
   ]
 }

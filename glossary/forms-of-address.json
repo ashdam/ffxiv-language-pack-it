@@ -1,6 +1,12 @@
 {
   "source": ["ffxiv-corpus-en/glossary/forms-of-address-auto.json", "ffxiv-corpus-en/glossary/forms-of-address-manual.json"],
   "entries": [
-    {"speaker":"YSHTOLA","recipient":"ALISAIE","scope":{"gameKey":"^(?:cut_scene/0[6-9][0-9]/.*|quest/0(?:4[0-9]|5[0-9]|6[0-9])/.*)$"},"level":"familiar"}
+    {"speaker":"YSHTOLA","recipient":"ALISAIE","scope":{"gameKey":"^(?:cut_scene/0[6-9][0-9]/.*|quest/0(?:4[0-9]|5[0-9]|6[0-9])/.*)$"},"level":"familiar"},
+    {"speaker":"MOMOZIGO","recipient":"player","scope":{"gameKey":"^(?:quest/032/LucKbc014_03223#TEXT_LUCKBC014_03223_MOMOZIGO_000_114|quest/032/LucKbc014_03223#TEXT_LUCKBC014_03223_MOMOZIGO_000_121|quest/032/LucKbc014_03223#TEXT_LUCKBC014_03223_MOMOZIGO_000_122)$"},"level":"familiar"},
+    {"speaker":"GLENDA","recipient":"player","level":"formal"},
+    {"speaker":"FREMONDAIN","recipient":"player","level":"formal"},
+    {"speaker":"KANCHANA","recipient":"player","level":"familiar"},
+    {"speaker":"CEANA","recipient":"player","level":"formal"},
+    {"speaker":"DUREMERT","recipient":"player","level":"formal"}
   ]
 }

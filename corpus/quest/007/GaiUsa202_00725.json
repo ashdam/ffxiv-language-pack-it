@@ -3,11 +3,11 @@
   "gameVersion": "2026.11.25.0000.0000",
   "entries": [
     { "gameKey": "quest/007/GaiUsa202_00725#TEXT_GAIUSA202_00725_SEQ_00", "hash": "570D6F8D6B4868CA", "target": "Komuxio ha qualcosa da confessarti." },
-    { "gameKey": "quest/007/GaiUsa202_00725#TEXT_GAIUSA202_00725_SEQ_01", "hash": "B2BCA2881238EDF3", "target": "Komuxio ti confessa che l'anziana è scomparsa. Ti supplica di chiedere aiuto all'Ordine della Vipera Gemella. Vai al Nido delle Vipere e chiedi al Comandante Vorsaile Heuloix se ha idea di dove possa trovarsi." },
+    { "gameKey": "quest/007/GaiUsa202_00725#TEXT_GAIUSA202_00725_SEQ_01", "hash": "B2BCA2881238EDF3", "target": "Komuxio ti confessa che l'anziana è scomparsa. Ti supplica di chiedere aiuto all'Ordine della Vipera Gemella. Vai a Nido delle Vipere e chiedi al Comandante Vorsaile Heuloix se ha idea di dove possa trovarsi." },
     { "gameKey": "quest/007/GaiUsa202_00725#TEXT_GAIUSA202_00725_SEQ_02", "hash": "31B973D60E4A800F", "target": "Il Comandante Vorsaile Heuloix accetta di aiutarti a cercare l'anziana delle silfidi. Prima di addentrarti nel bosco, senti che cosa ti consiglia Giah Molkoh ai Prati di Ramostorto." },
     { "gameKey": "quest/007/GaiUsa202_00725#TEXT_GAIUSA202_00725_SEQ_03", "hash": "203C79B43A96E229", "target": "Giah Molkoh ti assicura che anche le Sentinelle del Bosco daranno una mano a cercarla. Adesso vai alla Locanda di Buscarron, nel Velo Meridionale, e parla con il proprietario." },
     { "gameKey": "quest/007/GaiUsa202_00725#TEXT_GAIUSA202_00725_SEQ_04", "hash": "6FFB540C008967DF", "target": "Buscarron promette di drizzare le orecchie. Fra tutti quelli che passano dalla locanda, magari qualcuno sa dov'è finita l'anziana delle silfidi." },
-    { "gameKey": "quest/007/GaiUsa202_00725#TEXT_GAIUSA202_00725_TODO_00", "hash": "DACFA31E223069E3", "target": "Parla con Vorsaile Heuloix al Nido delle Vipere" },
+    { "gameKey": "quest/007/GaiUsa202_00725#TEXT_GAIUSA202_00725_TODO_00", "hash": "DACFA31E223069E3", "target": "Parla con Vorsaile Heuloix a Nido delle Vipere" },
     { "gameKey": "quest/007/GaiUsa202_00725#TEXT_GAIUSA202_00725_TODO_01", "hash": "24BEEE87D09EBB25", "target": "Parla con Giah Molkoh ai Prati di Ramostorto" },
     { "gameKey": "quest/007/GaiUsa202_00725#TEXT_GAIUSA202_00725_TODO_02", "hash": "898845E765B65885", "target": "Parla con Buscarron alla Locanda di Buscarron" },
     { "gameKey": "quest/007/GaiUsa202_00725#TEXT_GAIUSA202_00725_KOMUXIO_000_000", "hash": "305C7B81FAB360B8", "target": "Questa qui deve chiedere perdono a <if(gnum4,quella gentile,quello gentile)>. Questa qui aveva promesso di portare <if(gnum4,quella gentile,quello gentile)> dall'anziana, vero? Ma questa qui non può..." },
